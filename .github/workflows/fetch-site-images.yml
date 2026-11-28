@@ -1,0 +1,77 @@
+name: Fetch site images from live site
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fetch-site-images.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-images:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download images from live site
+        run: |
+          set -e
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          BASE = "https://iu-uaena.space"
+          urls = set()
+          with open("dist/data/photocards.json", encoding="utf-8") as f:
+              data = json.load(f)
+          for item in data.get("catalog", []):
+              for key in ("front", "back"):
+                  p = item.get(key)
+                  if p:
+                      urls.add(p.lstrip("./"))
+          import re, glob
+          pat = re.compile(r"home-previews/([A-Za-z0-9._\-]+)")
+          for path in glob.glob("dist/**/*", recursive=True):
+              if os.path.isfile(path):
+                  try:
+                      with open(path, encoding="utf-8", errors="ignore") as f:
+                          for m in pat.finditer(f.read()):
+                              urls.add("assets/home-previews/" + m.group(1))
+                  except Exception:
+                      pass
+          ok = 0
+          fail = []
+          for rel in sorted(urls):
+              if not rel.startswith("assets/"):
+                  continue
+              dest = os.path.join("dist", rel)
+              os.makedirs(os.path.dirname(dest), exist_ok=True)
+              url = BASE + "/" + rel
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(req, timeout=60) as r, open(dest, "wb") as out:
+                      out.write(r.read())
+                  ok += 1
+              except urllib.error.HTTPError as e:
+                  fail.append((url, e.code))
+              except Exception as e:
+                  fail.append((url, str(e)))
+          print(f"downloaded {ok}, failed {len(fail)}")
+          for u, e in fail[:50]:
+              print("FAILED", u, e)
+          PY
+      - name: Commit images to main
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout main
+          git add dist/assets/home-previews dist/assets/photocards/previews || true
+          if git diff --cached --quiet; then
+            echo "No new images to commit."
+          else
+            git commit -m "Add site binary image assets from live site"
+            git push origin main
+          fi
