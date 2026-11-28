@@ -1,0 +1,36 @@
+.fanchant-panel{padding:6px 0 30px}.chant-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:4px 0 18px}.chant-heading h2{margin:0;font-size:22px;font-weight:600}.chant-legend{display:flex;gap:16px;font-size:12px;color:var(--muted)}.chant-legend span{display:flex;align-items:center;gap:6px}.chant-legend i{width:9px;height:9px;border-radius:50%}.chant-legend .sing{background:#dfb44a}.chant-legend .chant{background:#5b9ac9}.chant-list article{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:59px;border-bottom:1px solid var(--line)}.chant-list article>span{font-weight:600}.chant-list article div{display:flex;align-items:center;gap:15px;white-space:nowrap}.chant-list button,.chant-list a{font:inherit;font-size:12px;color:var(--accent);text-decoration:none}.chant-list button{background:transparent;border:1px solid var(--line);border-radius:5px;padding:6px 10px;cursor:pointer}.chant-source{margin-top:24px;font-size:11px;color:var(--muted)}
+.verse{transform-origin:left center;transition:transform .7s cubic-bezier(.22,.61,.36,1),color .7s ease,opacity .7s ease,filter .7s ease,text-shadow .7s ease!important}.verse.is-active{transform:scale(1.12)!important;font-weight:650!important}
+@media(max-width:500px){.chant-heading{align-items:flex-start;flex-direction:column;gap:10px}.chant-list article div{gap:8px}.chant-list article>span{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.verse{transition:none}}
+
+
+
+.chant-cue{display:inline-block;margin-left:.45em;color:#5b9ac9;font-weight:800;font-size:.85em}.chant-list small{color:var(--muted);font-size:12px}
+
+/* All songs share the same lyric layout. */
+.chant-lyrics-legend{display:none}
+body.fanchant-lyrics #side.open .chant-lyrics-legend{display:flex;gap:18px;margin:12px 0 22px;color:var(--muted);font-size:12px}
+.chant-lyrics-legend span{display:flex;align-items:center;gap:6px}.chant-lyrics-legend i{width:9px;height:9px;border-radius:50%}.chant-lyrics-legend .sing{background:#dfb44a}.chant-lyrics-legend .chant{background:#5b9ac9}
+
+body.fanchant-lyrics .verse .chant-sing{color:#d3a72d!important;font-weight:700}
+body.fanchant-lyrics .verse .chant-chant{color:#478cc6!important;font-weight:700}
+
+@media(prefers-reduced-motion:reduce){.verse{transition:none!important}.verse.is-active{transform:none!important}}
+
+body.fanchant-lyrics .verse .chant-extra{color:#478cc6!important;font-weight:700}
+
+body.fanchant-lyrics .verse .chant-extra.chant-sing{color:#d3a72d!important}
+
+/* Keep the singing line in focus while neighboring lines soften gradually. */
+#lyrics:has(.verse.is-active) .verse:not(.is-active){opacity:var(--lyric-dim,.48);filter:none;-webkit-text-fill-color:transparent;text-shadow:0 0 var(--lyric-blur,.8px) currentColor!important}
+#lyrics:has(.verse.is-active) .verse:not(.is-active) *{-webkit-text-fill-color:transparent;text-shadow:0 0 var(--lyric-blur,.8px) currentColor!important}
+#lyrics .verse.is-active{opacity:1;filter:none;-webkit-text-fill-color:currentColor}
+@media(prefers-reduced-motion:reduce){#lyrics .verse{transition:none!important}}
+
+/* Same focused lyric colour in both themes, with a smooth enlargement. */
+body:is(.light,:not(.light)) #side.open #lyrics .verse.is-active{color:#d6bcfa!important;transform:scale(1.22)!important}
+body:is(.light,:not(.light)) #side.open #lyrics .verse.is-active small{color:#c8abe9!important}
+@media(prefers-reduced-motion:reduce){body #side.open #lyrics .verse.is-active{transform:none!important}}
+
+body.light #side.open #lyrics .verse.is-active{color:#a16cc5!important}
+body.light #side.open #lyrics .verse.is-active small{color:#9865b6!important}

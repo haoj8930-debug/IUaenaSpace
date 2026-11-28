@@ -1,0 +1,9 @@
+.merch-breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; color: var(--muted); margin-bottom: 14px; font-size: 14px; }
+.merch-breadcrumb a { min-height: 27px; }
+.merch-link-label { display: grid; min-width: 0; gap: 4px; }
+.merch-link-label small { color: var(--muted); font-weight: 400; }
+.merch-summary { color: var(--muted); margin-top: 6px; }
+.merch-source { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 20px; }
+.photo img { height: clamp(150px, 29vw, 330px); }
+#viewer .viewer-controls { position: sticky; top: 0; background: var(--panel); padding-bottom: 7px; }
+#viewer img { display: block; width: auto; height: auto; max-height: none; max-width: 100%; }

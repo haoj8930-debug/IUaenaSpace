@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>代言 · UAENA小窝</title>
+  <link rel="stylesheet" href="./endorsements.css?v=20261121-directory-1">
+  <script src="./endorsements.js?v=20261121-directory-1" defer></script>
+</head>
+<body>
+  <header class="page-width"><a href="./?view=home">← 返回首页</a></header>
+  <main class="page-width">
+    <section id="directory" aria-labelledby="directory-title">
+      <h1 id="directory-title">代言</h1>
+      <input id="search" type="search" aria-label="搜索代言" placeholder="搜索代言">
+      <p id="status" role="status"></p>
+      <div id="campaigns" class="campaigns"></div>
+    </section>
+    <section id="detail" hidden></section>
+    <dialog id="viewer" aria-label="查看代言图片">
+      <div class="viewer-controls">
+        <button type="button" id="previous" aria-label="上一张">←</button>
+        <button type="button" id="next" aria-label="下一张">→</button>
+        <form method="dialog"><button type="submit">关闭</button></form>
+      </div>
+      <img id="large-picture" alt="">
+      <p id="picture-caption"></p>
+    </dialog>
+    <noscript>开启 JavaScript 后可浏览代言档案。</noscript>
+  </main>
+</body>
+</html>
