@@ -6,174 +6,140 @@
     <title>UAENA小窝</title>
     <meta name="description" content="一个为 IU 歌曲、创作节点和听歌心情整理的私人歌词记录本。">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1324'/%3E%3Cpath d='M18 14h19c6 0 10 4 10 10v26c-3-3-7-5-12-5H18z' fill='%23f7ead2'/%3E%3Cpath d='M18 14v31c5 0 9 2 13 5V20c-4-4-8-6-13-6z' fill='%23d6414f'/%3E%3Ccircle cx='44' cy='18' r='5' fill='%23d9a441'/%3E%3C/svg%3E">
-    <script src="./theme-bootstrap.js?v=20261009-mobile-1"></script>
+    <script>
+      (() => {
+        let mode;
+        try { mode = localStorage.getItem('iu-theme-mode-v1'); } catch {}
+        if (mode !== 'light' && mode !== 'dark') mode = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.style.colorScheme = mode;
+        window.uaenaInitialTheme = mode;
+      })();
+    </script>
+    <link rel="preload" as="image" href="./assets/home-previews/lilac.webp" fetchpriority="high">
     <link rel="stylesheet" href="./styles.css?v=20261005-player-7-live">
     <link rel="stylesheet" href="./ui-glass.css?v=20261005-player-7-live">
-    <link rel="stylesheet" href="./player-features.css?v=20261009-fanchants">
+    <link rel="stylesheet" href="./player-features.css?v=20261108-layout-3">
     <link rel="stylesheet" href="./photocard-entry.css?v=20261002-1">
     <link rel="stylesheet" href="./mobile-ui.css?v=20261009-mobile-1">
+    <link rel="stylesheet" href="./home.css?v=20261027-editorial-3">
+    <link rel="stylesheet" href="./editorial-polish.css?v=20261027-fixed-7">
+    <link rel="stylesheet" href="./chosen-ui.css?v=20261108-home-header-24">
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
-    <script defer src="/_vercel/insights/script.js"></script>
-  </head>
-  <body>
-    <script>window.uaenaApplyInitialTheme();</script>
+    <script async src="/_vercel/insights/script.js"></script>
+  <style>
+    body:not(.app-ready) [data-view]:not([data-view="home"]) {display:none!important}
+    body[data-active-view="home"] .shell {width:100%!important;max-width:none!important;min-height:100svh;margin:0!important;padding:0!important}
+    body[data-active-view="home"] .homePage {min-height:100svh;display:block;padding:0!important}
+    body[data-active-view="home"] :is(.settingsShortcut,#toTopButton) {display:none!important}
+    @media(min-width:741px){body[data-active-view="home"] #bottomNav{display:flex!important}}
+    @media(max-width:740px){body[data-active-view="home"] #bottomNav{display:grid!important}}
+  </style>
+  <link rel="stylesheet" href="./home-collections.css?v=20261121-startup-1">
+  <link rel="stylesheet" href="./home-countdown.css?v=20261108-1">
+</head>
+  <body data-active-view="home">
+    <script>document.body.classList.toggle('theme-light', window.uaenaInitialTheme === 'light');</script>
+    <nav class="bottomNav" id="bottomNav" aria-label="主导航">
+      <span class="bottomNav__indicator" aria-hidden="true"></span>
+      <button class="is-active" type="button" data-app-view="home">
+        <span class="navIcon navIcon--home" aria-hidden="true"></span>
+        <span>首页</span>
+      </button>
+      <button type="button" data-app-view="music">
+        <span class="navIcon navIcon--headphones" aria-hidden="true"></span>
+        <span>音乐</span>
+      </button>
+      <button type="button" data-app-view="screen">
+        <span class="navIcon navIcon--tv" aria-hidden="true"></span>
+        <span>影像</span>
+      </button>
+      <button type="button" data-app-view="merch">
+        <span class="navIcon navIcon--heart" aria-hidden="true"></span>
+        <span>收藏</span>
+      </button>
+    </nav>
     <main class="shell">
+      <section class="homePage appPage" data-view="home" aria-label="首页">
+        <div class="homeCollections">
+          <section class="collectionsSection" aria-label="首页">
+            <header class="homeMusicHeader" aria-label="UAENA小窝">
+              <img class="homeMusicLogo" src="./assets/home-previews/site-logo.webp" alt="" width="44" height="44">
+              <div class="homeMusicBrand"><strong>UAENA小窝</strong><small>IU · Music Archive</small></div>
+              <div class="homeMusicActions">
+                <a class="homePlanetLink" href="https://www.unknownpla.net/" target="_blank" rel="noopener noreferrer" aria-label="打开 Unknown Planet 官网" title="Unknown Planet" draggable="false">
+                </a>
+                <button type="button" data-home-music-action="help" aria-label="打开使用教程" title="使用教程"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 8.5a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 1.8-2.4 3.5M12 16.5h.01"/></svg></button>
+                <button type="button" data-home-music-action="theme" aria-label="切换深浅色" title="切换深浅色">◐</button>
+              </div>
+            </header>
+            <div class="homeDateCard"><button type="button" class="homePortraitButton" aria-label="随机切换 IU 照片"><img id="homePortrait" src="./assets/home-previews/lilac.webp" alt="IU 照片" width="150" height="150" fetchpriority="high"></button><time id="homeDate"></time></div>
+            <section class="homeDays" aria-labelledby="homeDaysTitle">
+              <div class="homeDaysHead"><h2 id="homeDaysTitle">纪念日</h2><button type="button" id="addHomeDay" aria-label="添加纪念日">＋</button></div>
+              <div class="homeDaysList" id="homeDaysList"></div>
+            </section>
+            <div class="collectionsGrid" aria-label="内容分类">
+              <button type="button" class="collectionTile" data-home-view="photocards">小卡</button>
+              <a class="collectionTile" href="./wardrobe.html">衣橱</a>
+              <a class="collectionTile" href="./endorsements.html">代言</a>
+              <a class="collectionTile" href="./merch-archive.html">周边</a>
+            </div>
+          </section>
+        </div>
+      </section>
 
-      <section class="musicAppView" data-view="music" aria-label="Music">
-        <iframe id="musicAppFrame" src="app-preview.html?embedded=1&v=20261009-mobile-5" title="IU Music Archive" allow="autoplay" loading="eager"></iframe>
+      <section class="musicAppView" data-view="music" aria-label="音乐馆">
+<iframe id="musicAppFrame" data-src="app-preview.html?embedded=1&v=20261121-no-profile-1" title="IU Music Archive" allow="autoplay"></iframe>
       </section>
       <nav class="sectionTabs" id="sectionTabs" aria-label="当前页面分类导航"></nav>
 
       <section class="screenPage appPage" data-view="screen" id="screen" aria-labelledby="screen-title">
         <div class="sectionHead catalog__head">
           <div>
-            <p class="eyebrow">Filmography</p>
+            
             <h2 id="screen-title">影视与综艺档案</h2>
           </div>
           <strong id="screenCount">23 items</strong>
         </div>
-        <div class="officialShelf" id="officialShelf" aria-label="IU Official 视频分类" hidden></div>
+        <div class="officialShelf" id="officialShelf" aria-label="影视分类" hidden></div>
         <div class="screenGrid" id="screenGrid"></div>
         <button class="listMoreButton" id="screenMore" type="button">显示更多</button>
-      </section>
-
-      <section class="searchPage appPage" data-view="search" aria-labelledby="search-title">
-        <div class="sectionHead catalog__head">
-          <div>
-            <p class="eyebrow">Global search</p>
-            <h2 id="search-title">全站搜索</h2>
-          </div>
-          <strong id="globalSearchCount">0 results</strong>
-        </div>
-        <div class="searchGlassShell" id="searchGlassShell">
-          <div class="globalSearchPanel">
-            <label class="globalSearchBox">
-              <span class="globalSearchIcon navIcon navIcon--search" aria-hidden="true"></span>
-              <input id="globalSearchInput" type="search" placeholder="搜索音乐、专辑、影视、舞台或开箱">
-            </label>
-            <label class="globalSearchScope">
-              <span>范围</span>
-              <select id="globalSearchType">
-                <option value="all">全部内容</option>
-                <option value="music">音乐</option>
-                <option value="release">专辑 / 单曲</option>
-                <option value="screen">影视 / 舞台</option>
-                <option value="official-video">IU Official</option>
-                <option value="merch">开箱</option>
-              </select>
-            </label>
-          </div>
-          <div class="globalSearchResults" id="globalSearchResults"></div>
-          <button class="listMoreButton" id="searchMore" type="button">显示更多</button>
-        </div>
       </section>
 
       <section class="merchPage appPage" data-view="merch" id="merch" aria-labelledby="merch-title">
         <div class="sectionHead catalog__head">
           <div>
-            <p class="eyebrow">IU unboxing archive</p>
-            <h2 id="merch-title">开箱收藏</h2>
+            
+            <h2 id="merch-title">收藏与开箱</h2>
           </div>
           <strong id="merchCount">0 items</strong>
         </div>
-        <a class="photocard-entry" href="./photocards.html"><span><small>IU PHOTOCARD ARCHIVE</small><strong>小卡收藏馆</strong><span>899 条目录 · 正反面查看 · 年份与系列筛选</span></span><b aria-hidden="true">→</b></a>
         <div class="officialShelf merchShelf" id="merchShelf" aria-label="开箱视频分类"></div>
         <div class="merchGrid" id="merchGrid"></div>
         <button class="listMoreButton" id="merchMore" type="button">显示更多</button>
       </section>
 
-      <section class="profilePage appPage" data-view="profile" aria-labelledby="profile-title">
-        <div class="sectionHead">
-          <p class="eyebrow">Profile</p>
-          <h2 id="profile-title">设置</h2>
-        </div>
-        <div class="profileLayout">
-          <div class="profileIntroStack">
-            <article class="profileHero">
-              <span>UAENA</span>
-              <h3>UAENA小窝</h3>
-              <a class="profileHero__planetLink" href="https://www.unknownpla.net/" target="_blank" rel="noreferrer" aria-label="打开 Unknown Planet 官网" title="Unknown Planet">
-                <img class="profileHero__planetIcon profileHero__planetIcon--light" src="./assets/unknown-planet-light.png" alt="">
-                <img class="profileHero__planetIcon profileHero__planetIcon--dark" src="./assets/unknown-planet-dark.png" alt="">
-              </a>
-            </article>
-            <article class="settingsCard feedbackCard">
-              <div>
-                <span class="feedbackCard__eyebrow">FEEDBACK</span>
-                <h3>反馈和建议</h3>
-              </div>
-              <a class="feedbackCard__mail" href="mailto:haoj8930@gmail.com">
-                <span aria-hidden="true">@</span>
-                <strong>haoj8930@gmail.com</strong>
-              </a>
-            </article>
-          </div>
-          <article class="settingsCard">
-            <h3>界面主题</h3>
-            <div class="segmentedControl" id="themeControl" aria-label="主题设置">
-              <button type="button" data-theme="dark">深色</button>
-              <button type="button" data-theme="light">浅色</button>
-            </div>
-          </article>
-          <article class="settingsCard">
-            <h3>版本</h3>
-            <strong>1.0</strong>
-            <p>音乐、影视、开箱与全站搜索。</p>
-          </article>
-        </div>
-      </section>
     </main>
     <button class="toTopButton" id="toTopButton" type="button" aria-label="返回顶部">Top</button>
     <section class="photocardAppView" data-view="photocards" aria-label="小卡收藏馆"><iframe id="photocardAppFrame" title="IU 小卡收藏馆"></iframe></section>
-    <nav class="bottomNav" id="bottomNav" aria-label="主导航">
-      <span class="bottomNav__indicator" aria-hidden="true"></span>
-      <button class="is-active" type="button" data-app-view="music">
-        <span class="navIcon navIcon--headphones" aria-hidden="true"></span>
-        <span>Music</span>
-      </button>
-      <button type="button" data-app-view="screen">
-        <span class="navIcon navIcon--tv" aria-hidden="true"></span>
-        <span>Tv</span>
-      </button>
-      <button type="button" data-app-view="merch">
-        <span class="navIcon navIcon--gift" aria-hidden="true"></span>
-        <span>Present</span>
-      </button>
-      <button type="button" data-app-view="search">
-        <span class="navIcon navIcon--search" aria-hidden="true"></span>
-        <span>Search</span>
-      </button>
-      <button type="button" data-app-view="profile">
-        <span class="navIcon navIcon--profile" aria-hidden="true"></span>
-        <span>Profile</span>
-      </button>
-    </nav>
+
 
     <dialog class="lyricsDialog detailDialog" id="screenDetailDialog">
       <div class="lyricsDialog__head">
         <div>
-          <p class="eyebrow">Screen dossier</p>
+          
           <h2 id="screenDetailTitle">影视详情</h2>
         </div>
         <button class="dialogCloseButton" id="screenDetailClose" type="button" aria-label="关闭影视详情"><span aria-hidden="true"></span></button>
       </div>
       <div class="lyricsDialog__body" id="screenDetailBody"></div>
     </dialog>
-    <script src="./data/catalog.js?v=20260928-4"></script>
-
-    <script src="./data/local-albums.js?v=20261001-3"></script>
-    <script src="./data/song-titles.js?v=20261002-titles"></script>
-    <script src="./data/merch.js?v=20260928-4"></script>
-    <script src="./data/youtube-official.js?v=20261005-update"></script>
-    <script src="./data/live-videos.js?v=20261005-live"></script>
-    <script src="./data/official-cover-cache.js?v=20261005-originals"></script>
-
-    <script src="./data/screen-covers.js?v=20261005-love-poem"></script>
-    <script src="./script.js?v=20261005-player-7-live"></script>
-    <script src="./music-app-bridge.js?v=20261005-player-7-live"></script>
-
-    <script src="./nav-icons.js?v=20261005-player-7-live"></script>
+    <script defer src="./nav-icons.js?v=20261027-site-1"></script>
+    <script defer src="./home-collections.js?v=20261121-startup-1"></script>
+    <script defer src="./script.js?v=20261121-startup-1"></script>
+    <script defer src="./music-app-bridge.js?v=20261121-no-profile-1"></script>
+    <script>window.addEventListener('load', () => { if ('serviceWorker' in navigator) navigator.serviceWorker.register('./app-sw.js',{updateViaCache:'none'}).catch(()=>{}); }, {once:true});</script>
+  <script defer src="./home-countdown.js?v=20261108-fixed-1"></script>
   </body>
 </html>

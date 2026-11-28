@@ -14,6 +14,7 @@ let queueSource = saved.queueSource === 'favorites' ? 'favorites' : 'custom';
 let visibleTrackIds = [];
 let actionTrackId = '';
 let selected = 0, mode = 'songs', query = '', request = 0, deferredInstall = null, currentAudio = null;
+let suppressChooseAudioPreparation = false;
 let activeLyricTime = null;
 let audioErrorToastTimer = 0;
 let lastLyricTap = { time: '', at: 0 };
@@ -23,17 +24,6 @@ const mediaNavigator = window.parent !== window ? parent.navigator : navigator;
 const coverFor = t => t.cover || 'assets/covers/palette.jpg';
 const titleFor = t => t.displayTitle || t.originalTitle || t.title;
 const save = () => localStorage.setItem(storeKey, JSON.stringify({ favorites: [...favorites], audioMap, playbackMode, queueIds, queueSource }));
-const audioWorkerHost = 'iu-uaena-audio.iu-sites-project-appgprj-6ab4dada73048191a662992936b7d281.workers.dev';
-const audioProxyVersion = '20261003-range-fix2';
-function playbackSrcFor(src) {
-  try {
-    const url = new URL(src, location.href);
-    if (location.protocol === 'https:' && url.hostname === audioWorkerHost) {
-      return `/audio/${url.pathname.split('/').pop()}?v=${audioProxyVersion}`;
-    }
-  } catch {}
-  return src;
-}
 function toast(text) {
   const el = $('.toast');
   el.textContent = text;
@@ -56,6 +46,9 @@ function playbackErrorText(error, audio = currentAudio) {
 function showPlaybackError(error, audio = currentAudio) {
   const text = playbackErrorText(error, audio);
   if (!text) return;
+  if (audio && audio === currentAudio && error?.name !== 'NotAllowedError') {
+    showBufferStatus(audio, true);
+  }
   clearTimeout(audioErrorToastTimer);
   audioErrorToastTimer = setTimeout(() => toast(text), 80);
 }
@@ -233,7 +226,7 @@ function syncLyricsAt(seconds, force = false) {
     const scroller = lyricsBox.scrollHeight > lyricsBox.clientHeight + 2 ? lyricsBox : $('#side');
     const scrollerRect = scroller.getBoundingClientRect();
     const verseRect = activeVerse.getBoundingClientRect();
-    const top = scroller.scrollTop + verseRect.top - scrollerRect.top - (scrollerRect.height - verseRect.height) / 2;
+    const top = scroller.scrollTop + verseRect.top - scrollerRect.top - scrollerRect.height * .24;
     scroller.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
   if (currentAudio && !currentAudio.paused && nextTime !== null) {
@@ -300,7 +293,7 @@ async function handleEnded() {
 
 async function playLyricAt(time) {
   const track = tracks[selected];
-  const src = playbackSrcFor(await srcFor(track));
+  const src = await srcFor(track);
   if (!src) { toast('音源后续补充'); return; }
   const absoluteSrc = new URL(src, location.href).href;
   if (!currentAudio || currentAudio.src !== absoluteSrc || currentAudio.paused) await playCurrent();
@@ -311,7 +304,7 @@ async function playLyricAt(time) {
       new Promise(resolve => setTimeout(resolve, 1800))
     ]);
   }
-  currentAudio.currentTime = Math.max(0, Number(time) / 1000);
+  currentAudio.currentTime = Math.max(0, (Number(time) - (window.UAENA_PLAYER?.lyricOffset() || 0)) / 1000);
   await currentAudio.play().catch(error => showPlaybackError(error));
   syncProgress();
   syncLyricsAt(currentAudio.currentTime, true);
@@ -319,7 +312,7 @@ async function playLyricAt(time) {
 
 async function playCurrent() {
   const t = tracks[selected];
-  const src = playbackSrcFor(await srcFor(t));
+  const src = await srcFor(t);
   if (tracks[selected]?.id !== t.id) return;
   if (!src) { toast('音源后续补充'); return; }
   const absoluteSrc = new URL(src, location.href).href;
@@ -327,10 +320,91 @@ async function playCurrent() {
     currentAudio.pause(); return;
   }
   prepareAudioSource(src);
-  await currentAudio.play().then(() => {
-    clearTimeout(audioErrorToastTimer);
+  const audio = currentAudio;
+  await audio.play().catch(error => showPlaybackError(error, audio));
+}
+
+const bufferStatus = document.createElement('small');
+bufferStatus.setAttribute('role', 'status');
+bufferStatus.style.display = 'none';
+$('#minisub').after(bufferStatus);
+const retryButton = document.createElement('button');
+retryButton.type = 'button';
+retryButton.className = 'icon';
+retryButton.textContent = '↻';
+retryButton.title = '重试播放';
+retryButton.setAttribute('aria-label', '重试播放');
+retryButton.style.display = 'none';
+$('.play').after(retryButton);
+let bufferTimer = 0;
+let bufferingAudio = null;
+function resetBufferStatus() {
+  clearTimeout(bufferTimer);
+  bufferingAudio = null;
+  bufferStatus.textContent = '';
+  bufferStatus.style.display = 'none';
+  retryButton.style.display = 'none';
+  $('#minisub').style.removeProperty('display');
+}
+function showBufferStatus(audio, allowRetry = false) {
+  if (audio !== currentAudio || (!allowRetry && audio.paused)) return;
+  if (bufferingAudio === audio && !allowRetry) return;
+  clearTimeout(bufferTimer);
+  bufferingAudio = audio;
+  $('#minisub').style.display = 'none';
+  bufferStatus.style.removeProperty('display');
+  bufferStatus.textContent = allowRetry ? '加载未完成，可重试' : '正在缓冲…';
+  if (allowRetry) {
+    retryButton.style.removeProperty('display');
+  } else {
+    retryButton.style.display = 'none';
+    bufferTimer = setTimeout(() => showBufferStatus(audio, true), 8000);
+  }
+}
+retryButton.onclick = () => {
+  const audio = bufferingAudio;
+  if (!audio || audio !== currentAudio) return;
+  const position = audio.currentTime;
+  resetBufferStatus();
+  audio.load();
+  if (position > 0) audio.currentTime = position;
+  audio.play().catch(error => showPlaybackError(error, audio));
+};
+function bindAudioEvents(audio) {
+  audio.onplay = audio.onwaiting = () => showBufferStatus(audio);
+  audio.onstalled = () => {
+    if (audio.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) showBufferStatus(audio);
+  };
+  audio.onplaying = () => {
+    if (audio !== currentAudio) return;
+    resetBufferStatus();
     setPlayingUi(true);
-  }).catch(error => showPlaybackError(error));
+    syncLyricsAt(audio.currentTime, true);
+  };
+  audio.onpause = () => {
+    if (audio !== currentAudio || !audio.paused) return;
+    if (!audio.error) resetBufferStatus();
+    setPlayingUi(false);
+  };
+  audio.onended = () => { if (audio === currentAudio) handleEnded(); };
+  audio.ontimeupdate = () => {
+    if (audio !== currentAudio) return;
+    syncProgress();
+    syncLyricsAt(audio.currentTime);
+  };
+  audio.onloadedmetadata = () => { if (audio === currentAudio) syncProgress(); };
+  audio.onerror = event => { if (audio === currentAudio) showPlaybackError(event, audio); };
+  return audio;
+}
+
+function createPreparedAudio(src = '') {
+  const owner = window.parent !== window ? parent.document : document;
+  const audio = bindAudioEvents(owner.createElement('audio'));
+  audio.className = 'uaena-audio';
+  audio.preload = 'auto';
+  owner.body.append(audio);
+  if (src) audio.src = src;
+  return audio;
 }
 
 // Start buffering the selected source before playback, without discarding a usable buffer.
@@ -338,23 +412,21 @@ function prepareAudioSource(src) {
   if (!src) return;
   const absoluteSrc = new URL(src, location.href).href;
   if (!currentAudio || currentAudio.src !== absoluteSrc) {
+    resetBufferStatus();
     currentAudio?.pause();
-    currentAudio = currentAudio || (window.parent !== window ? parent.document : document).createElement('audio');
-    currentAudio.className = 'uaena-audio';
-    if (!currentAudio.isConnected) (window.parent !== window ? parent.document : document).body.append(currentAudio);
+    currentAudio = currentAudio || createPreparedAudio();
+    bindAudioEvents(currentAudio);
     currentAudio.preload = 'auto';
     currentAudio.src = src;
-    currentAudio.onplay = () => { setPlayingUi(true); syncLyricsAt(currentAudio.currentTime, true); };
-    currentAudio.onpause = () => setPlayingUi(false);
-    currentAudio.onended = handleEnded;
-    currentAudio.ontimeupdate = () => { syncProgress(); syncLyricsAt(currentAudio.currentTime); };
-    currentAudio.onloadedmetadata = () => syncProgress();
-    currentAudio.onerror = event => showPlaybackError(event, currentAudio);
   }
 }
 const openLyrics = () => {
   if (parent !== window) parent.postMessage({ type: 'uaena-navigate', view: 'music' }, location.origin);
   $('#side').classList.add('open');
+  requestAnimationFrame(() => {
+    if (currentAudio && currentAudio.currentTime > 0.05) syncLyricsAt(currentAudio.currentTime, true);
+    else { $('#lyrics').scrollTop = 0; $('#side').scrollTop = 0; }
+  });
 };
 const miniFavorite = document.createElement('button');
 miniFavorite.className = 'icon mini-fav';
@@ -481,7 +553,8 @@ $('#lyrics').onclick = event => {
 };
 $('#side .close').onclick = () => $('#side').classList.remove('open');
 document.addEventListener('keydown', event => { if (event.key === 'Escape') $('#side').classList.remove('open'); });
-$('.nav').innerHTML = '<span class="nav-indicator"></span>' + [['headphones', 'Music', '音乐'], ['tv', 'Tv', '影视'], ['gift', 'Present', '开箱'], ['search', 'Search', '搜索'], ['profile', 'Profile', '我的']].map(([icon, name, label], i) => `<button class="${i === 0 ? 'active' : ''}" data-nav="${name}" aria-label="${label}" title="${label}"><span class="navIcon navIcon--${icon}" aria-hidden="true"></span></button>`).join('');
+$('.nav').innerHTML = '<span class="nav-indicator"></span>' + [['home', 'Home', '首页'], ['headphones', 'Music', '音乐'], ['tv', 'Tv', '影像'], ['heart', 'Present', '收藏'], ['search', 'Search', '搜索']].map(([icon, name, label]) => `<button class="${name === 'Music' ? 'active' : ''}" data-nav="${name}" aria-label="${label}" title="${label}"><span class="navIcon navIcon--${icon}" aria-hidden="true"></span><span class="nav-label">${label}</span></button>`).join('');
+$('.nav').style.setProperty('--active-index', '1');
 function enablePressDragNavigation(nav, selector) {
   const buttons = [...nav.querySelectorAll(selector)];
   const indicator = nav.querySelector('.nav-indicator');

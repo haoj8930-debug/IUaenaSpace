@@ -7,16 +7,31 @@
   const validIds = ids => [...new Set((Array.isArray(ids) ? ids : []).filter(id => tracks.some(t => t.id === id)))];
   let playlists = (Array.isArray(state.playlists) ? state.playlists : []).filter(p => p && typeof p.id === 'string' && typeof p.name === 'string').map(p => ({ id: p.id, name: p.name.slice(0, 60), ids: validIds(p.ids) }));
   let recent = validIds(state.recent).slice(0, 100);
-  let activePlaylist = '';
-  const settings = { size: 20, translation: true, offset: 0, ...state.settings };
+  const stats = state.stats && typeof state.stats === 'object' ? state.stats : {};
+  stats.totalSeconds = Math.max(0, Number(stats.totalSeconds) || 0);
+  stats.plays = Math.max(0, Number(stats.plays) || 0);
+  stats.tracks = stats.tracks && typeof stats.tracks === 'object' ? stats.tracks : {};
+  stats.days = stats.days && typeof stats.days === 'object' ? stats.days : {};
+  for (const [day, value] of Object.entries(stats.days)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !value || typeof value !== 'object') { delete stats.days[day]; continue; }
+    value.seconds = Math.max(0, Number(value.seconds) || 0);
+    value.plays = Math.max(0, Number(value.plays) || 0);
+    value.tracks = value.tracks && typeof value.tracks === 'object' ? value.tracks : {};
+  }
+  let activePlaylist = '', activeConcert = '';
+  let calendarMonth = new Date(); calendarMonth.setDate(1); calendarMonth.setHours(0, 0, 0, 0);
+  let calendarDay = '';
+  const settings = { size: 20, translation: true, offset: 0, blur: 0.8, transition: 'gapless', ...state.settings };
   settings.size = Math.max(16, Math.min(30, Number(settings.size) || 20));
+  settings.blur = Number.isFinite(Number(settings.blur)) ? Math.max(0, Math.min(3, Number(settings.blur))) : 0.8;
   settings.offset = Math.max(-5000, Math.min(5000, Number(settings.offset) || 0));
+  if (!['off', 'gapless', 'fade-2', 'fade-4', 'fade-6'].includes(settings.transition)) settings.transition = 'gapless';
   let collapsed = !!state.collapsed, sleepUntil = 0, sleepAfterSong = false;
   let root = document, host = $('.dock');
   const mini = $('.mini');
   const bubble = document.createElement('div');
   bubble.className = 'player-bubble';
-  bubble.innerHTML = '<button type="button" class="bubble-expand" aria-label="展开播放器"><img alt="当前歌曲封面"></button><button type="button" class="bubble-status" aria-label="播放">▶</button>';
+  bubble.innerHTML = '<button type="button" class="bubble-expand" aria-label="显示播放控制" aria-expanded="false"><img alt="当前歌曲封面"></button><span class="bubble-controls" hidden><button type="button" class="bubble-status" aria-label="播放">▶</button><button type="button" class="bubble-close" aria-label="关闭小球">×</button></span>';
   document.body.append(bubble);
   const miniCover = document.createElement('button');
   miniCover.type = 'button'; miniCover.className = 'mini-cover-toggle'; miniCover.setAttribute('aria-label', '点击封面收起播放器');
@@ -30,23 +45,18 @@
   $('.theme').before(tutorialButton);
   const fanchantLink = document.createElement('a');
   fanchantLink.className = 'fanchant-link'; fanchantLink.href = 'https://fanchants.iutsc.com/';
-  fanchantLink.target = '_blank'; fanchantLink.rel = 'noopener noreferrer';
+  fanchantLink.target = '_blank'; fanchantLink.rel = 'noopener noreferrer'; fanchantLink.hidden = true;
   fanchantLink.title = '应援教程'; fanchantLink.setAttribute('aria-label', '应援教程（在新标签页打开）');
   fanchantLink.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 14 4 3-4 5-4-3z"/><path d="m9 14-2-4 2-5 5-2 5 4 1 5-4 4-3 1"/><path d="m10 7 2-1 3 2 1 3-2 2"/><path d="m3 3 1 1M20 2l-1 2M22 16l-2-1"/></svg>';
   const brandTitle = document.createElement('div'); brandTitle.className = 'brand-title';
-  const brandName = $('.brand strong'); brandName.before(brandTitle); brandTitle.append(brandName, fanchantLink);
+  const brandName = $('.brand strong'); brandName.before(brandTitle); brandTitle.append(brandName);
   const tutorialDialog = document.createElement('dialog');
   tutorialDialog.className = 'music-tutorial'; tutorialDialog.setAttribute('aria-labelledby', 'musicTutorialTitle');
-  tutorialDialog.innerHTML = `<header><div><small>UAENA · MUSIC GUIDE</small><h2 id="musicTutorialTitle">使用教程</h2></div><button type="button" class="tutorial-close" aria-label="关闭教程" autofocus>×</button></header><div class="tutorial-content" tabindex="0" aria-label="教程内容">
-    <p class="tutorial-intro">从听一首歌开始，把喜欢的 IU 音乐整理成自己的歌单。</p>
-    <section><h3>01 · 播放与收藏</h3><p>单击歌曲卡片选中它，双击卡片显示操作按钮。点击三角形播放；正在播放的歌曲会显示暂停按钮。点击播放器或歌词页的爱心可以收藏、取消收藏。</p></section>
-    <section><h3>02 · 创建自己的歌单</h3><p>在“歌曲 / 专辑 / 收藏”旁点击“歌单”，选择“＋ 新建歌单”并填写名称。</p><p>双击歌曲卡片 → 点击列表图标 → 加入歌单，选择已有歌单或新建歌单。进入歌单后，可以改名、调整歌曲顺序、移除歌曲、播放全部或随机播放。删除歌单只删除记录，不影响歌曲与收藏。</p></section>
-    <section><h3>03 · 播放列表与播放模式</h3><p>点击长条播放器的列表图标打开播放列表。顶部可以选择随机播放、单曲循环、列表循环；用 ↑ / ↓ 调整队列顺序。</p><p>歌曲操作菜单中的“下一首播放”会把歌曲安排到当前歌曲之后，“加入播放列表”会加入队列。注意：从歌曲、专辑或歌单开始播放，会用该视图的歌曲建立新的播放队列。</p></section>
-    <section><h3>04 · 收起播放器，不挡视野</h3><p>点击长条播放器的封面，收起成小图标；拖动小封面可吸附到屏幕两侧，点击封面恢复长条。小图标右下角的播放 / 暂停按钮独立控制音乐，不会展开播放器。收起、切换站内页面和打开小卡都不会主动暂停音乐。</p></section>
-    <section><h3>05 · 歌词与滑动切歌</h3><p>点击长条播放器的歌词区域展开歌词，底部播放器会暂时隐藏；点击右上角 × 关闭歌词后，恢复之前的播放器样式。长条中的歌词往左滑是下一首，往右滑是上一首；双击带时间戳的歌词可跳到这一句播放。</p><p>歌词页封面左边是上一首，右边是下一首，点击封面可暂停或继续播放，封面上不显示状态按钮。封面下方的进度条显示已播放时间和总时长，点击或拖动可以跳转播放位置。</p><p>点击顶部的向上箭头，或把封面向上拖动，进入“纯歌词”：隐藏封面、进度条和歌名，让歌词占满剩余空间，不影响音乐播放。点击同一位置的向下箭头即可恢复封面和控制。</p><p>右上角 × 旁边的“设置”可调整字号、开关翻译、微调同步时间。默认不提前或延后；同步微调的正值表示提前显示，负值表示延后显示。深色模式的当前歌词以浅薰衣草紫高亮显示。</p></section>
-    <section><h3>06 · 定时停止与最近播放</h3><p>打开播放列表 → 设置，可以选择 15、30、60 分钟后停止，或在当前歌曲结束时停止。选择“关闭定时”即可取消。</p><p>“最近”页保留最近播放过的歌曲，方便再次播放。</p></section>
-    <section><h3>07 · 影视与官方视频</h3><p>底部电视图标进入影视页。IU Official 查看官方视频及 Shorts；LIVE 收录有真实视频封面的官方演唱会单曲，点击封面或 YouTube 按钮打开原视频。核实过的其他平台转载会单独标明。原演唱会档案已并入“电影 / 演唱会”。封面保持原比例，介绍位于图片下面且无白色底板；“详细信息”可查看作品介绍。</p></section>
-    <section class="tutorial-notice"><h3>使用前请留意</h3><p>歌单、收藏、最近播放与歌词设置保存在当前浏览器，暂不跨设备同步；清除网站数据会丢失这些记录。</p><p>手机系统可能冻结后台网页，或浏览器可能限制播放。网站不会因切页主动暂停，但无法保证系统冻结或关闭后继续播放；定时停止也可能延后到网页恢复执行。系统播放栏按钮的显示取决于手机和浏览器支持。</p></section>
+  tutorialDialog.innerHTML = `<header><h2 id="musicTutorialTitle">使用教程</h2><button type="button" class="tutorial-close" aria-label="关闭教程" autofocus>×</button></header><div class="tutorial-content" tabindex="0" aria-label="教程内容">
+    <section><h3>音乐</h3><p>点击歌曲播放，点击播放器查看歌词。</p><p>黄色跟唱，蓝色应援。</p></section>
+    <section><h3>歌单</h3><p>在歌曲操作中添加到歌单。</p></section>
+    <section><h3>设置</h3><p>调整歌词、播放和定时。</p></section>
+    <section><h3>收藏与记录</h3><p>数据保存在当前浏览器。</p></section>
   </div>`;
   document.body.append(tutorialDialog);
   tutorialButton.onclick = () => { if (!tutorialDialog.open) { tutorialDialog.showModal(); tutorialDialog.querySelector('.tutorial-content').scrollTop = 0; } };
@@ -60,17 +70,18 @@
   const personalPanel = document.createElement('section');
   personalPanel.className = 'personal-library hidden'; $('#grid').before(personalPanel);
   const tabs = $('.tabs');
-  for (const [tab, label] of [['playlists', '歌单'], ['recent', '最近']]) {
+  for (const [tab, label] of [['playlists', '歌单'], ['concerts', '演唱会'], ['stats', '统计']]) {
     const button = document.createElement('button'); button.type = 'button'; button.dataset.tab = tab; button.textContent = label;
     tabs.append(button);
     button.onclick = () => {
-      mode = tab; query = ''; $('#searchInput').value = ''; activePlaylist = ''; libraryRows = 4;
+      mode = tab; query = ''; $('#searchInput').value = ''; activePlaylist = ''; activeConcert = ''; libraryRows = 4;
       tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === button));
       $('#side').classList.remove('open'); render();
     };
   }
+  for (const name of ['fanchants','concerts','albums','songs','playlists','stats']) { const tab = tabs.querySelector(`[data-tab="${name}"]`); if (tab) tabs.append(tab); }
   function persist() {
-    try { localStorage.setItem(key, JSON.stringify({ playlists, recent, settings, collapsed, bubbleY: parseFloat(bubble.style.top) || state.bubbleY, bubbleSide: bubble.dataset.side || state.bubbleSide })); }
+    try { localStorage.setItem(key, JSON.stringify({ playlists, recent, stats, settings, collapsed, bubbleY: parseFloat(bubble.style.top) || state.bubbleY, bubbleSide: bubble.dataset.side || state.bubbleSide })); }
     catch { toast('浏览器储存空间不足，设置暂未保存'); }
   }
   function button(label, attrs = '') { return `<button type="button" ${attrs}>${label}</button>`; }
@@ -128,12 +139,101 @@
   playlistAction.type = 'button'; playlistAction.textContent = '加入歌单';
   playlistAction.onclick = () => { const id = actionTrackId; closeTrackAction(); addToPlaylist(id); };
   $('.track-action-cancel').before(playlistAction);
+  const normalizeSong = value => String(value || '').normalize('NFKC').toLowerCase().replace(/[’'“”"·・….,!?()\[\]{}<>\s_-]+/g, '');
+  function resolveConcertSong(song) {
+    const aliases = Array.isArray(song?.[1]) ? song[1].map(normalizeSong).filter(Boolean) : [];
+    if (!aliases.length) return null;
+    const candidates = tracks.filter(track => aliases.includes(normalizeSong(titleFor(track))));
+    const score = track => {
+      const text = `${titleFor(track)} ${track.release || ''}`.toLowerCase();
+      let value = 0;
+      if (/instrumental|inst\.?|japanese|live|remix|version|ver\.?/.test(text)) value += 50;
+      if (/正规专辑|迷你专辑|花书签|real|palette|lilac|love poem|the winning|last fantasy|modern times|chat-shire/i.test(track.release || '')) value -= 5;
+      return value;
+    };
+    return candidates.sort((a, b) => score(a) - score(b))[0] || null;
+  }
+  const liveSets = {
+    'the-winning-seoul-2024-09-22': { dir:'winning-20240922', label:'THE WINNING · 2024-09-22', songs:{ 'Holssi':'holssi', 'Jam Jam':'jam-jam', 'Ah puh':'ah-puh', 'BBIBBI':'bbibbi', 'Obliviate':'obliviate', 'Celebrity':'celebrity', 'Blueming':'blueming', 'LILAC':'lilac', 'I stan U':'istan-u', 'Bye, Summer':'bye-summer', 'Havana':'havana', 'Meaning of You':'meaning-of-you', 'Through the Night':'through-the-night', 'Last Fantasy':'last-fantasy', 'Shopper':'shopper', 'Secret':'secret', 'YOU&I':'you-and-i', 'Love wins all':'love-wins-all', 'Shh..':'shh', 'Twenty-three':'twenty-three', 'Holssi（Rock ver.）':'holssi-rock', 'Bye, Summer（Bonus）':'bye-summer-bonus', 'Meaning of You（Bonus）':'meaning-of-you-bonus', 'Shh..（Bonus）':'shh-bonus', 'Holssi（Bonus）':'holssi-bonus', 'Autumn Morning（Bonus）':'autumn-morning-bonus', 'Last Night Story（Bonus）':'last-night-story-bonus' } },
+    'hereh-seoul-2024': { dir:'hereh-2024', label:'HEREH · 2024 首尔', songs:{ 'Holssi':'holssi', 'Jam Jam':'jam-jam', 'Ah puh':'ah-puh', 'BBIBBI':'bbibbi', 'Obliviate':'obliviate', 'Celebrity':'celebrity', 'Blueming':'blueming', 'Coin':'coin', 'eight':'eight', 'Hold My Hand':'hold-my-hand', 'I stan U':'istan-u', 'Havana':'havana', 'Meaning of You':'meaning-of-you', 'Friday':'friday', 'strawberry moon（Acoustic ver.）':'strawberry-moon', 'Through the Night':'through-the-night', 'Shopper':'shopper', 'Above the Time':'above-the-time', 'YOU&I':'you-and-i', 'Love wins all':'love-wins-all', 'Shh..':'shh', 'Twenty-three':'twenty-three', 'Holssi（Rock ver.）':'holssi-rock', 'Twenty-three（Bonus）':'bonus-00005', 'Jam Jam（Bonus）':'bonus-00006', 'Obliviate（Bonus）':'bonus-00007', 'Coin（Bonus）':'bonus-00008', 'Shopper（Bonus）':'bonus-00009', 'Love wins all（Bonus）':'bonus-00010' } },
+    'love-poem-seoul-2019': { dir:'love-poem-2019', label:'LOVE, POEM · 2019 首尔', songs:{ 'unlucky':'unlucky', 'Palette（Acoustic ver.）':'palette', 'Autumn Morning':'autumn-morning', 'Friday':'friday', 'The Secret Garden':'secret-garden', 'The Visitor':'the-visitor', 'Red Queen（New arrangement）':'red-queen', 'Jam Jam':'jam-jam', 'Twenty-three':'twenty-three', 'BBIBBI':'bbibbi', 'Hold My Hand':'hold-my-hand', 'Blueming':'blueming', 'Meaning of You':'meaning-of-you', 'Knees':'knees', 'Bad Day':'bad-day', 'Child Searching for a Star':'child-searching', 'Lullaby':'lullaby', 'Through the Night':'through-the-night', 'Sogyeok-dong':'sogyeok-dong', 'The Red Shoes':'the-red-shoes', 'Above the Time':'above-the-time', 'YOU&I':'you-and-i', 'Good Day':'good-day', 'Love poem':'love-poem' } }
+  };
+  function concertTrack(concert, song) {
+    const base = resolveConcertSong(song), set = liveSets[concert.id], file = set?.songs[song[0]];
+    if (!base || !file) return base;
+    const id = `concert-${set.dir}-${file}`;
+    let track = tracks.find(item => item.id === id);
+    if (!track) {
+      track = { ...base, id, cover: concert.cover, release: `${set.label} · 现场版`, category: '演唱会', concertVariant: file === 'holssi-rock' ? 'rock' : (song[0].includes('（Bonus）') ? 'bonus' : ''), concertLabel: `${set.label}${file === 'holssi-rock' ? ' · Rock' : ''}`, chantReferenceId: base.id };
+      const alignment = window.UAENA_LIVE_LYRIC_TIMINGS?.[id];
+      const lyric = window.IU_LOCAL_LYRICS?.[alignment?.reference || base.id];
+      if (alignment?.reference) track.chantReferenceId = alignment.reference;
+      if (lyric?.lines) window.IU_LOCAL_LYRICS[id] = { ...lyric, lines: lyric.lines.map(({time, ...line}, index) => Number.isFinite(alignment?.times?.[index]) ? { ...line, time: alignment.times[index] } : line) };
+      tracks.push(track);
+      onlineAudio[id] = { url: `assets/audio/concerts/${set.dir}/${file}.m4a?v=20261108-cut-2` };
+    }
+    return track;
+  }
+  function resolvedConcert(concert) {
+    return { ...concert, songs: concert.songs.map((song, index) => ({ index, title: song[0], note: liveSets[concert.id]?.songs[song[0]] ? '现场版' : (song[2] || ''), track: concertTrack(concert, song) })) };
+  }
+  for (const concert of window.UAENA_CONCERT_SETLISTS || []) if (liveSets[concert.id]) concert.songs.forEach(song => concertTrack(concert, song));
+  const dayKey = (value = new Date()) => {
+    const date = value instanceof Date ? value : new Date(value);
+    return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+  };
+  const dayStats = key => {
+    const day = stats.days[key] || (stats.days[key] = { seconds: 0, plays: 0, tracks: {} });
+    day.seconds = Math.max(0, Number(day.seconds) || 0); day.plays = Math.max(0, Number(day.plays) || 0);
+    day.tracks = day.tracks && typeof day.tracks === 'object' ? day.tracks : {};
+    return day;
+  };
+  const shortTime = seconds => {
+    const whole = Math.floor(Math.max(0, Number(seconds) || 0));
+    const hours = Math.floor(whole / 3600), minutes = Math.floor(whole % 3600 / 60), remainder = whole % 60;
+    return [hours ? `${hours} 小时` : '', minutes ? `${minutes} 分钟` : '', `${remainder} 秒`].filter(Boolean).join(' ');
+  };
+  function listeningStreak() {
+    let count = 0, cursor = new Date(); cursor.setHours(12, 0, 0, 0);
+    while (count < 3660) {
+      const day = stats.days[dayKey(cursor)];
+      if (!day || (!(Number(day.seconds) > 0) && !(Number(day.plays) > 0))) break;
+      count += 1; cursor.setDate(cursor.getDate() - 1);
+    }
+    return count;
+  }
+  function renderCalendar() {
+    const year = calendarMonth.getFullYear(), month = calendarMonth.getMonth();
+    const first = new Date(year, month, 1), total = new Date(year, month + 1, 0).getDate();
+    const offset = (first.getDay() + 6) % 7;
+    const monthPrefix = `${year}-${String(month + 1).padStart(2, '0')}-`;
+    const monthDays = Object.entries(stats.days).filter(([key]) => key.startsWith(monthPrefix));
+    const maxSeconds = Math.max(1, ...monthDays.map(([, day]) => Number(day.seconds) || 0));
+    const monthTracks = {};
+    for (const [, day] of monthDays) for (const [id, item] of Object.entries(day.tracks || {})) {
+      monthTracks[id] = (monthTracks[id] || 0) + (Number(item?.seconds) || 0);
+    }
+    const favoriteId = Object.entries(monthTracks).sort((a, b) => b[1] - a[1])[0]?.[0];
+    const favorite = tracks.find(track => track.id === favoriteId);
+    const today = dayKey();
+    if (!calendarDay || !calendarDay.startsWith(monthPrefix)) calendarDay = today.startsWith(monthPrefix) ? today : `${monthPrefix}01`;
+    const selectedDay = stats.days[calendarDay] || { seconds: 0, plays: 0, tracks: {} };
+    const selectedTracks = Object.entries(selectedDay.tracks || {}).map(([id, item]) => ({ track: tracks.find(track => track.id === id), seconds: Number(item?.seconds) || 0, plays: Number(item?.plays) || 0 })).filter(item => item.track).sort((a, b) => b.seconds - a.seconds || b.plays - a.plays);
+    const cells = Array.from({ length: offset }, () => '<span class="calendar-empty"></span>');
+    for (let date = 1; date <= total; date += 1) {
+      const key = `${monthPrefix}${String(date).padStart(2, '0')}`, day = stats.days[key] || {};
+      const seconds = Number(day.seconds) || 0;
+      const level = seconds <= 0 ? 0 : Math.max(1, Math.min(4, Math.ceil(seconds / maxSeconds * 4)));
+      cells.push(`<button type="button" data-calendar-day="${key}" data-level="${level}" class="${key === calendarDay ? 'is-selected' : ''}${key === today ? ' is-today' : ''}" aria-label="${month + 1}月${date}日，${shortTime(seconds)}"><span>${date}</span></button>`);
+    }
+    return `<section class="listening-calendar"><div class="calendar-heading"><div><small>LISTENING CALENDAR</small><h3>${year} 年 ${month + 1} 月</h3></div><div>${button('‹', 'data-calendar-move="-1" aria-label="上个月"')}${button('今天', 'data-calendar-today')}${button('›', 'data-calendar-move="1" aria-label="下个月"')}</div></div><div class="calendar-summary"><span>连续听歌 <strong>${listeningStreak()} 天</strong></span><span>本月最常听 <strong>${favorite ? esc(titleFor(favorite)) : '暂无'}</strong></span></div><div class="calendar-week"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div><div class="calendar-grid">${cells.join('')}</div><div class="calendar-detail"><h4>${Number(calendarDay.slice(5, 7))} 月 ${Number(calendarDay.slice(8, 10))} 日</h4><p>${shortTime(selectedDay.seconds)} · ${Math.round(Number(selectedDay.plays) || 0)} 次播放</p>${selectedTracks.slice(0, 5).map(item => `<button type="button" data-personal-play="${esc(item.track.id)}"><img src="${esc(coverFor(item.track))}" alt=""><span><strong>${esc(titleFor(item.track))}</strong><small>${shortTime(item.seconds)} · ${item.plays} 次</small></span></button>`).join('') || '<p class="feature-note">这一天还没有听歌记录。</p>'}</div></section>`;
+  }
   const oldRender = render;
   render = function () {
     document.body.dataset.libraryMode = mode;
     document.body.classList.toggle('album-overview-open', mode === 'albums' && !libraryAlbum);
     document.body.classList.toggle('record-tracks-open', mode === 'albums' && Boolean(libraryAlbum));
-    const personal = ['playlists', 'recent'].includes(mode);
+    const personal = ['playlists', 'concerts', 'recent', 'stats'].includes(mode);
     const favorite = favorites.has(tracks[selected]?.id);
     for (const node of [$('.fav'), $('.mini-fav')]) node.textContent = favorite ? '♥' : '♡';
     $('.mini-fav').classList.toggle('is-favorite', favorite);
@@ -145,6 +245,27 @@
     if (!personal) return;
     $('#shelf').classList.add('hidden'); subShelf.classList.add('hidden'); more.classList.add('hidden'); $('#empty').classList.add('hidden');
     const p = playlists.find(p => p.id === activePlaylist);
+    if (mode === 'concerts') {
+      const concerts = (window.UAENA_CONCERT_SETLISTS || []).map(resolvedConcert).sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
+      const concert = concerts.find(item => item.id === activeConcert);
+      if (!concert) {
+        const matches = concerts.filter(item => `${item.title} ${item.subtitle} ${item.date}`.toLowerCase().includes(query));
+        visibleTrackIds = []; $('#count').textContent = `${matches.length} 套曲序`;
+        personalPanel.innerHTML = `<div class="feature-toolbar"><h2>演唱会歌单</h2></div><div class="concert-grid">${matches.map(item => { const available = item.songs.filter(song => song.track).length; return `<button type="button" class="concert-card" data-open-concert="${esc(item.id)}"><img src="${esc(item.cover)}" alt=""><span><small>${esc(item.date)} · ${esc(item.subtitle)}</small><strong>${esc(item.title)}</strong><em>${item.songs.length} 首</em></span></button>`; }).join('')}</div>`;
+        return;
+      }
+      const availableIds = concert.songs.filter(song => song.track).map(song => song.track.id);
+      visibleTrackIds = availableIds; $('#count').textContent = `${availableIds.length} / ${concert.songs.length} 首可播放`;
+      personalPanel.innerHTML = `<div class="feature-toolbar"><button type="button" data-concert-back>← 演唱会</button><h2>${esc(concert.title)}</h2>${concert.id === 'the-winning-seoul-2024-09-22' ? '' : `<a class="concert-source" href="${esc(concert.source)}" target="_blank" rel="noopener noreferrer">曲序来源</a>`}</div><div class="concert-hero"><img src="${esc(concert.cover)}" alt=""><div><small>${esc(concert.date)} · ${esc(concert.subtitle)}</small><button type="button" data-concert-play-all>从头播放</button></div></div><ol class="concert-setlist">${concert.songs.map(song => `<li class="${song.track ? '' : 'is-missing'}"><span>${song.index + 1}</span>${song.track ? `<img class="concert-track-cover" src="${esc(coverFor(song.track))}" alt="">` : '<span class="concert-track-cover is-missing-cover" aria-hidden="true"></span>'}<button type="button" ${song.track ? `data-personal-play="${esc(song.track.id)}"` : 'disabled'}><strong>${esc(song.title)}</strong><small>${song.track ? esc(song.note || song.track.zh || song.track.release || 'IU') : ''}</small></button></li>`).join('')}</ol>`;
+      return;
+    }
+    if (mode === 'stats') {
+      const top = Object.entries(stats.tracks).map(([id, item]) => ({ track: tracks.find(t => t.id === id), seconds: Math.max(0, Number(item?.seconds) || 0), plays: Math.max(0, Number(item?.plays) || 0) })).filter(item => item.track && item.seconds > 0).sort((a, b) => b.seconds - a.seconds).slice(0, 10);
+      const time = shortTime;
+      visibleTrackIds = top.map(item => item.track.id); $('#count').textContent = '本机记录';
+      personalPanel.innerHTML = `<div class="feature-toolbar"><h2>听歌统计</h2>${button('清空统计', 'data-clear-stats')}</div><p class="feature-note">只保存在当前浏览器，不会上传听歌记录；日历从本次更新后开始记录。</p><div class="listening-stats"><article><small>累计听歌</small><strong>${time(stats.totalSeconds)}</strong></article><article><small>播放次数</small><strong>${Math.round(stats.plays)}</strong></article><article><small>听过歌曲</small><strong>${top.length ? Object.keys(stats.tracks).filter(id => stats.tracks[id]?.seconds > 0).length : 0}</strong></article></div>${renderCalendar()}<div class="stats-ranking"><h3>最常听</h3><div class="stats-ranking-grid">${top.map((item, index) => `<button type="button" data-personal-play="${esc(item.track.id)}"><span>${index + 1}</span><img src="${esc(coverFor(item.track))}" alt=""><span><strong>${esc(titleFor(item.track))}</strong><small>${time(item.seconds)} · ${item.plays} 次</small></span></button>`).join('') || '<p class="feature-note">播放歌曲后，这里会出现你的听歌排行。</p>'}</div></div>`;
+      return;
+    }
     const ids = mode === 'recent' ? recent : p?.ids || [];
     const visible = ids.map(id => tracks.find(t => t.id === id)).filter(t => `${titleFor(t)} ${t.zh}`.toLowerCase().includes(query));
     visibleTrackIds = visible.map(t => t.id); $('#count').textContent = mode === 'recent' || p ? `${visible.length} 首` : `${playlists.length} 个歌单`;
@@ -154,11 +275,21 @@
       personalPanel.innerHTML = `<div class="feature-toolbar">${button('＋ 新建歌单', 'data-create')}</div><p class="feature-note">你的歌单保存在本浏览器。</p><div class="playlist-grid">${matches.map(p => button(`<img src="${esc(coverFor(tracks.find(t => t.id === p.ids[0]) || tracks[0]))}" alt=""><strong>${esc(p.name)}</strong><small>${p.ids.length} 首</small>`, `data-open-playlist="${esc(p.id)}"`)).join('')}</div>${matches.length ? '' : '<p class="feature-note">没有匹配的歌单。新建一个歌单，把喜欢的 IU 歌曲放在一起。</p>'}`;
       return;
     }
-    personalPanel.innerHTML = `<div class="feature-toolbar">${p ? button('← 歌单', 'data-back') : ''}<h2>${esc(p?.name || '最近播放')}</h2>${p ? button('改名', 'data-rename') + button('删除', 'data-delete') : button('清空记录', 'data-clear-recent')}</div><div class="feature-toolbar">${button('播放全部', 'data-play-all')}${button('随机播放', 'data-shuffle-all')}</div><div>${visible.map(t => `<div class="personal-song"><button type="button" data-personal-play="${esc(t.id)}"><img src="${esc(coverFor(t))}" alt=""><span><strong>${esc(titleFor(t))}</strong><small>${esc(t.zh || t.release)}</small></span></button>${button('＋', `data-song-add="${esc(t.id)}" aria-label="歌曲操作"`)}${p ? button('↑', `data-song-up="${esc(t.id)}" aria-label="向前移动"`) + button('↓', `data-song-down="${esc(t.id)}" aria-label="向后移动"`) + button('×', `data-song-remove="${esc(t.id)}" aria-label="从歌单移除"`) : ''}</div>`).join('')}</div>${visible.length ? '' : '<p class="feature-note">还没有歌曲。双击歌曲卡片，选择列表图标即可加入歌单。</p>'}`;
+    personalPanel.innerHTML = `<div class="feature-toolbar">${p ? button('← 歌单', 'data-back') : ''}<h2>${esc(p?.name || '最近播放')}</h2>${p ? button('改名', 'data-rename') + button('删除', 'data-delete') : button('清空记录', 'data-clear-recent')}</div><div class="feature-toolbar">${button('播放全部', 'data-play-all')}${button('随机播放', 'data-shuffle-all')}</div><div class="personal-songs">${visible.map(t => `<div class="personal-song"><button type="button" data-personal-play="${esc(t.id)}"><img src="${esc(coverFor(t))}" alt=""><span><strong>${esc(titleFor(t))}</strong><small>${esc(t.zh || t.release)}</small></span></button>${button('＋', `data-song-add="${esc(t.id)}" aria-label="歌曲操作"`)}${p ? button('↑', `data-song-up="${esc(t.id)}" aria-label="向前移动"`) + button('↓', `data-song-down="${esc(t.id)}" aria-label="向后移动"`) + button('×', `data-song-remove="${esc(t.id)}" aria-label="从歌单移除"`) : ''}</div>`).join('')}</div>${visible.length ? '' : '<p class="feature-note">还没有歌曲。双击歌曲卡片，选择列表图标即可加入歌单。</p>'}`;
   };
   personalPanel.onclick = async e => {
     const b = e.target.closest('button'); if (!b) return;
     const p = playlists.find(p => p.id === activePlaylist);
+    if (b.dataset.openConcert) { activeConcert = b.dataset.openConcert; render(); return; }
+    if (b.hasAttribute('data-concert-back')) { activeConcert = ''; render(); return; }
+    if (b.hasAttribute('data-concert-play-all')) {
+      if (!visibleTrackIds.length) { toast('这套曲序暂无可播放音源'); return; }
+      queueIds = [...visibleTrackIds]; queueSource = 'custom'; playbackMode = 'list'; save(); setPlaybackModeUi(); renderQueue();
+      await selectTrack(tracks.findIndex(track => track.id === queueIds[0]), true); return;
+    }
+    if (b.dataset.calendarMove) { calendarMonth.setMonth(calendarMonth.getMonth() + Number(b.dataset.calendarMove)); calendarDay = ''; render(); return; }
+    if (b.hasAttribute('data-calendar-today')) { calendarMonth = new Date(); calendarMonth.setDate(1); calendarMonth.setHours(0, 0, 0, 0); calendarDay = dayKey(); render(); return; }
+    if (b.dataset.calendarDay) { calendarDay = b.dataset.calendarDay; render(); return; }
     if (b.hasAttribute('data-create')) editPlaylist();
     if (b.dataset.openPlaylist) { activePlaylist = b.dataset.openPlaylist; render(); }
     if (b.hasAttribute('data-back')) { activePlaylist = ''; render(); }
@@ -169,6 +300,9 @@
     });
     if (b.hasAttribute('data-clear-recent')) showDialog('清空最近播放？', button('确认清空', 'data-confirm-clear'), event => {
       if (!event.target.closest('[data-confirm-clear]')) return; recent = []; persist(); dialog.close(); render();
+    });
+    if (b.hasAttribute('data-clear-stats')) showDialog('清空听歌统计？', `<p>这只会删除当前浏览器保存的播放时长和次数。</p>${button('确认清空', 'data-confirm-clear-stats')}`, event => {
+      if (!event.target.closest('[data-confirm-clear-stats]')) return; stats.totalSeconds = 0; stats.plays = 0; stats.tracks = {}; stats.days = {}; persist(); dialog.close(); render();
     });
     if (b.dataset.songAdd) showSongMenu(b.dataset.songAdd);
     if (p && b.dataset.songRemove) { p.ids = p.ids.filter(id => id !== b.dataset.songRemove); persist(); render(); }
@@ -184,27 +318,62 @@
   const modeBar = document.createElement('div'); modeBar.className = 'queue-modes';
   modeBar.innerHTML = [['shuffle', '⇄ 随机播放'], ['one', '↻¹ 单曲循环'], ['list', '↻ 列表循环']].map(([id, label]) => button(label, `data-queue-mode="${id}"`)).join('');
   $('.queue-list').before(modeBar);
+  const saveQueueButton = document.createElement('button'); saveQueueButton.type = 'button'; saveQueueButton.className = 'queue-save'; saveQueueButton.textContent = '保存为歌单';
+  $('.queue-clear').before(saveQueueButton);
+  saveQueueButton.onclick = () => {
+    const ids = playbackQueueIds();
+    if (!ids.length) { toast('播放列表还是空的'); return; }
+    editPlaylist(null); const form = dialog.querySelector('form');
+    form.onsubmit = event => {
+      event.preventDefault(); const data = new FormData(form), name = String(data.get('name') || '').trim();
+      if (!name) { form.querySelector('input').setCustomValidity('请输入歌单名称'); form.querySelector('input').reportValidity(); return; }
+      const playlist = { id: crypto.randomUUID(), name, ids: [...ids] }; playlists.push(playlist); activePlaylist = playlist.id; persist(); dialog.close(); render(); toast('播放列表已保存为歌单');
+    };
+  };
   const oldModeUi = setPlaybackModeUi;
   setPlaybackModeUi = function () { oldModeUi(); modeBar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.queueMode === playbackMode))); };
   modeBar.onclick = e => { const value = e.target.closest('[data-queue-mode]')?.dataset.queueMode; if (value) { playbackMode = value; save(); setPlaybackModeUi(); } };
   const oldQueue = renderQueue;
   renderQueue = function () {
     oldQueue(); const rows = $('.queue-list').querySelectorAll('.queue-row');
-    rows.forEach((row, index) => { const tools = document.createElement('div'); tools.className = 'queue-order'; tools.innerHTML = button('↑', `data-queue-move="-1" aria-label="向前移动" ${index === 0 ? 'disabled' : ''}`) + button('↓', `data-queue-move="1" aria-label="向后移动" ${index === rows.length - 1 ? 'disabled' : ''}`); row.append(tools); });
+    rows.forEach((row, index) => { const tools = document.createElement('div'); tools.className = 'queue-order'; tools.innerHTML = button('☰', 'class="queue-drag" aria-label="拖动调整顺序"') + button('↑', `data-queue-move="-1" aria-label="向前移动" ${index === 0 ? 'disabled' : ''}`) + button('↓', `data-queue-move="1" aria-label="向后移动" ${index === rows.length - 1 ? 'disabled' : ''}`); row.append(tools); });
   };
   $('.queue-list').addEventListener('click', e => {
     const b = e.target.closest('[data-queue-move]'); if (!b) return;
     e.stopImmediatePropagation(); const ids = playbackQueueIds(), i = ids.indexOf(b.closest('[data-queue-id]').dataset.queueId), j = i + Number(b.dataset.queueMove);
     if (j < 0 || j >= ids.length) return; [ids[i], ids[j]] = [ids[j], ids[i]]; queueIds = ids; queueSource = 'custom'; save(); renderQueue();
   }, true);
+  let queueDrag = null;
+  $('.queue-list').addEventListener('pointerdown', event => {
+    const handle = event.target.closest('.queue-drag'); if (!handle || event.button !== 0) return;
+    const row = handle.closest('.queue-row'); queueDrag = { pointerId: event.pointerId, source: row.dataset.queueId, target: row.dataset.queueId, row };
+    row.classList.add('is-dragging'); handle.setPointerCapture?.(event.pointerId); event.preventDefault();
+  });
+  $('.queue-list').addEventListener('pointermove', event => {
+    if (!queueDrag || queueDrag.pointerId !== event.pointerId) return;
+    const doc = $('.queue-list').ownerDocument, target = doc.elementFromPoint(event.clientX, event.clientY)?.closest('.queue-row');
+    $('.queue-list').querySelectorAll('.is-drop-target').forEach(row => row.classList.remove('is-drop-target'));
+    if (target) { queueDrag.target = target.dataset.queueId; target.classList.add('is-drop-target'); }
+    event.preventDefault();
+  });
+  function finishQueueDrag(event) {
+    if (!queueDrag || queueDrag.pointerId !== event.pointerId) return;
+    const { source, target } = queueDrag; queueDrag.row.classList.remove('is-dragging'); $('.queue-list').querySelectorAll('.is-drop-target').forEach(row => row.classList.remove('is-drop-target')); queueDrag = null;
+    if (source === target) return;
+    const ids = playbackQueueIds(), from = ids.indexOf(source), to = ids.indexOf(target); if (from < 0 || to < 0) return;
+    ids.splice(to, 0, ids.splice(from, 1)[0]); queueIds = ids; queueSource = 'custom'; save(); renderQueue(); toast('播放顺序已调整');
+  }
+  $('.queue-list').addEventListener('pointerup', finishQueueDrag); $('.queue-list').addEventListener('pointercancel', finishQueueDrag);
   function applySettings() {
     $('#lyrics').style.setProperty('--lyric-size', `${settings.size}px`);
+    $('#lyrics').style.setProperty('--lyric-blur', `${settings.blur}px`);
+    $('#lyrics').style.setProperty('--lyric-dim', String(1 - 0.52 * Math.min(settings.blur / 0.8, 1)));
     $('#lyrics').classList.toggle('hide-translation', !settings.translation);
     if (currentAudio) syncLyricsAt(currentAudio.currentTime, true);
   }
   function showSettings() {
-    showDialog('播放与歌词设置', `<label>歌词字号<select name="size">${[16, 18, 20, 24, 28, 30].map(n => `<option value="${n}" ${settings.size === n ? 'selected' : ''}>${n}</option>`).join('')}</select></label><label><input name="translation" type="checkbox" ${settings.translation ? 'checked' : ''}>显示翻译</label><label>歌词同步微调（毫秒，正值提前）<input name="offset" type="number" min="-5000" max="5000" step="100" value="${settings.offset}"></label><label>定时停止<select name="sleep"><option value="keep">${sleepAfterSong ? '当前歌曲结束停止' : sleepUntil ? `剩余约 ${Math.max(1, Math.ceil((sleepUntil - Date.now()) / 60000))} 分钟` : '未开启'}</option><option value="0">关闭定时</option><option value="15">15 分钟</option><option value="30">30 分钟</option><option value="60">60 分钟</option><option value="end">当前歌曲结束</option></select></label><button type="submit">保存设置</button>`, null, data => {
-      settings.size = Number(data.get('size')); settings.translation = data.has('translation'); settings.offset = Math.max(-5000, Math.min(5000, Number(data.get('offset')) || 0));
+    showDialog('播放与歌词设置', `<label>歌曲衔接<select name="transition"><option value="off" ${settings.transition === 'off' ? 'selected' : ''}>普通切换</option><option value="gapless" ${settings.transition === 'gapless' ? 'selected' : ''}>无缝播放（推荐）</option>${[2, 4, 6].map(n => `<option value="fade-${n}" ${settings.transition === `fade-${n}` ? 'selected' : ''}>淡入淡出 ${n} 秒</option>`).join('')}</select></label><p class="feature-note">无缝播放会提前缓冲下一首；淡入淡出会让两首歌短暂重叠。</p><label>歌词字号<select name="size">${[16, 18, 20, 24, 28, 30].map(n => `<option value="${n}" ${settings.size === n ? 'selected' : ''}>${n}</option>`).join('')}</select></label><label>其他歌词虚化程度<select name="blur"><option value="0" ${settings.blur === 0 ? 'selected' : ''}>关闭</option><option value="0.4" ${settings.blur === 0.4 ? 'selected' : ''}>轻微</option><option value="0.8" ${settings.blur === 0.8 ? 'selected' : ''}>适中</option><option value="1.5" ${settings.blur === 1.5 ? 'selected' : ''}>较强</option><option value="3" ${settings.blur === 3 ? 'selected' : ''}>强</option></select></label><label><input name="translation" type="checkbox" ${settings.translation ? 'checked' : ''}>显示翻译</label><label>歌词同步微调（毫秒，正值提前）<input name="offset" type="number" inputmode="decimal" min="-5000" max="5000" step="1" value="${settings.offset}"></label><label>定时停止<select name="sleep"><option value="keep">${sleepAfterSong ? '当前歌曲结束停止' : sleepUntil ? `剩余约 ${Math.max(1, Math.ceil((sleepUntil - Date.now()) / 60000))} 分钟` : '未开启'}</option><option value="0">关闭定时</option><option value="15">15 分钟</option><option value="30">30 分钟</option><option value="60">60 分钟</option><option value="end">当前歌曲结束</option></select></label><button type="submit">保存设置</button>`, null, data => {
+      settings.size = Number(data.get('size')); settings.blur = Math.max(0, Math.min(3, Number(data.get('blur')) || 0)); settings.translation = data.has('translation'); settings.offset = Math.max(-5000, Math.min(5000, Number(data.get('offset')) || 0)); settings.transition = String(data.get('transition') || 'gapless');
       const sleep = data.get('sleep'); if (sleep !== 'keep') { sleepAfterSong = sleep === 'end'; sleepUntil = Number(sleep) > 0 ? Date.now() + Number(sleep) * 60000 : 0; }
       persist(); applySettings(); dialog.close(); updateSleepUi(); toast('设置已保存');
     });
@@ -212,6 +381,7 @@
   const settingsButton = document.createElement('button'); settingsButton.type = 'button'; settingsButton.className = 'player-settings'; settingsButton.textContent = '设置'; settingsButton.onclick = showSettings;
   $('.queue-close').before(settingsButton);
   const lyricSettings = settingsButton.cloneNode(true); lyricSettings.classList.add('lyric-settings'); lyricSettings.onclick = showSettings; $('#side .close').before(lyricSettings);
+  const lyricTransport = document.createElement('button'); lyricTransport.type = 'button'; lyricTransport.className = 'lyric-transport'; lyricTransport.setAttribute('aria-label', '播放'); lyricTransport.title = '播放'; lyricTransport.textContent = '▶'; lyricTransport.onclick = () => playCurrent(); $('#side').prepend(lyricTransport);
   const coverControls = document.createElement('div'); coverControls.className = 'lyric-cover-controls'; coverControls.id = 'lyricArtwork';
   coverControls.innerHTML = '<button type="button" class="lyric-prev" aria-label="上一首"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M18 5 8 12l10 7Z"/></svg></button><button type="button" class="lyric-cover-play" aria-label="播放"><span class="lyric-cover-status" aria-hidden="true">▶</span></button><button type="button" class="lyric-next" aria-label="下一首"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M6 5l10 7-10 7Z"/></svg></button>';
   $('#cover').before(coverControls); coverControls.querySelector('.lyric-cover-play').prepend($('#cover'));
@@ -265,25 +435,131 @@
   };
   function syncLyricsVisibility() { root.body.classList.toggle('lyrics-open', $('#side').classList.contains('open')); }
   new MutationObserver(syncLyricsVisibility).observe($('#side'), { attributes: true, attributeFilter: ['class'] });
-  function updateSleepUi() { settingsButton.textContent = sleepAfterSong ? '本首结束停止' : sleepUntil ? `定时 ${Math.max(1, Math.ceil((sleepUntil - Date.now()) / 60000))} 分钟` : '设置'; }
-  function checkSleep() { if (sleepUntil && Date.now() >= sleepUntil) { sleepUntil = 0; currentAudio?.pause(); updateSleepUi(); toast('已按定时停止播放'); } }
+  function updateSleepUi() { const label = sleepAfterSong ? '本首结束停止' : sleepUntil ? `定时 ${Math.max(1, Math.ceil((sleepUntil - Date.now()) / 60000))} 分钟` : '设置'; settingsButton.textContent = label; lyricSettings.textContent = label; }
+  function checkSleep() { if (sleepUntil && Date.now() >= sleepUntil) { sleepUntil = 0; ++transitionToken; currentAudio?.pause(); if (crossfadeAudio && crossfadeAudio !== currentAudio) crossfadeAudio.pause(); crossfadeAudio = null; updateSleepUi(); toast('已按定时停止播放'); } }
   setInterval(() => { checkSleep(); updateSleepUi(); }, 1000);
   document.addEventListener('visibilitychange', checkSleep);
   const oldEnded = handleEnded;
   handleEnded = async function () { if (sleepAfterSong || (sleepUntil && Date.now() >= sleepUntil)) { sleepAfterSong = false; sleepUntil = 0; setPlayingUi(false); updateSleepUi(); toast('已按定时停止播放'); return; } await oldEnded(); };
   const oldPlaying = setPlayingUi;
+  let lastCountedPlay = '', lastCountedAt = 0, lastStatPosition = 0, lastStatTrack = '', lastStatWall = 0, lastStatsSave = 0;
   setPlayingUi = function (playing) {
+    collectListeningTime(!playing);
     oldPlaying(playing); bubble.classList.toggle('is-playing', playing);
     const label = playing ? '暂停' : '播放';
     bubble.querySelector('.bubble-status').textContent = playing ? 'Ⅱ' : '▶';
     bubble.querySelector('.bubble-status').setAttribute('aria-label', label);
     coverControls.querySelector('.lyric-cover-play').setAttribute('aria-label', label);
-    coverControls.querySelector('.lyric-cover-status').textContent = playing ? 'Ⅱ' : '▶';
-    if (playing) { const id = tracks[selected]?.id; recent = [id, ...recent.filter(item => item !== id)].slice(0, 100); persist(); if (mode === 'recent') render(); }
+    coverControls.querySelector('.lyric-cover-status').textContent = playing ? 'Ⅱ' : '▶'; lyricTransport.textContent = playing ? '❚❚' : '▶'; lyricTransport.setAttribute('aria-label', label); lyricTransport.title = label;
+    if (playing) {
+      const id = tracks[selected]?.id;
+      recent = [id, ...recent.filter(item => item !== id)].slice(0, 100);
+      if (id && (id !== lastCountedPlay || Date.now() - lastCountedAt > 30000)) {
+        stats.plays += 1; stats.tracks[id] = stats.tracks[id] || { seconds: 0, plays: 0 };
+        stats.tracks[id].plays += 1;
+        const today = dayStats(dayKey()); today.plays += 1; today.tracks[id] = today.tracks[id] || { seconds: 0, plays: 0 }; today.tracks[id].plays += 1;
+        lastCountedPlay = id; lastCountedAt = Date.now();
+      }
+      persist(); if (mode === 'recent' || mode === 'stats') render();
+    }
   };
+  function collectListeningTime(flushPaused = false) {
+    const now = Date.now(), audio = currentAudio, id = tracks[selected]?.id;
+    const position = Number(audio?.currentTime) || 0;
+    if (!audio || !id || (audio.paused && !flushPaused)) {
+      lastStatTrack = id || ''; lastStatPosition = position; lastStatWall = now; return;
+    }
+    if (id !== lastStatTrack || !lastStatWall) {
+      lastStatTrack = id; lastStatPosition = position; lastStatWall = now; return;
+    }
+    const delta = position - lastStatPosition;
+    const elapsed = Math.max(0, (now - lastStatWall) / 1000);
+    lastStatPosition = position; lastStatWall = now;
+    // A jump in the media timeline is a seek, not listening time.
+    if (audio.seeking || !(delta > 0) || delta > elapsed * (audio.playbackRate || 1) + 0.75) return;
+    stats.totalSeconds += delta; stats.tracks[id] = stats.tracks[id] || { seconds: 0, plays: 0 }; stats.tracks[id].seconds += delta;
+    const today = dayStats(dayKey()); today.seconds += delta; today.tracks[id] = today.tracks[id] || { seconds: 0, plays: 0 }; today.tracks[id].seconds += delta;
+    if (now - lastStatsSave > 15000 || flushPaused) { lastStatsSave = now; persist(); if (mode === 'stats') render(); }
+  }
+  setInterval(collectListeningTime, 1000);
+  window.addEventListener('pagehide', () => { collectListeningTime(); persist(); });
+  let nextPreloader = createPreparedAudio(); nextPreloader.preload = 'auto';
+  function targetIndex(delta = 1) {
+    const ids = playbackQueueIds();
+    if (!ids.length) {
+      if (playbackMode === 'shuffle' && delta > 0 && tracks.length > 1) return (selected + 1 + Math.floor(Math.random() * (tracks.length - 1))) % tracks.length;
+      return (selected + delta + tracks.length) % tracks.length;
+    }
+    const position = ids.indexOf(tracks[selected]?.id);
+    const shift = playbackMode === 'shuffle' && delta > 0 && ids.length > 1 ? 1 + Math.floor(Math.random() * (ids.length - 1)) : delta;
+    const id = ids[(Math.max(position, 0) + shift + ids.length) % ids.length];
+    return tracks.findIndex(track => track.id === id);
+  }
+  async function preloadNextTrack() {
+    const currentId = tracks[selected]?.id;
+    if (playbackMode === 'one') return;
+    const next = tracks[targetIndex(1)];
+    const source = next ? await srcFor(next) : '';
+    if (!source || tracks[selected]?.id !== currentId) return;
+    const absolute = new URL(source, location.href).href;
+    if (nextPreloader.src !== absolute) { nextPreloader.src = source; nextPreloader.load(); }
+  }
   const oldChoose = choose;
-  choose = async function (...args) { await oldChoose(...args); bubble.querySelector('img').src = coverFor(tracks[selected]); bubble.title = `${titleFor(tracks[selected])} · 展开播放器`; syncProgress(); };
+  choose = async function (...args) { await oldChoose(...args); bubble.querySelector('img').src = coverFor(tracks[selected]); bubble.title = `${titleFor(tracks[selected])} · 展开播放器`; syncProgress(); preloadNextTrack().catch(() => {}); };
   const oldProgress = syncProgress;
+  let transitionToken = 0, crossfadeAudio = null;
+  const fadeSeconds = () => settings.transition.startsWith('fade-') ? Number(settings.transition.slice(5)) || 0 : 0;
+  async function transitionTo(index, seconds = 0) {
+    if (index < 0 || index >= tracks.length) return false;
+    const nextTrack = tracks[index], source = await srcFor(nextTrack);
+    if (!source) { toast('下一首暂无音源'); return false; }
+    const token = ++transitionToken, oldAudio = currentAudio, oldIndex = selected, absolute = new URL(source, location.href).href;
+    let nextAudio;
+    if (nextPreloader.src === absolute) {
+      nextAudio = nextPreloader; bindAudioEvents(nextAudio); nextPreloader = createPreparedAudio();
+    } else nextAudio = createPreparedAudio(source);
+    nextAudio.volume = seconds > 0 && oldAudio && !oldAudio.paused ? 0 : 1;
+    resetBufferStatus();
+    suppressChooseAudioPreparation = true; currentAudio = nextAudio;
+    try { await choose(index, false); } finally { suppressChooseAudioPreparation = false; }
+    try { await nextAudio.play(); }
+    catch (error) {
+      if (token === transitionToken && oldAudio) {
+        resetBufferStatus();
+        currentAudio = oldAudio; oldAudio.volume = 1; suppressChooseAudioPreparation = true;
+        try { await choose(oldIndex, false); } finally { suppressChooseAudioPreparation = false; }
+      }
+      nextAudio.remove(); showPlaybackError(error, nextAudio); return false;
+    }
+    if (!oldAudio || oldAudio === nextAudio) { nextAudio.volume = 1; return true; }
+    if (!(seconds > 0) || oldAudio.paused) {
+      oldAudio.pause(); oldAudio.remove(); nextAudio.volume = 1; return true;
+    }
+    const started = Date.now(), duration = seconds * 1000;
+    await new Promise(resolve => {
+      let timer = 0;
+      const tick = () => {
+        if (token !== transitionToken) { clearInterval(timer); resolve(); return; }
+        const progress = Math.min(1, (Date.now() - started) / duration);
+        oldAudio.volume = Math.max(0, 1 - progress); nextAudio.volume = Math.min(1, progress);
+        if (progress >= 1) { clearInterval(timer); resolve(); }
+      };
+      timer = setInterval(tick, 50); tick();
+    });
+    oldAudio.pause(); oldAudio.volume = 1; oldAudio.remove(); nextAudio.volume = 1;
+    return true;
+  }
+  const immediateStep = stepTrack;
+  stepTrack = async function (delta) {
+    const playing = Boolean(currentAudio && !currentAudio.paused);
+    if (!playing || settings.transition === 'off') { await immediateStep(delta); return; }
+    await transitionTo(targetIndex(delta), fadeSeconds());
+  };
+  const sleepAwareEnded = handleEnded;
+  handleEnded = async function () {
+    if (settings.transition === 'off' || playbackMode === 'one' || sleepAfterSong || (sleepUntil && Date.now() >= sleepUntil)) { await sleepAwareEnded(); return; }
+    await transitionTo(targetIndex(1), 0);
+  };
   syncProgress = function () {
     oldProgress(); const value = Number($('.mini-progress').value);
     bubble.style.setProperty('--progress', `${value / 10}%`);
@@ -295,9 +571,15 @@
     lyricProgress.querySelector('.lyric-elapsed').textContent = time(position);
     lyricProgress.querySelector('.lyric-duration').textContent = time(duration);
     checkSleep();
+    const fade = fadeSeconds(), remaining = duration - position;
+    if (fade > 0 && playbackMode !== 'one' && !sleepAfterSong && !(sleepUntil && Date.now() >= sleepUntil) && currentAudio && !currentAudio.paused && currentAudio !== crossfadeAudio && remaining > .15 && remaining <= fade) {
+      crossfadeAudio = currentAudio;
+      transitionTo(targetIndex(1), Math.min(fade, Math.max(.15, remaining))).catch(() => {});
+    }
   };
   function setCollapsed(value) { collapsed = value; mini.classList.toggle('player-collapsed', value); bubble.hidden = !value; persist(); }
-  miniCover.onclick = e => { e.stopPropagation(); setCollapsed(true); };
+  miniCover.setAttribute('aria-label', '查看歌词');
+  miniCover.onclick = e => { e.stopPropagation(); if (root === document || root.body.dataset.activeView === 'music') mini.querySelector('.meta')?.click(); else setCollapsed(true); };
   let drag = null, suppressClick = false;
   function positionBubble(x, y) {
     const view = bubble.ownerDocument.defaultView, width = view.innerWidth, height = view.innerHeight;
@@ -305,16 +587,17 @@
     bubble.style.left = side === 'left' ? '12px' : `${Math.max(12, width - 72)}px`;
     bubble.style.top = `${Math.max(12, Math.min(y, height - 150))}px`;
   }
-  bubble.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('.bubble-status')) return; drag = { id: e.pointerId, x: e.clientX, y: e.clientY, left: bubble.offsetLeft, top: bubble.offsetTop, moved: false }; suppressClick = false; });
+  bubble.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('.bubble-controls')) return; drag = { id: e.pointerId, x: e.clientX, y: e.clientY, left: bubble.offsetLeft, top: bubble.offsetTop, moved: false }; suppressClick = false; });
   bubble.addEventListener('pointermove', e => { if (!drag || drag.id !== e.pointerId) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.hypot(dx, dy) > 6) { drag.moved = true; bubble.setPointerCapture(e.pointerId); } if (!drag.moved) return; e.preventDefault(); bubble.style.left = `${drag.left + dx}px`; bubble.style.top = `${drag.top + dy}px`; });
   function endDrag(e) { if (!drag || drag.id !== e.pointerId) return; suppressClick = drag.moved; positionBubble(bubble.offsetLeft + 30, bubble.offsetTop); drag = null; persist(); }
   bubble.addEventListener('pointerup', endDrag); bubble.addEventListener('pointercancel', endDrag);
-  bubble.onclick = e => { if (suppressClick) { suppressClick = false; return; } if (e.target.closest('.bubble-status')) { e.stopPropagation(); playCurrent(); return; } setCollapsed(false); };
+  bubble.onclick = e => { if (suppressClick) { suppressClick = false; return; } if (e.target.closest('.bubble-status')) { e.stopPropagation(); playCurrent(); return; } if (e.target.closest('.bubble-close')) { e.stopPropagation(); bubble.hidden = true; bubble.querySelector('.bubble-controls').hidden = true; bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false'); return; } const controls = bubble.querySelector('.bubble-controls'); controls.hidden = !controls.hidden; bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', String(!controls.hidden)); };
   bubble.oncontextmenu = e => e.preventDefault(); bubble.ondragstart = e => e.preventDefault();
   function resizeBubble() { const view = bubble.ownerDocument.defaultView; positionBubble(bubble.dataset.side === 'left' ? 0 : view.innerWidth, parseFloat(bubble.style.top) || Number(state.bubbleY) || view.innerHeight - 180); }
   bubble.dataset.side = state.bubbleSide || 'right'; resizeBubble(); window.addEventListener('resize', resizeBubble);
   window.UAENA_PLAYER = {
     lyricOffset: () => settings.offset,
+    pause: () => currentAudio?.pause(),
     mount(target) {
       if (root === target) return; root = target;
       host = target.createElement('div'); host.className = 'player-host'; target.body.append(host); host.append(target.adoptNode(mini));
@@ -322,8 +605,24 @@
       target.defaultView.addEventListener('resize', resizeBubble); target.addEventListener('visibilitychange', checkSleep);
       target.addEventListener('contextmenu', e => { if (e.target.closest('.player-host,.queue-sheet,.track-action,.player-bubble')) e.preventDefault(); });
       target.addEventListener('dragstart', e => { if (e.target.closest('.player-host,.queue-sheet,.track-action,.player-bubble')) e.preventDefault(); });
-      resizeBubble(); setCollapsed(collapsed); syncLyricsVisibility();
+      resizeBubble();
+      let previousView = '';
+      let visitedMusic = false;
+      const syncView = () => {
+        const view = target.body.dataset.activeView || 'home';
+        if (view === previousView) return;
+        previousView = view;
+        const controls = bubble.querySelector('.bubble-controls');
+        controls.hidden = true;
+        bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false');
+        if (view === 'music') { visitedMusic = true; setCollapsed(false); }
+        else if (visitedMusic) setCollapsed(true);
+        else bubble.hidden = true;
+      };
+      new MutationObserver(syncView).observe(target.body, { attributes: true, attributeFilter: ['data-active-view'] });
+      syncView(); syncLyricsVisibility();
     }
   };
-  applySettings(); setPlaybackModeUi(); renderQueue(); setCollapsed(collapsed); bubble.querySelector('img').src = coverFor(tracks[selected]); setPlayingUi(Boolean(currentAudio && !currentAudio.paused));
+  applySettings(); setPlaybackModeUi(); renderQueue(); setCollapsed(parent === window ? false : collapsed); bubble.querySelector('img').src = coverFor(tracks[selected]); setPlayingUi(Boolean(currentAudio && !currentAudio.paused));
+  if (parent !== window) parent.postMessage({ type: 'uaena-player-ready' }, location.origin);
 })();

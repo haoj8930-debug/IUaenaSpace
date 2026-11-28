@@ -514,11 +514,11 @@ function applyNeteaseAlbumCovers() {
   catalog.sources.netease_discography = "https://music.163.com/#/artist/album?id=160947&limit=12&offset=0";
 }
 
-applyCatalogSupplements();
-
-applyNeteaseAlbumCovers();
-
-ensureTrackMediaLinks();
+if (catalog) {
+  applyCatalogSupplements();
+  applyNeteaseAlbumCovers();
+  ensureTrackMediaLinks();
+}
 
 const globalSearchInput = document.querySelector("#globalSearchInput");
 
@@ -562,13 +562,12 @@ const searchMore = document.querySelector("#searchMore");
 
 const merchMore = document.querySelector("#merchMore");
 
-const themeControl = document.querySelector("#themeControl");
 
 const toTopButton = document.querySelector("#toTopButton");
 
-let activeView = "music";
+let activeView = "home";
 
-let screenFilter = "iu-official";
+let screenFilter = "program";
 
 let merchFilter = window.IU_MERCH?.categories?.[0]?.id || "";
 
@@ -587,7 +586,6 @@ let merchVisibleRows = 3;
 const sectionTabConfig = {
   music: [],
   screen: [
-    { value: "iu-official", label: "IU Official" },
     { value: "program", label: "综艺" },
     { value: "music-stage", label: "LIVE" },
     { value: "tv", label: "电视剧" },
@@ -595,7 +593,6 @@ const sectionTabConfig = {
   ],
   merch: [],
   search: [],
-  profile: [],
 };
 
 const screenMeta = {
@@ -1121,7 +1118,7 @@ function concertVideoItems() {
 }
 
 function screenItems() {
-  const screen = catalog.screen || {};
+  const screen = window.IU_SCREEN_ARCHIVE || catalog?.screen || {};
   return [
     ...(screen.programs || []).map((item) => ({ ...item, kind: "program" })),
     ...musicStageItems(),
@@ -1216,7 +1213,7 @@ function officialCategories() {
   return (window.IU_YOUTUBE_OFFICIAL?.categories || []).map(category => ({
     ...category,
     cover: window.IU_OFFICIAL_COVERS?.[category.cover] ? `${window.IU_OFFICIAL_COVERS[category.cover]}?v=20261005-originals` : category.cover,
-    videos: category.videos.map(video => ({ ...video, thumbnail: window.IU_OFFICIAL_COVERS?.[video.thumbnail] ? `${window.IU_OFFICIAL_COVERS[video.thumbnail]}?v=20261005-originals` : window.IU_OFFICIAL_COVERS ? 'assets/icons/tv.svg' : video.thumbnail })),
+    videos: category.videos.map(video => ({ ...video, thumbnail: window.IU_OFFICIAL_COVERS?.[video.thumbnail] ? `${window.IU_OFFICIAL_COVERS[video.thumbnail]}?v=20261005-originals` : video.thumbnail })),
   }));
 }
 
@@ -1278,12 +1275,12 @@ function renderOfficialVideos() {
       return `
         <a class="officialVideoCard" href="${video.url}" target="_blank" rel="noreferrer" aria-label="打开 ${escapeHtml(video.title)}">
           <span class="officialVideoCard__cover">
-            <img src="${video.thumbnail}" alt="${escapeHtml(video.title)}" loading="lazy" />
+            <img src="${video.thumbnail}" alt="${escapeHtml(video.title)}" loading="lazy" onerror="this.onerror=null;this.src='assets/icons/tv.svg'" />
             ${duration ? `<small>${duration}</small>` : ""}
           </span>
           <span class="officialVideoCard__body">
             <strong>${escapeHtml(video.title)}</strong>
-            <small>${escapeHtml(category.title)}${video.publishedAt ? ` · ${escapeHtml(video.publishedAt)}` : ""}${views ? ` · ${views}` : ""}</small>
+            <small>${escapeHtml(category.title)}${video.publishedAt ? ` · ${escapeHtml(video.publishedAt)}` : " · 日期待核实"}${views ? ` · ${views}` : ""}</small>
           </span>
         </a>
       `;
@@ -1327,7 +1324,6 @@ function renderScreen() {
               <h3>${escapeHtml(item.title)}</h3>
               <small class="zhLine">${item.meta?.zh || item.zh ? escapeHtml(item.meta?.zh || item.zh) : escapeHtml(item.title)}</small>
               <p><strong>身份：</strong>${escapeHtml(item.meta?.roleZh || item.role || "Host / Performer")}</p>
-              <p>${escapeHtml(item.meta?.description || item.notes || "中文介绍待补。")}</p>
               <div class="trackLinks">
                 ${links.map((link) => `<a href="${link.url}" target="_blank" rel="noreferrer">${escapeHtml(link.label)}</a>`).join("")}
                 ${resourceLinks.map((link) => `<a class="trackLinkButton--primary" href="${link.url}" target="_blank" rel="noreferrer">${escapeHtml(link.label)}</a>`).join("")}
@@ -1392,7 +1388,6 @@ function renderMerch() {
           <div class="merchCard__body">
             <span>${escapeHtml(item.categoryTitle)}</span>
             <h3>${escapeHtml(item.title)}</h3>
-            <p>${escapeHtml(item.description && item.description !== "-" ? item.description : "Bilibili 开箱 / 收藏展示入口。")}</p>
           </div>
         </a>
       `,
@@ -1420,7 +1415,62 @@ function renderSectionTabs() {
     .join("");
 }
 
+const viewData = {
+  screen: ['./data/screen-archive.js?v=20261121-startup-1', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261005-love-poem'],
+  merch: ['./data/merch.js?v=20260928-4'],
+};
+const viewDownloads = new Map();
+const loadedViews = new Set();
+
+function loadViewData(view) {
+  if (!viewDownloads.has(view)) {
+    const download = Promise.all(viewData[view].map(src => new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.onload = resolve;
+      script.onerror = () => { script.remove(); reject(new Error('Archive data unavailable')); };
+      document.head.append(script);
+    }))).then(() => {
+      loadedViews.add(view);
+    }).catch(error => {
+      viewDownloads.delete(view);
+      throw error;
+    });
+    viewDownloads.set(view, download);
+  }
+  return viewDownloads.get(view);
+}
+
+function renderArchive(view) {
+  const screen = view === 'screen';
+  const grid = screen ? screenGrid : merchGrid;
+  const render = screen ? renderScreen : renderMerch;
+  if (loadedViews.has(view) || (screen ? catalog : window.IU_MERCH)) {
+    if (!screen && !merchFilter) merchFilter = window.IU_MERCH.categories?.[0]?.id || '';
+    render();
+    return;
+  }
+
+  const more = screen ? screenMore : merchMore;
+  const count = screen ? screenCount : merchCount;
+  more.hidden = true;
+  count.textContent = '';
+  grid.innerHTML = '<p class="empty" role="status">正在加载档案…</p>';
+  loadViewData(view).then(() => {
+    if (activeView === view) renderArchive(view);
+  }).catch(() => {
+    if (activeView !== view) return;
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.className = 'listMoreButton';
+    retry.textContent = '加载失败，点此重试';
+    retry.onclick = () => renderArchive(view);
+    grid.replaceChildren(retry);
+  });
+}
+
 function setView(view) {
+  if (view === "search") view = "home";
   activeView = view;
   document.body.dataset.activeView = view;
   appViewSections.forEach((section) => {
@@ -1431,8 +1481,7 @@ function setView(view) {
     button.classList.toggle("is-active", button.dataset.appView === navigationView);
     if (button.dataset.appView === navigationView) bottomNav.style.setProperty("--active-index", index);
   });
-  if (view === "screen") renderScreen();
-  if (view === "merch") renderMerch();
+  if (view === "screen" || view === "merch") renderArchive(view);
   if (view === "search") renderGlobalSearch();
   renderSectionTabs();
   document.body.classList.add("app-ready");
@@ -1444,9 +1493,6 @@ function applyTheme(mode = themeMode) {
   localStorage.setItem(themeStorageKey, mode);
   const prefersLight = window.matchMedia?.("(prefers-color-scheme: light)").matches;
   document.body.classList.toggle("theme-light", mode === "light" || (mode === "system" && prefersLight));
-  themeControl.querySelectorAll("[data-theme]").forEach((button) => {
-    button.classList.toggle("is-active", button.dataset.theme === mode);
-  });
 }
 
 function localMusicTracks() {
@@ -1478,6 +1524,37 @@ function activeMusicTracks() {
 }
 
 let globalSearchIndex;
+let photocardSearchRows = [];
+let photocardSearchStatus = "idle";
+
+async function loadPhotocardsForSearch() {
+  if (photocardSearchStatus !== "idle") return;
+  photocardSearchStatus = "loading";
+  try {
+    const response = await fetch("./data/photocards.json?v=20261002-1");
+    if (!response.ok) throw new Error(String(response.status));
+    const data = await response.json();
+    photocardSearchRows = ["catalog", "scans"].flatMap((collection) =>
+      (Array.isArray(data[collection]) ? data[collection] : []).map((card) => ({
+        id: `photocard-${card.id}`,
+        kind: "photocard",
+        title: card.title || card.series || "未命名小卡",
+        zh: "",
+        subtitle: `${card.year || "年份待核实"} · ${card.series || "系列待核实"} · ${collection === "scans" ? "高清扫描" : card.category || "小卡目录"}`,
+        description: card.note || (collection === "scans" ? "查看高清扫描与来源" : "查看目录与来源"),
+        image: /^https:\/\//.test(card.front || "") && !/\/watermarked\/|[?&]expires=/i.test(card.front) ? card.front : "",
+        searchText: [card.title, card.series, card.year, card.category, card.kind, card.id].join(" "),
+        photocardId: card.id,
+        photocardCollection: collection,
+      })),
+    );
+    globalSearchIndex = undefined;
+    photocardSearchStatus = "ready";
+  } catch {
+    photocardSearchStatus = "error";
+  }
+  if (activeView === "search") renderGlobalSearch();
+}
 
 function globalSearchItems() {
   if (globalSearchIndex) return globalSearchIndex;
@@ -1568,7 +1645,18 @@ function globalSearchItems() {
       url: video.url,
     })),
   );
-  globalSearchIndex = [...trackItems, ...releaseItems, ...screenSearchItems, ...officialVideoItems, ...merchSearchItems].map(item => ({
+  const concertSearchItems = (window.UAENA_CONCERT_SETLISTS || []).map((concert) => ({
+    id: `concert-${concert.id}`,
+    kind: "concert",
+    title: concert.title,
+    zh: "",
+    subtitle: `${concert.date} · ${concert.subtitle}`,
+    description: `${concert.songs.length} 首曲目 · 查看场次及资料来源`,
+    image: concert.cover,
+    searchText: [concert.title, concert.subtitle, concert.date, ...concert.songs.map((song) => song[0])].join(" "),
+    url: "./archive.html#concerts",
+  }));
+  globalSearchIndex = [...trackItems, ...releaseItems, ...concertSearchItems, ...screenSearchItems, ...officialVideoItems, ...merchSearchItems, ...photocardSearchRows].map(item => ({
     ...item, normalizedSearch: normalizeKey(item.searchText), normalizedTitle: normalizeKey(item.title),
   }));
   return globalSearchIndex;
@@ -1578,13 +1666,16 @@ function globalKindLabel(kind) {
   return {
     music: "音乐",
     release: "发行",
+    concert: "演唱会",
     screen: "影视 / 舞台",
     "official-video": "IU Official",
     merch: "开箱",
+    photocard: "小卡",
   }[kind] || "结果";
 }
 
 function renderGlobalSearch() {
+  if (!globalSearchCount || !globalSearchResults || !searchMore) return;
   const query = normalizeKey(globalSearchInput?.value || "");
   const type = globalSearchType?.value || "all";
   searchPage?.classList.toggle("has-search", Boolean(query) || type !== "all");
@@ -1594,13 +1685,14 @@ function renderGlobalSearch() {
     searchMore.hidden = true;
     return;
   }
+  if (photocardSearchStatus === "idle") loadPhotocardsForSearch();
   const items = globalSearchItems().filter((item) => {
     if (type !== "all" && item.kind !== type) return false;
     if (!query) return true;
     return query.split(/\s+/).filter(Boolean).every(term => item.normalizedSearch.includes(term));
   }).sort((a, b) => Number(b.normalizedTitle === query) - Number(a.normalizedTitle === query) || Number(b.normalizedTitle.startsWith(query)) - Number(a.normalizedTitle.startsWith(query)));
   const visible = items.slice(0, visibleCardLimit(globalSearchResults, searchVisibleRows, 3));
-  globalSearchCount.textContent = `${items.length} results`;
+  globalSearchCount.textContent = `${items.length} 条结果${photocardSearchStatus === "loading" ? " · 正在读取小卡" : ""}`;
   globalSearchResults.innerHTML =
     visible
       .map(
@@ -1636,12 +1728,17 @@ function renderGlobalSearch() {
                   : ""
               }
               ${item.kind === "official-video" ? `<a class="trackLinkButton trackLinkButton--primary" href="${item.url}" target="_blank" rel="noreferrer">打开 YouTube</a>` : ""}
+              ${item.kind === "concert" ? `<a class="trackLinkButton trackLinkButton--primary" href="${item.url}">查看场次</a>` : ""}
+              ${item.kind === "photocard" ? `<button class="trackLinkButton trackLinkButton--primary" type="button" data-search-photocard="${escapeHtml(item.photocardId)}" data-photocard-collection="${escapeHtml(item.photocardCollection)}">查看小卡</button>` : ""}
             </div>
           </div>
         </article>
       `,
       )
-      .join("") || `<div class="empty">没有找到匹配内容，换个关键词试试。</div>`;
+      .join("") || `<div class="empty">${photocardSearchStatus === "loading" ? "正在读取小卡目录…" : "没有找到匹配内容，换个关键词试试。"}</div>`;
+  if (photocardSearchStatus === "error") {
+    globalSearchResults.insertAdjacentHTML("beforeend", '<div class="empty">小卡目录暂时无法读取，当前结果不完整。<button type="button" data-search-retry>重试</button></div>');
+  }
   updateMoreButton(searchMore, visible.length, items.length);
 }
 
@@ -1721,21 +1818,44 @@ let searchInputTimer;
 });
 
 globalSearchResults?.addEventListener("click", (event) => {
+  if (event.target.closest("[data-search-retry]")) {
+    photocardSearchStatus = "idle";
+    renderGlobalSearch();
+    return;
+  }
   const detailButton = event.target.closest("[data-detail-key]");
   const releaseButton = event.target.closest("[data-search-release]");
   const screenButton = event.target.closest("[data-search-screen]");
   const merchButton = event.target.closest("[data-search-merch]");
+  const photocardButton = event.target.closest("[data-search-photocard]");
+  if (photocardButton) {
+    const frame = document.querySelector("#photocardAppFrame");
+    const id = photocardButton.dataset.searchPhotocard;
+    const collection = photocardButton.dataset.photocardCollection;
+    if (!frame.getAttribute("src")) {
+      frame.src = `./photocards.html?v=20261027-site-2&embedded=1&collection=${encodeURIComponent(collection)}&card=${encodeURIComponent(id)}`;
+    } else {
+      frame.contentWindow?.postMessage({ type: "uaena-open-photocard", collection, id }, location.origin);
+    }
+    setView("photocards");
+    scrollTo(0, 0);
+    return;
+  }
   if (detailButton) {
     const track = activeMusicTracks().find((item) => String(item.id) === detailButton.dataset.detailKey);
     if (track) {
       setView('music');
-      document.querySelector('#musicAppFrame').contentWindow.postMessage({ type: 'uaena-open-track', id: track.id }, location.origin);
+      const frame = document.querySelector('#musicAppFrame');
+      const open = () => frame.contentWindow.postMessage({ type: 'uaena-open-track', id: track.id }, location.origin);
+      if (frame.contentWindow?.UAENA_PLAYER) open(); else frame.addEventListener('load', open, { once: true });
     }
     return;
   }
   if (releaseButton) {
     setView("music");
-    document.querySelector('#musicAppFrame').contentWindow.postMessage({ type: 'uaena-open-album', id: releaseButton.dataset.albumId, title: releaseButton.dataset.searchRelease }, location.origin);
+    const frame = document.querySelector('#musicAppFrame');
+    const open = () => frame.contentWindow.postMessage({ type: 'uaena-open-album', id: releaseButton.dataset.albumId, title: releaseButton.dataset.searchRelease }, location.origin);
+    if (frame.contentWindow?.UAENA_PLAYER) open(); else frame.addEventListener('load', open, { once: true });
     return;
   }
   if (screenButton) {
@@ -1762,14 +1882,14 @@ sectionTabs.addEventListener("click", (event) => {
     screenFilter = button.dataset.sectionFilter;
     if (screenFilter === "iu-official") officialCategoryFilter = "";
     screenVisibleRows = 3;
-    renderScreen();
+    renderArchive('screen');
     renderSectionTabs();
     return;
   }
   if (activeView === "merch") {
     merchFilter = button.dataset.sectionFilter;
     merchVisibleRows = 3;
-    renderMerch();
+    renderArchive('merch');
     renderSectionTabs();
   }
 });
@@ -1871,6 +1991,18 @@ bottomNav.addEventListener("click", (event) => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
+document.querySelector(".homePage")?.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-home-view]");
+  if (!button) return;
+  const view = button.dataset.homeView;
+  if (view === "photocards") {
+    const frame = document.querySelector("#photocardAppFrame");
+    if (!frame.getAttribute("src")) frame.src = "./photocards.html?v=20261027-site-2&embedded=1";
+  }
+  setView(view);
+  window.scrollTo(0, 0);
+});
+
 screenGrid.addEventListener("click", (event) => {
   const detailButton = event.target.closest("[data-screen-detail]");
   if (!detailButton) return;
@@ -1902,11 +2034,6 @@ function syncToTopButton() {
 }
 window.addEventListener("scroll", syncToTopButton, { passive: true });
 
-themeControl.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-theme]");
-  if (!button) return;
-  applyTheme(button.dataset.theme);
-});
 
 window.matchMedia?.("(prefers-color-scheme: light)").addEventListener("change", () => {
   if (themeMode === "system") applyTheme("system");
@@ -1923,8 +2050,10 @@ document.querySelectorAll("dialog").forEach((dialog) => {
   });
 });
 
-renderGlobalSearch();
-
 applyTheme(themeMode);
 
-setView("music");
+setView("home");
+
+const homePlanetLink = document.querySelector('.homePlanetLink');
+homePlanetLink?.addEventListener('dragstart', event => event.preventDefault());
+homePlanetLink?.addEventListener('contextmenu', event => event.preventDefault());

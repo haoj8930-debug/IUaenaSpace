@@ -10,11 +10,34 @@ let cardActionId = '';
 let lastCardTap = { id: '', time: 0 };
 let musicInteracted = false;
 let libraryOrder = 'time-desc';
-try { const stored = localStorage.getItem('uaena-library-order-v1'); if (['time-desc','time-asc','melon-likes-desc'].includes(stored)) libraryOrder = stored; } catch {}
+try { const stored = localStorage.getItem('uaena-library-order-v1'); if (['time-desc','time-asc','melon-likes-desc','youtube-views-desc'].includes(stored)) libraryOrder = stored; } catch {}
 const orderToolbar = document.createElement('div');
 orderToolbar.className = 'library-order';
-orderToolbar.innerHTML = '<label for="libraryOrder">排列方式</label><select id="libraryOrder" aria-label="歌曲排列方式"><option value="time-desc">时间 · 最新在前</option><option value="time-asc">时间 · 最早在前</option><option value="melon-likes-desc">Melon 喜欢数 · 从高到低</option></select><p class="melon-order-note" role="status"></p>';
+orderToolbar.innerHTML = '<label for="libraryOrder">排列方式</label><select id="libraryOrder" aria-label="歌曲排列方式"><option value="time-desc">时间 · 最新在前</option><option value="time-asc">时间 · 最早在前</option><option value="melon-likes-desc">Melon 喜欢数 · 从高到低</option><option value="youtube-views-desc">YouTube 播放量 · 从高到低</option></select><p class="melon-order-note" role="status"></p>';
 $('.tabs').after(orderToolbar);
+let libraryView = 'list';
+try { if (localStorage.getItem('uaena-library-view-v1') === 'covers') libraryView = 'covers'; } catch {}
+const viewToolbar = document.createElement('div');
+viewToolbar.className = 'library-view';
+viewToolbar.setAttribute('role', 'group');
+viewToolbar.setAttribute('aria-label', '歌曲查看方式');
+viewToolbar.innerHTML = '<button type="button" data-library-view="covers" aria-pressed="false">▦ <span>大封面</span></button><button type="button" data-library-view="list" aria-pressed="false">☷ <span>列表</span></button>';
+orderToolbar.after(viewToolbar);
+function applyLibraryView() {
+  document.body.dataset.libraryView = libraryView;
+  viewToolbar.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.libraryView === libraryView)));
+}
+viewToolbar.onclick = event => {
+  const next = event.target.closest('[data-library-view]')?.dataset.libraryView;
+  if (!next || next === libraryView) return;
+  libraryView = next;
+  try { localStorage.setItem('uaena-library-view-v1', next); } catch {}
+  libraryRows = 4;
+  libraryGridSignature = '';
+  applyLibraryView();
+  render();
+};
+applyLibraryView();
 orderToolbar.querySelector('select').value = libraryOrder;
 orderToolbar.querySelector('select').onchange = event => {
   libraryOrder = event.target.value; libraryRows = 4;
@@ -84,38 +107,52 @@ renderShelf = function () {
 
 render = function () {
   renderAlbumOverview();
-  const melonOrder = mode === 'songs' && libraryOrder === 'melon-likes-desc';
+  const melonOrder = ['songs','fanchants'].includes(mode) && libraryOrder === 'melon-likes-desc';
+  const youtubeOrder = ['songs','fanchants'].includes(mode) && libraryOrder === 'youtube-views-desc';
   const knownCount = tracks.filter(track => window.UAENA_LIBRARY_ORDER.entryFor(track)).length;
   const officialCount = Number(window.IU_MELON_LIKES?.officialRows) || 0;
-  orderToolbar.querySelector('.melon-order-note').textContent = melonOrder ? (knownCount ? `Melon 官方 ${officialCount} 条已读取 · 本站匹配 ${knownCount} / ${tracks.length} 条 · 喜欢数截至 2026-10-09。` : '暂未取得可核实的逐曲喜欢数，当前仍按时间排列。') : '';
+  const youtubeMeta = window.IU_YOUTUBE_VIEWS?.meta;
+  orderToolbar.querySelector('.melon-order-note').textContent = melonOrder ? (knownCount ? `Melon 官方 ${officialCount} 条已读取 · 本站匹配 ${knownCount} / ${tracks.length} 条 · 喜欢数截至 2026-10-09。` : '暂未取得可核实的逐曲喜欢数，当前仍按时间排列。') : youtubeOrder ? (youtubeMeta?.matchedTracks ? `YouTube 官方视频 · 本站匹配 ${youtubeMeta.matchedTracks} / ${tracks.length} 首 · 播放量截至 ${youtubeMeta.asOf}。无对应官方视频的歌曲显示暂无数据。` : '暂未取得可核实的 YouTube 官方视频播放量，当前仍按时间排列。') : '';
   // Hidden iframes have no usable grid geometry; keep the current page intact.
   if ($('#grid').getBoundingClientRect().width < 1) return;
   const needsSelection = mode === 'albums' && (!libraryCategory || (nestedCategories.has(libraryCategory) && !libraryAlbum));
   let visible = needsSelection ? [] : tracks.filter(t =>
     (mode !== 'favorites' || favorites.has(t.id)) &&
+    (mode !== 'fanchants' || window.UAENA_FANCHANT_IDS?.has(t.id)) &&
     (mode !== 'albums' || (t.category === libraryCategory && (!libraryAlbum || t.releaseId === libraryAlbum))) &&
     `${t.title} ${t.originalTitle || ''} ${t.zh || ''} ${t.release}`.toLowerCase().includes(query));
-  visible = window.UAENA_LIBRARY_ORDER.sort(visible,mode === 'songs' ? libraryOrder : 'time-desc');
+  visible = window.UAENA_LIBRARY_ORDER.sort(visible,['songs','fanchants'].includes(mode) ? libraryOrder : 'time-desc');
+  if (mode === 'fanchants' && ['time-desc','time-asc'].includes(libraryOrder)) { const sign = libraryOrder === 'time-asc' ? 1 : -1; visible.sort((a,b) => sign * ((window.UAENA_FANCHANT_RELEASE?.[a.id] || 0) - (window.UAENA_FANCHANT_RELEASE?.[b.id] || 0))); }
   visibleTrackIds = visible.map(track => track.id);
   const columns = getComputedStyle($('#grid')).gridTemplateColumns.trim().split(/\s+/).length;
-  const listLayout = matchMedia('(max-width:740px)').matches && ['songs','albums'].includes(mode);
-  const shown = visible.slice(0, columns * libraryRows * (listLayout ? 3 : 1));
+  const listLayout = libraryView === 'list' || (matchMedia('(max-width:740px)').matches && ['songs','fanchants','albums'].includes(mode));
+  const showAll = ['songs', 'fanchants'].includes(mode);
+  const shown = showAll ? visible : visible.slice(0, columns * libraryRows * (listLayout ? 3 : 1));
   $('#count').textContent = needsSelection ? '' : `${visible.length} 首`;
   $('#empty').classList.toggle('hidden', needsSelection || visible.length > 0);
-  const gridSignature = `${melonOrder ? 'melon' : 'time'}|${shown.map(t => t.id).join('|')}`;
+  const gridSignature = `${melonOrder ? 'melon' : youtubeOrder ? 'youtube' : 'time'}|${shown.map(t => t.id).join('|')}`;
   if (gridSignature !== libraryGridSignature) {
     libraryGridSignature = gridSignature;
     $('#grid').innerHTML = shown.map(t => {
       const name = t.displayTitle || t.originalTitle || t.title;
-      const note = t.zhStatus === 'reference' ? '（参考译名，尚未确认通行中文名称）' : '';
+      const note = '';
+      const versionText = `${t.displayTitle || ''} ${t.originalTitle || ''} ${t.title || ''} ${t.release || ''} ${t.category || ''}`;
+      const versionLabel = mode === 'fanchants' && /(?:\blive\b|现场|演唱会|演唱會|라이브|콘서트|IU CLIP)/i.test(versionText) ? (t.concertLabel || '现场版') : '';
       const melon = window.UAENA_LIBRARY_ORDER.entryFor(t);
+      const youtube = window.UAENA_LIBRARY_ORDER.youtubeEntryFor(t);
       const melonLabel = melonOrder ? `<span class="song-melon"${melon ? ` title="数据截至 ${esc(melon.asOf)}"` : ''}>Melon · ${melon ? `${melon.likes.toLocaleString('zh-CN')} 人喜欢` : '暂无数据'}</span>` : '';
-      return `<div class="card" data-id="${esc(t.id)}" role="button" tabindex="0" aria-label="${esc(name)}，${esc(t.zh)}${esc(note)}"><div class="art"><img src="${esc(coverFor(t))}" alt="${esc(t.release)}" loading="lazy" decoding="async"><div class="card-actions" aria-label="歌曲操作"><button type="button" data-card-action="play" title="播放" aria-label="播放 ${esc(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button><button type="button" data-card-action="pause" title="暂停" aria-label="暂停 ${esc(name)}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button><button type="button" data-card-action="add" title="加入播放列表" aria-label="将 ${esc(name)} 加入播放列表"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v2H5zm0 4h14v2H5zm0 4h14v2H5z"/></svg></button></div></div><strong title="${esc(name)}">${esc(name)}</strong><small title="${esc(t.zh)}${esc(note)}">${esc(t.zh)}</small>${melonLabel}</div>`;
+      const youtubeLabel = youtubeOrder ? `<span class="song-melon"${youtube ? ` title="${esc(youtube.title)} · 数据截至 ${esc(youtube.asOf)}"` : ''}>YouTube · ${youtube ? `${youtube.views.toLocaleString('zh-CN')} 次播放` : '暂无数据'}</span>` : '';
+      const mobileActions = `<div class="card-mobile-actions" aria-label="快捷操作"><button type="button" data-card-action="play" aria-label="播放 ${esc(name)}" title="播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button><button type="button" data-card-action="pause" aria-label="暂停 ${esc(name)}" title="暂停" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button><button type="button" data-card-action="more" aria-label="更多 ${esc(name)} 操作" title="更多操作">⋯</button></div>`;
+      return `<div class="card" data-id="${esc(t.id)}" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(name)}，${esc(t.zh)}${esc(note)}"><div class="art"><img src="${esc(coverFor(t))}" alt="${esc(t.release)}" loading="lazy" decoding="async"><div class="card-actions" aria-label="歌曲操作"><button type="button" data-card-action="play" title="播放" aria-label="播放 ${esc(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button><button type="button" data-card-action="pause" title="暂停" aria-label="暂停 ${esc(name)}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button><button type="button" data-card-action="add" title="加入播放列表" aria-label="将 ${esc(name)} 加入播放列表"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v2H5zm0 4h14v2H5zm0 4h14v2H5z"/></svg></button></div></div><strong title="${esc(name)}">${esc(name)}</strong><small title="${esc(t.zh)}${esc(note)}">${esc(t.zh)}${versionLabel ? ` · ${versionLabel}` : ''}</small>${melonLabel}${youtubeLabel}${mobileActions}</div>`;
     }).join('');
   }
-  $('#grid').querySelectorAll('.card').forEach(card => card.classList.toggle('selected', card.dataset.id === libraryHighlightedId));
+  $('#grid').querySelectorAll('.card').forEach(card => {
+    const highlighted = card.dataset.id === libraryHighlightedId;
+    card.classList.toggle('selected', highlighted);
+    card.setAttribute('aria-pressed', String(highlighted));
+  });
   syncCardActions();
-  more.classList.toggle('hidden', shown.length >= visible.length);
+  more.classList.toggle('hidden', showAll || shown.length >= visible.length);
   const favorite = favorites.has(tracks[selected]?.id);
   $('.fav').textContent = favorite ? '♥' : '♡';
   $('.mini-fav').textContent = favorite ? '♥' : '♡';
@@ -135,25 +172,28 @@ choose = async function (index, userAction = true) {
   for (const cover of [$('#cover'), $('#minicover')]) if (cover.getAttribute('src') !== coverFor(t)) cover.src = coverFor(t);
   $('#title').textContent = t.displayTitle || t.originalTitle || t.title;
   $('#subtitle').textContent = t.zh;
-  $('#subtitle').title = t.zhStatus === 'reference' ? '参考译名，尚未确认通行中文名称' : t.zh;
+  $('#subtitle').title = t.zh || '';
   $('#minititle').textContent = titleFor(t);
   $('#minisub').textContent = t.zh || t.release || 'IU';
-  if (currentAudio) currentAudio.pause();
-  const availableSrc = audioUrls[t.id] || (!audioMap[t.id] && onlineAudio[t.id]?.url);
-  if (availableSrc) prepareAudioSource(playbackSrcFor(availableSrc));
-  else if (currentAudio) { currentAudio.removeAttribute('src'); currentAudio.load(); }
-  setPlayingUi(false);
+  if (!suppressChooseAudioPreparation) {
+    if (currentAudio) currentAudio.pause();
+    const availableSrc = audioUrls[t.id] || (!audioMap[t.id] && onlineAudio[t.id]?.url);
+    if (availableSrc) prepareAudioSource(availableSrc);
+    else if (currentAudio) { currentAudio.removeAttribute('src'); currentAudio.load(); }
+    setPlayingUi(false);
+  }
   $('.mini-progress').value = '0';
   $('.mini-progress').style.setProperty('--player-progress', '0%');
   clearActiveLyrics();
   setSystemMetadata(t);
   const token = ++request;
   const box = $('#lyrics');
+  box.scrollTop = 0; $('#side').scrollTop = 0;
   const local = window.IU_LOCAL_LYRICS?.[t.id];
   if (local?.lines?.length) {
     box.innerHTML = local.lines.map(l => `<div class="verse"${Number.isFinite(Number(l.time)) ? ` data-time="${Number(l.time)}"` : ''}>${esc(l.original)}${l.translation ? `<small>${esc(l.translation)}</small>` : ''}</div>`).join('');
   } else {
-    box.innerHTML = '<p class="empty">本地文件暂未提供这首歌的歌词</p>';
+    box.innerHTML = ''; 
   }
   if (token === request) { render(); renderQueue(); }
 };
@@ -181,8 +221,9 @@ syncCardActions = function () {
   $('#grid').querySelectorAll('.card').forEach(card => {
     card.classList.toggle('actions-open', card.dataset.id === cardActionId);
     card.classList.toggle('is-playing', card.dataset.id === playingId);
-    const pause = card.querySelector('[data-card-action="pause"]');
-    if (pause) pause.hidden = card.dataset.id !== playingId;
+    card.querySelectorAll('[data-card-action="pause"]').forEach(pause => { pause.hidden = card.dataset.id !== playingId; });
+    const mobilePlay = card.querySelector('.card-mobile-actions [data-card-action="play"]');
+    if (mobilePlay) mobilePlay.hidden = card.dataset.id === playingId;
   });
 };
 
@@ -203,6 +244,7 @@ $('#grid').onclick = async event => {
     }
     if (action.dataset.cardAction === 'pause' && tracks[selected]?.id === id) currentAudio?.pause();
     if (action.dataset.cardAction === 'add') addTrackToQueue(id);
+    if (action.dataset.cardAction === 'more') openTrackAction(id);
     cardActionId = '';
     syncCardActions();
     return;
@@ -210,11 +252,12 @@ $('#grid').onclick = async event => {
   const card = event.target.closest('[data-id]');
   if (!card) return;
   libraryHighlightedId = card.dataset.id;
-  $('#grid').querySelectorAll('.card').forEach(item => item.classList.toggle('selected', item === card));
-  const now = Date.now();
-  const doubleTap = event.detail >= 2 || (lastCardTap.id === card.dataset.id && now - lastCardTap.time < 650);
-  lastCardTap = doubleTap ? { id: '', time: 0 } : { id: card.dataset.id, time: now };
-  cardActionId = doubleTap ? card.dataset.id : '';
+  $('#grid').querySelectorAll('.card').forEach(item => {
+    const highlighted = item === card;
+    item.classList.toggle('selected', highlighted);
+    item.setAttribute('aria-pressed', String(highlighted));
+  });
+  cardActionId = cardActionId === card.dataset.id ? '' : card.dataset.id;
   syncCardActions();
 };
 $('#grid').onkeydown = event => {
@@ -280,7 +323,7 @@ $('.theme').onclick = () => {
   if (embeddedMusic) parent.postMessage({ type: 'uaena-theme-change', light }, location.origin);
 };
 if (embeddedMusic) {
-  const views = { Tv: 'screen', Present: 'merch', Search: 'search', Profile: 'profile' };
+  const views = { Home: 'home', Tv: 'screen', Present: 'merch', Search: 'search' };
   const syncEmbeddedNav = name => {
     const buttons = [...document.querySelectorAll('[data-nav]')];
     const index = Math.max(0, buttons.findIndex(button => button.dataset.nav === name));
@@ -326,7 +369,7 @@ if (embeddedMusic) {
     if (document.body.classList.contains('parent-player-only')) parent.postMessage({ type: 'uaena-navigate', view: 'music' }, location.origin);
   }, true);
 } else {
-  const views = { Tv: 'screen', Present: 'merch', Search: 'search', Profile: 'profile' };
+  const views = { Home: 'home', Tv: 'screen', Present: 'merch', Search: 'search' };
   document.querySelectorAll('[data-nav]').forEach(button => {
     if (views[button.dataset.nav]) button.onclick = () => {
       localStorage.setItem('iu-theme-mode-v1', document.body.classList.contains('light') ? 'light' : 'dark');

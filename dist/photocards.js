@@ -1,50 +1,336 @@
 (() => {
   'use strict';
-  const $=id=>document.getElementById(id), limit=36;
-  let data=null, collection='catalog', filtered=[], shown=0, selected=0, side='front', opener=null;
-  let dark=window.uaenaInitialTheme ? window.uaenaInitialTheme==='dark' : localStorage.getItem('iu-photocard-theme')==='dark';
-  const applyTheme=()=>document.body.classList.toggle('dark',dark);
-  applyTheme(); $('theme').onclick=()=>{dark=!dark;applyTheme();localStorage.setItem('iu-photocard-theme',dark?'dark':'light')};
-  const text=(el,value)=>{el.textContent=value};
-  function populate(){
-    const rows=data[collection];
-    for(const key of ['year','category','kind']){
-      $(key).replaceChildren(new Option(key==='year'?'所有年份':key==='category'?'所有分类':'所有卡型',''));
-      const values=[...new Set(rows.map(r=>key==='year'?String(r.year||'待确认'):r[key]))].sort((a,b)=>a.localeCompare(b,'zh-CN',{numeric:true}));
-      for(const v of values)$(key).add(new Option(v,v));
-    }
-  }
-  function render(reset=true){
-    if(!data)return;
-    if(reset){
-      const q=$('query').value.trim().toLowerCase();
-      filtered=data[collection].filter(r=>(!q||[r.title,r.series,r.id].join(' ').toLowerCase().includes(q))&&['year','category','kind'].every(k=>!$(k).value||String(k==='year'?(r.year||'待确认'):r[k])===$(k).value)&&(!$('missing').checked||!r.back)).sort((a,b)=>Number(a.year||9999)-Number(b.year||9999)||a.series.localeCompare(b.series,'zh-CN',{numeric:true})||a.id.localeCompare(b.id));
-      shown=0;$('grid').replaceChildren();
-    }
-    filtered.slice(shown,shown+limit).forEach((r,j)=>{
-      const index=shown+j,button=document.createElement('button');button.type='button';button.className='card';button.setAttribute('aria-label','查看 '+r.title);button.dataset.id=r.id;
-      const art=document.createElement('div');art.className='art';const img=new Image();img.referrerPolicy=r.front.includes('daumcdn.net')?'origin':'no-referrer';img.src=r.front;img.alt=r.title+' 正面';img.loading='lazy';img.decoding='async';img.onerror=()=>{img.hidden=true;const error=document.createElement('span');error.className='art-error';text(error,'点击查看来源');art.append(error)};art.append(img);
-      const badge=document.createElement('span');badge.className='badge';text(badge,r.back?'正反面':'背面待补');art.append(badge);button.append(art);
-      const h=document.createElement('h3');text(h,r.series);button.append(h);const p=document.createElement('p');text(p,(r.year||'年份待确认')+' · '+r.kind);button.append(p);button.onclick=()=>{opener=button;open(index)};$('grid').append(button);
-    });
-    shown=Math.min(shown+limit,filtered.length);text($('count'),filtered.length+' 条收藏 · 已显示 '+shown+' 条');$('more').hidden=shown>=filtered.length;$('empty').hidden=filtered.length!==0;
-  }
-  function face(nextSide){
-    const r=filtered[selected];side=nextSide;const url=r[side],size=r[side+'Size'];
-    $('detailImage').hidden=false;$('imageError').hidden=true;$('detailImage').referrerPolicy=url.includes('daumcdn.net')?'origin':'no-referrer';$('detailImage').src=url;$('detailImage').alt=r.title+(side==='front'?' 正面':' 背面');
-    $('detailImage').onerror=()=>{$('detailImage').hidden=true;$('imageError').hidden=false};
-    $('original').href=url;text($('detailSize'),(side==='front'?'正面':'背面')+' · '+(size?size.join(' × ')+' px':'原尺寸'));
-    for(const s of ['front','back'])$(s).setAttribute('aria-pressed',String(s===side));
-  }
-  function open(index){
-    selected=index;const r=filtered[selected];text($('detailIndex'),(selected+1)+' / '+filtered.length);text($('detailYear'),(r.year||'年份待确认')+' · '+r.kind);text($('detailTitle'),r.title);text($('detailSeries'),r.series);text($('detailNote'),r.note||'');$('source').href=r.source;$('back').disabled=!r.back;text($('back'),r.back?'背面':'背面待补');$('prev').disabled=selected===0;$('next').disabled=selected===filtered.length-1;face('front');if(!$('detail').open)$('detail').showModal();
-  }
-  $('close').onclick=()=>$('detail').close();$('detail').addEventListener('close',()=>{opener?.focus()});$('detail').addEventListener('click',e=>{if(e.target===$('detail')){const r=$('detail').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('detail').close()}});
-  $('front').onclick=()=>face('front');$('back').onclick=()=>face('back');$('prev').onclick=()=>open(selected-1);$('next').onclick=()=>open(selected+1);
-  $('filters').onsubmit=e=>e.preventDefault();for(const id of ['query','year','category','kind','missing'])$(id).addEventListener('input',()=>render());
-  $('clearFilters').onclick=()=>{$('filters').reset();render()};$('more').onclick=()=>render(false);
-  for(const button of document.querySelectorAll('[data-collection]'))button.onclick=()=>{collection=button.dataset.collection;for(const b of document.querySelectorAll('[data-collection]'))b.setAttribute('aria-pressed',String(b===button));$('filters').reset();populate();render()};
-  async function load(){try{$('error').hidden=true;const response=await fetch('./data/photocards.json?v=20261002-1');if(!response.ok)throw Error(response.status);data=await response.json();populate();render();const hero=data.catalog.find(r=>r.series==='LILAC'&&r.kind==='小卡')||data.catalog.find(r=>r.kind==='小卡');$('heroImage').referrerPolicy='no-referrer';$('heroImage').src=hero.front;}catch(e){$('error').hidden=false;text($('count'),'目录加载失败')}}
-  $('retry').onclick=load;load();
-})();
 
+  const $ = id => document.getElementById(id);
+  const limit = 36;
+  const ownedKey = 'iu-photocard-owned-v1';
+  const fields = ['year', 'category', 'kind', 'series'];
+  let data = null, collection = 'catalog', filtered = [], shown = 0, detailRecord = null;
+  let side = 'front', comparing = false, zoomed = false, opener = null;
+  let storageAvailable = true, imageResults = {};
+
+  function readOwned() {
+    let raw;
+    try { raw = localStorage.getItem(ownedKey); }
+    catch { storageAvailable = false; return new Set(); }
+    try {
+      const value = JSON.parse(raw || '[]');
+      return new Set(Array.isArray(value) ? value.filter(id => typeof id === 'string') : []);
+    } catch { return new Set(); }
+  }
+  let owned = readOwned();
+  let dark = window.uaenaInitialTheme === 'dark';
+  try { if (!window.uaenaInitialTheme) dark = localStorage.getItem('iu-photocard-theme') === 'dark'; } catch {}
+  const applyTheme = () => document.body.classList.toggle('dark', dark);
+  applyTheme();
+  $('theme').onclick = () => {
+    dark = !dark;
+    applyTheme();
+    try { localStorage.setItem('iu-photocard-theme', dark ? 'dark' : 'light'); } catch {}
+  };
+  const text = (id, value) => { $(id).textContent = value; };
+  const sizeText = size => size ? `${size[0]} × ${size[1]} px` : '';
+  const formatDate = timestamp => new Intl.DateTimeFormat('zh-CN', {year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date(timestamp * 1000));
+  const signedExpiry = url => {
+    try { return Number(new URL(url).searchParams.get('expires')) || 0; } catch { return 0; }
+  };
+  const isWatermarkedPreview = url => /\/(?:watermarked|previews)\//i.test(url || '');
+  const referrerPolicy = url => url.includes('daumcdn.net') ? 'origin' : 'no-referrer';
+
+  function populate() {
+    const rows = data[collection];
+    const labels = {year:'所有年份', category:'所有分类', kind:'所有卡型', series:'所有系列'};
+    for (const key of fields) {
+      $(key).replaceChildren(new Option(labels[key], ''));
+      const values = [...new Set(rows.map(row => key === 'year' ? String(row.year || '待确认') : row[key]))]
+        .filter(Boolean).sort((a, b) => a.localeCompare(b, 'zh-CN', {numeric:true}));
+      for (const value of values) $(key).add(new Option(value, value));
+    }
+  }
+
+  function updateProgress() {
+    if (!data) return;
+    const rows = data[collection];
+    const ownedCount = rows.filter(row => owned.has(row.id)).length;
+    const bySeries = new Map();
+    for (const row of rows) {
+      const group = bySeries.get(row.series) || {total:0, owned:0};
+      group.total++;
+      if (owned.has(row.id)) group.owned++;
+      bySeries.set(row.series, group);
+    }
+    const completed = [...bySeries.values()].filter(group => group.owned === group.total).length;
+    text('ownedTotal', `已收藏 ${ownedCount} / ${rows.length}`);
+    text('completedSeries', `已完成系列 ${completed} / ${bySeries.size}`);
+    const selectedSeries = $('series').value;
+    const progress = selectedSeries ? bySeries.get(selectedSeries) : {total:rows.length, owned:ownedCount};
+    text('seriesProgress', `${selectedSeries || '当前目录'} ${progress.owned} / ${progress.total}`);
+    $('seriesBar').max = progress.total || 1;
+    $('seriesBar').value = progress.owned;
+    if (detailRecord) {
+      const group = bySeries.get(detailRecord.series);
+      if (group) text('detailProgress', `本系列已收藏 ${group.owned} / ${group.total}`);
+    }
+    $('storageError').hidden = storageAvailable;
+  }
+
+  function render(reset = true) {
+    if (!data) return;
+    if (reset) {
+      const query = $('query').value.trim().toLowerCase();
+      const ownership = $('ownership').value;
+      filtered = data[collection].filter(row =>
+        (!query || [row.title, row.series, row.id].join(' ').toLowerCase().includes(query)) &&
+        fields.every(key => !$(key).value || String(key === 'year' ? row.year || '待确认' : row[key]) === $(key).value) &&
+        (!$('missing').checked || !row.back) &&
+        (!ownership || (ownership === 'owned') === owned.has(row.id))
+      ).sort((a, b) => Number(a.year || 9999) - Number(b.year || 9999) ||
+        a.series.localeCompare(b.series, 'zh-CN', {numeric:true}) || a.id.localeCompare(b.id));
+      shown = 0;
+      $('grid').replaceChildren();
+    }
+    filtered.slice(shown, shown + limit).forEach((row, offset) => {
+      const index = shown + offset;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'card';
+      button.dataset.id = row.id;
+      button.setAttribute('aria-label', `查看 ${row.title}${owned.has(row.id) ? '，已收藏' : ''}`);
+      const art = document.createElement('div');
+      art.className = 'art';
+      const img = new Image();
+      img.referrerPolicy = referrerPolicy(row.front);
+      img.src = row.thumbnail || row.front;
+      img.alt = `${row.title} 正面`;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.onerror = () => { img.hidden = true; };
+      art.append(img);
+      const badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.textContent = row.back ? '正反面' : '正面';
+      art.append(badge);
+      if (owned.has(row.id)) {
+        const saved = document.createElement('span');
+        saved.className = 'owned-badge';
+        saved.textContent = '已收藏';
+        art.append(saved);
+      }
+      button.append(art);
+      const title = document.createElement('h3');
+      title.textContent = row.series;
+      button.append(title);
+      const meta = document.createElement('p');
+      meta.textContent = `${row.year || '年份待确认'} · ${row.kind}`;
+      button.append(meta);
+      button.onclick = () => { opener = button; open(index); };
+      $('grid').append(button);
+    });
+    shown = Math.min(shown + limit, filtered.length);
+    text('count', `${filtered.length} 条收藏 · 已显示 ${shown} 条`);
+    $('more').hidden = shown >= filtered.length;
+    $('empty').hidden = filtered.length !== 0;
+    updateProgress();
+  }
+
+  function updateNav() {
+    if (!detailRecord) return;
+    const index = filtered.findIndex(row => row.id === detailRecord.id);
+    text('detailIndex', index < 0 ? '当前卡片不在筛选结果中' : `${index + 1} / ${filtered.length}`);
+    $('prev').disabled = index <= 0;
+    $('next').disabled = index < 0 || index >= filtered.length - 1;
+  }
+
+  function updateOwnedDetail() {
+    if (!detailRecord) return;
+    const saved = owned.has(detailRecord.id);
+    $('toggleOwned').setAttribute('aria-pressed', String(saved));
+    $('toggleOwned').disabled = !storageAvailable;
+    text('toggleOwned', saved ? '✓ 已收藏 · 点击移除' : '＋ 加入我的收藏');
+  }
+
+  function updateImageStatus() {
+    const needed = comparing ? ['front', 'back'] : [side];
+    const labels = {front:'正面', back:'背面'};
+    text('imageStatus', needed.map(face => {
+      const result = imageResults[face];
+      if (!result || result === 'loading') return `${labels[face]}正在读取…`;
+      if (result === 'error') return '';
+      const actual = `${result[0]} × ${result[1]} px`;
+      const expected = detailRecord[`${face}Size`];
+      return expected ? '' : `${labels[face]} ${actual}`;
+    }).join('；'));
+  }
+
+  function bindImage(image, error, face) {
+    imageResults[face] = 'loading';
+    image.hidden = false;
+    error.hidden = true;
+    image.referrerPolicy = referrerPolicy(detailRecord[face]);
+    image.alt = `${detailRecord.title} ${face === 'front' ? '正面' : '背面'}`;
+    image.onload = () => {
+      imageResults[face] = [image.naturalWidth, image.naturalHeight];
+      updateImageStatus();
+    };
+    image.onerror = () => {
+      imageResults[face] = 'error';
+      image.hidden = true;
+      error.hidden = false;
+      updateImageStatus();
+    };
+    image.src = detailRecord[face];
+  }
+
+  function labelsForFace(face) {
+    const image = detailRecord[face];
+    const quality = isWatermarkedPreview(image) ? '对应预览图' : '扫描图';
+    return `${face === 'front' ? '正面' : '背面'} · ${quality}`;
+  }
+
+  function showFace() {
+    if (!detailRecord) return;
+    const first = comparing ? 'front' : side;
+    $('detailArt').classList.toggle('is-compare', comparing);
+    $('detailArt').classList.toggle('is-zoom', zoomed);
+    $('comparePane').hidden = !comparing;
+    text('detailFaceLabel', first === 'front' ? '正面' : '背面');
+    bindImage($('detailImage'), $('imageError'), first);
+    if (comparing) bindImage($('compareImage'), $('compareError'), 'back');
+    else $('compareImage').removeAttribute('src');
+    for (const face of ['front', 'back']) $(face).setAttribute('aria-pressed', String(!comparing && face === side));
+    $('compare').setAttribute('aria-pressed', String(comparing));
+    $('zoom').setAttribute('aria-pressed', String(zoomed));
+    text('zoom', zoomed ? '适应窗口' : '原像素查看');
+    const faces = comparing ? ['front', 'back'] : [side];
+    text('detailSize', faces.map(face => [labelsForFace(face), sizeText(detailRecord[face + 'Size'])].filter(Boolean).join(' · ')).join(' / '));
+    $('original').href = detailRecord[first];
+    text('original', isWatermarkedPreview(detailRecord[first]) ? '打开预览图片 ↗' : '打开原尺寸图片 ↗');
+    $('compareOriginal').hidden = !comparing;
+    if (comparing) {
+      $('compareOriginal').href = detailRecord.back;
+      text('compareOriginal', isWatermarkedPreview(detailRecord.back) ? '打开背面预览 ↗' : '打开背面原尺寸图片 ↗');
+    }
+    const sources = faces.map(face => detailRecord[face + 'ImageSource']).filter(Boolean);
+    $('imageSource').hidden = !sources.length;
+    if (sources.length) $('imageSource').href = sources[0];
+    const expiries = faces.map(face => signedExpiry(detailRecord[face])).filter(Boolean);
+    const expiry = expiries.length ? Math.min(...expiries) : 0;
+    text('detailLinkStatus', expiry ? `外站图片链接有效期至 ${formatDate(expiry)}` : '');
+    updateImageStatus();
+  }
+
+  function open(index) {
+    const row = filtered[index];
+    if (!row) return;
+    detailRecord = row;
+    side = 'front'; comparing = false; zoomed = false; imageResults = {};
+    text('detailYear', [row.year, row.kind].filter(Boolean).join(' · '));
+    text('detailTitle', row.title);
+    text('detailSeries', row.series);
+    text('detailNote', '');
+    text('detailSourceType', '');
+    $('source').href = row.source;
+    $('back').disabled = !row.back;
+    $('compare').disabled = !row.back;
+    updateOwnedDetail(); updateProgress(); updateNav(); showFace();
+    if (!$('detail').open) $('detail').showModal();
+  }
+
+  function setCollection(next) {
+    if (!data || !['catalog', 'scans'].includes(next)) return;
+    collection = next;
+    for (const button of document.querySelectorAll('[data-collection]'))
+      button.setAttribute('aria-pressed', String(button.dataset.collection === collection));
+    $('filters').reset(); populate(); render();
+    const temporary = data.scans.filter(row => signedExpiry(row.front) || signedExpiry(row.back));
+    const expiry = Math.min(...temporary.flatMap(row => [signedExpiry(row.front), signedExpiry(row.back)].filter(Boolean)));
+    text('scanNotice', temporary.length
+      ? `部分图片来自外部，预计有效至 ${formatDate(expiry)}。`
+      : '高清扫描图');
+    $('scanNotice').hidden = collection !== 'scans';
+  }
+
+  function openById(nextCollection, id) {
+    if (typeof id !== 'string' || !['catalog', 'scans'].includes(nextCollection)) return;
+    if (!data[nextCollection].some(row => row.id === id)) return;
+    setCollection(nextCollection);
+    const index = filtered.findIndex(row => row.id === id);
+    if (index < 0) return;
+    opener = document.querySelector(`.card[data-id="${CSS.escape(id)}"]`) || $('query');
+    open(index);
+  }
+
+  $('close').onclick = () => $('detail').close();
+  $('detail').addEventListener('close', () => (opener?.isConnected ? opener : $('query')).focus());
+  $('detail').addEventListener('click', event => {
+    if (event.target !== $('detail')) return;
+    const rect = $('detail').getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) $('detail').close();
+  });
+  $('front').onclick = () => { side = 'front'; comparing = false; showFace(); };
+  $('back').onclick = () => { if (detailRecord?.back) { side = 'back'; comparing = false; showFace(); } };
+  $('compare').onclick = () => { if (detailRecord?.back) { comparing = !comparing; showFace(); } };
+  $('zoom').onclick = () => {
+    zoomed = !zoomed;
+    $('detailArt').classList.toggle('is-zoom', zoomed);
+    $('zoom').setAttribute('aria-pressed', String(zoomed));
+    text('zoom', zoomed ? '适应窗口' : '原像素查看');
+  };
+  $('openSeries').onclick = () => {
+    if (!detailRecord?.series) return;
+    const series = detailRecord.series;
+    $('detail').close();
+    $('filters').reset();
+    $('series').value = series;
+    render();
+    $('grid').querySelector('.card')?.focus();
+  };
+  $('prev').onclick = () => open(filtered.findIndex(row => row.id === detailRecord?.id) - 1);
+  $('next').onclick = () => open(filtered.findIndex(row => row.id === detailRecord?.id) + 1);
+  $('toggleOwned').onclick = () => {
+    if (!detailRecord || !storageAvailable) return;
+    const next = new Set(owned);
+    if (next.has(detailRecord.id)) next.delete(detailRecord.id);
+    else next.add(detailRecord.id);
+    try { localStorage.setItem(ownedKey, JSON.stringify([...next])); owned = next; }
+    catch { storageAvailable = false; }
+    render(); updateOwnedDetail(); updateNav();
+  };
+  $('filters').onsubmit = event => event.preventDefault();
+  for (const id of ['query', ...fields, 'ownership', 'missing']) $(id).addEventListener('input', () => { render(); updateNav(); });
+  $('clearFilters').onclick = () => { $('filters').reset(); render(); updateNav(); };
+  $('more').onclick = () => render(false);
+  for (const button of document.querySelectorAll('[data-collection]')) button.onclick = () => setCollection(button.dataset.collection);
+  addEventListener('storage', event => {
+    if (event.key !== ownedKey) return;
+    owned = readOwned(); render(); updateOwnedDetail(); updateNav();
+  });
+  addEventListener('message', event => {
+    if (event.origin !== location.origin || event.source !== parent || event.data?.type !== 'uaena-open-photocard') return;
+    if (data) openById(event.data.collection, event.data.id);
+  });
+
+  async function load() {
+    try {
+      $('error').hidden = true;
+      const response = await fetch('./data/photocards.json?v=20261121-card-faces-1');
+      if (!response.ok) throw Error(response.status);
+      data = await response.json();
+      if (!Array.isArray(data.catalog) || !Array.isArray(data.scans)) throw Error('invalid catalog');
+      text('catalogTotal', data.catalog.length);
+      text('catalogBacks', data.catalog.filter(row => row.back).length);
+      text('catalogMissing', data.catalog.filter(row => !row.back).length);
+      for (const button of document.querySelectorAll('[data-collection]')) button.querySelector('span').textContent = data[button.dataset.collection].length;
+      const params = new URLSearchParams(location.search);
+      setCollection(['catalog', 'scans'].includes(params.get('collection')) ? params.get('collection') : 'scans');
+      const hero = data.scans.find(row => row.front && !signedExpiry(row.front) && !isWatermarkedPreview(row.front));
+      if (hero) { $('heroImage').referrerPolicy = referrerPolicy(hero.front); $('heroImage').src = hero.front; }
+      if (params.get('card')) openById(collection, params.get('card'));
+    } catch {
+      $('error').hidden = false;
+      text('count', '');
+    }
+  }
+  $('retry').onclick = load;
+  load();
+})();
