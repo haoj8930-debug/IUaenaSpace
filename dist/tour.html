@@ -1,25 +1,702 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#0b0616">
-<title>IU 2027 世巡 · UAENA小窝</title>
-<script src="theme-bootstrap.js?v=20261009-mobile-1"></script>
-<link rel="stylesheet" href="app-library.css?v=20261005-player-7-live">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>IU 2027 世巡 · 2027 IU WORLD TOUR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-html,body{height:100%}
-body{display:flex;flex-direction:column;overflow:hidden}
-.tour-top{flex:0 0 auto;margin:0;padding:14px 18px}
-.tour-top .brand strong{font-size:18px}
-.tour-back{display:inline-grid;place-items:center;min-height:42px;padding:0 14px;border-radius:999px;background:var(--sheet);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:700;backdrop-filter:blur(22px) saturate(1.35)}
-.tour-open{margin-left:auto;display:inline-grid;place-items:center;min-height:42px;padding:0 14px;border-radius:999px;background:var(--sheet);border:1px solid var(--line);color:var(--accent);text-decoration:none;font-weight:700;backdrop-filter:blur(22px) saturate(1.35);white-space:nowrap}
-.tour-frame{flex:1 1 auto;width:100%;min-height:0;border:0;background:#0b0616}
+:root{
+  --paper:#fdf8ff;
+  --paper2:#f6ecff;
+  --ink:#2b2140;
+  --muted:#6f6486;
+  --lilac:#8E6BD8;
+  --lilac-dk:#6f4fc0;
+  --lilac-lt:#e9ddfb;
+  --pink:#f7a8c4;
+  --pink-lt:#fde7f0;
+  --blue:#7fb5e8;
+  --blue-lt:#e3f0fc;
+  --yellow:#f6d365;
+  --yellow-lt:#fdf3cf;
+  --green:#8fce9b;
+  --green-lt:#e6f6ea;
+  --orange:#f5a97f;
+  --red:#e06c75;
+  --line:#2b2140;
+  --shadow:3px 4px 0 rgba(43,33,64,.16);
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:"Noto Sans SC",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--paper);
+  background-image:radial-gradient(#e9ddfb 1.1px, transparent 1.2px);
+  background-size:26px 26px;
+  color:var(--ink);
+  line-height:1.55;
+  min-height:100vh;
+}
+h1,h2,h3,.hand{font-family:"Zhi Mang Xing","Noto Sans SC",cursive;font-weight:400;letter-spacing:.02em}
+button{font-family:inherit;cursor:pointer}
+input,select{font-family:inherit}
+a{color:var(--lilac-dk)}
+.wrap{max-width:1060px;margin:0 auto;padding:14px 14px 90px;position:relative;z-index:1}
+/* faint mascot doodles on page background */
+.doodle-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.doodle-bg svg{position:absolute;opacity:.10}
+.doodle-bg .d1{top:6%;left:2%;transform:rotate(-14deg)}
+.doodle-bg .d2{top:22%;right:1%;transform:rotate(10deg)}
+.doodle-bg .d3{top:48%;left:0%;transform:rotate(8deg)}
+.doodle-bg .d4{top:68%;right:3%;transform:rotate(-8deg)}
+.doodle-bg .d5{top:86%;left:4%;transform:rotate(12deg)}
+.doodle-bg .d6{top:36%;left:44%;transform:rotate(-6deg)}
+/* header */
+header{position:relative;text-align:center;padding:18px 8px 6px}
+header .tape{position:absolute;top:2px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(246,211,101,.75);border-left:2px dashed rgba(43,33,64,.18);border-right:2px dashed rgba(43,33,64,.18);box-shadow:0 2px 4px rgba(43,33,64,.12)}
+header h1{font-size:clamp(38px,7vw,58px);line-height:1.1;color:var(--lilac-dk);text-shadow:2px 2px 0 var(--lilac-lt)}
+header h1 .en{display:block;font-family:"Noto Sans SC",sans-serif;font-weight:900;font-size:clamp(13px,2.4vw,17px);letter-spacing:.28em;color:var(--muted);text-shadow:none;margin-top:2px}
+header .sub{margin-top:6px;color:var(--muted);font-size:14px}
+header .sub b{color:var(--ink)}
+/* countdown strip */
+.countdown{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px auto 4px;max-width:640px}
+.cd{background:#fff;border:2px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:8px 14px;min-width:76px;text-align:center;transform:rotate(-1deg)}
+.cd:nth-child(2){transform:rotate(1.2deg);background:var(--lilac-lt)}
+.cd:nth-child(3){transform:rotate(-.6deg);background:var(--yellow-lt)}
+.cd b{display:block;font-size:28px;line-height:1.1;color:var(--lilac-dk)}
+.cd span{font-size:12px;color:var(--muted)}
+.cd-note{text-align:center;font-size:13px;color:var(--muted);margin-top:6px}
+.cd-note b{color:var(--lilac-dk)}
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px 0 14px;position:sticky;top:0;z-index:20;padding:8px 2px;background:linear-gradient(var(--paper) 78%,transparent)}
+.tab{border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;box-shadow:2px 3px 0 rgba(43,33,64,.14);transform:rotate(-.5deg)}
+.tab:nth-child(even){transform:rotate(.5deg)}
+.tab.on{background:var(--lilac);color:#fff;border-color:var(--lilac-dk);box-shadow:2px 3px 0 rgba(111,79,192,.4)}
+.tab small{display:block;font-size:11px;font-weight:500;opacity:.85;line-height:1.1}
+/* layered paper card */
+.sheet{position:relative;margin:16px 0 22px}
+.sheet::before,.sheet::after{content:"";position:absolute;inset:0;border-radius:18px;border:2px solid var(--line)}
+.sheet::before{background:var(--pink-lt);transform:rotate(-1.6deg) translate(4px,5px)}
+.sheet::after{background:var(--blue-lt);transform:rotate(1.2deg) translate(-3px,4px)}
+.sheet .paper{position:relative;z-index:2;background:#fff;border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px 18px 20px;overflow:hidden}
+.sheet.tint-pink::before{background:var(--pink-lt)}
+.sheet.tint-pink::after{background:var(--yellow-lt)}
+.sheet.tint-blue::before{background:var(--blue-lt)}
+.sheet.tint-blue::after{background:var(--green-lt)}
+.sheet.tint-yellow::before{background:var(--yellow-lt)}
+.sheet.tint-yellow::after{background:var(--pink-lt)}
+.sheet.tint-green::before{background:var(--green-lt)}
+.sheet.tint-green::after{background:var(--lilac-lt)}
+.sheet.tint-lilac::before{background:var(--lilac-lt)}
+.sheet.tint-lilac::after{background:var(--blue-lt)}
+/* faint mascot doodles on the coloured layer papers (behind content) */
+.sheet .layer-doodles{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;border-radius:18px}
+.sheet .layer-doodles svg{position:absolute;opacity:.14}
+.sheet .paper>*{position:relative;z-index:2}
+/* section headings */
+.kicker{font-size:12px;font-weight:900;letter-spacing:.18em;color:var(--lilac-dk);text-transform:uppercase}
+h2{font-size:30px;line-height:1.2;color:var(--ink);margin:2px 0 4px}
+h2 .city-en{font-family:"Noto Sans SC",sans-serif;font-weight:900;font-size:13px;letter-spacing:.2em;color:var(--muted);display:block}
+.lede{color:var(--muted);font-size:14px;margin-bottom:12px}
+.lede b{color:var(--ink)}
+/* sticker / badge */
+.sticker{display:inline-block;background:var(--yellow);border:2px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:900;box-shadow:2px 2px 0 rgba(43,33,64,.16);transform:rotate(-2deg)}
+.sticker.pink{background:var(--pink);color:#fff}
+.sticker.lilac{background:var(--lilac);color:#fff}
+.sticker.green{background:var(--green);color:#fff}
+.sticker.blue{background:var(--blue);color:#fff}
+.sticker.grey{background:#eee6f7;color:var(--muted)}
+/* planner controls */
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.ctl{background:var(--paper2);border:2px solid var(--line);border-radius:12px;padding:8px 12px;display:flex;align-items:center;gap:8px;font-size:14px}
+.ctl label{font-weight:700;font-size:13px}
+.ctl input[type=number]{width:64px;border:2px solid var(--line);border-radius:8px;padding:4px 6px;font-size:15px;background:#fff;text-align:center}
+.stepper{display:inline-flex;align-items:center;gap:0;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.stepper button{width:32px;height:30px;border:0;background:#fff;font-size:18px;font-weight:900;line-height:1}
+.stepper button:hover{background:var(--lilac-lt)}
+.stepper b{min-width:30px;text-align:center;font-size:16px}
+.seg{display:inline-flex;border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:6px 12px;font-size:14px;font-weight:700}
+.seg button.on{background:var(--lilac);color:#fff}
+/* price rows */
+.rows{display:grid;gap:10px;margin-top:10px}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;background:#fff;border:2px dashed #cbbcf0;border-radius:12px;padding:9px 12px;font-size:14px}
+.row b{font-size:15px}
+.row .amt{font-weight:900;white-space:nowrap}
+.row .amt small{font-weight:500;color:var(--muted);font-size:12px}
+.row.hl{border-style:solid;border-color:var(--lilac);background:var(--lilac-lt)}
+.row.total{border-style:solid;border-color:var(--line);background:var(--yellow-lt);box-shadow:var(--shadow)}
+.row.total .amt{font-size:18px;color:var(--lilac-dk)}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.note b{color:var(--ink)}
+/* sticky note */
+.sticky{position:relative;background:var(--yellow-lt);border:2px solid var(--line);border-radius:4px 16px 16px 16px;box-shadow:var(--shadow);padding:14px 16px;margin-top:14px;transform:rotate(-.6deg)}
+.sticky::before{content:"";position:absolute;top:-9px;left:26px;width:74px;height:20px;background:rgba(246,211,101,.8);border-left:2px dashed rgba(43,33,64,.18);border-right:2px dashed rgba(43,33,64,.18);transform:rotate(-2deg)}
+.sticky h3{font-size:22px;margin-bottom:4px}
+.sticky p,.sticky li{font-size:14px}
+.sticky ul{padding-left:18px}
+.sticky .warn{color:#9a3b2e;font-weight:700}
+/* ticket tiers */
+.tiers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px}
+.tier{border:2px solid var(--line);border-radius:12px;padding:8px 10px;background:#fff;font-size:13px;box-shadow:2px 2px 0 rgba(43,33,64,.12)}
+.tier b{display:block;font-size:15px}
+.tier .cny{color:var(--lilac-dk);font-weight:900}
+.tier.best{background:var(--lilac-lt);border-color:var(--lilac-dk)}
+.tier.cheap{background:var(--green-lt);border-color:var(--green)}
+.tier .tag{font-size:11px;font-weight:900}
+/* todo */
+.todo{list-style:none;margin-top:8px;display:grid;gap:8px}
+.todo li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:12px;padding:9px 12px;font-size:14px;box-shadow:2px 2px 0 rgba(43,33,64,.10)}
+.todo input{width:20px;height:20px;margin-top:2px;accent-color:var(--lilac);flex:none}
+.todo li.done span{text-decoration:line-through;color:var(--muted)}
+.todo .when{margin-left:auto;flex:none;font-size:12px;color:var(--muted);background:var(--paper2);border-radius:999px;padding:2px 8px}
+/* converter */
+.conv{display:grid;grid-template-columns:1fr auto 1fr auto;gap:8px;align-items:end;margin-top:10px}
+.conv label{font-size:12px;font-weight:700;color:var(--muted);display:block;margin-bottom:4px}
+.conv input,.conv select{width:100%;border:2px solid var(--line);border-radius:10px;padding:9px 10px;font-size:15px;background:#fff}
+.conv .swap{border:2px solid var(--line);background:var(--yellow);border-radius:10px;width:44px;height:42px;font-size:18px;font-weight:900;box-shadow:2px 2px 0 rgba(43,33,64,.16)}
+.conv-out{margin-top:10px;background:var(--lilac-lt);border:2px solid var(--lilac);border-radius:12px;padding:10px 14px;font-size:16px;font-weight:900;color:var(--lilac-dk)}
+.conv-out small{display:block;font-size:12px;color:var(--muted);font-weight:500}
+/* overview */
+.ov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.ov-card{border:2px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;box-shadow:var(--shadow)}
+.ov-card h3{font-size:22px}
+.ov-card .big{font-size:26px;font-weight:900;color:var(--lilac-dk)}
+.ov-card p{font-size:13px;color:var(--muted)}
+.bar{display:flex;height:26px;border:2px solid var(--line);border-radius:999px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:12px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:12px;height:12px;border-radius:4px;border:1.5px solid var(--line);display:inline-block}
+table.plan{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+table.plan th,table.plan td{border-bottom:2px dashed #d9cdf5;padding:7px 6px;text-align:left;vertical-align:top}
+table.plan th{font-size:12px;color:var(--muted)}
+table.plan td.amt{font-weight:900;white-space:nowrap;text-align:right}
+table.plan th.amt{text-align:right}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{border:2px solid var(--line);border-radius:12px;padding:10px 16px;font-size:15px;font-weight:900;box-shadow:var(--shadow);background:#fff}
+.btn.primary{background:var(--lilac);color:#fff}
+.btn.yellow{background:var(--yellow)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(43,33,64,.16)}
+textarea#itinerary{width:100%;min-height:180px;border:2px solid var(--line);border-radius:12px;padding:12px;font-size:13px;line-height:1.6;background:#fff;margin-top:10px;font-family:"Noto Sans SC",sans-serif}
+.hidden{display:none!important}
+.foot{text-align:center;color:var(--muted);font-size:12.5px;margin-top:26px;line-height:1.8}
+.foot b{color:var(--ink)}
+@media (max-width:640px){
+  .wrap{padding:10px 10px 70px}
+  .sheet .paper{padding:14px 14px 16px}
+  h2{font-size:26px}
+  .conv{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
+  .conv .swap{grid-column:1/-1;justify-self:center;transform:rotate(90deg)}
+  .cd{min-width:64px;padding:6px 10px}
+  .cd b{font-size:23px}
+  .tabs{position:static}
+  .tab{padding:6px 11px;font-size:13px}
+}
 </style>
 </head>
 <body>
-<script>window.uaenaApplyInitialTheme();document.body.classList.toggle('light',window.uaenaInitialTheme==='light');</script>
-<header class="top tour-top"><a class="tour-back" href="./index.html">‹ 首页</a><img class="logo" src="assets/uaena-symbol-dark.png" alt=""><div class="brand"><strong>IU 2027 世巡</strong><small>World Tour Planner · 10 站</small></div><a class="tour-open" href="https://muse.ai/s/iu-man-gu-zhi-xing-or6xnxixgjsoxku/3TTb29YGWXhacHRQnYFFPt4vgxyxv1zFKdrPsc6nm44" target="_blank" rel="noopener">新标签页打开 ↗</a></header>
-<iframe class="tour-frame" src="https://muse.ai/s/iu-man-gu-zhi-xing-or6xnxixgjsoxku/3TTb29YGWXhacHRQnYFFPt4vgxyxv1zFKdrPsc6nm44" title="IU 2027 世巡行程规划" allow="fullscreen"></iframe>
+<div class="doodle-bg" aria-hidden="true" id="bgDoodles"></div>
+<div class="wrap" id="app">
+  <header>
+    <div class="tape"></div>
+    <h1>IU 2027 世巡<span class="en">2027 IU WORLD TOUR CONCERT</span></h1>
+    <p class="sub">10 站 · 19 场 · 9 个国家和地区 · 首场 <b>曼谷 1 月 16 日</b></p>
+    <div class="countdown" id="countdown"></div>
+    <p class="cd-note" id="cdNote"></p>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="站点"></nav>
+  <main id="panels"></main>
+  <p class="foot">
+    票价为 2024 年票价表（人民币按表内换算价），2027 年票价、开售时间与购票渠道均未公布，以官方为准。<br>
+    机票为 2026-11-28 查到的太原往返最便宜含税价，仅供参考，实际以出票时为准。汇率每天刷新，页面数字为 2026-11-28 快照。<br>
+    本页为静态规划页，填的内容刷新即清空，改好请先复制行程单。
+  </p>
+</div>
+<script>
+"use strict";
+
+/* ---------- data (2026-11-28 verified; do not invent) ---------- */
+/* exchange rates snapshot 2026-11-28: 1 unit foreign = CNY */
+var RATES = {THB:0.1956, PHP:0.1046, TWD:0.2021, AUD:4.72, SGD:5.166, MYR:1.618, JPY:0.0419, HKD:0.8505, IDR:0.000363, CNY:1};
+var RATE_DATE = "2026-11-28";
+var CURRENCIES = [["THB","泰铢 THB"],["PHP","比索 PHP"],["TWD","新台币 TWD"],["AUD","澳元 AUD"],["SGD","新元 SGD"],["MYR","马币 MYR"],["JPY","日元 JPY"],["HKD","港币 HKD"],["IDR","印尼盾 IDR"],["CNY","人民币 CNY"]];
+
+/* ticket tiers from the 2024 table Uaena sent (local price -> CNY as printed) */
+var STOPS = [
+ {id:"bangkok", city:"曼谷", en:"BANGKOK", country:"泰国", dates:"2027-01-16 ~ 01-17", days:"周六、日", shows:2,
+  venue:"Rajamangala National Stadium", first:"2027-01-16T19:00:00+07:00", last:"2027-01-17T19:00:00+07:00",
+  record:"首个在 Rajamangala 开个唱的韩国女歌手",
+  flight:{price:1511, note:"已订 · 南航往返 ¥1,511（见下方已定行程）", out:"2027-01-15", back:"2027-01-18"},
+  tiers:[["฿6,500",1271.4],["฿5,500",1075.8],["฿4,500",880.2],["฿3,500",684.6],["฿2,500",489]],
+  entry:["泰国免签。","入境须带 <b>1 万泰铢现金</b>备查（约 ¥1,956），<span class='warn'>不是花费，不计入总价</span>。","只去机场、酒店、场馆三个地方，不去别处。"],
+  settled:true},
+ {id:"bulacan", city:"布拉干", en:"BULACAN", country:"菲律宾", dates:"2027-01-30 ~ 01-31", days:"周五、六", shows:2,
+  venue:"Philippine Sports Stadium", first:"2027-01-30T19:00:00+08:00", last:"2027-01-31T19:00:00+08:00",
+  record:"马尼拉都会区外场 · 菲律宾体育场",
+  flight:{price:3056, note:"2026-11-28 查 · 太原往返最便宜 ¥3,056，厦航经厦门", out:"2027-01-29", back:"2027-02-01"},
+  tiers:[["12,000₱",1255.2],["10,500₱",1098.3],["9,000₱",941.4],["8,500₱",889.1],["8,000₱",836.8],["7,500₱",784.5],["6,500₱",679.9],["5,500₱",575.3],["4,500₱",470.7],["3,500₱",366.1],["2,500₱",261.5]],
+  entry:["菲律宾现金要求待查（未核实）。","护照有效期 6 个月以上。"]},
+ {id:"kaohsiung", city:"高雄", en:"KAOHSIUNG", country:"台湾", dates:"2027-02-13 ~ 02-14", days:"周六、日", shows:2,
+  venue:"Kaohsiung National Stadium", first:"2027-02-13T19:00:00+08:00", last:"2027-02-14T19:00:00+08:00",
+  record:"IU 自己说：主办也推荐了高雄",
+  flight:{price:null, note:"机票待查", out:"2027-02-12", back:"2027-02-15"},
+  tiers:null,
+  entry:["赴台签注待查（未核实）。","往来台湾通行证 + 签注，提前办。"]},
+ {id:"sydney", city:"悉尼", en:"SYDNEY", country:"澳大利亚", dates:"2027-02-27", days:"周六 · 单场", shows:1,
+  venue:"ENGIE Stadium", first:"2027-02-27T19:00:00+11:00", last:"2027-02-27T19:00:00+11:00",
+  record:"澳洲唯一一场",
+  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-02-26", back:"2027-02-28"},
+  tiers:null,
+  entry:["澳大利亚需办访客签证（600 类），提前办。","2 月底为悉尼夏末，注意防晒补水。"]},
+ {id:"singapore", city:"新加坡", en:"SINGAPORE", country:"新加坡", dates:"2027-03-06 ~ 03-07", days:"周六、日", shows:2,
+  venue:"National Stadium", first:"2027-03-06T19:00:00+08:00", last:"2027-03-07T19:00:00+08:00",
+  record:"国家体育场",
+  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-03-05", back:"2027-03-08"},
+  tiers:[["S$298",1540.24],["S$278",1436.87],["S$248",1281.81],["S$228",1178.44],["S$178",920.01]],
+  entry:["新加坡免签（中国护照）。","入境卡 SG Arrival Card，行前 3 天内网上填。"]},
+ {id:"kl", city:"吉隆坡", en:"KUALA LUMPUR", country:"马来西亚", dates:"2027-03-27 ~ 03-28", days:"周六、日", shows:2,
+  venue:"TM Stadium Nasional", first:"2027-03-27T19:00:00+08:00", last:"2027-03-28T19:00:00+08:00",
+  record:"国家体育场（武吉加里尔）",
+  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-03-26", back:"2027-03-29"},
+  tiers:[["RM 949",1536.05],["RM 779",1260.89],["RM 699",1131.4],["RM 599",969.54],["RM 499",807.68],["RM 399",645.82]],
+  entry:["马来西亚免签（中国护照，停留不超 30 天）。","入境卡 MDAC，行前 3 天内网上填。"]},
+ {id:"tokyo", city:"东京", en:"TOKYO", country:"日本", dates:"2027-04-07 ~ 04-08", days:"周三、四", shows:2,
+  venue:"Tokyo Dome", first:"2027-04-07T19:00:00+09:00", last:"2027-04-08T19:00:00+09:00",
+  record:"首个在东京巨蛋开个唱的韩国女 Solo",
+  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-04-06", back:"2027-04-09"},
+  tiers:[["15,000 JPY",627.96]],
+  entry:["日本需办签证，提前办。","东京巨蛋工作日场次多，留意开场时间。"]},
+ {id:"taipei", city:"台北", en:"TAIPEI", country:"台湾", dates:"2027-04-17 ~ 04-18", days:"周六、日", shows:2,
+  venue:"Taipei Dome", first:"2027-04-17T19:00:00+08:00", last:"2027-04-18T19:00:00+08:00",
+  record:"台北大巨蛋",
+  flight:{price:2430, note:"2026-11-28 查 · 太原往返最便宜 ¥2,430", out:"2027-04-16", back:"2027-04-19"},
+  tiers:[["NT$6,800",1374.28],["NT$5,800",1172.18],["NT$3,800",767.98],["NT$3,200",646.72],["NT$800",161.68]],
+  entry:["赴台签注待查（未核实）。","往来台湾通行证 + 签注，提前办。"]},
+ {id:"hongkong", city:"香港", en:"HONG KONG", country:"中国香港", dates:"2027-04-24 ~ 04-25", days:"周六、日", shows:2,
+  venue:"Kai Tak Stadium", first:"2027-04-24T19:00:00+08:00", last:"2027-04-25T19:00:00+08:00",
+  record:"启德体育园",
+  flight:{price:2814, note:"2026-11-28 查 · 太原往返最便宜 ¥2,814，东航直飞", out:"2027-04-23", back:"2027-04-26"},
+  tiers:[["HKD 1,680",1428.82],["HKD 1,480",1258.73],["HKD 980",833.48],["HKD 680",578.33]],
+  entry:["往来港澳通行证 + 香港签注。","启德场馆较新，提前查好交通。"]},
+ {id:"jakarta", city:"雅加达", en:"JAKARTA", country:"印度尼西亚", dates:"2027-05-08 ~ 05-09", days:"周六、日", shows:2,
+  venue:"Jakarta International Stadium", first:"2027-05-08T19:00:00+07:00", last:"2027-05-09T19:00:00+07:00",
+  record:"巡演收官站",
+  flight:{price:2311, note:"2026-11-28 查 · 太原往返最便宜 ¥2,311", out:"2027-05-07", back:"2027-05-10"},
+  tiers:[["2,900,000Rp",1052.12],["2,700,000Rp",979.56],["1,900,000Rp",689.32],["1,500,000Rp",544.2],["1,100,000Rp",399.08]],
+  entry:["印尼落地签 / 电子落地签 e-VOA，提前办。","5 月为雨季尾声，备雨具。"]}
+];
+
+/* Bangkok settled itinerary (booked) */
+var BANGKOK = {
+  flightOut:[["去程 1 月 15 日 周五","CZ3952 太原 14:00 → 广州 16:55"],["转机","广州 3.5 小时，行李直挂"],["去程 1 月 15 日 周五","CZ361 广州 20:25 → 曼谷 22:30"]],
+  flightBack:[["返程 1 月 18 日 周一","CZ5096 曼谷 15:05 → 广州 19:00"],["转机","广州 1.5 小时（偏紧，国际转国内），行李直挂"],["返程 1 月 18 日 周一","CZ3377 广州 20:30 → 太原 23:15"]],
+  flightTotal:1511, hotel:"UHG 拉姆甘亨区（73 Ramkhamhaeng Rd, Hua Mak）", hotelRoom:"高级双床房",
+  hotelDates:"2027-01-15 → 01-18", hotelNights:3, hotelTotal:751.38,
+  ticketTwoDay:1760.4, local:400, total:4423,
+  routes:[["机场 → 酒店","约 22 公里，打车约 18–20 分钟，฿300–370 + ฿50 机场附加费 + 过路费；22:30 到建议打车"],["酒店 → 场馆","1.6 公里，步行 19 分钟；打车 / Grab 5–10 分钟；摩托车 ฿20–40；演出日 Ramkhamhaeng 路很堵，提前出发"],["返程日","提前 3 小时去机场"]],
+  food:[["Jae Nee Khao Tom Paet Riu","Soi Ramkhamhaeng 19/1，粥汤 ฿10/碗，营业到约 02:00"],["Nueng Puma Thale Phao","Soi Ramkhamhaeng 24 Yaek 2，海鲜"],["Kaeng Pa","Soi Ramkhamhaeng 24，丛林咖喱"],["Pho Van 越南粉","距场馆约 0.6 公里"],["酒店餐厅","酒店自带餐厅 / 咖啡厅"],["Ramkhamhaeng 夜市","酒店附近"]]
+};
+
+var DEPARTURE_CITIES = ["太原","北京","上海","广州","深圳","成都","重庆","西安","武汉","南京","杭州","天津","沈阳","哈尔滨","长春","济南","青岛","郑州","长沙","昆明","贵阳","南宁","海口","福州","厦门","合肥","南昌","石家庄","呼和浩特","银川","西宁","兰州","乌鲁木齐","拉萨"];
+
+/* ---------- mascots (terms 5-9 only; terms 1-4 have no mascot character) ---------- */
+/* faint crayon line-art, stroke only, no fill */
+function mascotSVG(kind, color, size){
+  var s = size || 64;
+  var inner = "";
+  if(kind==="badger"){ /* 5期 오소리 badger */
+    inner = '<ellipse cx="32" cy="36" rx="20" ry="17"/><circle cx="20" cy="20" r="6"/><circle cx="44" cy="20" r="6"/><circle cx="25" cy="34" r="2.4"/><circle cx="39" cy="34" r="2.4"/><ellipse cx="32" cy="43" rx="4" ry="3"/><path d="M26 52 Q32 56 38 52"/>';
+  } else if(kind==="succulent"){ /* 6期 다육이 succulent */
+    inner = '<path d="M32 12 Q40 22 36 30 Q44 28 42 38 Q50 40 44 48 Q36 56 32 52 Q28 56 20 48 Q14 40 22 38 Q20 28 28 30 Q24 22 32 12Z"/><path d="M24 56 h16"/>';
+  } else if(kind==="rabbit"){ /* 7期 럭끼 rabbit, 77-shaped ears */
+    inner = '<path d="M24 8 Q20 22 26 28"/><path d="M40 8 Q44 22 38 28"/><ellipse cx="32" cy="40" rx="15" ry="14"/><circle cx="26" cy="38" r="2.2"/><circle cx="38" cy="38" r="2.2"/><path d="M28 46 Q32 49 36 46"/>';
+  } else if(kind==="alien"){ /* 8期 8LIEN alien + UFO */
+    inner = '<ellipse cx="32" cy="18" rx="18" ry="5"/><ellipse cx="32" cy="38" rx="13" ry="15"/><circle cx="26" cy="36" r="3"/><circle cx="38" cy="36" r="3"/><path d="M28 46 Q32 49 36 46"/><circle cx="32" cy="8" r="3"/>';
+  } else { /* 9期 꾸뭉 cloud octopus */
+    inner = '<path d="M14 34 Q14 20 32 20 Q50 20 50 34 Q50 40 44 40 Q46 48 38 46 Q38 54 32 50 Q26 54 26 46 Q18 48 20 40 Q14 40 14 34Z"/><path d="M32 20 Q36 12 42 14"/>';
+  }
+  return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 64 64" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'+inner+'</svg>';
+}
+var MASCOTS = ["badger","succulent","rabbit","alien","cloud"];
+var MCOLORS = ["#8E6BD8","#f7a8c4","#7fb5e8","#8fce9b","#f5a97f","#f6d365"];
+function doodleHTML(n, seedBase){
+  var out = "";
+  for(var i=0;i<n;i++){
+    var m = MASCOTS[(seedBase + i*2) % MASCOTS.length];
+    var c = MCOLORS[(seedBase + i*3) % MCOLORS.length];
+    var sz = 40 + ((seedBase*7 + i*13) % 36);
+    var left = (seedBase*11 + i*29) % 88;
+    var top = (seedBase*17 + i*37) % 82;
+    var rot = ((seedBase*5 + i*23) % 36) - 18;
+    out += '<span style="position:absolute;left:'+left+'%;top:'+top+'%;transform:rotate('+rot+'deg);opacity:.14;line-height:0">'+mascotSVG(m, c, sz)+'</span>';
+  }
+  return out;
+}
+function paintDoodles(){
+  var bg = document.getElementById("bgDoodles");
+  var html = "";
+  var kinds = ["badger","succulent","rabbit","alien","cloud"];
+  var cols = ["#8E6BD8","#f7a8c4","#7fb5e8","#8fce9b","#f5a97f"];
+  var pos = [[6,2,-14],[22,88,10],[48,1,8],[68,90,-8],[86,5,12],[36,44,-6]];
+  for(var i=0;i<pos.length;i++){
+    html += '<span class="d'+(i+1)+'" style="top:'+pos[i][0]+'%;'+(pos[i][1]<50?'left':'right')+':'+(pos[i][1]<50?pos[i][1]:100-pos[i][1])+'%;transform:rotate('+pos[i][2]+'deg)">'+mascotSVG(kinds[i%5], cols[i%5], 58+(i*7)%30)+'</span>';
+  }
+  bg.innerHTML = html;
+  document.querySelectorAll(".sheet .layer-doodles").forEach(function(el, idx){
+    el.innerHTML = doodleHTML(4, idx+1);
+  });
+}
+
+/* ---------- state ---------- */
+var state = {};
+STOPS.forEach(function(s){
+  state[s.id] = {go: s.id==="bangkok", shows: s.shows, nights: s.shows+1, flight: s.flight.price, dep:"太原"};
+});
+var TINTS = ["tint-lilac","tint-pink","tint-blue","tint-yellow","tint-green"];
+var fmt = function(n){ return "¥" + Math.round(n).toLocaleString("zh-CN"); };
+var fmt2 = function(n){ return "¥" + (Math.round(n*100)/100).toLocaleString("zh-CN",{minimumFractionDigits:0, maximumFractionDigits:2}); };
+
+/* ---------- countdown ---------- */
+function nextShow(){
+  var now = new Date();
+  for(var i=0;i<STOPS.length;i++){
+    if(new Date(STOPS[i].first) > now) return STOPS[i];
+  }
+  return null;
+}
+function renderCountdown(){
+  var nx = nextShow();
+  var el = document.getElementById("countdown");
+  var note = document.getElementById("cdNote");
+  if(!nx){ el.innerHTML = ""; note.textContent = "2027 巡演已全部结束。"; return; }
+  var now = new Date();
+  var diff = new Date(nx.first) - now;
+  var d = Math.floor(diff/86400000);
+  var h = Math.floor(diff%86400000/3600000);
+  var m = Math.floor(diff%3600000/60000);
+  var s = Math.floor(diff%60000/1000);
+  el.innerHTML =
+    '<div class="cd"><b>'+d+'</b><span>天</span></div>'+
+    '<div class="cd"><b>'+h+'</b><span>小时</span></div>'+
+    '<div class="cd"><b>'+m+'</b><span>分钟</span></div>'+
+    '<div class="cd"><b>'+s+'</b><span>秒</span></div>';
+  note.innerHTML = "距下一场 · <b>"+nx.city+" "+nx.dates+"</b> · "+nx.venue;
+}
+
+/* ---------- tabs & panels ---------- */
+var currentTab = "overview";
+function tintFor(i){ return TINTS[i % TINTS.length]; }
+function twoDayTotal(s){
+  if(!s.tiers) return null;
+  if(s.tiers.length === 1) return s.tiers[0][1]*2;
+  var max = s.tiers[0][1], min = s.tiers[s.tiers.length-1][1];
+  return max + min;
+}
+function ticketRows(s){
+  if(!s.tiers) return '<p class="note">票价待查：高雄 / 悉尼不在 2024 年票价表里，2027 年票价未公布。</p>';
+  var max = s.tiers[0][1], min = s.tiers[s.tiers.length-1][1];
+  var html = '<div class="tiers">';
+  s.tiers.forEach(function(t){
+    var cls = "";
+    var tag = "";
+    if(t[1]===max){ cls="best"; tag='<span class="tag">最贵档</span> '; }
+    if(t[1]===min && s.tiers.length>1){ cls="cheap"; tag='<span class="tag">最便宜</span> '; }
+    html += '<div class="tier '+cls+'">'+tag+'<b>'+t[0]+'</b><span class="cny">'+fmt2(t[1])+'</span></div>';
+  });
+  html += '</div>';
+  var two = twoDayTotal(s);
+  if(s.shows===2){
+    html += '<div class="rows"><div class="row hl"><span>两天都看 · 一天最贵 + 一天最便宜</span><span class="amt">'+fmt2(two)+'</span></div></div>';
+  } else {
+    html += '<div class="rows"><div class="row hl"><span>单场 · 唯一档</span><span class="amt">'+fmt2(two)+'</span></div></div>';
+  }
+  html += '<p class="note">按 2024 年票价表；2027 年票价未公布，以官方为准。</p>';
+  return html;
+}
+function flightBlock(s){
+  var st = state[s.id];
+  var f = s.flight;
+  var priceTxt = f.price==null ? "待查" : fmt(f.price);
+  return '<div class="rows">'+
+    '<div class="row"><span>机票 · '+st.dep+'往返最便宜（含税）</span><span class="amt">'+priceTxt+' <small>'+(f.note||"")+'</small></span></div>'+
+    '<div class="row"><span>去程 / 返程</span><span class="amt">'+f.out+' → '+f.back+'</span></div>'+
+    '<div class="row"><span>出发城市</span><span class="amt"><select id="dep-'+s.id+'" onchange="setDep(\''+s.id+'\',this.value)">'+
+      DEPARTURE_CITIES.filter(function(c,i,a){return a.indexOf(c)===i;}).map(function(c){return '<option'+(c===st.dep?' selected':'')+'>'+c+'</option>';}).join("")+
+    '</select> <small>改了出发城市，机票价要重查</small></span></div>'+
+  '</div>';
+}
+function bangkokSettled(){
+  var b = BANGKOK;
+  var rows = "";
+  b.flightOut.forEach(function(r){ rows += '<div class="row"><span>'+r[0]+'</span><span class="amt">'+r[1]+'</span></div>'; });
+  b.flightBack.forEach(function(r){ rows += '<div class="row"><span>'+r[0]+'</span><span class="amt">'+r[1]+'</span></div>'; });
+  var routes = b.routes.map(function(r){ return '<div class="row"><span>'+r[0]+'</span><span class="amt" style="font-weight:500;text-align:right">'+r[1]+'</span></div>'; }).join("");
+  var food = b.food.map(function(r){ return '<div class="row"><span>'+r[0]+'</span><span class="amt" style="font-weight:500;text-align:right">'+r[1]+'</span></div>'; }).join("");
+  return ''+
+  '<h3 class="hand" style="font-size:24px;margin-top:16px">已定行程 · 曼谷</h3>'+
+  '<p class="lede"><span class="sticker green">机票已订</span> <span class="sticker lilac">酒店已付</span> <span class="sticker pink">两场都看</span></p>'+
+  '<div class="rows">'+rows+
+    '<div class="row hl"><span>机票 · 南航往返（含税）</span><span class="amt">'+fmt(b.flightTotal)+'</span></div>'+
+    '<div class="row"><span>酒店 · '+b.hotel+' · '+b.hotelRoom+'</span><span class="amt">'+b.hotelDates+' · '+b.hotelNights+' 晚</span></div>'+
+    '<div class="row hl"><span>酒店 · 已付</span><span class="amt">'+fmt(b.hotelTotal)+'</span></div>'+
+    '<div class="row"><span>门票 · 两场（一天最贵 + 一天最便宜）</span><span class="amt">'+fmt(b.ticketTwoDay)+'</span></div>'+
+    '<div class="row"><span>当地交通餐饮等（估算）</span><span class="amt">约 '+fmt(b.local)+'</span></div>'+
+    '<div class="row total"><span>最低总花销约</span><span class="amt">'+fmt(b.total)+'</span></div>'+
+  '</div>'+
+  '<p class="note">返程广州转机 1.5 小时偏紧（国际转国内），行李两程直挂。只去机场、酒店、场馆三个地方。</p>'+
+  '<h3 class="hand" style="font-size:22px;margin-top:14px">路线</h3><div class="rows">'+routes+'</div>'+
+  '<h3 class="hand" style="font-size:22px;margin-top:14px">酒店 / 场馆附近吃的</h3><div class="rows">'+food+'</div>';
+}
+function stopPanel(s, idx){
+  var st = state[s.id];
+  var tint = tintFor(idx);
+  var two = twoDayTotal(s);
+  var sub = s.shows===2 ? "两场" : "单场";
+  var html = '<section class="sheet '+tint+'" data-stop="'+s.id+'"><div class="layer-doodles"></div><div class="paper">'+
+    '<p class="kicker">'+s.country+' · '+s.en+'</p>'+
+    '<h2>'+s.city+'<span class="city-en">'+s.venue+'</span></h2>'+
+    '<p class="lede"><b>'+s.dates+'</b> · '+s.days+' · '+sub+' &nbsp;·&nbsp; '+s.record+'</p>'+
+    '<p><span class="sticker '+(st.go?'lilac':'grey')+'" id="goBadge-'+s.id+'">'+(st.go?'要去':'不去')+'</span> '+
+    '<span class="sticker yellow" id="showBadge-'+s.id+'">看 '+st.shows+' 场</span> '+
+    '<span class="sticker blue">住 '+st.nights+' 晚</span></p>'+
+    '<div class="controls">'+
+      '<span class="ctl"><label>去不去</label><span class="seg"><button id="goYes-'+s.id+'" class="'+(st.go?'on':'')+'" onclick="setGo(\''+s.id+'\',true)">去</button><button id="goNo-'+s.id+'" class="'+(!st.go?'on':'')+'" onclick="setGo(\''+s.id+'\',false)">不去</button></span></span>'+
+      '<span class="ctl"><label>看几场</label><span class="stepper"><button onclick="setShows(\''+s.id+'\',-1)">−</button><b id="shows-'+s.id+'">'+st.shows+'</b><button onclick="setShows(\''+s.id+'\',1)">+</button></span><small>/ '+s.shows+' 场</small></span>'+
+      '<span class="ctl"><label>住几晚</label><span class="stepper"><button onclick="setNights(\''+s.id+'\',-1)">−</button><b id="nights-'+s.id+'">'+st.nights+'</b><button onclick="setNights(\''+s.id+'\',1)">+</button></span></span>'+
+    '</div>'+
+    '<h3 class="hand" style="font-size:23px">机票</h3>'+flightBlock(s)+
+    '<h3 class="hand" style="font-size:23px;margin-top:14px">门票 · 2024 年票价表</h3>'+ticketRows(s)+
+    '<div class="sticky"><h3>入境提示</h3><ul>'+s.entry.map(function(e){return '<li>'+e+'</li>';}).join("")+'</ul></div>';
+  if(s.settled) html += bangkokSettled();
+  html += '<h3 class="hand" style="font-size:23px;margin-top:16px">待办</h3><ul class="todo" id="todo-'+s.id+'"></ul>';
+  html += '</div></section>';
+  return html;
+}
+var TODOS = {
+  bangkok:[["确认返程广州 1.5 小时转机（行李直挂）","出发前"],["护照、身份证、机票行程单备好","出发前"],["准备 1 万泰铢现金备查","出发前"],["等曼谷场售票时间表公布（官方）","待公布"]],
+  bulacan:[["查菲律宾现金要求","待查"],["确认签证 / 免签政策","出发前"]],
+  kaohsiung:[["办赴台签注","提前办"],["等高雄票价公布","待公布"]],
+  sydney:[["办澳大利亚访客签证（600 类）","提前办"],["等悉尼票价公布","待公布"]],
+  singapore:[["填 SG Arrival Card（行前 3 天内）","行前"],["等新加坡票价公布","待公布"]],
+  kl:[["填 MDAC 入境卡（行前 3 天内）","行前"]],
+  tokyo:[["办日本签证","提前办"]],
+  taipei:[["办赴台签注","提前办"]],
+  hongkong:[["办往来港澳通行证 + 香港签注","提前办"]],
+  jakarta:[["办印尼电子落地签 e-VOA","提前办"]]
+};
+function renderTodos(){
+  STOPS.forEach(function(s){
+    var ul = document.getElementById("todo-"+s.id);
+    if(!ul) return;
+    ul.innerHTML = (TODOS[s.id]||[]).map(function(t,i){
+      return '<li><input type="checkbox" id="td-'+s.id+'-'+i+'" onchange="this.parentNode.classList.toggle(\'done\',this.checked)"><span>'+t[0]+'</span><span class="when">'+t[1]+'</span></li>';
+    }).join("");
+  });
+}
+
+/* ---------- overview ---------- */
+function stopCost(s){
+var st = state[s.id];
+if(!st.go) return {flight:0, ticket:0, total:0};
+var flight = (st.flight==null?0:st.flight);
+var two = twoDayTotal(s);
+var ticket = 0;
+if(two!=null){
+ticket = (st.shows>=2)? two: (s.tiers? (s.tiers.length===1? s.tiers[0][1]: s.tiers[0][1]): 0);
+if(s.shows===1) ticket = s.tiers? s.tiers[0][1]: 0;
+}
+return {flight:flight, ticket:ticket, total:flight+ticket};
+}
+function renderOverview(){
+var rows = "";
+var totF=0, totT=0, goCount=0, showCount=0;
+STOPS.forEach(function(s){
+var st = state[s.id];
+var c = stopCost(s);
+if(st.go){ goCount++; showCount += st.shows;}
+totF += c.flight; totT += c.ticket;
+var two = twoDayTotal(s);
+rows += '<tr><td><b>'+s.city+'</b> '+s.dates+(st.go?'':' <span class="sticker grey">不去</span>')+'</td>'+
+'<td>'+(st.go?('看 '+st.shows+' 场 · 住 '+st.nights+' 晚'):'—')+'</td>'+
+'<td class="amt">'+(c.flight?fmt(c.flight):'待查')+'</td>'+
+'<td class="amt">'+(c.ticket?fmt(c.ticket):'待查')+'</td>'+
+'<td class="amt">'+(c.total?fmt(c.total):'待查')+'</td></tr>';
+});
+var grand = totF + totT;
+var shareF = grand? Math.round(totF/grand*100):0;
+var shareT = grand? 100-shareF:0;
+return ''+
+'<section class="sheet tint-lilac"><div class="layer-doodles"></div><div class="paper">'+
+'<p class="kicker">总览 · OVERVIEW</p><h2>行程总览</h2>'+
+'<p class="lede">默认只去<b>曼谷</b>。点上面站点卡片，逐站改去不去、看几场、住几晚，总价自动重算。</p>'+
+'<div class="ov-grid">'+
+'<div class="ov-card"><h3>要去的站</h3><div class="big">'+goCount+' / 10 站</div><p>共 '+showCount+' 场演出</p></div>'+
+'<div class="ov-card"><h3>机票合计</h3><div class="big">'+fmt(totF)+'</div><p>太原往返最便宜（含税），待查站未计入</p></div>'+
+'<div class="ov-card"><h3>门票合计</h3><div class="big">'+fmt(totT)+'</div><p>按 2024 年票价表（一天最贵 + 一天最便宜）</p></div>'+
+'<div class="ov-card"><h3>机票 + 门票</h3><div class="big">'+fmt(grand)+'</div><p>未含酒店、当地交通餐饮</p></div>'+
+'</div>'+
+'<h3 class="hand" style="font-size:23px;margin-top:16px">花销占比</h3>'+
+'<div class="bar"><i style="width:'+shareF+'%;background:var(--lilac)"></i><i style="width:'+shareT+'%;background:var(--yellow)"></i></div>'+
+'<div class="legend"><span><i style="background:var(--lilac)"></i>机票 '+shareF+'%</span><span><i style="background:var(--yellow)"></i>门票 '+shareT+'%</span></div>'+
+'<h3 class="hand" style="font-size:23px;margin-top:16px">逐站预算</h3>'+
+'<table class="plan"><thead><tr><th>站 · 日期</th><th>安排</th><th class="amt">机票</th><th class="amt">门票</th><th class="amt">小计</th></tr></thead><tbody>'+rows+
+'<tr><td><b>合计</b></td><td></td><td class="amt">'+fmt(totF)+'</td><td class="amt">'+fmt(totT)+'</td><td class="amt">'+fmt(grand)+'</td></tr></tbody></table>'+
+'<p class="note">曼谷已定行程最低总花销约 ¥4,423（含机票 ¥1,511 + 酒店 ¥751.38 + 门票 ¥1,760.4 + 当地约 ¥400）。待查的机票 / 票价不计入合计，查到后填入对应站点即可重算。</p>'+
+'<h3 class="hand" style="font-size:23px;margin-top:16px">预算上限</h3>'+
+'<div class="controls"><span class="ctl"><label>我的预算上限</label><input type="number" id="budgetCap" value="10000" min="0" step="500" onchange="renderPanels()"> <span>元</span></span><span id="capMsg"></span></div>'+
+'<h3 class="hand" style="font-size:23px;margin-top:16px">货币换算</h3>'+
+'<div class="conv">'+
+'<div><label>金额</label><input type="number" id="cvAmt" value="10000" min="0" oninput="convert()"></div>'+
+'<div><label>币种</label><select id="cvFrom" onchange="convert()">'+CURRENCIES.map(function(c){return '<option value="'+c[0]+'">'+c[1]+'</option>';}).join("")+'</select></div>'+
+'<div><label>换成</label><select id="cvTo" onchange="convert()"><option value="CNY" selected>人民币 CNY</option>'+CURRENCIES.filter(function(c){return c[0]!=="CNY";}).map(function(c){return '<option value="'+c[0]+'">'+c[1]+'</option>';}).join("")+'</select></div>'+
+'<button class="swap" onclick="swapConv()" title="互换">⇄</button>'+
+'</div>'+
+'<div class="conv-out" id="cvOut"></div>'+
+'<p class="note">汇率快照 '+RATE_DATE+'（1 单位外币 = 人民币）：泰铢 0.1956 · 比索 0.1046 · 新台币 0.2021 · 澳元 4.72 · 新元 5.166 · 马币 1.618 · 日元 0.0419 · 港币 0.8505 · 印尼盾 0.000363。每天刷新。</p>'+
+'<h3 class="hand" style="font-size:23px;margin-top:16px">我的行程单</h3>'+
+'<div class="btnrow"><button class="btn primary" onclick="buildItinerary()">生成行程单</button><button class="btn yellow" onclick="copyItinerary()">复制行程单</button><button class="btn" onclick="downloadItinerary()">下载行程单</button><button class="btn" onclick="exportJSON()">导出备份 JSON</button><label class="btn" style="cursor:pointer">导入备份 JSON<input type="file" accept="application/json" class="hidden" onchange="importJSON(this)"></label><button class="btn" onclick="resetAll()">恢复默认（只去曼谷）</button></div>'+
+'<textarea id="itinerary" readonly placeholder="点「生成行程单」，这里会出现完整行程，复制保存即可（本页是静态页，刷新会清空）。"></textarea>'+
+'</div></section>';
+}
+function convert(){
+var amt = parseFloat(document.getElementById("cvAmt").value)||0;
+var from = document.getElementById("cvFrom").value;
+var to = document.getElementById("cvTo").value;
+var cny = amt * RATES[from];
+var out = cny / RATES[to];
+var outTxt = (to==="CNY")? fmt2(cny): (Math.round(out*100)/100).toLocaleString("zh-CN")+" "+to;
+document.getElementById("cvOut").innerHTML = amt.toLocaleString("zh-CN")+" "+from+" ≈ "+outTxt+"<small>按 "+RATE_DATE+" 汇率换算，仅供参考</small>";
+}
+function swapConv(){
+var f = document.getElementById("cvFrom"), t = document.getElementById("cvTo");
+var v = f.value; f.value = t.value; t.value = v; convert();
+}
+function buildItinerary(){
+var lines = [];
+lines.push("IU 2027 世巡 · 我的行程单");
+lines.push("2027 IU WORLD TOUR CONCERT");
+lines.push("");
+var totF=0, totT=0;
+STOPS.forEach(function(s){
+var st = state[s.id];
+if(!st.go) return;
+var c = stopCost(s);
+totF += c.flight; totT += c.ticket;
+lines.push(""+s.dates+" · "+s.venue);
+lines.push(" 看 "+st.shows+" 场 · 住 "+st.nights+" 晚 · 出发城市 "+st.dep);
+lines.push(" 机票 "+(c.flight?fmt(c.flight):"待查")+"（去 "+s.flight.out+"，回 "+s.flight.back+"）");
+lines.push(" 门票 "+(c.ticket?fmt(c.ticket):"待查")+"（2024 年票价表）");
+if(s.settled){
+lines.push(" 已订：南航往返 ¥1,511（1/15 CZ3952 太原 14:00→广州 16:55，转 3.5h，CZ361 广州 20:25→曼谷 22:30；1/18 CZ5096 曼谷 15:05→广州 19:00，转 1.5h 偏紧，CZ3377 广州 20:30→太原 23:15；行李直挂）");
+lines.push(" 已付：UHG 拉姆甘亨区 01-15→01-18，3 晚高级双床房 ¥751.38");
+lines.push(" 两场都看，一天最贵一天最便宜，共 ¥1,760.4；最低总花销约 ¥4,423");
+}
+lines.push("");
+});
+lines.push("机票合计 "+fmt(totF)+" · 门票合计 "+fmt(totT)+" · 机票+门票 "+fmt(totF+totT)+"（未含酒店、当地交通餐饮；待查站未计入）");
+lines.push("票价为 2024 年表，2027 年票价与开售时间未公布，以官方为准。");
+document.getElementById("itinerary").value = lines.join("\n");
+}
+function copyItinerary(){
+buildItinerary();
+var ta = document.getElementById("itinerary");
+ta.select();
+try{ document.execCommand("copy");}catch(e){}
+if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(ta.value).catch(function(){});}
+alert("行程单已复制，粘贴保存即可。");
+}
+function downloadItinerary(){
+buildItinerary();
+var blob = new Blob([document.getElementById("itinerary").value], {type:"text/plain;charset=utf-8"});
+var a = document.createElement("a");
+a.href = URL.createObjectURL(blob);
+a.download = "IU-2027-世巡行程单.txt";
+a.click();
+setTimeout(function(){ URL.revokeObjectURL(a.href);}, 2000);
+}
+function exportJSON(){
+var blob = new Blob([JSON.stringify(state,null,2)], {type:"application/json"});
+var a = document.createElement("a");
+a.href = URL.createObjectURL(blob);
+a.download = "IU-2027-世巡备份.json";
+a.click();
+setTimeout(function(){ URL.revokeObjectURL(a.href);}, 2000);
+}
+function importJSON(input){
+var f = input.files && input.files[0];
+if(!f) return;
+var r = new FileReader();
+r.onload = function(){
+try{
+var data = JSON.parse(r.result);
+Object.keys(data).forEach(function(k){ if(state[k]) state[k] = data[k];});
+renderPanels();
+}catch(e){ alert("备份文件读不出来，换一个试试。");}
+};
+r.readAsText(f);
+}
+function resetAll(){
+STOPS.forEach(function(s){ state[s.id] = {go: s.id==="bangkok", shows: s.shows, nights: s.shows+1, flight: s.flight.price, dep:"太原"};});
+renderPanels();
+}
+function setGo(id, go){ state[id].go = go; renderPanels();}
+function setShows(id, d){
+var s = STOPS.find(function(x){return x.id===id;});
+var v = state[id].shows + d;
+if(v < 0) v = 0;
+if(v > s.shows) v = s.shows;
+state[id].shows = v;
+renderPanels();
+}
+function setNights(id, d){
+var v = state[id].nights + d;
+if(v < 0) v = 0;
+if(v > 14) v = 14;
+state[id].nights = v;
+renderPanels();
+}
+function setDep(id, city){ state[id].dep = city; renderPanels();}
+
+/* ---------- render ---------- */
+function renderTabs(){
+var html = '<button class="tab'+(currentTab==="overview"?' on':'')+'" onclick="showTab(\'overview\')">总览<small>预算 · 换算 · 行程单</small></button>';
+STOPS.forEach(function(s){
+var st = state[s.id];
+html += '<button class="tab'+(currentTab===s.id?' on':'')+(st.go?'':'')+'" onclick="showTab(\''+s.id+'\')">'+s.city+'<small>'+s.dates+(st.go?' · 要去':'')+'</small></button>';
+});
+document.getElementById("tabs").innerHTML = html;
+}
+function showTab(id){ currentTab = id; renderPanels(); window.scrollTo({top:0, behavior:"smooth"});}
+function renderPanels(){
+renderTabs();
+var panels = document.getElementById("panels");
+if(currentTab==="overview"){
+panels.innerHTML = renderOverview();
+var cap = parseFloat(document.getElementById("budgetCap").value)||0;
+var totF=0, totT=0;
+STOPS.forEach(function(s){ var c = stopCost(s); totF+=c.flight; totT+=c.ticket;});
+var grand = totF+totT;
+var msg = document.getElementById("capMsg");
+if(msg){
+if(grand<=cap){ msg.innerHTML = '<span class="sticker green">在预算内 · 还剩 '+fmt(cap-grand)+'</span>';}
+else{ msg.innerHTML = '<span class="sticker pink">超预算 '+fmt(grand-cap)+'</span>';}
+}
+convert();
+} else {
+var idx = STOPS.findIndex(function(s){return s.id===currentTab;});
+panels.innerHTML = stopPanel(STOPS[idx], idx);
+renderTodos();
+}
+paintDoodles();
+}
+renderCountdown();
+renderPanels();
+setInterval(renderCountdown, 1000);
+</script>
 </body>
 </html>
