@@ -97,6 +97,20 @@ jobs:
                   except Exception:
                       pass
 
+          # --- 5b. ALL asset references anywhere in dist (covers every interface) ---
+          asset_pat = re.compile(r"assets/[A-Za-z0-9._\-/]+?\.(?:jpg|jpeg|png|webp|gif|svg|avif|mp4|webm|mp3|flac|wav|css|js|json|woff2?|ttf)")
+          for path in glob.glob("dist/**/*", recursive=True):
+              if os.path.isfile(path):
+                  # skip binary image files themselves
+                  if re.search(r"\.(jpg|jpeg|png|webp|gif|avif|mp4|mp3|flac|woff2?|ttf)$", path, re.I):
+                      continue
+                  try:
+                      with open(path, encoding="utf-8", errors="ignore") as f:
+                          for m in asset_pat.finditer(f.read()):
+                              urls.add(m.group(0))
+                  except Exception:
+                      pass
+
           # --- 6. merch images referenced in merch.js ---
           try:
               with open("dist/data/merch.js", encoding="utf-8", errors="ignore") as f:
@@ -152,7 +166,7 @@ jobs:
           git checkout main
           git pull --rebase origin main || true
           git status --porcelain | head -20
-          git add dist/data/wardrobe-shows.json dist/data/wardrobe-photos.json dist/data/endorsements.json dist/assets/wardrobe dist/assets/endorsements dist/assets/merch dist/assets/home-previews dist/assets/photocards/previews || true
+          git add dist/data/wardrobe-shows.json dist/data/wardrobe-photos.json dist/data/endorsements.json dist/assets || true
           if git diff --cached --quiet; then
             echo "No new files to commit."
           else
