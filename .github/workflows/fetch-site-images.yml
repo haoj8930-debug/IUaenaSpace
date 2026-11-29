@@ -17,21 +17,76 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Download images from live site
+
+      - name: Download data and images from live site
         run: |
           set -e
           python3 - <<'PY'
-          import json, os, urllib.request, urllib.error
+          import json, os, re, glob, urllib.request, urllib.error
+
           BASE = "https://iu-uaena.space"
-          urls = set()
-          with open("dist/data/photocards.json", encoding="utf-8") as f:
-              data = json.load(f)
-          for item in data.get("catalog", []):
-              for key in ("front", "back"):
+          urls = set()   # asset paths like assets/wardrobe/x.jpg
+          data_files = [
+              "data/wardrobe-shows.json",
+              "data/wardrobe-photos.json",
+              "data/endorsements.json",
+          ]
+
+          def fetch(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  return r.read()
+
+          # --- 1. data JSONs from live site ---
+          live = {}
+          for rel in data_files:
+              dest = os.path.join("dist", rel)
+              os.makedirs(os.path.dirname(dest), exist_ok=True)
+              try:
+                  body = fetch(BASE + "/" + rel)
+                  with open(dest, "wb") as out:
+                      out.write(body)
+                  live[rel] = json.loads(body.decode("utf-8"))
+                  print("data ok", rel)
+              except Exception as e:
+                  print("data FAILED", rel, e)
+
+          # --- 2. wardrobe images (filenames in wardrobe-photos.json) ---
+          for item in live.get("data/wardrobe-photos.json", []):
+              img = item.get("image")
+              if img:
+                  urls.add("assets/wardrobe/" + img.lstrip("./"))
+
+          # --- 3. endorsement images (full paths in endorsements.json) ---
+          for item in live.get("data/endorsements.json", []):
+              for key in ("image",):
                   p = item.get(key)
-                  if p:
-                      urls.add(p.lstrip("./"))
-          import re, glob
+                  if p and isinstance(p, str) and p.startswith("assets/"):
+                      urls.add(p)
+              for ph in item.get("photos", []) or []:
+                  if isinstance(ph, dict):
+                      p = ph.get("image")
+                      if p and isinstance(p, str) and p.startswith("assets/"):
+                          urls.add(p)
+
+          # --- 4. photocard previews + scans from photocards.json ---
+          try:
+              with open("dist/data/photocards.json", encoding="utf-8") as f:
+                  data = json.load(f)
+              for item in data.get("catalog", []):
+                  for key in ("front", "back"):
+                      p = item.get(key)
+                      if p:
+                          urls.add(p.lstrip("./"))
+              for item in data.get("scans", []):
+                  for key in ("front", "back", "image", "src"):
+                      p = item.get(key) if isinstance(item, dict) else None
+                      if p and isinstance(p, str):
+                          urls.add(p.lstrip("./"))
+          except Exception as e:
+              print("photocards.json read failed", e)
+
+          # --- 5. home-previews files referenced anywhere in dist ---
           pat = re.compile(r"home-previews/([A-Za-z0-9._\-]+)")
           for path in glob.glob("dist/**/*", recursive=True):
               if os.path.isfile(path):
@@ -41,37 +96,66 @@ jobs:
                               urls.add("assets/home-previews/" + m.group(1))
                   except Exception:
                       pass
+
+          # --- 6. merch images referenced in merch.js ---
+          try:
+              with open("dist/data/merch.js", encoding="utf-8", errors="ignore") as f:
+                  for m in re.finditer(r"assets/merch/([A-Za-z0-9._\-]+)", f.read()):
+                      urls.add("assets/merch/" + m.group(1))
+          except Exception as e:
+              print("merch.js read failed", e)
+
+          # --- 7. descriptive wardrobe files (not in wardrobe-photos.json) ---
+          for name in [
+              "19a-2910-10.jpg", "19b-3020-6.jpg",
+              "20240922-bbibbi.jpg", "20240922-holssi.jpg", "20240922-lilac.jpg",
+              "20240922-shopper.jpg", "24a-2520-7.jpg", "24a-400-30.jpg",
+              "24b-1780-31.jpg", "24b-2730-8.jpg", "24w-1920-29.jpg",
+              "24w-340-17.jpg", "24w-6460-28.jpg",
+          ]:
+              urls.add("assets/wardrobe/" + name)
+
           ok = 0
           fail = []
           for rel in sorted(urls):
               if not rel.startswith("assets/"):
                   continue
               dest = os.path.join("dist", rel)
+              if os.path.exists(dest) and os.path.getsize(dest) > 0:
+                  ok += 1
+                  continue
               os.makedirs(os.path.dirname(dest), exist_ok=True)
               url = BASE + "/" + rel
               try:
-                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                  with urllib.request.urlopen(req, timeout=60) as r, open(dest, "wb") as out:
-                      out.write(r.read())
+                  body = fetch(url)
+                  # skip Vercel SSO placeholder pages
+                  if body[:15] == b"<!DOCTYPE html>" and len(body) > 100000:
+                      fail.append((url, "sso-placeholder"))
+                      continue
+                  with open(dest, "wb") as out:
+                      out.write(body)
                   ok += 1
               except urllib.error.HTTPError as e:
                   fail.append((url, e.code))
               except Exception as e:
                   fail.append((url, str(e)))
-          print(f"downloaded {ok}, failed {len(fail)}")
-          for u, e in fail[:50]:
+          print(f"downloaded-or-present {ok}, failed {len(fail)}")
+          for u, e in fail[:80]:
               print("FAILED", u, e)
           PY
-      - name: Commit images to main
+
+      - name: Commit files to main
         run: |
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout main
-          git add dist/assets/home-previews dist/assets/photocards/previews || true
+          git pull --rebase origin main || true
+          git status --porcelain | head -20
+          git add dist/data/wardrobe-shows.json dist/data/wardrobe-photos.json dist/data/endorsements.json dist/assets/wardrobe dist/assets/endorsements dist/assets/merch dist/assets/home-previews dist/assets/photocards/previews || true
           if git diff --cached --quiet; then
-            echo "No new images to commit."
+            echo "No new files to commit."
           else
-            git commit -m "Add site binary image assets from live site"
+            git commit -m "Restore wardrobe/endorsements data and images from live site"
             git push origin main
           fi
