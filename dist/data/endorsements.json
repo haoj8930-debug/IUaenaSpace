@@ -1,0 +1,2439 @@
+[
+  {
+    "id": "campaign-0",
+    "name": "Jaeger-LeCoultre 积家",
+    "year": "2026–至今",
+    "kind": "品牌合作",
+    "description": "全球品牌大使 · The Hour Before 与 Reverso",
+    "source": "https://press.jaeger-lecoultre.com/introducing-iu/",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-0.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2026",
+        "image": "assets/endorsements/campaign-0.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2026",
+        "caption": "The Hour Before 官方影片封面",
+        "image": "assets/endorsements/gallery/campaign-0-6117207b969e58.webp",
+        "source": "https://www.youtube.com/watch?v=AiQhyOuWkZQ"
+      }
+    ],
+    "filterYears": [
+      2026
+    ]
+  },
+  {
+    "id": "campaign-1",
+    "name": "Ricola 利口乐",
+    "year": "2025–至今",
+    "kind": "品牌合作",
+    "description": "亚洲品牌大使 · Breathe In Nature",
+    "source": "https://www.youtube.com/watch?v=XQo1cAbvfB8",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-1.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2025",
+        "image": "assets/endorsements/campaign-1.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2025",
+        "caption": "Breathe In Nature 官方广告封面",
+        "image": "assets/endorsements/gallery/campaign-1-cc24545c93f9ed.webp",
+        "source": "https://www.youtube.com/watch?v=XQo1cAbvfB8"
+      }
+    ],
+    "filterYears": [
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-2",
+    "name": "Colgate 高露洁",
+    "year": "2025–至今",
+    "kind": "品牌合作",
+    "description": "亚太合作 · Optic White Purple",
+    "source": "https://www.colgateinvestors.co.in/colgateinvestorsadmin/UploadedFile/NotificationToStockExchanges/_se-purple-final-media-release-140825_9434bb005d.pdf",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-2.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2025",
+        "image": "assets/endorsements/campaign-2.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-3",
+    "name": "Puradak Chicken",
+    "year": "2025–至今",
+    "kind": "品牌合作",
+    "description": "品牌广告模特",
+    "source": "https://www.youtube.com/watch?v=HCx_VO1e2U4",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-3.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2025",
+        "image": "assets/endorsements/campaign-3.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2025",
+        "caption": "品牌十周年预告封面",
+        "image": "assets/endorsements/gallery/campaign-3-ac9ac0729a2ff9.webp",
+        "source": "https://www.youtube.com/watch?v=HCx_VO1e2U4"
+      }
+    ],
+    "filterYears": [
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-34",
+    "name": "庆东制药 · Gnal-N 那天",
+    "year": "2017–2025",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-34.webp",
+    "status": "ended",
+    "endedAt": "2025 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2017–2025",
+        "image": "assets/endorsements/campaign-34.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  {
+    "id": "customs",
+    "name": "仁川机场本部海关",
+    "year": "2025–至今",
+    "kind": "公益宣传",
+    "description": "宣传大使",
+    "source": "https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2962&mi=12614&nttSn=10147103&nttSnUrl=ae2b14f5dce9e01863e1e2c462a81dfc",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2962&mi=12614&nttSn=10147103&nttSnUrl=ae2b14f5dce9e01863e1e2c462a81dfc",
+    "image": "assets/endorsements/customs.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2025",
+        "image": "assets/endorsements/customs.webp",
+        "caption": "宣传活动图",
+        "source": "https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2962&mi=12614&nttSn=10147103&nttSnUrl=ae2b14f5dce9e01863e1e2c462a81dfc"
+      }
+    ],
+    "filterYears": [
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-4",
+    "name": "Estée Lauder 雅诗兰黛",
+    "year": "2024–至今",
+    "kind": "品牌合作",
+    "description": "全球品牌大使 · Advanced Night Repair 与 Double Wear",
+    "source": "https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2024/04-11-2024-120032323",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-4.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2024",
+        "image": "assets/endorsements/campaign-4.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-16",
+    "name": "乐天七星饮料 · 百事可乐",
+    "year": "2022–2024",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-16.webp",
+    "status": "ended",
+    "endedAt": "2024 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2022–2024",
+        "image": "assets/endorsements/campaign-16.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  {
+    "id": "campaign-22",
+    "name": "Gucci 古驰",
+    "year": "2020–2024",
+    "kind": "品牌合作",
+    "description": "2020 年韩国品牌大使 · 2022 年全球品牌大使",
+    "source": "https://www.gucci.com/fi/en_gb/st/stories/article/looking-towards-cruise-2024",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-22.webp",
+    "status": "ended",
+    "endedAt": "2024 年（公开档案）",
+    "statusSource": "https://www.iutopia.tw/brandendorsement",
+    "photos": [
+      {
+        "date": "2020–2024",
+        "image": "assets/endorsements/campaign-22.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "archiveLink": "https://www.gucci.com/uk/zh/st/stories/people-events/article/iu-campaign-2021"
+  },
+  {
+    "id": "campaign-5",
+    "name": "Clalen",
+    "year": "2023–至今",
+    "kind": "品牌合作",
+    "description": "彩色隐形眼镜品牌大使",
+    "source": "https://kind.krx.co.kr/external/dst/irReference/18450/2026.1Q%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C.pdf",
+    "sourceLabel": "官方资料",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-5.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2023",
+        "image": "assets/endorsements/campaign-5.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-17",
+    "name": "Domino’s Pizza",
+    "year": "2023–2024",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-17.webp",
+    "status": "ended",
+    "endedAt": "2024 年",
+    "statusSource": "https://www.iutopia.tw/brandendorsement",
+    "photos": [
+      {
+        "date": "2023",
+        "image": "assets/endorsements/campaign-17.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2023,
+      2024
+    ]
+  },
+  {
+    "id": "campaign-23",
+    "name": "济州三多水 Jeju Samdasoo",
+    "year": "2020–2024",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-23.webp",
+    "status": "ended",
+    "endedAt": "2024 年 3 月",
+    "statusSource": "https://www.yna.co.kr/view/AKR20240321049100056",
+    "photos": [
+      {
+        "date": "2020–2023",
+        "image": "assets/endorsements/campaign-23.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  {
+    "id": "campaign-6",
+    "name": "HiteJinro 真露 · Isul Tok Tok",
+    "year": "2016、2022–至今",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-6.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2016",
+        "image": "assets/endorsements/campaign-40.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2022",
+        "image": "assets/endorsements/campaign-6.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2016,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "aliases": [
+      "campaign-40"
+    ]
+  },
+  {
+    "id": "campaign-7",
+    "name": "Woori 友利金融集团",
+    "year": "2022–至今",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-7.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2022",
+        "image": "assets/endorsements/campaign-7.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-8",
+    "name": "Woori 友利银行",
+    "year": "2022–至今",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-8.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2022",
+        "image": "assets/endorsements/campaign-8.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-9",
+    "name": "Woori Card 友利卡",
+    "year": "2022–至今",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-9.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2022",
+        "image": "assets/endorsements/campaign-9.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-18",
+    "name": "Kakao Page",
+    "year": "2022",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-18.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2022",
+        "image": "assets/endorsements/campaign-18.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2022
+    ]
+  },
+  {
+    "id": "campaign-19",
+    "name": "Melon",
+    "year": "2022",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-19.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2022",
+        "image": "assets/endorsements/campaign-19.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2022
+    ]
+  },
+  {
+    "id": "campaign-20",
+    "name": "Banolim Pizza",
+    "year": "2021–2022",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-20.webp",
+    "status": "ended",
+    "endedAt": "2022 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2021–2022",
+        "image": "assets/endorsements/campaign-20.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2021,
+      2022
+    ]
+  },
+  {
+    "id": "campaign-35",
+    "name": "CNP Laboratory",
+    "year": "2017–2022",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-35.webp",
+    "status": "ended",
+    "endedAt": "2022 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2017–2022",
+        "image": "assets/endorsements/campaign-35.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ]
+  },
+  {
+    "id": "campaign-10",
+    "name": "Black Yak",
+    "year": "2021–2026",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-10.webp",
+    "status": "ended",
+    "endedAt": "2026 年 1 月",
+    "statusSource": "https://www.news1.kr/industry/distribution/6036832",
+    "photos": [
+      {
+        "date": "2021–2026",
+        "image": "assets/endorsements/campaign-10.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2026 年报道",
+        "image": "assets/endorsements/gallery/campaign-10-9c9fc73676989b.webp",
+        "caption": "品牌供图",
+        "source": "https://www.news1.kr/industry/distribution/6036832"
+      },
+      {
+        "date": "2026 年报道",
+        "image": "assets/endorsements/gallery/campaign-10-a7c3683657e219.webp",
+        "caption": "品牌供图",
+        "source": "https://www.news1.kr/industry/distribution/6036832"
+      },
+      {
+        "date": "2026 年报道",
+        "image": "assets/endorsements/gallery/campaign-10-31e93614ffaa32.webp",
+        "caption": "品牌供图",
+        "source": "https://www.news1.kr/industry/distribution/6036832"
+      }
+    ],
+    "filterYears": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-11",
+    "name": "Evezary",
+    "year": "2021–至今",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-11.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2021",
+        "image": "assets/endorsements/campaign-11.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-12",
+    "name": "Evezary – SLEEP&SLEEP",
+    "year": "2021–至今",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-12.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2021",
+        "image": "assets/endorsements/campaign-12.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-13",
+    "name": "New Balance",
+    "year": "2018、2021–至今",
+    "kind": "品牌合作",
+    "description": "全球品牌大使 · We Got Now",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "image": "assets/endorsements/campaign-13-share.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2018",
+        "image": "assets/endorsements/campaign-33.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2024",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-d15c9949a5f2d0.webp",
+        "source": ""
+      },
+      {
+        "date": "2024",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-12103412c12c38.webp",
+        "source": ""
+      },
+      {
+        "date": "2024",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-0e5f84c4bf241a.webp",
+        "source": ""
+      },
+      {
+        "date": "2024",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-25594f188eb2f4.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "image": "assets/endorsements/campaign-13-share.webp",
+        "caption": "代言宣传图",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-4884280b10a208.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-1335a423d064ea.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-adb10e1bcc15bb.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-a2bb2897a3e6d7.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-ecd5c88c11df9d.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "New Balance 宣传照",
+        "image": "assets/endorsements/gallery/campaign-13-f740de33738cde.webp",
+        "source": ""
+      }
+    ],
+    "filterYears": [
+      2018,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "aliases": [
+      "campaign-33"
+    ]
+  },
+  {
+    "id": "campaign-21",
+    "name": "Kakao Webtoon",
+    "year": "2021",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-21.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2021",
+        "image": "assets/endorsements/campaign-21.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2021
+    ]
+  },
+  {
+    "id": "campaign-24",
+    "name": "H-style (韩都衣舍)",
+    "year": "2020–2021",
+    "kind": "品牌合作",
+    "description": "한두이서",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-24.webp",
+    "status": "ended",
+    "endedAt": "2021 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2020–2021",
+        "image": "assets/endorsements/campaign-24.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020,
+      2021
+    ]
+  },
+  {
+    "id": "campaign-25",
+    "name": "Wavve",
+    "year": "2020–2021",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-25.webp",
+    "status": "ended",
+    "endedAt": "2021 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2020–2021",
+        "image": "assets/endorsements/campaign-25.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020,
+      2021
+    ]
+  },
+  {
+    "id": "campaign-31",
+    "name": "Samsung Card",
+    "year": "2018–2021",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-31.webp",
+    "status": "ended",
+    "endedAt": "2021 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2018–2021",
+        "image": "assets/endorsements/campaign-31.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2018,
+      2019,
+      2020,
+      2021
+    ]
+  },
+  {
+    "id": "campaign-14",
+    "name": "HiteJinro 真露 · Chamisul",
+    "year": "2014–2018、2020–至今",
+    "kind": "品牌合作",
+    "description": "广告模特 · 2020 年再度合作",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-14.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2014–2018",
+        "caption": "首段合作宣传图",
+        "image": "assets/endorsements/gallery/campaign-14-1bc2635eb8b54a.webp",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2020 年再合作",
+        "image": "assets/endorsements/campaign-14.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-26",
+    "name": "WeMade Play – Anipang 4",
+    "year": "2020",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-26.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2020",
+        "image": "assets/endorsements/campaign-26.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020
+    ]
+  },
+  {
+    "id": "campaign-27",
+    "name": "Binggrae 宾格瑞 · 香蕉牛奶",
+    "year": "2020",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-27.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2020",
+        "image": "assets/endorsements/campaign-27.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020
+    ]
+  },
+  {
+    "id": "campaign-28",
+    "name": "VEDI VERO",
+    "year": "2020",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-28.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2020",
+        "image": "assets/endorsements/campaign-28.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2020
+    ]
+  },
+  {
+    "id": "campaign-29",
+    "name": "Samsung Celebrity Alarm",
+    "year": "2019–2020",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-29.webp",
+    "status": "ended",
+    "endedAt": "2020 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2019–2020",
+        "image": "assets/endorsements/campaign-29.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2019,
+      2020
+    ]
+  },
+  {
+    "id": "campaign-30",
+    "name": "Nexon – Sudden Attack",
+    "year": "2013、2015–2017、2019–2020",
+    "kind": "品牌合作",
+    "description": "游戏角色",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-30.webp",
+    "status": "ended",
+    "endedAt": "2020 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2013",
+        "image": "assets/endorsements/campaign-53.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2015–2017",
+        "image": "assets/endorsements/campaign-42.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2019–2020",
+        "image": "assets/endorsements/campaign-30.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2013,
+      2015,
+      2016,
+      2017,
+      2019,
+      2020
+    ],
+    "aliases": [
+      "campaign-42",
+      "campaign-53"
+    ]
+  },
+  {
+    "id": "campaign-47",
+    "name": "Sony 索尼 · 音频产品",
+    "year": "2014–2020",
+    "kind": "品牌合作",
+    "description": "MDR、h.ear 与 1000X 系列",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-47.webp",
+    "status": "ended",
+    "endedAt": "2020 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2014–2020",
+        "image": "assets/endorsements/campaign-47.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  {
+    "id": "nts",
+    "name": "韩国国税厅",
+    "year": "2020",
+    "kind": "公益宣传",
+    "description": "宣传大使",
+    "source": "https://d.nts.go.kr/seodaejeon/na/ntt/selectNttInfo.do?mi=4527&nttSn=94062",
+    "sourceLabel": "官方资料",
+    "imageSource": "",
+    "status": "unknown",
+    "endedAt": "",
+    "statusSource": "",
+    "photos": [
+      {
+        "date": "2020",
+        "image": "assets/endorsements/gallery/nts-2a7ac507309d98.webp",
+        "caption": "国税厅宣传大使委任活动",
+        "source": ""
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/gallery/nts-47b16b56a149d0.webp",
+        "caption": "国税厅宣传大使委任活动",
+        "source": ""
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/gallery/nts-0a5d8abf0d46f0.webp",
+        "caption": "国税厅宣传大使委任活动",
+        "source": ""
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/gallery/nts-25cc3cd5dff54f.webp",
+        "caption": "国税厅宣传大使委任活动",
+        "source": ""
+      }
+    ],
+    "filterYears": [
+      2020
+    ]
+  },
+  {
+    "id": "campaign-15",
+    "name": "J.ESTINA",
+    "year": "2019–至今",
+    "kind": "品牌合作",
+    "description": "珠宝品牌形象代言",
+    "source": "https://www.jestina.com/jp/brand/archive",
+    "sourceLabel": "官方资料",
+    "image": "assets/endorsements/campaign-15-share.webp",
+    "status": "ongoing",
+    "endedAt": "",
+    "statusSource": "https://www.namu.moe/w/아이유/광고%20및%20홍보%20활동/진행%20중",
+    "photos": [
+      {
+        "date": "2019",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-9340ad9d251ff6.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2020",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-e05dae8bba78b1.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2020",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-b68fc85be151a4.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2020",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-d172b21b061a88.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2020",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-f6659a9a8c5846.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2020",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-1f6f32bb72e06a.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2021",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-6064cc81997a01.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2021",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-9151ea05cfeacd.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2021",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-d8dbc938d3cd53.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2021",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-666a2c50f15491.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2021",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-43b43cc2a07afb.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2021",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-1103e55250f9a6.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2022",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-c8ada38aef34c4.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2023",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-81290defafecea.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2024",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-361ae8a3116a61.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2025",
+        "image": "assets/endorsements/campaign-15-share.webp",
+        "caption": "代言宣传图",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "J.ESTINA 珠宝官方档案",
+        "image": "assets/endorsements/gallery/campaign-15-07d29b656901a1.webp",
+        "source": "https://www.jestina.com/jp/brand/archive"
+      },
+      {
+        "date": "2025",
+        "caption": "J.ESTINA 珠宝宣传照",
+        "image": "assets/endorsements/gallery/campaign-15-7bafe8921b3bcb.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "J.ESTINA 珠宝宣传照",
+        "image": "assets/endorsements/gallery/campaign-15-0c6e50baaf0b7a.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "J.ESTINA 珠宝宣传照",
+        "image": "assets/endorsements/gallery/campaign-15-59d02852a8b302.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "J.ESTINA 珠宝宣传照",
+        "image": "assets/endorsements/gallery/campaign-15-4866d5352567be.webp",
+        "source": ""
+      },
+      {
+        "date": "2025",
+        "caption": "J.ESTINA 珠宝宣传照",
+        "image": "assets/endorsements/gallery/campaign-15-9b84883d56ab7a.webp",
+        "source": ""
+      },
+      {
+        "date": "2026",
+        "caption": "Wear the Afterglow",
+        "image": "assets/endorsements/gallery/campaign-15-25dc0aac74c45f.webp",
+        "source": "https://www.jestina.co.kr/item/result/featured/list"
+      }
+    ],
+    "filterYears": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  {
+    "id": "campaign-32",
+    "name": "Lotte Wellfood – Mon Cher",
+    "year": "2018",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-32.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2018",
+        "image": "assets/endorsements/campaign-32.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2018
+    ]
+  },
+  {
+    "id": "ghana",
+    "name": "乐天 · Ghana 巧克力",
+    "year": "2018",
+    "kind": "品牌合作",
+    "description": "广告合作",
+    "source": "https://www.iutopia.tw/brandendorsement",
+    "sourceLabel": "资料出处",
+    "imageSource": "",
+    "status": "unknown",
+    "endedAt": "",
+    "statusSource": "",
+    "photos": [],
+    "filterYears": [
+      2018
+    ]
+  },
+  {
+    "id": "campaign-36",
+    "name": "Maxim Mocha Gold Simple Latte",
+    "year": "2017",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-36.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2017",
+        "image": "assets/endorsements/campaign-36.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2017
+    ]
+  },
+  {
+    "id": "campaign-37",
+    "name": "Hyundai i30",
+    "year": "2017",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-37.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2017",
+        "image": "assets/endorsements/campaign-37.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2017
+    ]
+  },
+  {
+    "id": "campaign-38",
+    "name": "Kakao Games · 阴阳师",
+    "year": "2017",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-38.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2017",
+        "image": "assets/endorsements/campaign-38.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2017
+    ]
+  },
+  {
+    "id": "campaign-39",
+    "name": "Kakao Games – KakaoTalk Game Stars",
+    "year": "2017",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-39.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2017",
+        "image": "assets/endorsements/campaign-39.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2017
+    ]
+  },
+  {
+    "id": "campaign-43",
+    "name": "ISOI",
+    "year": "2015–2017",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-43.webp",
+    "status": "ended",
+    "endedAt": "2017 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2015",
+        "image": "assets/endorsements/gallery/campaign-43-459a693b2038b4.webp",
+        "caption": "ISOI 弘大宣传活动",
+        "source": ""
+      },
+      {
+        "date": "2015",
+        "image": "assets/endorsements/gallery/campaign-43-367141466fde5a.webp",
+        "caption": "ISOI 弘大宣传活动",
+        "source": ""
+      },
+      {
+        "date": "2015",
+        "image": "assets/endorsements/gallery/campaign-43-062b73f8fd8760.webp",
+        "caption": "ISOI 弘大宣传活动",
+        "source": ""
+      },
+      {
+        "date": "2015",
+        "image": "assets/endorsements/gallery/campaign-43-ea174ce45d2e14.webp",
+        "caption": "ISOI 弘大宣传活动",
+        "source": ""
+      },
+      {
+        "date": "2015–2017",
+        "image": "assets/endorsements/campaign-43.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2015,
+      2016,
+      2017
+    ]
+  },
+  {
+    "id": "campaign-61",
+    "name": "Mexicana Chicken",
+    "year": "2011–2017",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-61.webp",
+    "status": "ended",
+    "endedAt": "2017 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2017",
+        "image": "assets/endorsements/campaign-61.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017
+    ]
+  },
+  {
+    "id": "campaign-41",
+    "name": "Kakao Games – Come and Play My Home",
+    "year": "2016",
+    "kind": "品牌合作",
+    "description": "游戏角色",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-41.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2016",
+        "image": "assets/endorsements/campaign-41.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2016
+    ]
+  },
+  {
+    "id": "campaign-44",
+    "name": "Korea Cable TV Association (KCTA) – Cable TV",
+    "year": "2015–2016",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-44.webp",
+    "status": "ended",
+    "endedAt": "2016 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2015–2016",
+        "image": "assets/endorsements/campaign-44.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2015,
+      2016
+    ]
+  },
+  {
+    "id": "campaign-45",
+    "name": "CJ Hello Vision – Hello TV VOD",
+    "year": "2015–2016",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-45.webp",
+    "status": "ended",
+    "endedAt": "2016 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2015–2016",
+        "image": "assets/endorsements/campaign-45.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2015,
+      2016
+    ]
+  },
+  {
+    "id": "campaign-46",
+    "name": "Unionbay",
+    "year": "2010–2011、2015",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-46.webp",
+    "status": "ended",
+    "endedAt": "2015 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2010–2011",
+        "image": "assets/endorsements/campaign-75.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2015",
+        "image": "assets/endorsements/campaign-46.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2010,
+      2011,
+      2015
+    ],
+    "aliases": [
+      "campaign-75"
+    ]
+  },
+  {
+    "id": "campaign-49",
+    "name": "Nexon · 地下城与勇士",
+    "year": "2009、2014",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-49.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2009",
+        "image": "assets/endorsements/campaign-79.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      },
+      {
+        "date": "2014",
+        "image": "assets/endorsements/campaign-49.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2009,
+      2014
+    ],
+    "aliases": [
+      "campaign-79"
+    ]
+  },
+  {
+    "id": "campaign-50",
+    "name": "SBENU Sneakers",
+    "year": "2014",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-50.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2014",
+        "image": "assets/endorsements/campaign-50.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2014
+    ]
+  },
+  {
+    "id": "campaign-51",
+    "name": "Qdsuh",
+    "year": "2014",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-51.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2014",
+        "image": "assets/endorsements/campaign-51.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2014
+    ]
+  },
+  {
+    "id": "school-violence",
+    "name": "韩国警察厅 · 校园暴力预防",
+    "year": "2012–2014",
+    "description": "校园暴力预防宣传大使 · 2013 年获聘名誉警察",
+    "kind": "公益宣传",
+    "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148727543",
+    "sourceLabel": "官方资料",
+    "status": "ended",
+    "endedAt": "2014 年",
+    "statusSource": "https://m.korea.kr/news/examPassView.do?newsId=148786767",
+    "photos": [
+      {
+        "date": "2012",
+        "image": "assets/endorsements/gallery/school-violence-e1e1cb77f37bfc.webp",
+        "caption": "校园暴力预防宣传大使委任",
+        "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148727543"
+      }
+    ],
+    "filterYears": [
+      2012,
+      2013,
+      2014
+    ]
+  },
+  {
+    "id": "campaign-52",
+    "name": "KBS Safe Society Campaign",
+    "year": "2013",
+    "kind": "公益宣传",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-52.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2013",
+        "image": "assets/endorsements/campaign-52.webp",
+        "caption": "宣传活动图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2013
+    ]
+  },
+  {
+    "id": "campaign-54",
+    "name": "NCsoft – AION : Tower of Eternity",
+    "year": "2012–2013",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-54.webp",
+    "status": "ended",
+    "endedAt": "2013 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012–2013",
+        "image": "assets/endorsements/campaign-54.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012,
+      2013
+    ]
+  },
+  {
+    "id": "campaign-55",
+    "name": "the Saem",
+    "year": "2012–2013",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-55.webp",
+    "status": "ended",
+    "endedAt": "2013 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012–2013",
+        "image": "assets/endorsements/campaign-55.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012,
+      2013
+    ]
+  },
+  {
+    "id": "campaign-56",
+    "name": "SK Planet – 11Street Paypin (11pay)",
+    "year": "2012–2013",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-56.webp",
+    "status": "ended",
+    "endedAt": "2013 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012–2013",
+        "image": "assets/endorsements/campaign-56.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012,
+      2013
+    ]
+  },
+  {
+    "id": "campaign-57",
+    "name": "SK Planet – 11Street Shopping Poems",
+    "year": "2012–2013",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-57.webp",
+    "status": "ended",
+    "endedAt": "2013 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012–2013",
+        "image": "assets/endorsements/campaign-57.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012,
+      2013
+    ]
+  },
+  {
+    "id": "campaign-62",
+    "name": "Elite School Uniform",
+    "year": "2011–2013",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-62.webp",
+    "status": "ended",
+    "endedAt": "2013 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2013",
+        "image": "assets/endorsements/campaign-62.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012,
+      2013
+    ]
+  },
+  {
+    "id": "campaign-58",
+    "name": "G by GUESS",
+    "year": "2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-58.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012",
+        "image": "assets/endorsements/campaign-58.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012
+    ]
+  },
+  {
+    "id": "campaign-59",
+    "name": "农心 · 辛拉面 Black",
+    "year": "2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-59.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012",
+        "image": "assets/endorsements/campaign-59.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012
+    ]
+  },
+  {
+    "id": "campaign-60",
+    "name": "农心 · 呼噜噜刀削面",
+    "year": "2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-60.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2012",
+        "image": "assets/endorsements/campaign-60.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2012
+    ]
+  },
+  {
+    "id": "campaign-63",
+    "name": "Samsung Electronics – Samsung Wave 3",
+    "year": "2011–2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-63.webp",
+    "status": "ended",
+    "endedAt": "2012 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2012",
+        "image": "assets/endorsements/campaign-63.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012
+    ]
+  },
+  {
+    "id": "campaign-64",
+    "name": "Samsung Electronics – Samsung Galaxy S2 & S LTE",
+    "year": "2011–2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-64.webp",
+    "status": "ended",
+    "endedAt": "2012 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2012",
+        "image": "assets/endorsements/campaign-64.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012
+    ]
+  },
+  {
+    "id": "campaign-65",
+    "name": "Samsung Electronics – Galaxy S hoppin",
+    "year": "2011–2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-65.webp",
+    "status": "ended",
+    "endedAt": "2012 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2012",
+        "image": "assets/endorsements/campaign-65.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012
+    ]
+  },
+  {
+    "id": "campaign-66",
+    "name": "Namyang Dairy – Bulgaris",
+    "year": "2011–2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-66.webp",
+    "status": "ended",
+    "endedAt": "2012 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2012",
+        "image": "assets/endorsements/campaign-66.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012
+    ]
+  },
+  {
+    "id": "campaign-67",
+    "name": "S-OIL",
+    "year": "2011–2012",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-67.webp",
+    "status": "ended",
+    "endedAt": "2012 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011–2012",
+        "image": "assets/endorsements/campaign-67.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012
+    ]
+  },
+  {
+    "id": "expo",
+    "name": "丽水世界博览会",
+    "year": "2011–2012",
+    "kind": "公益宣传",
+    "description": "宣传大使",
+    "source": "https://www.oka.go.kr/attach/webzine/main/2012/kor/kor_2012_03_1.pdf",
+    "sourceLabel": "官方资料",
+    "imageSource": "",
+    "status": "ended",
+    "endedAt": "2012 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/gallery/expo-38b4998f63db0e.webp",
+        "caption": "丽水世博会宣传大使委任活动",
+        "source": ""
+      },
+      {
+        "date": "2011",
+        "image": "assets/endorsements/gallery/expo-a143078f2c0fb1.webp",
+        "caption": "丽水世博会宣传大使委任活动",
+        "source": ""
+      },
+      {
+        "date": "2011",
+        "image": "assets/endorsements/gallery/expo-26a5d6541e196a.webp",
+        "caption": "丽水世博会宣传大使委任活动",
+        "source": ""
+      },
+      {
+        "date": "2011",
+        "image": "assets/endorsements/gallery/expo-c93d2d5dc3996b.webp",
+        "caption": "丽水世博会宣传大使委任活动",
+        "source": ""
+      }
+    ],
+    "filterYears": [
+      2011,
+      2012
+    ]
+  },
+  {
+    "id": "campaign-68",
+    "name": "Hyundai Motor x Bus Concert",
+    "year": "2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-68.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/campaign-68.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011
+    ]
+  },
+  {
+    "id": "campaign-69",
+    "name": "Samsung Tesco – Homeplus",
+    "year": "2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-69.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/campaign-69.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011
+    ]
+  },
+  {
+    "id": "campaign-70",
+    "name": "SK Telecom – LTE",
+    "year": "2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-70.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/campaign-70.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011
+    ]
+  },
+  {
+    "id": "campaign-71",
+    "name": "SK Telecom – 4G LTE",
+    "year": "2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-71.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/campaign-71.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011
+    ]
+  },
+  {
+    "id": "campaign-72",
+    "name": "SK Telecom – T Store (ONE STORE)",
+    "year": "2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-72.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/campaign-72.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011
+    ]
+  },
+  {
+    "id": "campaign-73",
+    "name": "le coq sportif",
+    "year": "2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-73.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2011",
+        "image": "assets/endorsements/campaign-73.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2011
+    ]
+  },
+  {
+    "id": "campaign-74",
+    "name": "YSB",
+    "year": "2010–2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-74.webp",
+    "status": "ended",
+    "endedAt": "2011 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2010–2011",
+        "image": "assets/endorsements/campaign-74.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2010,
+      2011
+    ]
+  },
+  {
+    "id": "campaign-76",
+    "name": "Ntreev · Alicia",
+    "year": "2010–2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-76.webp",
+    "status": "ended",
+    "endedAt": "2011 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2010–2011",
+        "image": "assets/endorsements/campaign-76.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2010,
+      2011
+    ]
+  },
+  {
+    "id": "campaign-77",
+    "name": "Crown · MyChew 软糖",
+    "year": "2010–2011",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-77.webp",
+    "status": "ended",
+    "endedAt": "2011 年",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2010–2011",
+        "image": "assets/endorsements/campaign-77.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2010,
+      2011
+    ]
+  },
+  {
+    "id": "campaign-78",
+    "name": "Orion 好丽友 · To You 巧克力",
+    "year": "2010",
+    "kind": "品牌合作",
+    "description": "",
+    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "sourceLabel": "资料出处",
+    "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "image": "assets/endorsements/campaign-78.webp",
+    "status": "ended",
+    "endedAt": "结束时间未公开",
+    "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
+    "photos": [
+      {
+        "date": "2010",
+        "image": "assets/endorsements/campaign-78.webp",
+        "caption": "代言宣传图",
+        "source": "https://iutsc.com/uaena-faq/iu-endorsements/"
+      }
+    ],
+    "filterYears": [
+      2010
+    ]
+  },
+  {
+    "id": "bakery",
+    "name": "Crown Bakery",
+    "year": "2010",
+    "kind": "品牌合作",
+    "description": "品牌广告",
+    "source": "https://www.uaena.info/endorsements",
+    "sourceLabel": "资料出处",
+    "imageSource": "",
+    "status": "unknown",
+    "endedAt": "",
+    "statusSource": "",
+    "photos": [],
+    "filterYears": [
+      2010
+    ]
+  }
+]
