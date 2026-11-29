@@ -1,0 +1,381 @@
+/* ==========================================================================
+   IU 资料站 · 蜡笔涂鸦风 doodle.css
+   --------------------------------------------------------------------------
+   Shared doodle theme, loaded LAST in every page so it wins the cascade.
+   Only restyles look & layout (colours, fonts, cards, background, mascots).
+   Structure, functions, data loading, JS and navigation are untouched.
+   Tokens follow the approved draft (UI界面优化):
+   paper #F4EFFA, main lilac #8E6BD8, note papers pink/blue/yellow/violet,
+   hand titles Zhi Mang Xing + Noto Sans SC, mascots = terms 5-9 only.
+   ========================================================================== */
+
+/* ---------- 1. tokens: light (default) ---------- */
+:root,
+body.theme-light,
+body.light {
+  --paper:#F4EFFA; --paper2:#FCFAFF; --card:#FCFAFF;
+  --sheet:#FCFAFF; --sheet-strong:#FCFAFF;
+  --ink:#38312A; --ink-2:#38312A; --text:#38312A;
+  --sub:#6E6656; --muted:#6E6656; --faint:#A89D87;
+  --hair:#E6DCF3; --hair2:#CDBFE6;
+  --line:rgba(56,49,42,.16);
+  --dot:rgba(56,49,42,.07);
+  --shadow:5px 7px 0 rgba(56,49,42,.18);
+  --shadow-sm:3px 4px 0 rgba(56,49,42,.16);
+  --gold:#C09318; --golddot:#D3A72D;
+  --red:#E4573D; --orange:#EF8F2C; --yellow:#F2C230; --green:#3E9B4F; --teal:#14919B;
+  --blue:#478CC6; --deepblue:#2B50C8; --purple:#8E6BD8; --pink:#D6457A; --magenta:#B03A8C;
+  --lilac:#B79CED; --lavbg:#EFE8FB;
+  --note-y:#FCE9A8; --note-p:#FBD3E0; --note-b:#CFE4F7; --note-g:#D8EECD; --note-v:#E3D9F7;
+  --accent:#8E6BD8; --accent-2:#478CC6;
+  --bg:#F4EFFA; --field:#FCFAFF; --panel:#FCFAFF; --media:#EFE8FB;
+  --dock:#FCFAFF; --dock-text:#38312A;
+  --mobile-bg:#F4EFFA; --mobile-surface:#FCFAFF; --mobile-ink:#38312A; --mobile-muted:#6E6656;
+  --mobile-line:rgba(56,49,42,.16); --mobile-accent:#8E6BD8; --mobile-selected:#E3D9F7;
+  --lyric-active:#8E6BD8;
+  --dd-mascots:
+    url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%238E6BD8%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2235%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2235%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2256%22%20r%3D%2228%22%2F%3E%3Cpath%20d%3D%22M50%2028%20L42%2076%20M50%2028%20L58%2076%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2253%22%20r%3D%222.6%22%20fill%3D%22%238E6BD8%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2253%22%20r%3D%222.6%22%20fill%3D%22%238E6BD8%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M45%2067%20q5%204%2010%200%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%233E9B4F%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2060%20C42%2048%2042%2037%2050%2027%20C58%2037%2058%2048%2050%2060%20Z%22%2F%3E%3Cpath%20d%3D%22M44%2060%20C33%2054%2029%2044%2032%2033%20C43%2037%2047%2048%2044%2060%20Z%22%2F%3E%3Cpath%20d%3D%22M56%2060%20C67%2054%2071%2044%2068%2033%20C57%2037%2053%2048%2056%2060%20Z%22%2F%3E%3Cpath%20d%3D%22M31%2064%20h38%20l-3.5%2021%20a4%204%200%200%201-4%203.5%20h-23%20a4%204%200%200%201-4-3.5%20Z%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23D6457A%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M41%2038%20C37%2024%2038%2011%2044%208%20C50%2011%2049%2025%2048%2038%22%2F%3E%3Cpath%20d%3D%22M57%2038%20C57%2021%2059%209%2067%207%20L77%207%20C78%2012%2073%2015%2068%2014%20C64%2021%2063%2029%2063%2038%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2261%22%20r%3D%2225%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2258%22%20r%3D%222.6%22%20fill%3D%22%23D6457A%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2258%22%20r%3D%222.6%22%20fill%3D%22%23D6457A%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M45%2068%20q5%204%2010%200%22%2F%3E%3Cpath%20d%3D%22M27%2063%20h7%20M66%2063%20h7%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23478CC6%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2011%20C30%2011%2021%2031%2021%2052%20C21%2074%2034%2089%2050%2089%20C66%2089%2079%2074%2079%2052%20C79%2031%2070%2011%2050%2011%20Z%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2255%22%20rx%3D%2219%22%20ry%3D%2221%22%2F%3E%3Cellipse%20cx%3D%2242%22%20cy%3D%2252%22%20rx%3D%224%22%20ry%3D%227%22%2F%3E%3Cellipse%20cx%3D%2258%22%20cy%3D%2252%22%20rx%3D%224%22%20ry%3D%227%22%2F%3E%3Cpath%20d%3D%22M45%2071%20q5%203%2010%200%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23B03A8C%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M34%2045%20a16%2011%200%200%201%2032%200%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2249%22%20rx%3D%2227%22%20ry%3D%227.5%22%2F%3E%3Cpath%20d%3D%22M37%2059%20l-3%207%20M50%2060%20v7%20M63%2059%20l3%207%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2238%22%20r%3D%222.4%22%20fill%3D%22%23B03A8C%22%20stroke%3D%22none%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23EF8F2C%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M55%2022%20c3-9%2015-8%2014%201%20c-1%207-9%208-12%203%22%2F%3E%3Cpath%20d%3D%22M35%2036%20l-4-10%2010%205%20M65%2036%20l4-10-10%205%22%2F%3E%3Cpath%20d%3D%22M24%2060%20a10%2010%200%200%201%203-18%20a13%2013%200%200%201%2023-7%20a12%2012%200%200%201%2020%207%20a10%2010%200%200%201%206%2018%20q-3%209-10%203%20q-4%208-11%202%20q-5%207-11%200%20q-6%206-11-2%20q-6%205-9-3%20Z%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2252%22%20r%3D%222.6%22%20fill%3D%22%23EF8F2C%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2258%22%20cy%3D%2252%22%20r%3D%222.6%22%20fill%3D%22%23EF8F2C%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M46%2060%20q4%203%208%200%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%2314919B%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M33%2052%20a17%2013%200%200%201%2034%200%22%2F%3E%3Cpath%20d%3D%22M40%2054%20q-3%209%200%2017%20M50%2055%20q-3%209%200%2016%20M60%2054%20q-3%209%200%2017%22%2F%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2244%22%20r%3D%222.4%22%20fill%3D%22%2314919B%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2244%22%20r%3D%222.4%22%20fill%3D%22%2314919B%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M46%2049%20q4%203%208%200%22%2F%3E%3C%2Fsvg%3E");
+  --wob:255px 18px 225px 18px/18px 225px 18px 255px;
+  --wob2:18px 225px 18px 255px/225px 18px 255px 18px;
+  --wobs:60px 10px 55px 10px/10px 55px 10px 60px;
+  --hand:"Zhi Mang Xing","Ma Shan Zheng","PingFang SC","Microsoft YaHei",sans-serif;
+  --handkr:"Gaegu","Nanum Pen Script","Noto Sans KR",sans-serif;
+  --sans:"Noto Sans SC","Noto Sans KR","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+
+/* ---------- 2. tokens: dark ---------- */
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout),
+body.photocard-layout.dark {
+  --paper:#1C1830; --paper2:#251F3E; --card:#262040;
+  --sheet:#262040; --sheet-strong:#2E2750;
+  --ink:#F0EADA; --ink-2:#F0EADA; --text:#F0EADA;
+  --sub:#BDB6A2; --muted:#BDB6A2; --faint:#8E8875;
+  --hair:#38315A; --hair2:#4C4376;
+  --line:rgba(240,234,218,.16);
+  --dot:rgba(240,234,218,.06);
+  --shadow:5px 7px 0 rgba(0,0,0,.45);
+  --shadow-sm:3px 4px 0 rgba(0,0,0,.4);
+  --gold:#C09318; --golddot:#D3A72D;
+  --accent:#B79CED; --accent-2:#7FB3E0;
+  --bg:#1C1830; --field:#262040; --panel:#262040; --media:#2E2750;
+  --dock:#262040; --dock-text:#F0EADA;
+  --mobile-bg:#1C1830; --mobile-surface:#262040; --mobile-ink:#F0EADA; --mobile-muted:#BDB6A2;
+  --mobile-line:rgba(240,234,218,.16); --mobile-accent:#B79CED; --mobile-selected:#38315A;
+  --lyric-active:#B79CED;
+  --dd-mascots:
+    url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23B79CED%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2235%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2235%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2256%22%20r%3D%2228%22%2F%3E%3Cpath%20d%3D%22M50%2028%20L42%2076%20M50%2028%20L58%2076%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2253%22%20r%3D%222.6%22%20fill%3D%22%23B79CED%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2253%22%20r%3D%222.6%22%20fill%3D%22%23B79CED%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M45%2067%20q5%204%2010%200%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%237BC8A4%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2060%20C42%2048%2042%2037%2050%2027%20C58%2037%2058%2048%2050%2060%20Z%22%2F%3E%3Cpath%20d%3D%22M44%2060%20C33%2054%2029%2044%2032%2033%20C43%2037%2047%2048%2044%2060%20Z%22%2F%3E%3Cpath%20d%3D%22M56%2060%20C67%2054%2071%2044%2068%2033%20C57%2037%2053%2048%2056%2060%20Z%22%2F%3E%3Cpath%20d%3D%22M31%2064%20h38%20l-3.5%2021%20a4%204%200%200%201-4%203.5%20h-23%20a4%204%200%200%201-4-3.5%20Z%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23F08BB0%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M41%2038%20C37%2024%2038%2011%2044%208%20C50%2011%2049%2025%2048%2038%22%2F%3E%3Cpath%20d%3D%22M57%2038%20C57%2021%2059%209%2067%207%20L77%207%20C78%2012%2073%2015%2068%2014%20C64%2021%2063%2029%2063%2038%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2261%22%20r%3D%2225%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2258%22%20r%3D%222.6%22%20fill%3D%22%23F08BB0%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2258%22%20r%3D%222.6%22%20fill%3D%22%23F08BB0%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M45%2068%20q5%204%2010%200%22%2F%3E%3Cpath%20d%3D%22M27%2063%20h7%20M66%2063%20h7%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%237FB3E0%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2011%20C30%2011%2021%2031%2021%2052%20C21%2074%2034%2089%2050%2089%20C66%2089%2079%2074%2079%2052%20C79%2031%2070%2011%2050%2011%20Z%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2255%22%20rx%3D%2219%22%20ry%3D%2221%22%2F%3E%3Cellipse%20cx%3D%2242%22%20cy%3D%2252%22%20rx%3D%224%22%20ry%3D%227%22%2F%3E%3Cellipse%20cx%3D%2258%22%20cy%3D%2252%22%20rx%3D%224%22%20ry%3D%227%22%2F%3E%3Cpath%20d%3D%22M45%2071%20q5%203%2010%200%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23D68AC2%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M34%2045%20a16%2011%200%200%201%2032%200%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2249%22%20rx%3D%2227%22%20ry%3D%227.5%22%2F%3E%3Cpath%20d%3D%22M37%2059%20l-3%207%20M50%2060%20v7%20M63%2059%20l3%207%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2238%22%20r%3D%222.4%22%20fill%3D%22%23D68AC2%22%20stroke%3D%22none%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23F5B95F%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M55%2022%20c3-9%2015-8%2014%201%20c-1%207-9%208-12%203%22%2F%3E%3Cpath%20d%3D%22M35%2036%20l-4-10%2010%205%20M65%2036%20l4-10-10%205%22%2F%3E%3Cpath%20d%3D%22M24%2060%20a10%2010%200%200%201%203-18%20a13%2013%200%200%201%2023-7%20a12%2012%200%200%201%2020%207%20a10%2010%200%200%201%206%2018%20q-3%209-10%203%20q-4%208-11%202%20q-5%207-11%200%20q-6%206-11-2%20q-6%205-9-3%20Z%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2252%22%20r%3D%222.6%22%20fill%3D%22%23F5B95F%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2258%22%20cy%3D%2252%22%20r%3D%222.6%22%20fill%3D%22%23F5B95F%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M46%2060%20q4%203%208%200%22%2F%3E%3C%2Fsvg%3E"),
+       url("data:image/svg+xml,%3Csvg%20opacity%3D%220.20%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%237FC8C8%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M33%2052%20a17%2013%200%200%201%2034%200%22%2F%3E%3Cpath%20d%3D%22M40%2054%20q-3%209%200%2017%20M50%2055%20q-3%209%200%2016%20M60%2054%20q-3%209%200%2017%22%2F%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2244%22%20r%3D%222.4%22%20fill%3D%22%237FC8C8%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2244%22%20r%3D%222.4%22%20fill%3D%22%237FC8C8%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M46%2049%20q4%203%208%200%22%2F%3E%3C%2Fsvg%3E");
+}
+
+/* ---------- 3. page paper: dot grid + scattered mascot line-art ---------- */
+body {
+  background-color:var(--paper) !important;
+  background-image:
+    radial-gradient(var(--dot) 1.1px, transparent 1.3px),
+    var(--dd-mascots);
+  background-size:26px 26px, 76px 76px, 64px 64px, 72px 72px, 68px 68px, 60px 60px, 70px 70px, 62px 62px;
+  background-position:0 0, 3% 10%, 92% 4%, 85% 78%, 6% 82%, 48% 4%, 96% 45%, 2% 48%;
+  background-repeat:repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+  background-attachment:scroll, fixed, fixed, fixed, fixed, fixed, fixed, fixed;
+  color:var(--ink);
+  font-family:var(--sans);
+}
+/* neutralise the old photo backgrounds (they sat on body::before/::after) */
+body::before, body::after { background-image:none !important; }
+/* the music app forces its own background with !important; match it */
+html body:has(.app>.top) {
+  background-color:var(--paper) !important;
+  background-image:radial-gradient(var(--dot) 1.1px, transparent 1.3px), var(--dd-mascots) !important;
+  background-size:26px 26px, 76px 76px, 64px 64px, 72px 72px, 68px 68px, 60px 60px, 70px 70px, 62px 62px !important;
+  background-position:0 0, 3% 10%, 92% 4%, 85% 78%, 6% 82%, 48% 4%, 96% 45%, 2% 48% !important;
+  background-repeat:repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat !important;
+  color:var(--ink) !important;
+}
+
+/* ---------- 4. base type ---------- */
+h1, h2, h3, .homeDaysHead h2, .songhead h2, #queueTitle, .detailDialog h2 {
+  font-family:var(--hand);
+  color:var(--ink);
+  letter-spacing:.02em;
+}
+h1 { font-size:34px; line-height:1.15; }
+h2 { font-size:26px; line-height:1.2; }
+h1, h2 { transform:rotate(-.6deg); }
+a { color:var(--accent); }
+::selection { background:var(--note-y); color:var(--ink); }
+:focus-visible { outline:3px solid var(--lilac); outline-offset:2px; }
+
+/* ---------- 5. buttons / inputs / selects ---------- */
+button, input, select, textarea { font-family:var(--sans); color:var(--ink); }
+button {
+  background:var(--card);
+  border:2.5px solid var(--ink);
+  border-radius:var(--wobs);
+  box-shadow:var(--shadow-sm);
+  min-height:40px;
+}
+button:hover { transform:translateY(-1px); }
+button:active { transform:translate(2px,2px); box-shadow:1px 1px 0 rgba(56,49,42,.18); }
+input[type="search"], input[type="text"], select, textarea {
+  background:var(--field);
+  border:2.5px solid var(--ink);
+  border-radius:var(--wobs);
+  box-shadow:var(--shadow-sm);
+}
+input::placeholder { color:var(--faint); }
+
+/* ---------- 6. nav + headers ---------- */
+#bottomNav, .topbar, .app .top {
+  background:var(--card) !important;
+  border-bottom:2.5px solid var(--ink);
+  box-shadow:0 3px 0 rgba(56,49,42,.12);
+}
+#bottomNav button, .topbar a, .topbar button { color:var(--ink); }
+#bottomNav button.is-active, .nav button.active { color:var(--accent); }
+.topbar { border-bottom:2.5px solid var(--ink); }
+.homeMusicHeader, .app .top { border-bottom:2.5px solid var(--ink); }
+.homeMusicLogo, .app .logo { border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm); }
+
+/* ---------- 7. layered paper sheets (cards that can show protruding sheets) ---------- */
+.homeDateCard, .homeDays, .tour-entry, .side, .campaign, .stats, .progress-panel, .record-card {
+  position:relative;
+  z-index:0;
+  background:var(--card);
+  border:2.5px solid var(--ink);
+  border-radius:var(--wob);
+  box-shadow:var(--shadow);
+}
+.homeDateCard::before, .homeDays::before, .tour-entry::before, .side::before,
+.campaign::before, .stats::before, .progress-panel::before, .record-card::before,
+.homeDateCard::after, .homeDays::after, .tour-entry::after, .side::after,
+.campaign::after, .stats::after, .progress-panel::after, .record-card::after {
+  content:""; position:absolute; inset:0;
+  border:2.5px solid var(--ink); border-radius:var(--wob2);
+}
+.homeDateCard::before, .homeDays::before, .tour-entry::before, .side::before,
+.campaign::before, .stats::before, .progress-panel::before, .record-card::before {
+  background-color:var(--sheet1,#FBD3E0);
+  background-image:url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%238E6BD8%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2235%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2235%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2256%22%20r%3D%2228%22%2F%3E%3Cpath%20d%3D%22M50%2028%20L42%2076%20M50%2028%20L58%2076%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2253%22%20r%3D%222.6%22%20fill%3D%22%238E6BD8%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2253%22%20r%3D%222.6%22%20fill%3D%22%238E6BD8%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M45%2067%20q5%204%2010%200%22%2F%3E%3C%2Fsvg%3E");
+  background-size:56px 56px; background-position:right 10px bottom 8px; background-repeat:no-repeat;
+  transform:rotate(-1.4deg) translate(-8px,7px); z-index:-1;
+}
+.homeDateCard::after, .homeDays::after, .tour-entry::after, .side::after,
+.campaign::after, .stats::after, .progress-panel::after, .record-card::after {
+  background-color:var(--sheet2,#CFE4F7);
+  background-image:url("data:image/svg+xml,%3Csvg%20opacity%3D%220.14%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23D6457A%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M41%2038%20C37%2024%2038%2011%2044%208%20C50%2011%2049%2025%2048%2038%22%2F%3E%3Cpath%20d%3D%22M57%2038%20C57%2021%2059%209%2067%207%20L77%207%20C78%2012%2073%2015%2068%2014%20C64%2021%2063%2029%2063%2038%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2261%22%20r%3D%2225%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2258%22%20r%3D%222.6%22%20fill%3D%22%23D6457A%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2259%22%20cy%3D%2258%22%20r%3D%222.6%22%20fill%3D%22%23D6457A%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M45%2068%20q5%204%2010%200%22%2F%3E%3Cpath%20d%3D%22M27%2063%20h7%20M66%2063%20h7%22%2F%3E%3C%2Fsvg%3E");
+  background-size:52px 52px; background-position:left 10px bottom 10px; background-repeat:no-repeat;
+  transform:rotate(1.5deg) translate(8px,4px); z-index:-2;
+}
+/* per-section sheet colours (rotate pink / blue / yellow / violet) */
+.homeDateCard { --sheet1:#E3D9F7; --sheet2:#FBD3E0; }
+.homeDays { --sheet1:#FCE9A8; --sheet2:#E3D9F7; }
+.tour-entry { --sheet1:#CFE4F7; --sheet2:#FCE9A8; overflow:visible; }
+.side { --sheet1:#FBD3E0; --sheet2:#D8EECD; }
+.campaign { --sheet1:#D8EECD; --sheet2:#CFE4F7; }
+.stats { --sheet1:#CFE4F7; --sheet2:#FCE9A8; }
+.progress-panel { --sheet1:#E3D9F7; --sheet2:#FBD3E0; }
+.record-card { --sheet1:#FCE9A8; --sheet2:#D8EECD; }
+/* dark mode: layered papers go dark-muted so they sit on dark paper */
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .homeDateCard,
+body.photocard-layout.dark .homeDateCard { --sheet1:#3A2E52; --sheet2:#4A2E3E; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .homeDays,
+body.photocard-layout.dark .homeDays { --sheet1:#4A3F22; --sheet2:#3A2E52; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .tour-entry,
+body.photocard-layout.dark .tour-entry { --sheet1:#2A3A4E; --sheet2:#4A3F22; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .side,
+body.photocard-layout.dark .side { --sheet1:#4A2E3E; --sheet2:#2E4030; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .campaign,
+body.photocard-layout.dark .campaign { --sheet1:#2E4030; --sheet2:#2A3A4E; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .stats,
+body.photocard-layout.dark .stats { --sheet1:#2A3A4E; --sheet2:#4A3F22; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .progress-panel,
+body.photocard-layout.dark .progress-panel { --sheet1:#3A2E52; --sheet2:#4A2E3E; }
+body:not(.theme-light):not(.light):not(.dark):not(.photocard-layout) .record-card,
+body.photocard-layout.dark .record-card { --sheet1:#4A3F22; --sheet2:#2E4030; }
+
+/* ---------- 8. home tiles (photo stays; chunky sticker frame) ---------- */
+.collectionTile {
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wob) !important;
+  box-shadow:var(--shadow) !important;
+  background-color:var(--card);
+  font-family:var(--hand);
+  font-size:24px !important;
+  color:var(--ink);
+}
+.collectionTile:nth-child(odd) { transform:rotate(-1deg); }
+.collectionTile:nth-child(even) { transform:rotate(1deg); }
+.collectionTile:hover { transform:rotate(0deg) translateY(-2px); }
+.homePortraitButton img, .homeMusicLogo {
+  border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm);
+}
+.homeDateCard time { font-family:var(--hand); color:var(--ink); }
+
+/* ---------- 9. music app ---------- */
+.app .search {
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wobs) !important;
+  box-shadow:var(--shadow-sm) !important;
+  background:var(--card) !important;
+}
+.app .search::after { display:none; }
+.tabs button { border:2.5px solid transparent; border-radius:var(--wobs); }
+.tabs button.active { background:var(--note-v); color:var(--accent); border-color:var(--ink); box-shadow:var(--shadow-sm); }
+.tour-entry {
+  background:var(--card);
+  border:2.5px solid var(--ink);
+  border-radius:var(--wob);
+  box-shadow:var(--shadow);
+  color:var(--ink);
+}
+.tour-entry strong { font-family:var(--hand); font-size:24px; color:var(--ink); }
+.tour-entry__eyebrow { color:var(--accent); font-family:var(--handkr); letter-spacing:2px; }
+.tour-entry__countdown { color:var(--accent); }
+.tour-entry__countdown b { color:var(--pink); }
+/* song / album art: sticker frame, no extra overlay */
+.art, .shelf img, .maincover {
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wobs) !important;
+  box-shadow:var(--shadow-sm) !important;
+}
+.card.selected .art { box-shadow:0 0 0 3px var(--lilac), var(--shadow-sm) !important; }
+.side { padding:24px; }
+.side.open::before, .side.open::after { display:none; }
+
+.side .eyebrow { color:var(--gold); font-family:var(--handkr); letter-spacing:2px; }
+.songhead h2 { font-family:var(--hand); }
+.lyrics .verse.is-active, .lyrics .verse.active { color:var(--accent); font-weight:700; }
+/* mini player + dock nav: sticker bar */
+.dock .mini, .dock .nav {
+  background:var(--card) !important;
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wob) !important;
+  box-shadow:var(--shadow) !important;
+}
+.dock .mini img { border:2px solid var(--ink); border-radius:8px; }
+.icon.play { background:var(--purple) !important; color:#fff; border:2.5px solid var(--ink); box-shadow:var(--shadow-sm); }
+.nav button.active { color:var(--accent); }
+.nav-indicator { background:var(--note-v) !important; box-shadow:inset 0 1px 1px rgba(255,255,255,.9), var(--shadow-sm) !important; }
+/* queue + track-action sheets */
+.queue-panel, .track-action-panel {
+  background:var(--card) !important;
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wob) !important;
+  box-shadow:var(--shadow) !important;
+}
+.toast { background:var(--note-y) !important; color:var(--ink) !important; border:2.5px solid var(--ink) !important; border-radius:var(--wobs) !important; box-shadow:var(--shadow-sm) !important; }
+
+/* ---------- 10. screen / merch cards (overflow:hidden: no protruding sheets) ---------- */
+.screenCard, .merchCard, .officialVideoCard {
+  background:var(--card) !important;
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wob) !important;
+  box-shadow:var(--shadow) !important;
+  backdrop-filter:none !important;
+}
+.screenCard:nth-child(odd), .merchCard:nth-child(odd), .officialVideoCard:nth-child(odd) { transform:rotate(-.5deg); }
+.screenCard:nth-child(even), .merchCard:nth-child(even), .officialVideoCard:nth-child(even) { transform:rotate(.5deg); }
+.screenCard:hover, .merchCard:hover, .officialVideoCard:hover { transform:rotate(0deg) translateY(-2px); }
+.screenCard__cover, .merchCard__cover, .officialVideoCard__cover { border-bottom:2.5px solid var(--ink); }
+.screenCard h3, .merchCard h3, .officialVideoCard h3 { font-family:var(--hand); color:var(--ink); }
+.officialCategoryCard {
+  background:var(--card) !important;
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wob) !important;
+  box-shadow:var(--shadow-sm) !important;
+}
+.listMoreButton {
+  background:var(--note-y);
+  border:2.5px solid var(--ink);
+  border-radius:var(--wobs);
+  box-shadow:var(--shadow-sm);
+  font-family:var(--hand);
+  font-size:18px;
+}
+.sectionHead h2, .catalog__head h2 { font-family:var(--hand); }
+
+/* ---------- 11. photocards ---------- */
+.photocard-layout .topbar { background:var(--card); }
+.photocard-layout .intro h1 { font-family:var(--hand); }
+.photocard-layout .stats > div {
+  background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm);
+}
+.photocard-layout .collections button, .photocard-layout .collections a {
+  border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm); background:var(--card); color:var(--ink);
+}
+.photocard-layout .collections button[aria-pressed="true"] { background:var(--note-v); color:var(--accent); }
+.photocard-layout .filters { background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wob); box-shadow:var(--shadow); padding:16px; }
+.photocard-layout .grid .card {
+  background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm); padding:8px;
+}
+.photocard-layout .grid .card:nth-child(odd) { transform:rotate(-.8deg); }
+.photocard-layout .grid .card:nth-child(even) { transform:rotate(.8deg); }
+.photocard-layout .art img, .photocard-layout .image-pane img { border:2px solid var(--ink); }
+.photocard-layout .more {
+  background:var(--note-y); border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm); font-family:var(--hand); font-size:18px;
+}
+.photocard-layout #detail {
+  background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wob); box-shadow:var(--shadow); color:var(--ink);
+}
+.photocard-layout #detail h2 { font-family:var(--hand); }
+
+/* ---------- 12. wardrobe / endorsements / merch-archive ---------- */
+.show {
+  background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wob); box-shadow:var(--shadow);
+}
+.show:nth-child(odd) { transform:rotate(-.5deg); }
+.show:nth-child(even) { transform:rotate(.5deg); }
+.show-photos img { border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm); }
+.campaign-name { font-family:var(--hand); font-size:19px; }
+.campaign-arrow { color:var(--accent); }
+#directory input#search, #merchPage input {
+  background:var(--field); border:2.5px solid var(--ink); border-radius:var(--wobs); box-shadow:var(--shadow-sm);
+}
+#detail { background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wob); box-shadow:var(--shadow); }
+#viewer { background:var(--card); border:2.5px solid var(--ink); border-radius:var(--wob); box-shadow:var(--shadow); color:var(--ink); }
+#viewer img { border:2.5px solid var(--ink); border-radius:var(--wobs); }
+.merch-breadcrumb a { color:var(--accent); }
+
+/* ---------- 13. dialogs ---------- */
+.lyricsDialog, .detailDialog {
+  background:var(--card) !important;
+  border:2.5px solid var(--ink) !important;
+  border-radius:var(--wob) !important;
+  box-shadow:var(--shadow) !important;
+  color:var(--ink);
+}
+.dialogCloseButton { border:2.5px solid var(--ink); border-radius:50%; box-shadow:var(--shadow-sm); }
+
+/* ---------- 14. responsive ---------- */
+@media (max-width: 740px) {
+  h1 { font-size:28px; }
+  h2 { font-size:22px; }
+  .collectionTile { font-size:19px !important; min-height:108px; }
+  .homeDateCard::before, .homeDays::before, .tour-entry::before, .side::before,
+  .campaign::before, .stats::before, .progress-panel::before, .record-card::before {
+    transform:rotate(-1deg) translate(-4px,4px);
+  }
+  .homeDateCard::after, .homeDays::after, .tour-entry::after, .side::after,
+  .campaign::after, .stats::after, .progress-panel::after, .record-card::after {
+    transform:rotate(1deg) translate(4px,3px);
+  }
+  body {
+    background-size:22px 22px, 58px 58px, 50px 50px, 56px 56px, 52px 52px, 48px 48px, 54px 54px, 50px 50px;
+  }
+  .app .layout { gap:18px; }
+  .dock .mini, .dock .nav { border-radius:22px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
