@@ -131,6 +131,59 @@ jobs:
           ]:
               urls.add("assets/wardrobe/" + name)
 
+          # --- 8. merch detail JSONs (dist/data/merch-details/*.json) ---
+          # merch-archive.html embeds a merchIndex listing every item's detail file.
+          # Fetch each detail JSON, then collect the asset images it references.
+          try:
+              with open("dist/merch-archive.html", encoding="utf-8") as f:
+                  html = f.read()
+              m = re.search(r'id="merchIndex"[^>]*>(.*?)</script>', html, re.S)
+              idx = json.loads(m.group(1))
+              detail_names = []
+              for cat in idx:
+                  for item in cat.get("items", []):
+                      d = item.get("detail")
+                      if d:
+                          detail_names.append(d)
+              print("merch detail files listed:", len(detail_names))
+              got = 0
+              for name in detail_names:
+                  dest = os.path.join("dist/data/merch-details", name)
+                  if os.path.exists(dest) and os.path.getsize(dest) > 0:
+                      got += 1
+                      continue
+                  os.makedirs(os.path.dirname(dest), exist_ok=True)
+                  try:
+                      body = fetch(BASE + "/data/merch-details/" + name)
+                      with open(dest, "wb") as out:
+                          out.write(body)
+                      got += 1
+                  except Exception as e:
+                      print("merch-detail FAILED", name, e)
+              print("merch detail JSONs present:", got)
+              # collect asset images referenced inside the detail JSONs
+              apat = re.compile(r"assets/[A-Za-z0-9._\-/]+?\.(?:jpg|jpeg|png|webp|gif|avif)")
+              for path in glob.glob("dist/data/merch-details/*.json"):
+                  try:
+                      with open(path, encoding="utf-8", errors="ignore") as f:
+                          for mm in apat.finditer(f.read()):
+                              urls.add(mm.group(0))
+                  except Exception:
+                      pass
+          except Exception as e:
+              print("merch-details fetch failed", e)
+
+          # --- 9. merch-archive.json (data file) ---
+          try:
+              dest = "dist/data/merch-archive.json"
+              if not (os.path.exists(dest) and os.path.getsize(dest) > 0):
+                  body = fetch(BASE + "/data/merch-archive.json")
+                  with open(dest, "wb") as out:
+                      out.write(body)
+                  print("merch-archive.json ok")
+          except Exception as e:
+              print("merch-archive.json FAILED", e)
+
           ok = 0
           fail = []
           for rel in sorted(urls):
@@ -190,7 +243,9 @@ jobs:
             exit 1
           }
           push_batch "Restore wardrobe/endorsements data from live site" dist/data/wardrobe-shows.json dist/data/wardrobe-photos.json dist/data/endorsements.json
+          push_batch "Restore merch detail data from live site" dist/data/merch-details dist/data/merch-archive.json
           push_batch "Restore wardrobe images from live site" dist/assets/wardrobe
           push_batch "Restore endorsement images from live site" dist/assets/endorsements
+          push_batch "Restore merch archive images from live site" dist/assets/merch-archive dist/assets/merch-thumbs
           push_batch "Restore photocard scans/thumbs from live site" dist/assets/photocards
           push_batch "Restore remaining site assets from live site" dist/assets
