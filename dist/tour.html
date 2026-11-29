@@ -213,17 +213,17 @@ textarea#itinerary{width:100%;min-height:180px;border:2px solid var(--line);bord
   <main id="panels"></main>
   <p class="foot">
     票价为 2024 年票价表（人民币按表内换算价），2027 年票价、开售时间与购票渠道均未公布，以官方为准。<br>
-    机票为 2026-11-28 查到的太原往返最便宜含税价，仅供参考，实际以出票时为准。汇率每天刷新，页面数字为 2026-11-28 快照。<br>
+    机票为 2026-11-29 查到的太原往返最便宜含税价，仅供参考，实际以出票时为准。汇率每天刷新，页面数字为 2026-11-29 快照。<br>
     本页为静态规划页，填的内容刷新即清空，改好请先复制行程单。
   </p>
 </div>
 <script>
 "use strict";
 
-/* ---------- data (2026-11-28 verified; do not invent) ---------- */
-/* exchange rates snapshot 2026-11-28: 1 unit foreign = CNY */
-var RATES = {THB:0.1956, PHP:0.1046, TWD:0.2021, AUD:4.72, SGD:5.166, MYR:1.618, JPY:0.0419, HKD:0.8505, IDR:0.000363, CNY:1};
-var RATE_DATE = "2026-11-28";
+/* ---------- data (2026-11-29 verified; do not invent) ---------- */
+/* exchange rates snapshot 2026-11-29: 1 unit foreign = CNY */
+var RATES = {THB:0.1966, PHP:0.1047, TWD:0.2024, AUD:4.441, SGD:5.172, MYR:1.620, JPY:0.0418, HKD:0.8526, IDR:0.000364, CNY:1};
+var RATE_DATE = "2026-11-29";
 var CURRENCIES = [["THB","泰铢 THB"],["PHP","比索 PHP"],["TWD","新台币 TWD"],["AUD","澳元 AUD"],["SGD","新元 SGD"],["MYR","马币 MYR"],["JPY","日元 JPY"],["HKD","港币 HKD"],["IDR","印尼盾 IDR"],["CNY","人民币 CNY"]];
 
 /* ticket tiers from the 2024 table Uaena sent (local price -> CNY as printed) */
@@ -238,55 +238,55 @@ var STOPS = [
  {id:"bulacan", city:"布拉干", en:"BULACAN", country:"菲律宾", dates:"2027-01-30 ~ 01-31", days:"周五、六", shows:2,
   venue:"Philippine Sports Stadium", first:"2027-01-30T19:00:00+08:00", last:"2027-01-31T19:00:00+08:00",
   record:"马尼拉都会区外场 · 菲律宾体育场",
-  flight:{price:3056, note:"2026-11-28 查 · 太原往返最便宜 ¥3,056，厦航经厦门", out:"2027-01-29", back:"2027-02-01"},
+  flight:{price:2864, note:"2026-11-29 查 · 太原往返最便宜 ¥2,864，南航经广州", out:"2027-01-29", back:"2027-02-01"},
   tiers:[["12,000₱",1255.2],["10,500₱",1098.3],["9,000₱",941.4],["8,500₱",889.1],["8,000₱",836.8],["7,500₱",784.5],["6,500₱",679.9],["5,500₱",575.3],["4,500₱",470.7],["3,500₱",366.1],["2,500₱",261.5]],
   entry:["菲律宾现金要求待查（未核实）。","护照有效期 6 个月以上。"]},
  {id:"kaohsiung", city:"高雄", en:"KAOHSIUNG", country:"台湾", dates:"2027-02-13 ~ 02-14", days:"周六、日", shows:2,
   venue:"Kaohsiung National Stadium", first:"2027-02-13T19:00:00+08:00", last:"2027-02-14T19:00:00+08:00",
   record:"IU 自己说：主办也推荐了高雄",
-  flight:{price:null, note:"机票待查", out:"2027-02-12", back:"2027-02-15"},
+  flight:{price:4846, note:"2026-11-29 查 · 太原往返最便宜 ¥4,846，吉祥+长荣经上海", out:"2027-02-12", back:"2027-02-15"},
   tiers:null,
   entry:["赴台签注待查（未核实）。","往来台湾通行证 + 签注，提前办。"]},
  {id:"sydney", city:"悉尼", en:"SYDNEY", country:"澳大利亚", dates:"2027-02-27", days:"周六 · 单场", shows:1,
   venue:"ENGIE Stadium", first:"2027-02-27T19:00:00+11:00", last:"2027-02-27T19:00:00+11:00",
   record:"澳洲唯一一场",
-  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-02-26", back:"2027-02-28"},
+  flight:{price:3724, note:"2026-11-29 查 · 太原往返最便宜 ¥3,724，南航经广州", out:"2027-02-26", back:"2027-02-28"},
   tiers:null,
   entry:["澳大利亚需办访客签证（600 类），提前办。","2 月底为悉尼夏末，注意防晒补水。"]},
  {id:"singapore", city:"新加坡", en:"SINGAPORE", country:"新加坡", dates:"2027-03-06 ~ 03-07", days:"周六、日", shows:2,
   venue:"National Stadium", first:"2027-03-06T19:00:00+08:00", last:"2027-03-07T19:00:00+08:00",
   record:"国家体育场",
-  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-03-05", back:"2027-03-08"},
+  flight:{price:2040, note:"2026-11-29 查 · 太原往返最便宜 ¥2,040，吉祥经上海", out:"2027-03-05", back:"2027-03-08"},
   tiers:[["S$298",1540.24],["S$278",1436.87],["S$248",1281.81],["S$228",1178.44],["S$178",920.01]],
   entry:["新加坡免签（中国护照）。","入境卡 SG Arrival Card，行前 3 天内网上填。"]},
  {id:"kl", city:"吉隆坡", en:"KUALA LUMPUR", country:"马来西亚", dates:"2027-03-27 ~ 03-28", days:"周六、日", shows:2,
   venue:"TM Stadium Nasional", first:"2027-03-27T19:00:00+08:00", last:"2027-03-28T19:00:00+08:00",
   record:"国家体育场（武吉加里尔）",
-  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-03-26", back:"2027-03-29"},
+  flight:{price:2131, note:"2026-11-29 查 · 太原往返最便宜 ¥2,131，山航经厦门", out:"2027-03-26", back:"2027-03-29"},
   tiers:[["RM 949",1536.05],["RM 779",1260.89],["RM 699",1131.4],["RM 599",969.54],["RM 499",807.68],["RM 399",645.82]],
   entry:["马来西亚免签（中国护照，停留不超 30 天）。","入境卡 MDAC，行前 3 天内网上填。"]},
  {id:"tokyo", city:"东京", en:"TOKYO", country:"日本", dates:"2027-04-07 ~ 04-08", days:"周三、四", shows:2,
   venue:"Tokyo Dome", first:"2027-04-07T19:00:00+09:00", last:"2027-04-08T19:00:00+09:00",
   record:"首个在东京巨蛋开个唱的韩国女 Solo",
-  flight:{price:null, note:"2026-11-28 查价为美元换算价，数额待核对", out:"2027-04-06", back:"2027-04-09"},
+  flight:{price:3914, note:"2026-11-29 查 · 太原往返最便宜 ¥3,914（羽田），国航+全日空经北京", out:"2027-04-06", back:"2027-04-09"},
   tiers:[["15,000 JPY",627.96]],
   entry:["日本需办签证，提前办。","东京巨蛋工作日场次多，留意开场时间。"]},
  {id:"taipei", city:"台北", en:"TAIPEI", country:"台湾", dates:"2027-04-17 ~ 04-18", days:"周六、日", shows:2,
   venue:"Taipei Dome", first:"2027-04-17T19:00:00+08:00", last:"2027-04-18T19:00:00+08:00",
   record:"台北大巨蛋",
-  flight:{price:2430, note:"2026-11-28 查 · 太原往返最便宜 ¥2,430", out:"2027-04-16", back:"2027-04-19"},
+  flight:{price:2711, note:"2026-11-29 查 · 太原往返最便宜 ¥2,711，厦航经厦门（返程改松山可 ¥2,422）", out:"2027-04-16", back:"2027-04-19"},
   tiers:[["NT$6,800",1374.28],["NT$5,800",1172.18],["NT$3,800",767.98],["NT$3,200",646.72],["NT$800",161.68]],
   entry:["赴台签注待查（未核实）。","往来台湾通行证 + 签注，提前办。"]},
  {id:"hongkong", city:"香港", en:"HONG KONG", country:"中国香港", dates:"2027-04-24 ~ 04-25", days:"周六、日", shows:2,
   venue:"Kai Tak Stadium", first:"2027-04-24T19:00:00+08:00", last:"2027-04-25T19:00:00+08:00",
   record:"启德体育园",
-  flight:{price:2814, note:"2026-11-28 查 · 太原往返最便宜 ¥2,814，东航直飞", out:"2027-04-23", back:"2027-04-26"},
+  flight:{price:2830, note:"2026-11-29 查 · 太原往返最便宜 ¥2,830，东航经南京（直飞约 ¥2,950）", out:"2027-04-23", back:"2027-04-26"},
   tiers:[["HKD 1,680",1428.82],["HKD 1,480",1258.73],["HKD 980",833.48],["HKD 680",578.33]],
   entry:["往来港澳通行证 + 香港签注。","启德场馆较新，提前查好交通。"]},
  {id:"jakarta", city:"雅加达", en:"JAKARTA", country:"印度尼西亚", dates:"2027-05-08 ~ 05-09", days:"周六、日", shows:2,
   venue:"Jakarta International Stadium", first:"2027-05-08T19:00:00+07:00", last:"2027-05-09T19:00:00+07:00",
   record:"巡演收官站",
-  flight:{price:2311, note:"2026-11-28 查 · 太原往返最便宜 ¥2,311", out:"2027-05-07", back:"2027-05-10"},
+  flight:{price:2237, note:"2026-11-29 查 · 太原往返最便宜 ¥2,237，厦航经福州", out:"2027-05-07", back:"2027-05-10"},
   tiers:[["2,900,000Rp",1052.12],["2,700,000Rp",979.56],["1,900,000Rp",689.32],["1,500,000Rp",544.2],["1,100,000Rp",399.08]],
   entry:["印尼落地签 / 电子落地签 e-VOA，提前办。","5 月为雨季尾声，备雨具。"]}
 ];
@@ -557,7 +557,7 @@ return ''+
 '<button class="swap" onclick="swapConv()" title="互换">⇄</button>'+
 '</div>'+
 '<div class="conv-out" id="cvOut"></div>'+
-'<p class="note">汇率快照 '+RATE_DATE+'（1 单位外币 = 人民币）：泰铢 0.1956 · 比索 0.1046 · 新台币 0.2021 · 澳元 4.72 · 新元 5.166 · 马币 1.618 · 日元 0.0419 · 港币 0.8505 · 印尼盾 0.000363。每天刷新。</p>'+
+'<p class="note">汇率快照 '+RATE_DATE+'（1 单位外币 = 人民币）：泰铢 0.1966 · 比索 0.1047 · 新台币 0.2024 · 澳元 4.441 · 新元 5.172 · 马币 1.620 · 日元 0.0418 · 港币 0.8526 · 印尼盾 0.000364。每天刷新。</p>'+
 '<h3 class="hand" style="font-size:23px;margin-top:16px">我的行程单</h3>'+
 '<div class="btnrow"><button class="btn primary" onclick="buildItinerary()">生成行程单</button><button class="btn yellow" onclick="copyItinerary()">复制行程单</button><button class="btn" onclick="downloadItinerary()">下载行程单</button><button class="btn" onclick="exportJSON()">导出备份 JSON</button><label class="btn" style="cursor:pointer">导入备份 JSON<input type="file" accept="application/json" class="hidden" onchange="importJSON(this)"></label><button class="btn" onclick="resetAll()">恢复默认（只去曼谷）</button></div>'+
 '<textarea id="itinerary" readonly placeholder="点「生成行程单」，这里会出现完整行程，复制保存即可（本页是静态页，刷新会清空）。"></textarea>'+
