@@ -1,0 +1,93 @@
+{
+ "id": "album-256",
+ "title": "Love poem",
+ "year": "2019",
+ "summary": "2019 年迷你专辑《Love poem》，附写真册、随机小卡与书签等。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-256-detail-long.jpg",
+   "caption": "配置详情长图",
+   "type": "官方概念与详情",
+   "source": "http://www.musickorea.asia/storage/woo680821KR/www/prefix/product/2019/45/O/product.19294.157301522745719.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-256-detail-long.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-256-physical-contents.webp",
+   "caption": "实物内容展开",
+   "type": "官方概念与详情",
+   "source": "https://a.rimg.com.tw/s6/028/2cf/shizaimaichang/d/0c/22321806085388_714.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-256-physical-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-256-product-musickorea.jpg",
+   "caption": "商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.19294.175083141484468.jpg"
+  },
+  {
+   "image": "assets/local-albums/album-256-05-love-poem-83487317.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": "",
+   "preview": "assets/previews/local-albums/album-256-05-love-poem-83487317.webp"
+  },
+  {
+   "image": "assets/photocards/previews/cmlarotus001gju043evqcsnk-front.webp",
+   "caption": "Love Poem",
+   "type": "同款附卡预览",
+   "source": "https://biasroom.com/photocards/cmlarotus001gju043evqcsnk"
+  },
+  {
+   "image": "assets/photocards/previews/cmlarmjkl002ejo04l948dvfq-front.webp",
+   "caption": "Love Poem",
+   "type": "同款附卡预览",
+   "source": "https://biasroom.com/photocards/cmlarmjkl002ejo04l948dvfq"
+  },
+  {
+   "image": "assets/photocards/previews/cmlarjhai0005k004fvlb8igr-front.webp",
+   "caption": "Love Poem",
+   "type": "同款附卡预览",
+   "source": "https://biasroom.com/photocards/cmlarjhai0005k004fvlb8igr"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/f06693fb4a690851a65c977d.webp",
+   "caption": "Love Poem",
+   "type": "同款附卡扫描",
+   "source": "https://biasroom.com/photocards/cmh7i7rff002ol5047dk6fove",
+   "preview": "assets/previews/merch-archive/cardscans/f06693fb4a690851a65c977d.webp"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/f6154b3801fb07ae5f7fe986.webp",
+   "caption": "Love Poem",
+   "type": "同款附卡扫描",
+   "source": "https://biasroom.com/photocards/cmh7i7r5l002kl504l8w85njr",
+   "preview": "assets/previews/merch-archive/cardscans/f6154b3801fb07ae5f7fe986.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/album-256-physical-01.webp",
+   "caption": "Love poem专辑内容物展开：CD、写真与小卡（卖家实拍）",
+   "type": "实物图",
+   "source": "https://www.ebay.ph/sch/2329/i.html?_nkw=DVD",
+   "preview": "assets/previews/merch-archive/batch9/album-256-physical-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/album-256-physical-02.webp",
+   "caption": "Love poem专辑包装与附卡实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://pdpab.mui.or.id/?u=5277454032"
+  }
+ ],
+ "links": [],
+ "cardImage": "assets/local-albums/album-256-05-love-poem-83487317.jpg",
+ "details": {
+  "发售日期": "2019-11-18数字发行；实体MusicKorea标2019-11-21",
+  "发行厂牌": "Kakao M",
+  "配置清单": "写真册（日版零售标112P）、CD、小卡2种随机1、书签2种随机1、首批海报；尺寸140×190×12mm；条码8804775136351",
+  "官方价格": "MusicKorea零售价10.95美元（非官方价）",
+  "versions": "单一版本",
+  "not_found": "购买方式图未找到",
+  "规格": "Photo book 112p/W140×H190×T12mm；Photo card W55×H85mm（2types随机1）；Bookmark W40×H150mm（2types随机1）；Poster W420×H594mm（预售限定）",
+  "材质": "CD光盘、纸品（112P写真册、小卡、书签、首批海报）",
+  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质"
+ }
+}

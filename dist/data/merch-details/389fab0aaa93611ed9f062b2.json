@@ -1,0 +1,80 @@
+{
+ "id": "love-zone",
+ "title": "Love, Poem 韩国巡演 · UAENA ZONE 特典",
+ "year": "2019",
+ "summary": "按现场记录区分各场的会员特典。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/love-zone-physical-1.webp",
+   "caption": "Love, Poem UAENA ZONE LUCKY COUPON实物（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://dlfmadltkd.tistory.com/95",
+   "preview": "assets/previews/merch-archive/batch6/love-zone-physical-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/archive-bff96c870684402.webp",
+   "caption": "光州 · 周六场 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95",
+   "preview": "assets/previews/merch-archive/archive-bff96c870684402.webp"
+  },
+  {
+   "image": "assets/merch-archive/archive-f2c2e781b07eae4.webp",
+   "caption": "光州 · 周日场 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  },
+  {
+   "image": "assets/merch-archive/archive-c940a643a809632.webp",
+   "caption": "仁川 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  },
+  {
+   "image": "assets/merch-archive/archive-aff8471204f9507.webp",
+   "caption": "釜山 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  },
+  {
+   "image": "assets/merch-archive/archive-20b4614b77746bb.webp",
+   "caption": "釜山 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  },
+  {
+   "image": "assets/merch-archive/archive-b0668b1dff0d9ce.webp",
+   "caption": "首尔 · 周六场 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  },
+  {
+   "image": "assets/merch-archive/archive-eaed579144b69a3.webp",
+   "caption": "首尔 · 周日场 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  },
+  {
+   "image": "assets/merch-archive/archive-6731fca8576ea25.webp",
+   "caption": "首尔 · 周日场 · UAENA ZONE 特典",
+   "type": "现场实物",
+   "source": "https://dlfmadltkd.tistory.com/95"
+  }
+ ],
+ "links": [
+  {
+   "title": "实物档案或公告",
+   "url": "https://dlfmadltkd.tistory.com/95"
+  }
+ ],
+ "cardImage": "assets/merch-archive/archive-bff96c870684402.webp",
+ "details": {
+  "配置清单": "UAENA ZONE特典小卡（光州/仁川/釜山/首尔各场）+LUCKY COUPON",
+  "发售日期": "2019 Love, Poem韩国巡演各场（非售卖）",
+  "资料来源": "https://dlfmadltkd.tistory.com/95；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+  "官方价格": "非售卖（赠送/特典，无官方售价）",
+  "销售渠道": "非售卖：现场入场/提前取票/UAENA ZONE领取（以本条配置清单所注领取条件为准）",
+  "材质": "印刷品（UAENA ZONE特典小卡/LUCKY COUPON）",
+  "规格": "构成：UAENA ZONE特典小卡（各场）+LUCKY COUPON；尺寸未核实"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "edam-1000001962",
+ "title": "POST STAMP",
+ "year": "2023",
+ "summary": "2023 年 Moment. 展览系列 官方周边·邮票贴纸，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001962-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001962",
+   "preview": "assets/previews/merch-archive/edam-1000001962-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001962-fbf907825.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001962"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001962-b35071f6e.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001962"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001962-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001962",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001962-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001962-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001962",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001962-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch12/edam-1000001962-physical-01.webp",
+   "caption": "POST STAMP 邮票整张实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://www.carousell.com.hk/p/iu-post-stamp-1303044495/",
+   "preview": "assets/previews/merch-archive/batch12/edam-1000001962-physical-01.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001962"
+  }
+ ],
+ "series": "Moment. 展览",
+ "officialGoodsNo": "1000001962",
+ "details": {
+  "官方商品名": "30% Off Sale",
+  "官方价格": "30,000韩元",
+  "发售日期": "2023-10-26",
+  "制造商": "EDAM ent.",
+  "产地": "KOREA",
+  "重量": "100g",
+  "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
+  "配置清单": "邮票整张1版（共15枚，含中央大图1枚）+紫色封套",
+  "材质": "纸",
+  "规格": "Size 197 x 180 mm",
+  "资料来源": "made EDAM官方商品页材质/规格栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001962"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001962-cover.webp"
+}

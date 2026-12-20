@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="沿着 IU 的发行时间线查看专辑、歌曲、演出曲序和当前浏览器的收藏记录。">
+  <title>IU 资料归档 · UAENA小窝</title>
+  <link rel="icon" href="./assets/uaena-symbol-dark.png">
+  <script src="./theme-bootstrap.js?v=20261009-mobile-1"></script>
+  <link rel="stylesheet" href="./archive.css?v=20261027-nav-2">
+  <link rel="stylesheet" href="./concert-ui.css?v=20261027-3">
+</head>
+<body>
+  <script>window.uaenaApplyInitialTheme();</script>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-head">
+    <a class="brand" href="./?view=music"><img src="./assets/uaena-symbol-dark.png" alt=""><span><strong>UAENA小窝</strong><small>IU · Archive</small></span></a>
+    <nav aria-label="资料归档导航"><a href="#music">音乐时间线</a><a href="#concerts">演出曲序</a><a href="#report">我的收藏报告</a></nav>
+    <button id="themeToggle" type="button" aria-label="切换明暗主题">◐</button>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div><h1 id="heroTitle">IU<br>作品年表</h1><p></p><div class="hero-actions"><a class="primary-link" href="#music">浏览音乐时间线 <span aria-hidden="true">↘</span></a><a href="./?view=music">返回音乐库</a></div></div>
+      <div class="hero-cover"><img id="heroCover" src="./assets/covers/unknown-planet.jpg" alt=""><span id="heroCaption">正在读取发行资料…</span></div>
+    </section>
+    <div class="summary" id="summary" aria-label="归档概览"></div>
+
+    <section class="section" id="music" aria-labelledby="musicTitle">
+      <div class="section-head"><div><h2 id="musicTitle">音乐时间线</h2></div><span id="releaseCount"></span></div>
+      <p class="section-note">仅含有完整日期的站内发行记录，资料尚待逐条核对。</p>
+      <div class="filters" role="search"><label><span>关键词</span><input id="releaseSearch" type="search" placeholder="搜索发行或曲目"></label><label><span>年份</span><select id="releaseYear"><option value="">全部年份</option></select></label></div>
+      <div id="timeline" class="timeline" aria-live="polite"></div>
+      <div class="ost-head"><div><h3>影视原声音轨</h3></div><span id="ostCount"></span></div>
+      <p class="section-note">站内原声音轨选录，出处与完整性待核实。</p>
+      <div id="ostList" class="ost-list"></div>
+    </section>
+
+    <section class="section" id="concerts" aria-labelledby="concertTitle">
+      <div class="section-head"><div><h2 id="concertTitle">演出与曲序</h2></div><span id="concertCount"></span></div>
+      <p class="section-note">仅展示已有曲序的场次；视频不一定录于所列日期。</p>
+      <div id="concertList" class="concert-list"></div>
+    </section>
+
+    <section class="section report-section" id="report" aria-labelledby="reportTitle">
+      <div class="section-head"><div><h2 id="reportTitle">我的 IU 收藏报告</h2></div><span>仅此浏览器</span></div>
+      <p class="section-note">数据仅保存在当前浏览器，清除网站数据会删除记录。</p>
+      <div id="reportBody" aria-live="polite"></div>
+    </section>
+    <footer><p>发行目录核对日期：<span id="checkedDate">—</span>。演出曲序来自各卡片的来源链接；视频链接来自站内 IU Official 影像目录。</p><a href="./?view=music">返回 UAENA 小窝 ↑</a></footer>
+  </main>
+  <dialog class="concertViewer" id="concertViewer" aria-labelledby="concertViewerTitle">
+    <div class="concertViewerHead"><span id="concertViewerCount"></span><button type="button" id="concertViewerClose" aria-label="关闭照片">×</button></div>
+    <button type="button" id="concertViewerImageClose" aria-label="关闭照片"><img id="concertViewerImage" alt=""></button>
+    <div class="concertViewerInfo"><div><p id="concertViewerDate"></p><h2 id="concertViewerTitle"></h2></div><div class="concertViewerControls"><button type="button" id="concertViewerPrev" aria-label="上一张">←</button><button type="button" id="concertViewerNext" aria-label="下一张">→</button></div></div>
+  </dialog>
+  <script src="./data/catalog.js?v=20260928-4"></script>
+  <script src="./data/local-albums.js?v=20261001-3"></script>
+  <script src="./data/live-videos.js?v=20261005-live"></script>
+  <script src="./data/youtube-official.js?v=20261005-update"></script>
+  <script src="./data/concert-setlists.js?v=20261011-concert-calendar-1"></script>
+  <script src="./archive.js?v=20261218-batch36-merge"></script>
+</body>
+</html>

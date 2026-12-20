@@ -1,0 +1,102 @@
+.merch-breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; color: var(--muted); margin-bottom: 14px; font-size: 14px; }
+.merch-breadcrumb a { min-height: 27px; }
+.merch-link-label { display: grid; min-width: 0; gap: 4px; }
+.merch-link-label small { color: var(--muted); font-weight: 400; }
+.merch-summary { color: var(--muted); margin-top: 6px; }
+.merch-source { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 20px; }
+.photo img { height: clamp(150px, 29vw, 330px); }
+#viewer .viewer-controls { position: sticky; top: 0; background: var(--panel); padding-bottom: 7px; }
+#viewer img { display: block; width: auto; height: auto; max-height: none; max-width: 100%; }
+
+.card-tile { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding: 0; overflow: hidden; min-height: 0; }
+.card-media { display: block; width: 100%; overflow: hidden; background: var(--media); }
+.card-media.aspect-1-1 { aspect-ratio: 1/1; }
+.card-media.aspect-4-5 { aspect-ratio: 4/5; }
+.card-media.aspect-16-9 { aspect-ratio: 16/9; }
+.card-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.card-label { padding: 10px 12px 12px; }
+.card-label .campaign-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; line-height: 1.4; }
+.card-label small { min-height: 1.4em; }
+.merch-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px 28px; margin: 16px 0 4px; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.merch-details dt { color: var(--muted); font-size: 13px; }
+.merch-details dd { margin: 3px 0 0; overflow-wrap: anywhere; }
+.subitems-title { margin-top: 36px; }
+.subitem-title { margin: 22px 0 4px; font-size: 17px; font-weight: 630; }
+@media (max-width: 560px) { .card-label { padding: 8px 9px 10px; } .card-label .campaign-name { font-size: 13px; } }
+
+/* batch52: no blue focus/broken-image box above categories */
+h1:focus, h1:focus-visible { outline: none; }
+.card-media { background: transparent; }
+.card-media img { border: 0; }
+
+/* batch52c: title+back same row, filter bar, denser grid, same layout every category */
+body > header { display: none; }
+main { padding-top: 18px; }
+.merch-topbar { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.merch-topbar h1 { margin: 0; }
+.merch-topbar a { white-space: nowrap; text-decoration: none; color: var(--muted); }
+.merch-filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 6px; }
+.merch-filter input, .merch-filter select { padding: 8px 10px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 7px; font: inherit; max-width: 100%; }
+.merch-filter input { flex: 1 1 160px; }
+.merch-filter-count { color: var(--muted); font-size: 13px; }
+.campaigns { grid-template-columns: repeat(auto-fill, minmax(min(100%, 158px), 1fr)); gap: 10px; }
+@media (max-width: 560px) {
+  .campaigns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .merch-filter select { flex: 1 1 42%; }
+}
+/* batch52d: homepage overlay style - image full-bleed, title overlaid bottom, year pill top-right */
+.card-tile { position: relative; border: 0; border-radius: 12px; background: transparent; }
+.card-media { border-radius: 12px; }
+.card-media img { object-fit: cover; }
+.card-label { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 10px 12px; border-radius: 12px;
+  background: linear-gradient(180deg, rgba(8,12,22,.04) 45%, rgba(8,12,22,.78)); pointer-events: none; }
+.card-label .campaign-name { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.45); min-height: 0; }
+.card-label small { order: -1; align-self: flex-end; margin-bottom: auto; background: rgba(255,255,255,.94); color: #26222b;
+  border-radius: 999px; padding: 3px 9px; font-size: 12px; font-weight: 600; min-height: 0; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+@media (max-width: 560px) {
+  .card-label { padding: 7px 8px; }
+  .card-label .campaign-name { font-size: 12px; }
+  .card-label small { font-size: 11px; padding: 2px 7px; }
+}
+
+/* batch52e: overlay only outer category cards; inner items unchanged */
+.card-tile { position: static; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.card-media { border-radius: 0; background: var(--media); }
+.card-media img { object-fit: contain; }
+.card-label { position: static; display: grid; padding: 10px 12px 12px; background: none; pointer-events: auto; }
+.card-label .campaign-name { color: inherit; text-shadow: none; min-height: 2.8em; }
+.card-label small { order: 0; align-self: auto; margin-bottom: 0; background: none; color: var(--muted);
+  border-radius: 0; padding: 0; font-size: inherit; font-weight: 400; min-height: 1.4em; box-shadow: none; }
+.card-tile.overlay { position: relative; border: 0; border-radius: 12px; background: transparent; }
+.card-tile.overlay .card-media { border-radius: 12px; background: transparent; }
+.card-tile.overlay .card-media img { object-fit: cover; }
+.card-tile.overlay .card-label { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 10px 12px; border-radius: 12px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(8,12,22,.04) 45%, rgba(8,12,22,.78)); }
+.card-tile.overlay .card-label .campaign-name { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.45); min-height: 0; }
+.card-tile.overlay .card-label small { order: -1; align-self: flex-end; margin-bottom: auto; background: rgba(255,255,255,.94);
+  color: #26222b; border-radius: 999px; padding: 3px 9px; font-size: 12px; font-weight: 600; min-height: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+@media (max-width: 560px) {
+  .card-label { padding: 8px 9px 10px; }
+  .card-tile.overlay .card-label { padding: 7px 8px; }
+  .card-tile.overlay .card-label .campaign-name { font-size: 12px; }
+  .card-tile.overlay .card-label small { font-size: 11px; padding: 2px 7px; }
+}
+
+/* batch53c: ONLY outer category layer (overlay tiles) bigger, two per row on phone; inner lists unchanged */
+.campaigns:has(> .card-tile.overlay) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 14px; }
+.card-tile.overlay .card-label .campaign-name { font-size: 17px; }
+@media (max-width: 560px) {
+  .campaigns:has(> .card-tile.overlay) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .card-tile.overlay .card-label { padding: 10px 11px; }
+  .card-tile.overlay .card-label .campaign-name { font-size: 15px; }
+  .card-tile.overlay .card-label small { font-size: 12px; padding: 3px 9px; }
+}
+
+/* batch55b: album type filter chips (horizontal scroll on phone) + type label */
+.album-filter-chips { display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 2px 0 8px; margin: 0 -2px; }
+.album-filter-chips::-webkit-scrollbar { display: none; }
+.album-chip { flex: none; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.album-chip.is-active { background: var(--ink); color: var(--panel); border-color: var(--ink); font-weight: 650; }
+.album-type-label { display: inline-block; margin: 0 0 10px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); font-size: 14px; font-weight: 650; }

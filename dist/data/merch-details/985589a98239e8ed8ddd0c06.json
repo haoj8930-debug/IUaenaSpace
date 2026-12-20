@@ -1,0 +1,83 @@
+{
+ "id": "sg-2018",
+ "title": "2018 IU 台历",
+ "year": "2018",
+ "summary": "2018 年官方台历套装，含桌历、海报台历、日记写真册、贴纸与明信片小卡等。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/sg-2018-detail-01-official-layout.png",
+   "caption": "2018官方配置展示图",
+   "type": "官方概念与详情",
+   "source": "https://freight.cargo.site/w/1250/i/D3102160841561110850576225732314/iu_2018.png",
+   "preview": "assets/previews/merch-archive/batch6/sg-2018-detail-01-official-layout.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/sg-2018-large-01-calendar-poster.jpg",
+   "caption": "2018 IU CALENDAR官方宣传拼图大图",
+   "type": "官方概念与详情",
+   "source": "https://static.asiachan.com/IU.full.362847.jpg",
+   "preview": "assets/previews/merch-archive/batch6/sg-2018-large-01-calendar-poster.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/sg-2018-physical-01-contents.webp",
+   "caption": "2018台历套装内容物实拍（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m33523404940_4.jpg?1734186585",
+   "preview": "assets/previews/merch-archive/batch6/sg-2018-physical-01-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/sg-2018-cover-dreamrec.jpg",
+   "caption": "官方封面图",
+   "type": "官方配置图",
+   "source": "https://www.dreamrec.co.kr/goods/goods_view.php?goodsNo=93542"
+  },
+  {
+   "image": "./assets/merch/BV1wFkCBhEW4.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1wFkCBhEW4?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/81e775c9d135639c198f1154.webp",
+   "caption": "Season’s Greetings 2018",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/62",
+   "preview": "assets/previews/merch-archive/cardscans/81e775c9d135639c198f1154.webp"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/a99154948f79e628c5c97d68.webp",
+   "caption": "Season’s Greetings 2018",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/62",
+   "preview": "assets/previews/merch-archive/cardscans/a99154948f79e628c5c97d68.webp"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/8a19a75b9b42c9cd4eb0f8b8.webp",
+   "caption": "Season’s Greetings 2018",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/62",
+   "preview": "assets/previews/merch-archive/cardscans/8a19a75b9b42c9cd4eb0f8b8.webp"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/e565f4a00c909da2f8a1beee.webp",
+   "caption": "Season’s Greetings 2018",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/62",
+   "preview": "assets/previews/merch-archive/cardscans/e565f4a00c909da2f8a1beee.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1wFkCBhEW4?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/merch-archive/batch5/sg-2018-cover-dreamrec.jpg",
+ "details": {
+  "备注": "尺寸与韩版官方价未核实留空，海外零售$45.99勿当官方价；补官方配置图、宣传拼图大图、内容物实拍",
+  "配置清单": "外盒/桌历/海报台历/日记写真册/贴纸/明信片小卡/相框卡（官方配置图目视）；卖家构成小卡4张、明信片5张等交叉",
+  "规格": "构成：外盒、桌历、海报台历、日记写真册、贴纸、明信片小卡、相框卡（小卡4张、明信片5张为卖家构成交叉）；各件尺寸未核实",
+  "资料来源": "第17批：现站merch.json配置清单（官方配置图目视+卖家构成交叉）；本批韩文检索未找到尺寸，搜索结果多为2025/2027台历，未混用；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+  "材质": "印刷品（桌历/海报台历/日记写真册/贴纸/明信片小卡/相框卡）"
+ }
+}

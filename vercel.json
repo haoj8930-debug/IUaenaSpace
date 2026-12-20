@@ -1,8 +1,22 @@
 {
+  "headers": [
+    {
+      "source": "/assets/merch-thumbs/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/data/merch-details/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ],
   "rewrites": [
     {
       "source": "/audio/:path*",
       "destination": "https://iu-uaena-audio.iu-sites-project-appgprj-6ab4dada73048191a662992936b7d281.workers.dev/audio/:path*"
+    },
+    {
+      "source": "/assets/photocards/scans/:path*",
+      "destination": "https://iu-uaena-audio.iu-sites-project-appgprj-6ab4dada73048191a662992936b7d281.workers.dev/img/photocards/scans/:path*"
     }
   ]
 }

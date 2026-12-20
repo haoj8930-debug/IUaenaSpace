@@ -4,8 +4,12 @@
     const entry = window.IU_MELON_LIKES?.tracks?.[track.id];
     return entry && Number.isSafeInteger(entry.likes) && entry.likes >= 0 && entry.source && entry.asOf ? entry : null;
   };
+  const youtubeEntryFor = track => {
+    const entry = window.IU_YOUTUBE_VIEWS?.tracks?.[track.id];
+    return entry && Number.isSafeInteger(entry.views) && entry.views >= 0 && entry.videoId && entry.source && entry.asOf ? entry : null;
+  };
   window.UAENA_LIBRARY_ORDER = {
-    newest, entryFor,
+    newest, entryFor, youtubeEntryFor,
     categories(items) {
       const priority = ['正规专辑','迷你专辑','花书签','单曲'];
       const ranked = items.slice().sort(newest);
@@ -21,6 +25,12 @@
           if (left && !right) return -1;
           if (!left && right) return 1;
           if (left && right && left.likes !== right.likes) return right.likes-left.likes;
+        }
+        if (order === 'youtube-views-desc') {
+          const left=youtubeEntryFor(a),right=youtubeEntryFor(b);
+          if (left && !right) return -1;
+          if (!left && right) return 1;
+          if (left && right && left.views !== right.views) return right.views-left.views;
         }
         if (order === 'time-asc') {
           const left=a.publishTime || 0,right=b.publishTime || 0;

@@ -1,0 +1,48 @@
+{
+ "id": "album-255",
+ "title": "CHAT-SHIRE",
+ "year": "2015",
+ "summary": "2015 年迷你专辑《CHAT-SHIRE》，CD 含数字版未收录的 Bonus 曲。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-255-physical-contents.webp",
+   "caption": "实物内容展开",
+   "type": "官方概念与详情",
+   "source": "https://media.bunjang.co.kr/product/318472843_1_1740299960_w1200.jpg?crop=0",
+   "preview": "assets/previews/merch-archive/batch6/album-255-physical-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-255-physical-contents2.webp",
+   "caption": "包装展开实拍",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/372768000_1_1770873910_w1200.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-255-physical-contents2.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-255-physical-package.webp",
+   "caption": "包装实拍",
+   "type": "实物图",
+   "source": "https://cf.shopee.tw/file/47d6047be395204e202de3d349696470"
+  },
+  {
+   "image": "assets/local-albums/album-255-04-chat-shire.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": "",
+   "preview": "assets/previews/local-albums/album-255-04-chat-shire.webp"
+  }
+ ],
+ "links": [],
+ "cardImage": "assets/local-albums/album-255-04-chat-shire.jpg",
+ "details": {
+  "发售日期": "2015-10-23数字发行；CD 2015-10-27",
+  "发行厂牌": "LOEN Entertainment / LOEN Tree",
+  "配置清单": "CD含数字版没有的Bonus曲《마음 (Heart)》《Twenty three》；EAN 8804775066146；包装内含物规格未核实",
+  "销售渠道": "线下预售约2015-10-15起",
+  "versions": "单一版本",
+  "not_found": "官方配置/规格图未找到（查图片搜索、零售站）；以实拍替代",
+  "规格": "构成：CD 9曲（含CD限定Bonus曲《마음》《Twenty three》，数字版7曲）；EAN 8804775066146；包装内含物/尺寸未核实",
+  "资料来源": "第17批：现站merch.json配置清单；https://en.namu.wiki/w/CHAT-SHIRE （7 songs digital / 9 songs CD，CD Only两曲）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；NamuWiki CHAT-SHIRE页",
+  "材质": "CD光盘（包装内含物未核实，不另写纸品）"
+ }
+}

@@ -3,16 +3,22 @@ export default {
   const headers=new Headers({'Access-Control-Allow-Origin':'*','Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Expose-Headers':'Content-Length, Content-Range, Accept-Ranges, ETag','Accept-Ranges':'bytes'});
   if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
   if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405,headers});
-  const key=new URL(request.url).pathname.slice(1);
-  if(!/^audio\/[a-f0-9]{24}\.(mp3|flac)$/.test(key))return new Response('Not found',{status:404,headers});
+  const key=decodeURIComponent(new URL(request.url).pathname.slice(1));
+  const isAudio=/^audio\/[a-f0-9]{24}\.(mp3|flac)$/.test(key);
+  const isImage=/^img\/[A-Za-z0-9._\-\/]+$/.test(key)&&!key.includes('..');
+  if(!isAudio&&!isImage)return new Response('Not found',{status:404,headers});
   const meta=await env.AUDIO.head(key);if(!meta)return new Response('Not found',{status:404,headers});
   meta.writeHttpMetadata(headers);headers.set('ETag',meta.httpEtag);
-  // A cached 206 response can be reused for a different Range request by an
-  // intermediary whose cache key does not include Range, truncating playback.
-  headers.set('Cache-Control','private, no-store');
-  headers.set('CDN-Cache-Control','no-store');
-  headers.set('Vercel-CDN-Cache-Control','no-store');
-  headers.set('Vary','Range');
+  if(isImage){
+   headers.set('Cache-Control','public, max-age=31536000, immutable');
+  }else{
+   // A cached 206 response can be reused for a different Range request by an
+   // intermediary whose cache key does not include Range, truncating playback.
+   headers.set('Cache-Control','private, no-store');
+   headers.set('CDN-Cache-Control','no-store');
+   headers.set('Vercel-CDN-Cache-Control','no-store');
+   headers.set('Vary','Range');
+  }
   let offset=0,length=meta.size,status=200;
   const range=request.headers.get('Range');
   if(range){

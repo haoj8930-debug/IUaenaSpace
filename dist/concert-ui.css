@@ -1,0 +1,32 @@
+/* C: concert photography on a cream canvas with bold red labels. */
+#concerts{position:relative;margin:80px calc(50% - 50vw) 0;padding:70px max(24px,calc((100vw - 1132px)/2)) 80px;background:#f8eecb;color:#221c18}
+#concerts .section-head{align-items:end;border-bottom:2px solid #e34e40;padding-bottom:18px}
+#concerts .section-head h2{font:900 clamp(40px,6vw,78px)/1 "Arial Black","Microsoft YaHei",sans-serif;letter-spacing:-.05em;color:#e34e40}
+#concerts .eyebrow,#concerts .concert-meta,#concerts .source-link,#concerts .song-links a{color:#bd3028}
+#concerts .section-note{max-width:800px;color:#665b50}
+#concerts .concert-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;align-items:start}
+#concerts .concert{min-width:0;border:0;border-radius:0;background:transparent;overflow:visible}
+#concerts .concert-head{display:flex;flex-direction:column;gap:0;padding:0}
+#concerts .concert-head img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:0;background:#e8d4ac}
+#concerts .concertPhoto{display:block;width:100%;padding:0;border:0;background:transparent;overflow:hidden;cursor:pointer}
+#concerts .concertPhoto img{display:block;transition:transform .5s cubic-bezier(.2,.65,.2,1)}
+#concerts .concertPhoto:hover img{transform:scale(1.04)}
+#concerts .concertPhoto:focus-visible{outline:3px solid #e34e40;outline-offset:3px}
+#concerts .concert-head>div{padding:14px 0}
+#concerts .concert-head h3{font-size:20px;font-weight:800;color:#221c18}
+#concerts .concert-head p,#concerts .concert li small{color:#665b50}
+#concerts .concert details{border-block:1px solid #c6ae91}
+#concerts .concert summary{color:#ac332b;font-weight:700}
+#concerts .concert li{border-color:#d9c8ad}
+.concertViewer{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:4vh 8vw;border:0;background:transparent;color:#fff;overflow:auto}
+.concertViewer::backdrop{background:#1b1713d9}
+.concertViewerHead{position:absolute;top:20px;right:3vw;display:flex;align-items:center;gap:20px;color:#f8eecb;font-weight:700;z-index:2}
+.concertViewerHead button,.concertViewerControls button{width:48px;height:48px;border:0;background:transparent;color:#f8eecb;font-size:32px;cursor:pointer}
+#concertViewerImageClose{display:block;margin:auto;padding:0;border:0;background:transparent;cursor:zoom-out}
+#concertViewerImage{display:block;max-width:84vw;max-height:78dvh;object-fit:contain}
+.concertViewerInfo{display:flex;justify-content:center;padding-top:14px;text-align:center}.concertViewerInfo p{margin:0;color:#e5d6bc;font-size:12px}.concertViewerInfo h2{margin:6px 0;color:#fff;font-size:clamp(16px,2vw,24px)}
+#concertViewerPrev,#concertViewerNext{position:fixed;top:calc(50% - 24px)}
+#concertViewerPrev{left:2vw}#concertViewerNext{right:2vw}
+@media(prefers-reduced-motion:reduce){#concerts .concertPhoto img{transition:none}}
+@media(max-width:760px){#concerts{padding:46px 18px 55px}#concerts .concert-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}#concerts .concert-head h3{font-size:15px}#concerts .concert-head img{aspect-ratio:4/5}#concerts .concert li{font-size:12px}}
+@media(max-width:390px){#concerts .concert-list{grid-template-columns:1fr}}

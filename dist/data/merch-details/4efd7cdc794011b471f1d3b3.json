@@ -1,0 +1,77 @@
+{
+ "id": "sg-2020",
+ "title": "2020 IU 台历",
+ "year": "2020",
+ "summary": "2020 年官方台历套装，含桌历、小卡台历 12 张、日记、欢迎卡与钥匙扣等，Kakao M 发行。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/sg-2020-detail-01-official-layout.jpg",
+   "caption": "2020官方配置展示图（零售存档转官方图）",
+   "type": "官方概念与详情",
+   "source": "https://cf.shopee.co.th/file/9dc871c65d35cd8d4e4b7754486653f2"
+  },
+  {
+   "image": "assets/merch-archive/batch6/sg-2020-physical-01-contents.webp",
+   "caption": "2020台历套装内容物实拍（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/346902699_1_1753376628_w1200.jpg?crop=0",
+   "preview": "assets/previews/merch-archive/batch6/sg-2020-physical-01-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/sg-2020-part-01-popup-card.webp",
+   "caption": "2020台历立体贺卡实拍（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/349615163_1_1754668986_w1200.jpg?crop=0"
+  },
+  {
+   "image": "assets/merch-archive/batch5/sg-2020-cover-bunjang2.webp",
+   "caption": "官方封面图",
+   "type": "官方配置图",
+   "source": "https://globalbunjang.com/product/309185168"
+  },
+  {
+   "image": "./assets/merch/BV11jkyBBEDZ.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV11jkyBBEDZ?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/archive-2c617e63bc02669.webp",
+   "caption": "套装与附件档案图",
+   "type": "实物档案",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2020-iu-seasons-greetings/"
+  },
+  {
+   "image": "assets/merch-archive/archive-c06f82fbeb5e7f4.webp",
+   "caption": "套装与附件档案图",
+   "type": "实物档案",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2020-iu-seasons-greetings/"
+  },
+  {
+   "image": "assets/merch-archive/archive-d3c770308f0575b.webp",
+   "caption": "套装与附件档案图",
+   "type": "实物档案",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2020-iu-seasons-greetings/"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV11jkyBBEDZ?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "title": "实物档案或公告",
+   "url": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2020-iu-seasons-greetings/"
+  }
+ ],
+ "details": {
+  "发售日期": "예약 2019-12-13, 발매 예정 2020-01-13",
+  "配置清单": "패키지박스 190x250mm, 데스크 캘린더 170x220mm/P14, 포토카드 캘린더 100x150mm/12ea, 웰컴카드 150x100mm 등",
+  "销售渠道": "핫트랙스/신나라/교보문고/알라딘/예스24 (Kakao M)",
+  "资料来源": "Xportsnews(카카오엠 발표 전재)；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+  "备注": "本批补官方配置展示图、内容物实拍、立体贺卡配件图；当代粉丝记录定价约45,000/零售约37,100韩元，标待官方公告复核",
+  "规格": "外盒190x250mm、桌历170x220mm/P14、明信片台历100x150mm/12ea、纸相框145x195mm、日记140x190mm/P176、贴纸140x190mm/2ea、欢迎卡150x100mm、钥匙扣60x100mm、磁贴20x30mm/3ea",
+  "材质": "印刷品（桌历/明信片台历/纸相框/日记/贴纸/欢迎卡）、磁贴；钥匙扣材质未标注"
+ },
+ "cardImage": "assets/merch-archive/batch5/sg-2020-cover-bunjang2.webp"
+}

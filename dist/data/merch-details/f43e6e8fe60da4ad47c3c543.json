@@ -1,0 +1,66 @@
+{
+ "id": "bv1pt411b7me",
+ "title": "IU主演的韩剧-我的大叔OST黑胶开箱+试听 《大人》 《Dear Moon》 《有彩虹》",
+ "year": "2023",
+ "summary": "韩剧《我的大叔》OST 2LP 限定版黑胶，收录 31 首声乐曲与配乐，附歌词册、海报与明信片套装。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/bv1pt411b7me-detail-promo.jpg",
+   "caption": "纪念LP宣传图",
+   "type": "官方概念与详情",
+   "source": "https://cdn.shopify.com/s/files/1/0548/7116/3039/files/MyMisterOST.jpg?v=1665714568",
+   "preview": "assets/previews/merch-archive/batch6/bv1pt411b7me-detail-promo.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/bv1pt411b7me-large-display.jpg",
+   "caption": "LP展示大图",
+   "type": "官方概念与详情",
+   "source": "https://cdn.shopify.com/s/files/1/1374/2665/products/4_3fd9acbd-867c-4eec-8b51-87d3af3b0b23.jpg",
+   "preview": "assets/previews/merch-archive/batch6/bv1pt411b7me-large-display.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/bv1pt411b7me-physical-sleeve.webp",
+   "caption": "封套实拍",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/411106314_1_1780095384_w1200.jpg",
+   "preview": "assets/previews/merch-archive/batch6/bv1pt411b7me-physical-sleeve.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/bv1pt411b7me-product-yesasia.jpg",
+   "caption": "2LP限定版商品图",
+   "type": "官方概念与详情",
+   "source": "https://d3tvwjfge35btc.cloudfront.net/Assets/77/428/L_p0183342877.jpeg"
+  },
+  {
+   "image": "assets/merch-archive/batch5/bv1pt411b7me-cover-apple.jpg",
+   "caption": "专辑封面（唱片公司供图）",
+   "type": "专辑封面",
+   "source": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/79/64/fa/7964fac1-3951-8fce-5d4b-a876a9375f4e/8809603541734_Cover.jpg/3000x3000bb.jpg",
+   "preview": "assets/previews/merch-archive/batch5/bv1pt411b7me-cover-apple.webp"
+  },
+  {
+   "image": "./assets/merch/BV1PT411b7Me.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1PT411b7Me?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1PT411b7Me?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/merch-archive/batch5/bv1pt411b7me-cover-apple.jpg",
+ "details": {
+  "发售日期": "2023-03-31",
+  "发行厂牌": "Moosunji / Stone Music Entertainment（品番CMDE11790，Discogs）",
+  "配置清单": "2LP限定版，31曲（全剧声乐曲+配乐）；附4P歌词册、海报、明信片套装（YesAsia）",
+  "销售渠道": "韩国唱片零售/YesAsia等",
+  "versions": "2LP限定版",
+  "not_found": "官方配置长图未找到；以零售供图+实拍替代",
+  "规格": "2LP限定版，31曲（全剧声乐曲+配乐）；附4P歌词册、海报、明信片套装；品番CMDE11790，条码8809704425094，Made in Germany；尺寸/克重未核实",
+  "资料来源": "第17批：现站merch.json配置清单（YesAsia构成、Discogs品番/条码）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs https://www.discogs.com/release/22750271-Various-My-Mister-Original-Soundtrack （Format: Vinyl, LP）/YesAsia构成",
+  "材质": "黑胶2LP、纸品（4P歌词册、海报、明信片套装）"
+ }
+}

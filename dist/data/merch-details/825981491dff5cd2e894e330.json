@@ -1,0 +1,54 @@
+{
+ "id": "album-174",
+ "title": "Can You Hear Me?",
+ "year": "2013",
+ "summary": "2013 年日本单曲《Can You Hear Me?》，分初回限定盘（CD+DVD）与通常盘。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-174-physical-contents.webp",
+   "caption": "初回限定盘内容实拍",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m72814407915_1.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-174-physical-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-174-physical-contents2.webp",
+   "caption": "初回限定盘内容实拍2",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m18062949478_3.jpg?1782273719",
+   "preview": "assets/previews/merch-archive/batch6/album-174-physical-contents2.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-174-product-limited-TOCT-29128.jpg",
+   "caption": "初回限定盘 CD+DVD 封面 TOCT-29128",
+   "type": "官方概念与详情",
+   "source": "https://st.cdjapan.co.jp/pictures/l/00/15/TOCT-29128.jpg?v=1"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-174-product-regular-TOCT-29129.jpg",
+   "caption": "通常盘封面 TOCT-29129",
+   "type": "官方概念与详情",
+   "source": "https://st.cdjapan.co.jp/pictures/l/00/16/TOCT-29129.jpg?v=1"
+  },
+  {
+   "image": "assets/local-albums/album-174-01-can-you-hear-me-日本迷你专辑.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": ""
+  }
+ ],
+ "links": [],
+ "cardImage": "assets/local-albums/album-174-01-can-you-hear-me-日本迷你专辑.jpg",
+ "details": {
+  "发售日期": "2013-03-20",
+  "发行厂牌": "EMI Music Japan",
+  "配置清单": "初回限定盘：CD+DVD（2012-2013纪录片），CD含限定Bonus曲《The Age Of The Cathedrals》；通常盘：CD，首批附贴纸",
+  "官方价格": "限定盘3,457日元（含税）；通常盘2,096日元（含税）",
+  "销售渠道": "日本各大唱片零售（Oricon/CDJapan）",
+  "versions": "初回限定盘 TOCT-29128 / 通常盘 TOCT-29129",
+  "not_found": "EMI Japan官方站未检索到商品页；封面为CDJapan所载厂牌供图",
+  "规格": "初回限定盘TOCT-29128：CD+DVD（2012-2013纪录片），CD含限定Bonus曲《The Age Of The Cathedrals》；通常盘TOCT-29129：CD，首批附贴纸",
+  "资料来源": "第17批：现站merch.json配置清单/versions（Oricon/CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（Oricon/CDJapan）",
+  "材质": "CD光盘（初回限定盘另含DVD光盘）、纸品（通常盘首批贴纸）"
+ }
+}

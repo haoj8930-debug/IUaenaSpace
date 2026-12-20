@@ -1,0 +1,52 @@
+{
+ "id": "i-ke",
+ "title": "I-KE 官方应援棒",
+ "year": "2022",
+ "summary": "IU 官方应援棒 I-KE 第三代（VER.3），EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/i-ke-detail-01.jpg",
+   "caption": "I-KE官方应援棒Ver.3官方配置详情长图",
+   "type": "官方概念与详情",
+   "source": "https://madeedtr4721.cdn-nhncommerce.com/data/editor/goods/220429/IKE_final_0427_133922.jpg",
+   "preview": "assets/previews/merch-archive/batch6/i-ke-detail-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/i-ke-large-01.jpg",
+   "caption": "I-KE官方应援棒Ver.3官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://godomall-storage.cdn-nhncommerce.com/d144ec13a3eac80beb4fbaaf96a72018/goods/1000001840/image/magnify/1000001840_magnify_091.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch5/i-ke-edam-1000001840-1.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001840"
+  },
+  {
+   "image": "./assets/merch/BV19BAzecEu7.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV19BAzecEu7?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV19BAzecEu7?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "details": {
+  "官方价格": "42,000韩元",
+  "发售日期": "2022-05-24",
+  "制造商": "EDAM ent.",
+  "产地": "KOREA",
+  "重量": "300g",
+  "销售渠道": "made EDAM 공식 스토어 (madeedam.com)",
+  "官方商品名": "[I-KE] IU OFFICIAL LIGHT STICK VER.3 I-KE",
+  "配置清单": "300g，EDAM ent.",
+  "材质": "ABS, PC, Steel（ABS、聚碳酸酯、钢）",
+  "规格": "83×83×229mm；约167g；碱性AAA电池3节，工作时间约4小时；构成：包装盒、应援棒、挂绳、说明书"
+ },
+ "cardImage": "assets/merch-archive/batch5/i-ke-edam-1000001840-1.jpg"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "the-winning-ttt",
+ "title": "THE WINNING · 纪念票根",
+ "year": "2024",
+ "summary": "2025 年电影《IU Concert: The Winning》CGV 观影特典 TTT 纪念票根，双面票型、信封编号发行。",
+ "photos": [
+  {
+   "image": "./assets/merch/BV15hKWeaE7X.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV15hKWeaE7X?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch6/ttt-frontback.webp",
+   "caption": "TTT正反面：抱吉他正面/背影背面，淡紫底（卖家页转载，疑CGV官方图）",
+   "type": "实物图",
+   "source": "https://myship.7-11.com.tw/general/detail/GM2501211394980",
+   "preview": "assets/previews/merch-archive/batch6/ttt-frontback.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/ttt-envelope.webp",
+   "caption": "TTT信封+票根正反面同框（卖家实拍）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/314074758_1_1738033160_w1200.jpg?crop=0",
+   "preview": "assets/previews/merch-archive/batch6/ttt-envelope.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV15hKWeaE7X?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/merch/BV15hKWeaE7X.jpg",
+ "details": {
+  "配置清单": "CGV TTT（That's The Ticket）纪念票根：双面票型周边，正面海报/Logo、背面电影信息，7×17cm，信封编号发行（通用规格）；正面抱闪亮吉他演唱、背面背影，标ICECON 015、Release 2025.01.24；正反面图为卖家页转载疑CGV官方图，勿标官方直链",
+  "发售日期": "电影《IU Concert: The Winning》2025-01-24韩国CGV上映；TTT编号ICECON 15",
+  "销售渠道": "CGV影院观影特典",
+  "资料来源": "https://en.namu.wiki/w/That's%20The%20Ticket；https://www.instagram.com/p/DFE69q0Sqej/（CGV ICECON官方IG）；第17批：现站merch.json销售渠道：CGV影院观影特典；CGV ICECON官方IG https://www.instagram.com/p/DFE69q0Sqej/；现站配置清单（NamuWiki That's The Ticket 页 https://en.namu.wiki/w/That%27s%20The%20Ticket ；CGV ICECON 官方 IG https://www.instagram.com/p/DFE69q0Sqej/）；厚度变更见粉丝转录 CGV 公告 https://cowabunga.tistory.com/162 （通用规格，非本款官方标注）",
+  "官方价格": "非售卖（CGV观影特典，凭票领取）",
+  "规格": "7×17cm，双面票型（正面海报/Logo、背面电影信息），信封编号发行，编号 ICECON 015",
+  "材质": "纸质票卡（CGV TTT 通用形制；厚度自 TTT No.6 起由 600g 改为 400g，本款具体克重未见官方标注）"
+ },
+ "series": "CGV 演唱会电影特典"
+}

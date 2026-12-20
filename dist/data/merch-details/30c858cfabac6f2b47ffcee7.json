@@ -1,0 +1,51 @@
+{
+ "id": "cgv-winning-poster",
+ "title": "《IU CONCERT: THE WINNING》CGV 主海报与特典海报",
+ "year": "2025",
+ "summary": "2025年1月24日 CGV 独家上映的演唱会电影官方主海报，及 SCREENX/IMAX 等格式特典海报（卖家实拍/转载）。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/cgv-winning-poster.jpg",
+   "caption": "官方主海报",
+   "type": "官方概念与详情",
+   "source": "https://www.dispatch.co.kr/2315887",
+   "preview": "assets/previews/merch-archive/cgv-winning-poster.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/screenx-poster.webp",
+   "caption": "CGV SCREENX 스페셜 포스터，A3，白裙皇冠造型（卖家页图，含韩文标注）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/309022669"
+  },
+  {
+   "image": "assets/merch-archive/batch6/cgv-week2-posters.webp",
+   "caption": "第2周四格式海报同框：IMAX/4DX/SCREENX/2D（卖家实拍）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/314144919_1_1738139328_w1200.jpg?crop=0"
+  },
+  {
+   "image": "assets/merch-archive/batch6/cgv-collage.webp",
+   "caption": "IMAX/SCREENX海报与TTT拼图（卖家页转载，疑CGV官方图，勿标官方直链）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/312907862_1_1737883629_w1200.jpg?crop=0",
+   "preview": "assets/previews/merch-archive/batch6/cgv-collage.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "EDAM 发布主海报报道",
+   "url": "https://www.dispatch.co.kr/2315887"
+  }
+ ],
+ "cardImage": "assets/merch-archive/cgv-winning-poster.jpg",
+ "details": {
+  "官方商品名": "IU CONCERT: THE WINNING CGV官方主海报",
+  "发售日期": "2025-01-07 EDAM发布主海报与预告；2025-01-24 CGV独家上映",
+  "配置清单": "2D/IMAX/SCREENX/4DX/ULTRA 4DX全格式（Dispatch/Dipe报道）；SCREENX与IMAX另赠Special Poster、任一格式凭票领TTT（CJ官方新闻，先到先得）；第1周SCREENX白裙皇冠A3海报；第2周（2025-01-29至02-04）四格式海报：SCREENX蓝亮片裙、4DX红裙、IMAX黑亮片装、2D花裙（CGV ICECON官方IG）；CGV官方公告原图未直取，特典图为卖家实拍/转载，拼图疑CGV官方图勿标官方直链",
+  "销售渠道": "CGV独家上映",
+  "资料来源": "https://cjnews.cj.net/（CJ官方新闻）；https://www.instagram.com/p/DFSHCWQS1-q/；第17批：现站merch.json配置清单/资料来源：CJ官方新闻 https://cjnews.cj.net/ ；CGV ICECON官方IG https://www.instagram.com/p/DFSHCWQS1-q/；现站配置清单已记第1周 SCREENX A3 海报（CGV ICECON 官方 IG https://www.instagram.com/p/DFSHCWQS1-q/ ）；二手挂牌标题亦标 SCREENX/IMAX A3 poster 交叉确认（仅取尺寸，不取二手价）；材质未见官方标注，留空；材质留空：CJ官方新闻、CGV ICECON官方IG及韩/英文报道只记主海报发布与特典海报A3尺寸、格式与领取方式，未标纸张材质（现站资料来源：https://cjnews.cj.net/ ；https://www.instagram.com/p/DFSHCWQS1-q/）；二手挂牌亦只标A3 poster，不按海报常识推断纸质",
+  "官方价格": "非售卖（CGV格式特典海报，凭票领取，先到先得；主海报为宣传海报）",
+  "规格": "特典海报 A3（第1周 SCREENX 白裙皇冠款；第2周 SCREENX/4DX/IMAX/2D 四格式款）；主海报为宣传海报，尺寸未公布"
+ },
+ "series": "CGV 演唱会电影特典"
+}

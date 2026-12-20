@@ -73,6 +73,21 @@ input:focus-visible{outline:2px solid var(--accent);outline-offset:4px}img{displ
 }
 @media (max-width: 740px) { .shelf button { flex-basis: 86px; }.side.open.library-blank { visibility: visible; } }
 
+/* Reader controls: artwork shelves or a compact, scannable track list. */
+.library-view{display:flex;justify-content:flex-end;gap:4px;margin:-10px 0 18px}
+.library-view button{min-height:40px;padding:7px 13px;border:1px solid var(--line);border-radius:4px;color:var(--muted);font-size:12px}
+.library-view button[aria-pressed="true"]{border-color:var(--accent);color:var(--text);background:color-mix(in srgb,var(--accent) 13%,transparent)}
+.library-view button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body[data-library-view="list"] #grid{grid-template-columns:1fr;gap:0}
+body[data-library-view="list"] #grid .card{display:grid;grid-template-columns:54px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;column-gap:14px;min-height:72px;padding:9px 3px;border-bottom:1px solid var(--line)}
+body[data-library-view="list"] #grid .art{grid-column:1;grid-row:1/3;width:54px;aspect-ratio:1;border-radius:3px;box-shadow:none}
+body[data-library-view="list"] #grid .card strong{grid-column:2;grid-row:1;align-self:end;margin:0;font-size:14px}
+body[data-library-view="list"] #grid .card>small{grid-column:2;grid-row:2;align-self:start;height:auto;margin:2px 0 0;font-size:12px}
+body[data-library-view="list"] #grid .card-mobile-actions{grid-column:3;grid-row:1/3}
+body[data-library-view="list"] #grid .song-melon{grid-column:2;grid-row:3}
+body[data-library-view="list"] #grid .card.selected{background:color-mix(in srgb,var(--accent) 9%,transparent)}
+@media(max-width:740px){.library-view{margin:0 0 14px}.library-view button{min-height:44px}body[data-library-view="list"] #grid .card{grid-template-columns:48px minmax(0,1fr) auto}body[data-library-view="list"] #grid .art{width:48px}}
+
 /* Stable selection feedback and a real dark mobile lyrics surface. */
 .card.selected .art,
 .card:focus-visible .art {
@@ -102,3 +117,97 @@ html.parent-player-only body {
     background: rgba(255,255,255,.08);
   }
 }
+
+.card-mobile-actions { display: none; }
+@media (max-width: 740px) {
+  .app #grid .card .card-mobile-actions {
+    position: absolute;
+    top: .35rem;
+    right: .35rem;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: .125rem;
+  }
+  .app #grid .card .card-mobile-actions button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: .75rem;
+    background: var(--mobile-surface);
+    color: var(--mobile-accent);
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+  .app #grid .card .card-mobile-actions button[hidden] { display: none; }
+  .card-mobile-actions svg { width: 22px; height: 22px; fill: currentColor; pointer-events: none; }
+  .app #grid .card.actions-open .card-mobile-actions { visibility: hidden; }
+  body:is([data-library-mode="songs"],[data-library-mode="fanchants"],[data-library-mode="albums"]) .app #grid .card {
+    grid-template-columns: 3.5rem minmax(0,1fr) 5.625rem;
+    column-gap: .5rem;
+  }
+  body:is([data-library-mode="songs"],[data-library-mode="fanchants"],[data-library-mode="albums"]) .app #grid .card .card-mobile-actions {
+    position: static;
+    grid-column: 3;
+    grid-row: 1 / 4;
+    align-self: center;
+  }
+}
+
+.settings-link {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  min-height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--sheet);
+  color: var(--text);
+  font-size: 21px;
+  box-shadow: 0 10px 35px rgba(0,0,0,.12);
+}
+.nav button > .nav-label { display: block!important; margin-top: 2px; font-size: 11px!important; line-height: 1.1; white-space: nowrap; }
+@media (max-width: 740px) {
+  body .app .top-actions { padding-left: 0; }
+  .app .top .settings-link {
+    width: 2.75rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    border: 0;
+    background: transparent;
+    color: var(--mobile-muted);
+    box-shadow: none;
+  }
+}
+
+/* Quiet record-library surface in place of overlapping glass and glow. */
+body{background:#17161b}
+body::before{display:none}
+body.light{background:#f1ede8}
+.search{border-radius:4px;background:var(--sheet);box-shadow:none;backdrop-filter:none}
+.search::after{display:none}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs button{border-radius:0}
+.tabs button.active{background:none;border-bottom:2px solid var(--accent)}
+.art{border-radius:3px;background:var(--sheet);box-shadow:none}
+.art::after{border-radius:3px}
+.art img{object-fit:cover}
+.card:hover img{transform:none}
+.settings-link,.theme{border-radius:3px;box-shadow:none;backdrop-filter:none}
+.player-host .mini{border-radius:5px;background:#242129;backdrop-filter:none;box-shadow:0 8px 28px #0005!important}
+body.light .player-host .mini{background:#f8f5f2}
+.player-host .mini .play{background:#cbb5d4;color:#211b25}
+.player-host .mini img{border-radius:2px}
+body[data-library-view="list"] .app #grid .card{display:grid;grid-template-columns:54px minmax(0,1fr) auto;grid-template-rows:auto auto;min-height:72px;padding:9px 3px;border-bottom:1px solid var(--line)}
+body[data-library-view="list"] .app #grid .card .art{grid-column:1;grid-row:1/3;width:54px;height:54px;aspect-ratio:1}
+body[data-library-view="list"] .app #grid .card strong{grid-column:2;grid-row:1;margin:0;align-self:end}
+body[data-library-view="list"] .app #grid .card>small{grid-column:2;grid-row:2;align-self:start;height:auto;margin:2px 0 0}
+body[data-library-view="list"] .app #grid .card .card-mobile-actions{display:flex;position:static;grid-column:3;grid-row:1/3;align-items:center;gap:4px}
+body[data-library-view="list"] .app #grid .card .card-mobile-actions button{display:grid;place-items:center;width:40px;height:40px}
+body[data-library-view="list"] .app #grid .card .card-mobile-actions button[hidden]{display:none}
+body[data-library-view="list"] .app #grid .card .card-mobile-actions svg{width:20px;height:20px;fill:currentColor}
+@media(max-width:740px){body[data-library-view="list"] .app #grid .card{grid-template-columns:48px minmax(0,1fr) 90px;column-gap:10px}body[data-library-view="list"] .app #grid .card .art{width:48px;height:48px}}
+
+/* Show card controls after selecting a song. */
+.app #grid .card .card-mobile-actions{display:none!important}

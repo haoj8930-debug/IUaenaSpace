@@ -1,0 +1,64 @@
+{
+ "id": "album-254",
+ "title": "REAL",
+ "year": "2010",
+ "summary": "2010 年迷你专辑《REAL》，分普通版与 Special Present 限定版。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-254-physical-contents.webp",
+   "caption": "实物内容展开",
+   "type": "官方概念与详情",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m72607009887_4.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-254-physical-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-254-physical-fullset.webp",
+   "caption": "限定版全套实拍",
+   "type": "实物图",
+   "source": "https://media.karousell.com/media/photos/products/2022/9/24/iu_real__full_set_1664049327_22007471_progressive.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-254-physical-special-present.webp",
+   "caption": "Special Present版内容实拍",
+   "type": "实物图",
+   "source": "https://i.ebayimg.com/images/g/iWkAAOSw~P5lZJRS/s-l1200.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch5/album-254-cover-apple.jpg",
+   "caption": "专辑封面（唱片公司供图）",
+   "type": "专辑封面",
+   "source": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6d/2e/c9/6d2ec954-d8d8-b26a-1a8f-def6026815c5/mzi.orccormf.jpg/3000x3000bb.jpg",
+   "preview": "assets/previews/merch-archive/batch5/album-254-cover-apple.webp"
+  },
+  {
+   "image": "assets/local-albums/album-254-03-real.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": "",
+   "preview": "assets/previews/local-albums/album-254-03-real.webp"
+  },
+  {
+   "image": "./assets/merch/BV1nh4y1R72p.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1nh4y1R72p?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1nh4y1R72p?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/local-albums/album-254-03-real.jpg",
+ "details": {
+  "发售日期": "2010-12-09",
+  "发行厂牌": "LOEN Entertainment",
+  "配置清单": "品番L100004209、条码8804775038266；另有Special Present限定版（盒装套装，实拍可见）；内含物规格未核实",
+  "versions": "普通版 / Special Present版",
+  "not_found": "官方配置图未找到；以实拍替代",
+  "材质": "CD光盘（Special Present限定版另含DVD光盘，盒装材质未明示）",
+  "规格": "普通版：CD 7曲，品番L100004209、条码8804775038266；Special Present限定版：CD+DVD盒装套装（内含细节/尺寸未核实）",
+  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；特别版CD+DVD据 https://en.wikipedia.org/wiki/Real_(IU_EP) 发行史表（Special Limited Edition CD+DVD）"
+ }
+}
