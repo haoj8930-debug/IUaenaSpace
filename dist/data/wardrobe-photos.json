@@ -434,17 +434,6 @@
  },
  {
   "date": "2024-07-15",
-  "image": "2024-07-15_pan-240715-75515570347673_hd.jpg",
-  "label": "浅金色长裙",
-  "sourcePath": "巡演2024The Winning/240716 纽瓦克场/DM_20240717174940_006.jpg",
-  "source": "https://www.instiz.net/name_enter/92869677?page=461&category=2",
-  "sourceType": "韩国社区转载粉丝图(官方供图未找到同服装高清,不冒充官方)",
-  "event": "2024 IU HEREH World Tour in Newark",
-  "note": "浅金黄色露肩长裙+皇冠,纽瓦克同服装;图源转载页日期2024-07-22",
-  "confidence": "medium"
- },
- {
-  "date": "2024-07-15",
   "image": "2024-07-15_pan-240715-1040005593543790_hd.jpg",
   "label": "黑色蝴蝶结长裙",
   "sourcePath": "巡演2024The Winning/240716 纽瓦克场/DM_20240717174940_001.jpg",
@@ -880,6 +869,24 @@
   "note": "《一人之境》段落配图，5/25 首场"
  },
  {
+  "date": "2024-05-25",
+  "event": "2024 IU H.E.R. World Tour 香港站 AsiaWorld-Arena 首场",
+  "image": "2024-05-25-hereh-hongkong-red-dress.jpg",
+  "label": "红色无袖连衣裙红丝带耳饰",
+  "note": "多套场补第三套：与站内白衬衫牛仔裤、黑色花卉短裙不同；KSD韓星網2024-05-27报道正文明示香港站首场已于5月25日举行、配图图源ELF ASIA（主办供图），本图为该报道封面拼图左格派生裁切632x720（note标注）；同集其余图EXIF导出时间为2024-05-26上午（Day2演出前），互证为首场图；发稿日05-27≠演出日05-25；逐张视觉核对IU本人清晰、无同图重复",
+  "source": "https://www.koreastardaily.com/tc/news/153428",
+  "sourceType": "港台媒体整场报道图集（KSD韓星網，主办ELF ASIA供图）"
+ },
+ {
+  "date": "2024-05-25",
+  "event": "2024 IU H.E.R. World Tour 香港站 AsiaWorld-Arena 首场",
+  "image": "2024-05-25-hereh-hongkong-white-lace-top-jeans.jpg",
+  "label": "白色蕾丝上衣破洞牛仔裤",
+  "note": "多套场补第四套：与舞者同框、IU居中清晰，与站内两套及本批红裙均不同；同上KSD 2024-05-27首场报道整集7图逐张核对（黑花卉裙/白衬衫为站内已有同套互证同场），本图1280x719为整集Image5原图；发稿日05-27≠演出日05-25",
+  "source": "https://www.koreastardaily.com/tc/news/153428",
+  "sourceType": "港台媒体整场报道图集（KSD韓星網，主办ELF ASIA供图）"
+ },
+ {
   "date": "2024-04-28",
   "label": "浅金色礼裙",
   "image": "2024-04-28_pan-240428-617496175273714_hd.jpg",
@@ -888,26 +895,6 @@
   "sourceType": "主办官方供图(Creative Disc标注Photo: Official CK Star Entertainment)",
   "event": "2024 IU HEREH World Tour in Jakarta",
   "note": "白蓝花卉荷叶边礼裙同服装"
- },
- {
-  "date": "2024-04-28",
-  "label": "印花格纹裙",
-  "image": "2024-04-28_pan-240428-995176348828484_hd.jpg",
-  "sourcePath": "巡演2024The Winning/240428 雅加达day2/1 (4).jpg",
-  "source": "https://nos.jkt-1.neo.id/cdc-s3/image/2024/05/02/iu-jkt2-ckstar_3_6632f7bb7a4ba.jpg",
-  "sourceType": "主办官方供图(Creative Disc标注Photo: Official CK Star Entertainment)",
-  "event": "2024 IU HEREH World Tour in Jakarta",
-  "note": "粉灰印花单肩裙+花朵颈饰同服装"
- },
- {
-  "date": "2024-04-27",
-  "label": "白花发饰侧脸演唱",
-  "image": "2024-04-27-hereh-jakarta-day1-flower-hair-fancam-RiP4-5uHpf0-640x360.jpg",
-  "source": "https://www.youtube.com/watch?v=RiP4-5uHpf0",
-  "sourceType": "饭拍视频缩略帧(无水印)",
-  "event": "2024 IU HEREH WORLD TOUR CONCERT IN JAKARTA Day 1",
-  "note": "视频标题标注 240427 HEREH WORLD TOUR IN JAKARTA DAY 1",
-  "confidence": "high"
  },
  {
   "date": "2024-04-27",
@@ -1525,6 +1512,24 @@
   "confidence": "medium"
  },
  {
+  "date": "2019-12-28",
+  "event": "2019 IU Tour Concert Love, Poem in Jakarta Day 1",
+  "image": "2019-12-28-lovepoem-jakarta-black-crop-tee-jeans.jpg",
+  "label": "黑短T破洞牛仔裤",
+  "note": "单套补第二套：与站内白裙大屏特写不同；kpopping图集标题191228 IU，2019-12-28雅加达Love, Poem Day1（Tennis Indoor Senayan），2000x3000，逐张视觉核对IU本人清晰持紫麦、无同图重复",
+  "source": "https://kpopping.com/kpics/191228-iu",
+  "sourceType": "饭拍（kpopping 191228 IU图集，chocofy水印保留；原图webp转jpg）"
+ },
+ {
+  "date": "2019-12-28",
+  "event": "2019 IU Tour Concert Love, Poem in Jakarta Day 1",
+  "image": "2019-12-28-lovepoem-jakarta-burgundy-ruffle-blouse.jpg",
+  "label": "酒红荷叶边衬衫",
+  "note": "单套补第三套：与站内白裙及本批黑短T均不同；同191228图集，2000x3000，逐张视觉核对IU本人清晰持紫麦、无同图重复",
+  "source": "https://kpopping.com/kpics/191228-iu",
+  "sourceType": "饭拍（kpopping 191228 IU图集，chocofy水印保留；原图webp转jpg）"
+ },
+ {
   "date": "2019-12-24",
   "label": "白色露肩长裙",
   "image": "2019-12-24-love-poem-bangkok-white-dress.jpg",
@@ -1665,6 +1670,33 @@
   "note": "开场造型；报道明确 12/6 第一天，Day2 图已排除；原图为双联图，取右幅 IU 单人"
  },
  {
+  "date": "2019-12-06",
+  "event": "2019 IU Tour Concert <Love, Poem> 新加坡站 The Star Theatre Day1",
+  "image": "2019-12-06-love-poem-singapore-mint-dress.jpg",
+  "label": "薄荷绿泡泡袖连衣裙",
+  "note": "单套补第二套：与站内碎花长裙耳边花不同；Bandwagon新加坡整场报道图集1920x2880，报道二安曲目Heart/Sleepless Rainy Night/The Night of the First Breakup/Someday与Soompi标注20191206的二安记录一致、且二安造型描述为毛衣+碎花裙（即站内碎花裙同场互证），锁定为12-06首场而非12-07（12-07二安因故未换私服、曲目不同）；8days报道正文明示其在首场Dec 6、封面右格即本图同姿势互证；发稿日12-10/11≠演出日12-06；逐张视觉核对IU本人清晰、无同图重复",
+  "source": "https://www.bandwagon.asia/articles/iu-displays-a-special-connection-with-fans-at-singapore-show-gig-report",
+  "sourceType": "新加坡媒体整场报道图集（Bandwagon，8days首场报道互证）"
+ },
+ {
+  "date": "2019-12-06",
+  "event": "2019 IU Tour Concert <Love, Poem> 新加坡站 The Star Theatre Day1",
+  "image": "2019-12-06-love-poem-singapore-navy-star-blouse-skirt.jpg",
+  "label": "深蓝星纹透视衬衫百褶短裙",
+  "note": "单套补第三套：与舞者同框、IU居中清晰，与站内碎花裙及本批薄荷裙均不同；同上Bandwagon整集图1920x1280，日期锁定链同薄荷裙条（报道二安曲目/造型与12-06记录一致）；逐张视觉核对IU本人清晰、无同图重复",
+  "source": "https://www.bandwagon.asia/articles/iu-displays-a-special-connection-with-fans-at-singapore-show-gig-report",
+  "sourceType": "新加坡媒体整场报道图集（Bandwagon，8days首场报道互证）"
+ },
+ {
+  "date": "2019-12-06",
+  "event": "2019 IU Tour Concert <Love, Poem> 新加坡站 The Star Theatre Day1",
+  "image": "2019-12-06-love-poem-singapore-floral-tiered-dress.jpg",
+  "label": "浅黄蓝花层叠短裙",
+  "note": "多套场补第四套：与站内碎花长裙耳边花（安可毛衣+碎花裙）、薄荷绿泡泡袖连衣裙、深蓝星纹透视衬衫百褶短裙均不同；KAvenyou新加坡整场报道正文明示「KAvenyou's coverage will be of day 1 (6 December)」，Photo credits: KAvenyou，本图为该文Image1（DSC_7558）1200x800，水印保留；HallyuSG同造型整集图（正文述首日开场与二安Someday，与12-06记录一致）互证；发稿日12-07≠演出日12-06（封面图EXIF 12-07 20:43为导出/发稿时间，非拍摄日，未据此标日）；逐张视觉核对IU本人清晰、无同图重复",
+  "source": "https://kavenyou.com/love-poem-singapore-coverage/",
+  "sourceType": "新加坡媒体整场报道图集（KAvenyou，正文明示day 1覆盖；HallyuSG同造型互证）"
+ },
+ {
   "date": "2019-12-01",
   "label": "白长裙",
   "image": "2019-12-01-lovepoem-taoyuan-white-dress-fancam-nNJr2lesNrQ-1280x720.jpg",
@@ -1673,6 +1705,24 @@
   "event": "2019 IU Tour Concert Love, Poem in Taipei(Taoyuan) Day 2",
   "note": "标题标注 191201 Love,Poem in Taipei",
   "confidence": "high"
+ },
+ {
+  "date": "2019-12-01",
+  "event": "2019 IU Tour Concert Love, Poem in Taipei(Taoyuan) Day 2",
+  "image": "2019-12-01-lovepoem-taipei-white-blouse-black-ribbon.jpg",
+  "label": "白衬衫黑领结",
+  "source": "https://looryfilm.tw/2019-iu-taipei-tour-concert/",
+  "sourceType": "主办方供图转载（JOYTIME佳音娛樂FB，Day2心得文配图）",
+  "note": "单套补第二套：与站内白长裙不同；来源文明确2019-12-01台北Day2、图片来源标注JOYTIME佳音娛樂FB，1200x800，逐张视觉核对IU本人清晰竖拇指持紫麦、无同图重复"
+ },
+ {
+  "date": "2019-12-01",
+  "event": "2019 IU Tour Concert Love, Poem in Taipei(Taoyuan) Day 2",
+  "image": "2019-12-01-lovepoem-taipei-black-offshoulder-top.jpg",
+  "label": "黑露肩上衣",
+  "source": "https://looryfilm.tw/2019-iu-taipei-tour-concert/",
+  "sourceType": "主办方供图转载（JOYTIME佳音娛樂FB，Day2心得文配图）",
+  "note": "同场第三套：与站内白长裙及本批白衬衫黑领结均不同；同上来源，1200x800，逐张视觉核对IU本人清晰持紫麦、无同图重复"
  },
  {
   "date": "2019-11-30",
@@ -1786,6 +1836,15 @@
   "note": "无图场补图：直拍标题191109 Love, Poem 인천 콘서트 앵앵콜 Black out；原图1280x720左侧伴舞模糊入镜，派生裁右幅740x720只留IU，裁切已标注；蓝发紫运动外套二安造型清晰"
  },
  {
+  "date": "2019-11-09",
+  "event": "2019 IU Tour Concert <Love, Poem> in Incheon (Namdong Gymnasium)",
+  "image": "2019-11-09-lovepoem-incheon-cream-shirt-jeans-bucket-encore.jpg",
+  "label": "米色宽松衬衫牛仔裤豹纹渔夫帽安可装",
+  "note": "单套补第二套：与站内紫色运动外套二安装不同；图片搜索来源页slug为191109-black-out-love-poem-in，仁川场앵앵콜歌单含Black Out互证，安可私服造型吻合，1280x720，逐张视觉核对IU本人清晰持紫麦蓝发、无同图重复；YouTube页文本抓取429未能直读标题",
+  "source": "https://www.youtube.com/watch?v=V7-G42Dogig",
+  "sourceType": "饭拍视频封面帧（YouTube）"
+ },
+ {
   "date": "2019-11-03",
   "label": "粉色短裙",
   "image": "2019-11-03_pan-191103-578165489099283_hd.jpg",
@@ -1836,6 +1895,15 @@
   "note": "低清替换：原540x810→1080x1329；Same yellow off-shoulder lace dress, Jeju Curtain Call. Official KakaoM-supplied Jeju images remain 550px only."
  },
  {
+  "date": "2019-01-05",
+  "event": "dlwlrma 济州 Curtain Call",
+  "image": "2019-01-05-dlwlrma-jeju-white-blouse-seated.jpg",
+  "label": "白衬衫坐姿持紫麦",
+  "note": "单套补第二套：与站内黄色连衣裙不同；idolworld直拍帖图文件名190105 아이유 정거장 제주 dlwlrma 콘서트，拼图派生裁切（原四格1270x730左上格，631x361偏低清），逐张视觉核对IU本人清晰、无同图重复；原图直链空回复取搜索缩略图",
+  "source": "https://idolworld.co.kr/bbs/board.php?bo_table=girl_iu&wr_id=3751",
+  "sourceType": "饭拍直拍拼图缩略图派生裁切（idolworld）"
+ },
+ {
   "date": "2018-12-25",
   "label": "黑色皮衣高马尾",
   "image": "2018-12-25-dlwlrma-taipei-black-leather.jpg",
@@ -1846,6 +1914,15 @@
   "note": "文件页标注 2018-12-25 台北场"
  },
  {
+  "date": "2018-12-25",
+  "event": "2018 IU Tour Concert <dlwlrma> 台北站 南港展览馆 Day2",
+  "image": "2018-12-25-dlwlrma-taipei-black-offshoulder-santa-dress.jpg",
+  "label": "黑色露肩圣诞裙小圣诞帽黑手套",
+  "note": "单套补第二套：与站内黑色皮衣高马尾不同；Insight 2018-12-26 17:28 KST 报道正文明示「지난 25일 대만 타이베이 난강 전시장」10周年巡演、《미리 메리 크리스마스》舞台为圣诞帽+黑色露肩裙+黑手套（发稿日12-26≠演出日12-25），同报道配图为同造型圣诞舞者群舞互证；本图1280x853为同场景同造型高清图，逐张视觉核对 IU 本人居中清晰、无同图重复",
+  "source": "https://www.insight.co.kr/amp/news/200435",
+  "sourceType": "媒体报道核对日期场次（Insight）+同场景图（ntry转载）"
+ },
+ {
   "date": "2018-12-24",
   "label": "黑皮衣舞台装",
   "image": "2018-12-24-dlwlrma-taipei-leather-jacket-fancam-hbtVrE1AgPA-1280x720.jpg",
@@ -1854,6 +1931,33 @@
   "event": "2018 IU 10th Anniversary Tour dlwlrma in Taipei Day 1",
   "note": "标题标注 181224 dlwlrma in Taipei；右下 Ricky 饭拍水印保留",
   "confidence": "high"
+ },
+ {
+  "date": "2018-12-24",
+  "event": "2018 IU 10th Anniversary Tour dlwlrma in Taipei Day 1",
+  "image": "2018-12-24-dlwlrma-taipei-black-graphic-sweatshirt-encore.jpg",
+  "label": "黑色人像印花卫衣安可装",
+  "note": "单套补第二套：与站内黑皮衣舞台装不同；视频标题181224 아이유 잠 못 드는 밤 비는 내리고 dlwlrma 대만、描述明示대만 Enencore，1280x720，逐张视觉核对IU本人清晰持薄荷麦、无同图重复",
+  "source": "https://www.youtube.com/watch?v=xiWMmxNhgNs",
+  "sourceType": "饭拍视频封面帧（YouTube Vivamo，VIVAMO水印保留）"
+ },
+ {
+  "date": "2018-12-24",
+  "event": "dlwlrma Taipei Day1",
+  "image": "2018-12-24-dlwlrma-taipei-teal-dress.jpg",
+  "label": "蓝绿露肩连衣裙",
+  "note": "补该场第三套：与站内黑皮衣舞台装、黑人像印花卫衣安可装均不同；Kpopn 2018-12-25 21:00报道正文明示写24日场（第二场25日晚7:30才开唱），图源标注噓！星聞，文件名181225为发稿日非拍摄日——前批误归12-25并以IU过小排除，本批整集复核更正归12-24；640x414偏低清，与舞者同框IU居中清晰持薄荷麦、无同图重复",
+  "source": "https://www.kpopn.com/2018/12/25/iu-10th-anniversary-tour-concert-in-taiwan",
+  "sourceType": "媒体报道图（Kpopn转载噓！星聞）"
+ },
+ {
+  "date": "2018-12-24",
+  "event": "dlwlrma Taipei Day1",
+  "image": "2018-12-24-dlwlrma-taipei-black-gold-button-coat-dress.jpg",
+  "label": "黑色金扣大衣裙",
+  "note": "补该场第四套：与站内黑皮衣/黑卫衣及本批蓝绿裙均不同；同Kpopn报道（正文24日场、图源噓！星聞），640x428偏低清，楼梯群舞IU居中清晰持薄荷麦、无同图重复",
+  "source": "https://www.kpopn.com/2018/12/25/iu-10th-anniversary-tour-concert-in-taiwan",
+  "sourceType": "媒体报道图（Kpopn转载噓！星聞）"
  },
  {
   "date": "2018-12-16",
@@ -1867,17 +1971,6 @@
  },
  {
   "date": "2018-12-16",
-  "label": "深色舞台装",
-  "image": "2018-12-16_pan-181216-494133561907986_hd.jpg",
-  "sourcePath": "巡演2018-2019dllrma 十周年/181216 아이유 dlwlrma Tour in BK/DyVYhibUcAIbCrTx-standard-scale-2_30x.jpg",
-  "source": "https://static.asiachan.com/IU.full.55724.jpg",
-  "sourceType": "粉丝图/媒体转载(static.asiachan.com;官方供图未找到同服装高清,不冒充官方)",
-  "event": "2018 IU 10th Anniversary Tour Concert dlwlrma in Bangkok",
-  "note": "深色露肩舞台装,曼谷场推定,集成前核旧图",
-  "confidence": "medium"
- },
- {
-  "date": "2018-12-16",
   "label": "黑色白领裙装",
   "image": "2018-12-16_pan-181216-1041911930722362_hd.jpg",
   "sourcePath": "巡演2018-2019dllrma 十周年/181216 아이유 dlwlrma Tour in BK/997D4D395C1DDB5C20x-standard-scale-2_30x.jpg",
@@ -1885,16 +1978,6 @@
   "sourceType": "粉丝图(转载)",
   "event": "dlwlrma 曼谷",
   "note": "黑裙雪花背景;720x1081,场次未独立证实"
- },
- {
-  "date": "2018-12-15",
-  "label": "红上衣大屏特写",
-  "image": "2018-12-15-dlwlrma-singapore-red-top-fancam-uVZvvZ-fAgs-1280x720.jpg",
-  "source": "https://www.youtube.com/watch?v=uVZvvZ-fAgs",
-  "sourceType": "饭拍视频缩略帧(大屏画面)",
-  "event": "2018 IU 10th Anniversary Tour dlwlrma in Singapore",
-  "note": "标题标注 181215 DLWLRMA IN SG EN-ENCORE",
-  "confidence": "high"
  },
  {
   "date": "2018-12-15",
@@ -1915,16 +1998,6 @@
   "sourceType": "kpopping图集饭拍(带饭拍水印;Kakao M供图未找到同服装高清)",
   "event": "2018 IU 10th Anniversary Tour Concert dlwlrma",
   "note": "红色礼裙同服装,图集标181208;裙长表述集成前核旧图"
- },
- {
-  "date": "2018-12-08",
-  "label": "黑色外套与短裙",
-  "image": "2018-12-08_pan-181208-616919937180090_hd.jpg",
-  "sourcePath": "巡演2018-2019dllrma 十周年/181208 IU 10th Anniversary Concert/1690fbd5-df95-4fb0-b075-78e120ccd5c4x-standard-scale-2_30x.jpg",
-  "source": "https://static.asiachan.com/IU.full.167196.jpg",
-  "sourceType": "粉丝图(转载)",
-  "event": "dlwlrma(香港条目,巡演同款)",
-  "note": "黑皮夹克+黑短裙;640x960,具体场次未证实"
  },
  {
   "date": "2018-12-08",
@@ -2038,6 +2111,15 @@
   "note": "黑金系带造型吻合,场次未独立证实 含EXIF(5项,无GPS),原样保留"
  },
  {
+  "date": "2018-10-28",
+  "event": "2018 IU 10th Anniversary Tour Concert dlwlrma in Busan",
+  "image": "2018-10-28-dlwlrma-busan-black-jacket-striped-top-encore.jpg",
+  "label": "黑外套条纹上衣安可装",
+  "note": "单套补第二套：与站内深色系带舞台装不同；视频标题181028 아이유 무릎 Knee @부산콘서트 앵앵콜 직캠，1280x720，逐张视觉核对IU本人清晰坐姿持薄荷麦、无同图重复",
+  "source": "https://www.youtube.com/watch?v=s4UEfjVr5C0",
+  "sourceType": "饭拍视频封面帧（YouTube Box，BOX水印保留）"
+ },
+ {
   "date": "2017-12-10",
   "label": "金色蓬裙礼服",
   "image": "2017-12-10_pan-171210-480358605493725_hd.jpg",
@@ -2086,16 +2168,6 @@
   "sourceType": "中高（FAVE官方首尔图组）",
   "event": "Palette 首尔安可",
   "note": "中高（FAVE官方首尔图组）"
- },
- {
-  "date": "2017-12-09",
-  "label": "浅色刺绣长裙",
-  "image": "2017-12-09_pan-171209-258589455485892_hd.jpg",
-  "sourcePath": "巡演2017Palette/171209아이유巡回演唱会Palette首尔返场&再返场PART1/ZA3A1017.jpg",
-  "source": "https://www.munhwa.com/article/11387154",
-  "sourceType": "中（图内 EDAM 水印；具体场次未核实，同服装多站出现）",
-  "event": "Palette（白蕾丝长裙坐花丛）",
-  "note": "中（图内 EDAM 水印；具体场次未核实，同服装多站出现）"
  },
  {
   "date": "2017-12-03",
@@ -2159,6 +2231,15 @@
   "note": "中高（FAVE官方水印，白蕾丝裙）"
  },
  {
+  "date": "2017-11-03",
+  "event": "2017 IU Tour Concert Palette in Busan",
+  "image": "2017-11-03-palette-busan-white-shirt-black-tie-crop.jpg",
+  "label": "白衬衫黑领带",
+  "source": "https://www.xportsnews.com/article/911159",
+  "sourceType": "媒体供图(Xports News，FAVE Entertainment供图)",
+  "note": "单套补第二套：与站内白色蕾丝礼裙不同；Xports News 2017-11-05报道明确11月3日釜山社稷室内体育馆Palette首场、사진=페이브 엔터테인먼트(FAVE供图)，原拼图550x549左上格派生裁切275x335（分辨率偏低），逐张视觉核对IU本人清晰、无同图重复"
+ },
+ {
   "date": "2017-01-07",
   "label": "白衬衫黑长裙跪坐",
   "image": "2017-01-07-24steps-taipei-whiteblouse-blackskirt-nownews-800x533.jpg",
@@ -2168,6 +2249,24 @@
   "event": "24 Steps Taipei",
   "note": "2017-01台北场报道;优于旧580x386",
   "confidence": "high"
+ },
+ {
+  "date": "2017-01-07",
+  "event": "24 Steps Taipei",
+  "image": "2017-01-07-24steps-taipei-black-sleeveless-mini-dress.jpg",
+  "label": "黑色无袖丝绒短裙",
+  "note": "单套补第二套：与站内白衬衫黑长裙跪坐装不同；Fansyes 2017-01-08报道明确7日台北演唱会、21图同场（白衬衫黑裙嘉宾段互证），449x675偏低清，逐张视觉核对IU本人清晰持粉麦、无同图重复",
+  "source": "https://www.fansyes.cn/2017/01/08/76331",
+  "sourceType": "媒体报道图（Fansyes）"
+ },
+ {
+  "date": "2017-01-07",
+  "event": "24 Steps Taipei",
+  "image": "2017-01-07-24steps-taipei-white-dress-red-belt.jpg",
+  "label": "白蕾丝上衣红腰带白百褶裙",
+  "note": "单套补第三套：与站内白衬衫黑长裙及本批黑短裙均不同；同Fansyes 2017-01-08台北报道图集，449x675偏低清，逐张视觉核对IU本人清晰持粉麦、无同图重复",
+  "source": "https://www.fansyes.cn/2017/01/08/76331",
+  "sourceType": "媒体报道图（Fansyes）"
  },
  {
   "date": "2016-12-16",
@@ -2181,6 +2280,33 @@
   "confidence": "high"
  },
  {
+  "date": "2016-12-16",
+  "event": "24 Steps: One, Two, Three, Four Hong Kong",
+  "image": "2016-12-16-24steps-hongkong-blue-laceup-dress.jpg",
+  "label": "蓝色高领系带无袖连衣裙",
+  "note": "单套补第二套：与站内红色露肩连衣裙星形胸针不同；KSD韓星網2016-12-18报道明确12月16日香港会展演唱会、开场红裙互证同场，EXIF拍摄2016-12-16 22:07，800x1200，逐张视觉核对IU本人清晰持粉麦、无同图重复",
+  "source": "https://www.koreastardaily.com/tc/news/88512",
+  "sourceType": "媒体报道图（KSD韓星網）"
+ },
+ {
+  "date": "2016-12-16",
+  "event": "24 Steps: One, Two, Three, Four Hong Kong",
+  "image": "2016-12-16-24steps-hongkong-black-sequin-long-dress.jpg",
+  "label": "黑色亮片透视长裙",
+  "note": "单套补第三套：与站内红裙及本批蓝裙均不同；同KSD报道正文述换上黑色閃片透視裙自彈自唱Bad Day及Mia，EXIF拍摄2016-12-16 21:16，800x1200，逐张视觉核对IU本人清晰持粉麦、无同图重复",
+  "source": "https://www.koreastardaily.com/tc/news/88512",
+  "sourceType": "媒体报道图（KSD韓星網）"
+ },
+ {
+  "date": "2016-12-16",
+  "event": "24 Steps: One, Two, Three, Four Hong Kong",
+  "image": "2016-12-16-24steps-hongkong-pink-ruffle-dress.jpg",
+  "label": "粉色蕾丝荷叶边短裙",
+  "note": "单套补第四套：与站内红裙及本批蓝裙/黑亮片长裙均不同；同KSD香港报道图集，EXIF拍摄2016-12-16 22:33，1200x800，与舞者同框IU居中清晰持粉麦、无同图重复",
+  "source": "https://www.koreastardaily.com/tc/news/88512",
+  "sourceType": "媒体报道图（KSD韓星網）"
+ },
+ {
   "date": "2016-12-04",
   "label": "蓝色上衣与白色短裙",
   "image": "2016-12-04_pan-161204-693819157857419_hd.webp",
@@ -2189,6 +2315,15 @@
   "sourceType": "kpopping图集饭拍(带饭拍水印;LOEN供图未找到同服装高清)",
   "event": "2016 IU Concert 24 Steps",
   "note": "蓝色上衣+白色短裙同服装,图集标161204"
+ },
+ {
+  "date": "2016-12-04",
+  "event": "2016 IU Concert 24 Steps",
+  "image": "2016-12-04-24steps-seoul-red-velvet-dress-star.jpg",
+  "label": "红丝绒裙金星头饰",
+  "source": "https://commons.wikimedia.org/wiki/File:IU_at_%2224_Steps_-_One,_Two,_Three,_Four%22_concert,_4_December_2016_06.jpg",
+  "sourceType": "饭拍（Wikimedia Commons同系列4 December 2016，Yoon Min-hoo，CC BY，原帖ymhiu0516.tistory.com/81；本图为系列01号）",
+  "note": "单套补第二套：与站内蓝色上衣白裙不同；Commons同系列文件页明确24 Steps 4 December 2016、EXIF生成2016-12-04，1342x1597，逐张视觉核对IU本人清晰短发红丝绒裙金星头饰、无同图重复"
  },
  {
   "date": "2016-12-03",
@@ -2200,6 +2335,24 @@
   "event": "2016 IU Concert 24 Steps",
   "note": "绿色条纹裙+星形头饰,24 Steps同服装",
   "confidence": "high"
+ },
+ {
+  "date": "2016-12-03",
+  "event": "2016 IU Concert 24 Steps",
+  "image": "2016-12-03-24steps-seoul-black-offshoulder-dress.jpg",
+  "label": "黑露肩连衣裙",
+  "source": "https://commons.wikimedia.org/wiki/File:IU_at_%2224_Steps_-_One,_Two,_Three,_Four%22_concert,_3_December_2016_05.jpg",
+  "sourceType": "饭拍（Wikimedia Commons，Yoon Min-hoo，CC BY，EXIF 2016-12-03 19:02）",
+  "note": "单套补第二套：与站内绿色条纹裙与头饰不同；Commons文件页明确24 Steps 3 December 2016、EXIF生成时间2016-12-03 19:02、原帖ymhiu0516.tistory.com/79，1044x1597，逐张视觉核对IU本人清晰短发持粉麦、无同图重复"
+ },
+ {
+  "date": "2016-12-03",
+  "event": "2016 IU Concert 24 Steps",
+  "image": "2016-12-03-24steps-seoul-floral-blouse.jpg",
+  "label": "花卉衬衫黑裙",
+  "source": "https://commons.wikimedia.org/wiki/File:IU_at_%2224_Steps_-_One,_Two,_Three,_Four%22_concert,_3_December_2016_12.jpg",
+  "sourceType": "饭拍（Wikimedia Commons，同系列3 December 2016）",
+  "note": "同场第三套：与站内绿色条纹裙及本批黑露肩连衣裙均不同；同系列Commons文件3 December 2016，754x1097，逐张视觉核对IU本人清晰短发持粉麦、无同图重复"
  },
  {
   "date": "2016-08-27",
@@ -2223,6 +2376,24 @@
   "note": "confidence=medium-collage-outfit-match"
  },
  {
+  "date": "2016-08-20",
+  "event": "Good Day Chengdu",
+  "image": "2016-08-20-goodday-chengdu-red-lace-dress-crop.jpg",
+  "label": "红色蕾丝连衣裙",
+  "source": "https://www.instiz.net/pt/4224307?category=2",
+  "sourceType": "饭拍拼图派生裁切（instiz转载，ONLYIU.cn水印保留；原拼图850x5278自带160820成都标注）",
+  "note": "单套补第二套：与站内浅黄吊带长裙不同；原四格拼图首格即站内黄裙造型互证同场、图内标注160820成都，本图为第二格派生裁切850x1435，逐张视觉核对IU本人清晰、无同图重复"
+ },
+ {
+  "date": "2016-08-20",
+  "event": "Good Day Chengdu",
+  "image": "2016-08-20-goodday-chengdu-white-blouse-floral-skirt-crop.jpg",
+  "label": "白衬衫花卉长裙",
+  "source": "https://www.instiz.net/pt/4224307?category=2",
+  "sourceType": "饭拍拼图派生裁切（instiz转载，ONLYIU.cn水印保留）",
+  "note": "同场第四套：与站内黄裙及本批另两套均不同；同上拼图第四格派生裁切850x1101，逐张视觉核对IU本人清晰、无同图重复"
+ },
+ {
   "date": "2016-07-31",
   "label": "粉色无袖连衣裙",
   "image": "2016-07-31-wuhan-pink-dress-fan-1800x1800.jpg",
@@ -2232,6 +2403,15 @@
   "event": "Good Day Wuhan",
   "note": "",
   "confidence": "confirmed"
+ },
+ {
+  "date": "2016-07-31",
+  "event": "Good Day Wuhan",
+  "image": "2016-07-31-goodday-wuhan-striped-sleeveless-top.jpg",
+  "label": "彩色条纹无袖上衣",
+  "note": "单套补第二套：与站内粉色无袖连衣裙不同；kpopping图集「160731 IU Good Day in Wuhan」整集10图核对9图为站内粉裙同套互证同场，本图为同集另一造型，1242x1864，ONLYIU.cn水印保留，webp转jpg，逐张视觉核对IU本人清晰持麦、无同图重复",
+  "source": "https://kpopping.com/kpics/160731-iu-good-day-in-wuhan",
+  "sourceType": "饭拍图集（kpopping/ONLYIU.cn）"
  },
  {
   "date": "2016-07-30",
@@ -2256,6 +2436,15 @@
   "confidence": "confirmed"
  },
  {
+  "date": "2016-07-23",
+  "event": "2016 IU Good Day 南京站",
+  "image": "2016-07-23-good-day-nanjing-blue-lace-dress.jpg",
+  "label": "蓝色蕾丝边连衣裙",
+  "note": "单套补第二套（单套→多套）：与站内黑爱心T粉百褶裙不同；饭拍视频封面帧1280x720，YouTube标题「[4K]160723 아이유 IU Good Day in NanJing 나의 옛날이야기 (My Old Story) 직캠」日期场次明确（oEmbed核对标题与作者5503 wish），Wish!水印保留；逐张视觉核对IU本人清晰、无同图重复。batch64/74/76/77/78只查kpopping整集（全为黑爱心T粉裙同套），本批换日期代码直拍封面角度补上",
+  "source": "https://www.youtube.com/watch?v=XSqECdnXl-Q",
+  "sourceType": "饭拍视频封面帧（标题含160723南京场次）"
+ },
+ {
   "date": "2016-07-16",
   "label": "黄蕾丝裙",
   "image": "2016-07-16-changsha-yellow-lace-media-crop-640x1079.jpg",
@@ -2264,6 +2453,15 @@
   "sourceType": "媒体 HK01拼图左幅裁切",
   "event": "Good Day Changsha",
   "note": "confidence=confirmed-crop-disclosed"
+ },
+ {
+  "date": "2016-07-16",
+  "event": "Good Day Changsha",
+  "image": "2016-07-16-goodday-changsha-dark-blue-lace-crop.jpg",
+  "label": "深蓝蕾丝上衣",
+  "source": "https://www.hk01.com/即時娛樂/32062/iu長沙演唱-步步驚心-片尾曲-再飛上海探劉憲華",
+  "sourceType": "媒体报道图(HK01，网图)",
+  "note": "单套补第二套：与站内黄蕾丝裙不同；HK01 2016-07-17报道明确昨晚长沙场，配图拼图左格黄蕾丝裙即站内已有造型互证同场，原拼图1920x1079右上格派生裁切950x530，逐张视觉核对IU本人清晰、无同图重复"
  },
  {
   "date": "2016-01-10",
@@ -2277,6 +2475,15 @@
   "confidence": "confirmed"
  },
  {
+  "date": "2016-01-10",
+  "event": "I&U Taipei",
+  "image": "2016-01-10-iu-taipei-dark-floral-coldshoulder-dress.jpg",
+  "label": "深色碎花露肩连衣裙",
+  "note": "单套补第二套：与站内黑丝绒连衣裙不同；自由時報图内水印、直链路径 img.ltn.com.tw/Upload/ent/page/800/2016/01/10/ 为2016-01-10上传，该日为台北国际会议中心 I&U 台北站，NOWnews 同晚报道正文与图注2016.01.10互证场次且其图为站内黑丝绒同套；800x531，逐张视觉核对 IU 本人清晰、无同图重复",
+  "source": "https://img.ltn.com.tw/Upload/ent/page/800/2016/01/10/1567962_3.jpg",
+  "sourceType": "港台媒体报道图（自由時報，NOWnews同晚报道互证）"
+ },
+ {
   "date": "2015-12-31",
   "label": "红色格纹裙",
   "image": "2015-12-31_pan-151231-321366079666302_hd.jpg",
@@ -2287,6 +2494,15 @@
   "note": "高（服装/日期吻合）但**粉丝图，非官方**，待 Uaena 确认是否采用"
  },
  {
+  "date": "2015-12-31",
+  "event": "CHAT-SHIRE 首尔安可",
+  "image": "2015-12-31-chatshire-encore-seoul-dark-sparkly-dress.jpg",
+  "label": "深色亮片荷叶边短裙",
+  "source": "https://legacy.kpopping.com/8e/1/151231-IU-documents-5(11).jpeg",
+  "sourceType": "饭拍（kpopping 151231 IU documents图集）",
+  "note": "单套补第二套：与站内红色格纹裙不同；kpopping文件名日期151231，同图集红格纹裙图与站内已有造型一致、另有CHAT SHIRE背景图互证同场，1920x1080，逐张视觉核对IU本人清晰持粉麦、无同图重复；右下小站标保留未裁"
+ },
+ {
   "date": "2015-12-30",
   "label": "黑色字母连衣裙",
   "image": "2015-12-30_pan-151230-83211450605504_hd.webp",
@@ -2295,6 +2511,15 @@
   "sourceType": "kpopping图集饭拍(带饭拍水印;LOEN供图未找到同服装高清)",
   "event": "2015 IU Concert Chat-Shire Encore",
   "note": "黑色字母连衣裙同服装,图集标151230"
+ },
+ {
+  "date": "2015-12-30",
+  "event": "CHAT-SHIRE Seoul Encore Day1",
+  "image": "2015-12-30-chatshire-encore-black-overalls.jpg",
+  "label": "黑色背带裤套装",
+  "note": "单套补第二套：与站内 LITTLE BLACK DRESS 字母裙不同；todayhumor 帖标题「151230 아이유 앵콜콘서트 직찍」明示日期，同帖另图为站内字母裙同套互证同场，1600x1719，미뉴 水印保留，逐张视觉核对 IU 本人清晰持粉麦、无同图重复",
+  "source": "http://www.todayhumor.co.kr/board/view.php?table=humorbest&no=1179585",
+  "sourceType": "饭拍（todayhumor/미뉴）"
  },
  {
   "date": "2015-12-13",
@@ -2391,6 +2616,15 @@
   "note": "文件名151021,2015-10-23报道;站内无2015-10条目；confidence=medium"
  },
  {
+  "date": "2015-10-21",
+  "event": "I&U Hong Kong",
+  "image": "2015-10-21-iu-hongkong-black-lace-peach-skirt.jpg",
+  "label": "黑色蕾丝上衣桃红短裙",
+  "note": "单套补第二套（拼图派生裁切）：与站内白衬衫红裙黄袜不同；Kpopn 2015-10-23 报道正文明示 21 日晚香港九展 Star Hall《2015 I&U in Hong Kong》、后段「換上黑色蕾絲上衣、桃紅短裙」唱 Modern Times/Peach/Bad Day，配图 151021-IU-HK-CONCERT-01 四格拼图右下格裁切 342x230 偏低清（集成时留意），发稿日 10-23≠演出日 10-21，逐张视觉核对 IU 本人清晰持麦、无同图重复；同拼图其余格为同套不同角度/同造型未重复收",
+  "source": "https://www.kpopn.com/2015/10/23/iu%e7%94%9c%e7%be%8e%e6%9c%83%e9%a6%99%e6%b8%af%e7%b2%89%e7%b5%b2%ef%bc%8c%e6%bc%94%e5%87%ba%e5%9c%93%e6%bb%bf%e7%b5%90%e6%9d%9f",
+  "sourceType": "媒体报道图（Kpopn，来源 Secret Garden Entertainment）拼图派生裁切"
+ },
+ {
   "date": "2014-06-01",
   "label": "粉上衣牛仔背带裤",
   "image": "2014-06-01-smalltheatre-seoul-overalls-fancam-cxiZm4q3w4M-1280x720.jpg",
@@ -2433,16 +2667,6 @@
   "confidence": "high"
  },
  {
-  "date": "2014-05-25",
-  "label": "白衬衫拍照时间",
-  "image": "2014-05-25-smalltheatre-seoul-white-shirt-fancam-P-NxWwVbJ8E-1280x720.jpg",
-  "source": "https://www.youtube.com/watch?v=P-NxWwVbJ8E",
-  "sourceType": "饭拍视频缩略帧(无水印)",
-  "event": "2014 IU 小剧场演唱会 딱 한 발짝 그만큼 더 首尔",
-  "note": "标题标注 140525 아이유 소극장 콘서트 포토타임",
-  "confidence": "high"
- },
- {
   "date": "2014-05-23",
   "label": "碎花外套",
   "image": "2014-05-23-smalltheatre-seoul-floral-jacket-fancam-wj09AyhMLxk-1280x720.jpg",
@@ -2454,13 +2678,12 @@
  },
  {
   "date": "2014-05-22",
-  "label": "碎花上衣黑裤",
-  "image": "2014-05-22-smalltheatre-seoul-floral-top-pickcon-500x333.jpg",
-  "source": "https://pickcon.co.kr/site/data/html_dir/2014/05/23/2014052301401.html",
-  "sourceType": "新闻配图 Pickcon(非官方,低清拼图裁上半张)",
   "event": "2014 IU 小剧场演唱会 딱 한 발짝 그만큼 더 首尔",
-  "note": "报道2014-05-23 11:37发表(05-23晚场前),正文写지난 22일 밤 8시 서강대학교 메리홀首场;原图500x666拼图裁上半舞台图",
-  "confidence": "high"
+  "image": "2014-05-22-smalltheatre-cream-knit-top.jpg",
+  "label": "奶油色镂空针织长上衣持铃鼓",
+  "note": "单套补第二套：与站内碎花上衣黑裤不同；파이낸셜뉴스 2014-05-23 09:56 报道正文明示 지난 22일 西江大学 Mary Hall 首场、配图即本图（发稿日05-23≠演出日05-22，发稿时整轮只演过首场，日期锁定）；pickcon 同日报道配图为站内碎花上衣黑裤同套互证同场；530x795，逐张视觉核对 IU 本人清晰、无同图重复",
+  "source": "https://www.fnnews.com/news/201405230956397114",
+  "sourceType": "媒体报道核对日期场次（파이낸셜뉴스次日报道）"
  },
  {
   "date": "2013-12-01",
@@ -2485,50 +2708,6 @@
   "confidence": "high"
  },
  {
-  "date": "2013-11-30",
-  "image": "2013-11-30_pan-131130-531043110342202_hd.jpg",
-  "label": "黑色外套",
-  "sourcePath": "巡演2013 Modern Times/131130 아이유 釜山Modern Times演唱会 返场直拍 by 글라라/2f9cf4a0-00b4-4e29-8235-cab29b8c0590.jpg",
-  "source": "https://hotcore.info/babki/iu-modern-times-photoshoot.htm",
-  "sourceType": "粉丝图/媒体转载(hotcore.info;官方供图未找到同服装高清,不冒充官方)",
-  "event": "2013 IU Concert Modern Times",
-  "note": "黑色亮片舞台装,Modern Times同服装推定,集成前核旧图",
-  "confidence": "medium"
- },
- {
-  "date": "2013-11-30",
-  "image": "2013-11-30_pan-131130-80170239907310_hd.jpg",
-  "label": "深色吉他演出服",
-  "sourcePath": "巡演2013 Modern Times/131130 아이유 釜山Modern Times演唱会 返场直拍 by 글라라/2b7220bf-3b7b-4872-8536-3caece626515.jpg",
-  "source": "https://post76.hk/forum.php?mod=viewthread&tid=184773&extra=page%3D1&ordertype=1&mobile=no",
-  "sourceType": "粉丝图/媒体转载(post76.hk;官方供图未找到同服装高清,不冒充官方)",
-  "event": "2013 IU Concert Modern Times",
-  "note": "吉他演出造型(带边框),釜山场推定",
-  "confidence": "medium"
- },
- {
-  "date": "2013-11-24",
-  "image": "2013-11-24_pan-131124-26859362393191_hd.jpg",
-  "label": "深色卡通印花舞台装",
-  "sourcePath": "巡演2013 Modern Times/131124 아이유 首尔Modern Times演唱会 拍照时间直拍 by 글라라/1 (11).jpg",
-  "source": "https://static.asiachan.com/IU.full.204729.jpg",
-  "sourceType": "粉丝图/媒体转载(static.asiachan.com;官方供图未找到同服装高清,不冒充官方)",
-  "event": "2013 IU Concert Modern Times",
-  "note": "深色卡通印花宽松上衣,首尔场同服装",
-  "confidence": "high"
- },
- {
-  "date": "2013-11-24",
-  "image": "2013-11-24_pan-131124-475596788111006_hd.jpg",
-  "label": "红色外套",
-  "sourcePath": "巡演2013 Modern Times/131124_아이유_首尔Modern Times演唱会_返场直拍_by_글라라/2533B53652A06DDA2C.jpg",
-  "source": "https://www.artofit.org/image-gallery/143693044355695948//",
-  "sourceType": "粉丝图/媒体转载(www.artofit.org;官方供图未找到同服装高清,不冒充官方)",
-  "event": "2013 IU Concert Modern Times",
-  "note": "红色外套同服装推定,拍摄场次未核实,集成前核旧图",
-  "confidence": "medium"
- },
- {
   "date": "2013-11-23",
   "image": "2013-11-23_pan-131123-279737060354593_hd.jpg",
   "label": "印花上衣、短裤与花饰",
@@ -2538,17 +2717,6 @@
   "event": "2013 IU Concert Modern Times",
   "note": "花卉印花上衣+条纹短裤+耳边花饰,首尔场同服装",
   "confidence": "high"
- },
- {
-  "date": "2013-11-23",
-  "image": "2013-11-23_pan-131123-581628789800935_hd.jpg",
-  "label": "白色卡通印花上衣",
-  "sourcePath": "巡演2013 Modern Times/131123_아이유_个人演唱会_Modern Times_直拍_by_버칼리/2708E44F52BF9A0C29.jpg",
-  "source": "https://khoanglang89.forumvi.com/t2492-topic",
-  "sourceType": "粉丝图/媒体转载(khoanglang89.forumvi.com;官方供图未找到同服装高清,不冒充官方)",
-  "event": "2013 IU Concert Modern Times",
-  "note": "白色卡通印花上衣,非舞台照推定,集成前核旧图",
-  "confidence": "medium"
  },
  {
   "date": "2013-11-23",
@@ -2658,6 +2826,15 @@
   "confidence": "high"
  },
  {
+  "date": "2012-07-07",
+  "event": "2012 IU REAL FANTASY 釜山",
+  "image": "2012-07-07-realfantasy-busan-black-pattern-tank.jpg",
+  "label": "黑花纹背心黑短裤拍照时间",
+  "note": "单套补第二套：与站内白层叠裙不同；来源页标题120707 IU @ Real Fantasy in Busan，正文明示7/7釜山Day1 Photo Time，本图为该页Image 4，700x1092，逐张视觉核对IU本人清晰、无同图重复",
+  "source": "https://ameblo.jp/iuremi/entry-11297284146.html",
+  "sourceType": "饭拍（ameblo IUフォトブログ转载，Fanphotos by Moonlight，MOON LIGHT水印保留）"
+ },
+ {
   "date": "2012-07-01",
   "label": "黑色背心与亮面短裤",
   "image": "2012-07-01_pan-120701-1002121751023185_hd.jpg",
@@ -2719,17 +2896,6 @@
   "event": "2012 IU Concert Real Fantasy",
   "note": "绿色亮片上衣,蔚山场同服装",
   "confidence": "high"
- },
- {
-  "date": "2012-06-09",
-  "label": "黑色纱裙",
-  "image": "2012-06-09_pan-120609-841386074763267_hd.jpg",
-  "sourcePath": "巡演2012 Real Fantasy/120609_아이유_演唱会_Real Fantasy_蔚山_第一天_part_3_最后_by_미스터신iu/DM_20240609230906_018.jpg",
-  "source": "https://legacy.kpopping.com/b2/1/151231-IU-documents-2(15).jpeg",
-  "sourceType": "kpopping图集饭拍(带饭拍水印;官方供图未找到同服装高清)",
-  "event": "2012 IU Concert Real Fantasy",
-  "note": "黑色蕾丝上衣+黑色纱裙同服装推定,集成前核旧图",
-  "confidence": "medium"
  },
  {
   "date": "2012-06-03",
