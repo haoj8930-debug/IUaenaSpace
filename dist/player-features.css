@@ -285,3 +285,12 @@ body[data-library-view="list"] .stats-ranking-grid>button>span:last-child{min-wi
 .player-bubble .bubble-controls .bubble-status:hover{background:linear-gradient(145deg,#a98ad8,#7a5aaf)}
 .player-bubble .bubble-controls .bubble-status svg{display:block}
 .player-bubble{box-shadow:0 6px 18px rgba(34,21,52,.28)}
+/* 2026-12-20 删悬浮球：所有界面不显示，音频常驻跨界面继续播 */
+.player-bubble,.uaena-resume{display:none!important}
+/* 歌词界面播放按钮：大圆按钮、图标清晰 */
+#side.open .lyric-transport{width:68px;height:68px;top:12px;border:0;border-radius:50%;background:linear-gradient(145deg,#a98ad8,#6d4fa1);color:#fff;font-size:30px;line-height:1;box-shadow:0 10px 28px rgba(109,79,161,.5),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .15s ease,box-shadow .15s ease}
+#side.open .lyric-transport:hover{transform:translateX(-50%) scale(1.05)}
+#side.open .lyric-transport:active{transform:translateX(-50%) scale(.94)}
+#side.open{padding-top:96px}
+@media(min-width:900px){#side.open{padding-top:104px}#side.open .lyric-transport{top:20px}}
+@media(max-height:650px){#side.open{padding-top:88px}#side.open .lyric-transport{width:60px;height:60px;font-size:26px}}
