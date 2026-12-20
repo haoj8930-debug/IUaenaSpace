@@ -560,6 +560,16 @@
   "confidence": "confirmed"
  },
  {
+  "date": "2024-07-06",
+  "label": "粉色花朵刺绣无袖裙",
+  "image": "2024-07-06-hereh-osaka-pink-floral-dress.jpg",
+  "sourcePath": "batch62-supplement/images/2024-07-06-hereh-osaka-pink-floral-dress.jpg",
+  "source": "https://kpopping.com/kpics/240706-IU-H-E-R-World-Tour-in-Osaka-Day-1",
+  "sourceType": "饭拍图集(kpopping，Fantaken)",
+  "event": "HEREH Osaka Day1",
+  "note": "单套补第二套：与站内白HEREH T恤安可装不同；kpopping图集标题240706 IU H.E.R. World Tour in Osaka Day 1，文件名含240706-Day-1，1920x2560，逐张视觉核对IU本人清晰"
+ },
+ {
   "date": "2024-06-30",
   "label": "开场白衬衫+黑束腰背心裙",
   "image": "2024-06-30-bangkok-day2-white-black-opening-fan-2048x1522.jpg",
@@ -900,6 +910,14 @@
   "confidence": "high"
  },
  {
+  "date": "2024-04-27",
+  "event": "2024 IU HEREH WORLD TOUR CONCERT IN JAKARTA Day 1",
+  "image": "2024-04-27-hereh-jakarta-day1-red-halter-dress.jpg",
+  "label": "红紫挂脖露腰舞台裙",
+  "source": "https://kpopping.com/kpics/240427-IU-H-E-R-World-Tour-in-Jakarta-Day",
+  "sourceType": "饭拍图集(kpopping，Fantaken)"
+ },
+ {
   "date": "2024-04-21",
   "label": "束腰舞台裙",
   "image": "2024-04-21_pan-240421-1014630078926545_hd.jpg",
@@ -908,6 +926,14 @@
   "sourceType": "kpopping图集饭拍(带饭拍水印;EDAM/主办供图未找到同服装高清)",
   "event": "2024 IU H.E.R. World Tour in Singapore",
   "note": "束腰上衣+舞台裙同服装"
+ },
+ {
+  "date": "2024-04-21",
+  "event": "2024 IU H.E.R. World Tour in Singapore Day 2",
+  "image": "2024-04-21-hereh-singapore-day2-black-encore-tee.jpg",
+  "label": "黑LOVELY字T恤牛仔裤安可装",
+  "source": "https://kpopping.com/kpics/240421-IU-H-E-R-World-Tour-in-Singapore-Day",
+  "sourceType": "饭拍图集(kpopping，Fantaken)"
  },
  {
   "date": "2024-04-20",
@@ -1479,6 +1505,16 @@
   "confidence": "high"
  },
  {
+  "date": "2019-12-29",
+  "label": "粉色泡泡袖长裙大屏",
+  "image": "2019-12-29-lovepoem-jakarta-pink-dress-screen.jpg",
+  "sourcePath": "batch62-supplement/images/2019-12-29-lovepoem-jakarta-pink-dress-screen.jpg",
+  "source": "https://sallstargossip.blogspot.com/2019/12/iu-tertawa-sampai-sulit-bernyanyi-gara.html",
+  "sourceType": "媒体现场图(Liputan6.com，派生裁切大屏区)",
+  "event": "2019 IU Tour Concert Love, Poem in Jakarta Day 2",
+  "note": "单套补第二套：与站内BBIBBI舞台装不同；Liputan6报道明确hari kedua Minggu 29/12/2019雅加达第二天，图注Konser IU Love Poem di Jakarta (Ratnaning Asih/Liputan6.com)；原图640x853含舞台全景，派生裁大屏区528x487只留IU，裁切已标注"
+ },
+ {
   "date": "2019-12-28",
   "label": "白裙大屏特写",
   "image": "2019-12-28-lovepoem-jakarta-white-dress-fancam-jN11m--RYjM-760x720.jpg",
@@ -1861,6 +1897,16 @@
   "confidence": "high"
  },
  {
+  "date": "2018-12-15",
+  "label": "白衬衫深色长裙",
+  "image": "2018-12-15-dlwlrma-singapore-white-blouse-dark-skirt.jpg",
+  "sourcePath": "batch62-supplement/images/2018-12-15-dlwlrma-singapore-white-blouse-dark-skirt.jpg",
+  "source": "https://www.bandwagon.asia/articles/iu-singapore-2018-dlwlrma-gig-report",
+  "sourceType": "媒体现场图(Bandwagon gig report配图)",
+  "event": "2018 IU 10th Anniversary Tour dlwlrma in Singapore",
+  "note": "单套补第二套：与站内红上衣大屏特写不同；Bandwagon gig report明确last Saturday (15 Dec)新加坡首场The Star Theatre，图片为该报道配图content_IU5，1920x1280，IU本人清晰"
+ },
+ {
   "date": "2018-12-08",
   "label": "红色长裙",
   "image": "2018-12-08_pan-181208-520654408525411_hd.webp",
@@ -2081,6 +2127,16 @@
   "event": "2017 IU Tour Concert Palette in Hong Kong",
   "note": "报道为香港场方大同合唱;站内Palette香港场零图",
   "confidence": "high"
+ },
+ {
+  "date": "2017-11-25",
+  "label": "黑贝雷帽黑短裙舞台装",
+  "image": "2017-11-25-palette-hongkong-black-beret-outfit.jpg",
+  "sourcePath": "batch62-supplement/images/2017-11-25-palette-hongkong-black-beret-outfit.jpg",
+  "source": "https://www.koreaboo.com/news/iu-impresses-fans-concert-stop-hong-kong/",
+  "sourceType": "媒体现场图(Koreaboo报道配图)",
+  "event": "2017 IU Tour Concert Palette in Hong Kong",
+  "note": "单套补第二套：与站内绿色长裙(方大同同框)不同；Koreaboo 2017-11-29报道Palette香港站且为该巡演唯一海外站(香港仅2017-11-25一场)，925x617，IU本人全身清晰"
  },
  {
   "date": "2017-11-11",

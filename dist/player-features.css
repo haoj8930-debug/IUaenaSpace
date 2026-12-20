@@ -275,3 +275,13 @@ body[data-library-view="list"] .stats-ranking-grid>button>span:last-child{min-wi
 .concert-year-chips::-webkit-scrollbar{display:none}
 .concert-year-chip{flex:none;padding:5px 11px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 18%,transparent);background:transparent;color:inherit;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap;opacity:.75}
 .concert-year-chip.is-active{opacity:1;font-weight:650;border-color:currentColor}
+
+/* batch63: 悬浮球播放键重设计（与站点紫色风格统一） */
+.player-bubble .bubble-controls{padding:6px;background:rgba(248,245,247,.96);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(34,21,52,.22)}
+.player-bubble .bubble-controls button{width:36px;height:36px;background:#efe9f6;color:#715096;transition:transform .15s ease,background .15s ease}
+.player-bubble .bubble-controls button:hover{background:#e3d7f2}
+.player-bubble .bubble-controls button:active{transform:scale(.92)}
+.player-bubble .bubble-controls .bubble-status{background:linear-gradient(145deg,#9c7ad0,#6d4fa1);color:#fff;box-shadow:0 4px 12px rgba(109,79,161,.45)}
+.player-bubble .bubble-controls .bubble-status:hover{background:linear-gradient(145deg,#a98ad8,#7a5aaf)}
+.player-bubble .bubble-controls .bubble-status svg{display:block}
+.player-bubble{box-shadow:0 6px 18px rgba(34,21,52,.28)}

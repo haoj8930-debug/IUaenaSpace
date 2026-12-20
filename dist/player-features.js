@@ -31,7 +31,7 @@
   const mini = $('.mini');
   const bubble = document.createElement('div');
   bubble.className = 'player-bubble';
-  bubble.innerHTML = '<button type="button" class="bubble-expand" aria-label="显示播放控制" aria-expanded="false"><img alt="当前歌曲封面"></button><span class="bubble-controls" hidden><button type="button" class="bubble-status" aria-label="播放">▶</button><button type="button" class="bubble-close" aria-label="关闭小球">×</button></span>';
+  bubble.innerHTML = '<button type="button" class="bubble-expand" aria-label="显示播放控制" aria-expanded="false"><img alt="当前歌曲封面"></button><span class="bubble-controls" hidden><button type="button" class="bubble-status" aria-label="播放"></button><button type="button" class="bubble-close" aria-label="关闭小球">×</button></span>';
   document.body.append(bubble);
   const miniCover = document.createElement('button');
   miniCover.type = 'button'; miniCover.className = 'mini-cover-toggle'; miniCover.setAttribute('aria-label', '点击封面收起播放器');
@@ -453,7 +453,7 @@
     collectListeningTime(!playing);
     oldPlaying(playing); bubble.classList.toggle('is-playing', playing);
     const label = playing ? '暂停' : '播放';
-    bubble.querySelector('.bubble-status').textContent = playing ? 'Ⅱ' : '▶';
+    bubble.querySelector('.bubble-status').innerHTML = playing ? '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' : '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .8.9 1.3 1.6.9l10-6.5c.6-.4.6-1.4 0-1.8l-10-6.5C8.9 4.2 8 4.7 8 5.5z"/></svg>';
     bubble.querySelector('.bubble-status').setAttribute('aria-label', label);
     coverControls.querySelector('.lyric-cover-play').setAttribute('aria-label', label);
     coverControls.querySelector('.lyric-cover-status').textContent = playing ? 'Ⅱ' : '▶'; lyricTransport.textContent = playing ? '❚❚' : '▶'; lyricTransport.setAttribute('aria-label', label); lyricTransport.title = label;
@@ -599,7 +599,7 @@
   bubble.addEventListener('pointerup', endDrag); bubble.addEventListener('pointercancel', endDrag);
   bubble.onclick = e => { if (suppressClick) { suppressClick = false; return; } if (e.target.closest('.bubble-status')) { e.stopPropagation(); playCurrent(); return; } if (e.target.closest('.bubble-close')) { e.stopPropagation(); bubble.hidden = true; bubble.querySelector('.bubble-controls').hidden = true; bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false'); return; } const controls = bubble.querySelector('.bubble-controls'); controls.hidden = !controls.hidden; bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', String(!controls.hidden)); };
   bubble.oncontextmenu = e => e.preventDefault(); bubble.ondragstart = e => e.preventDefault();
-  function resizeBubble() { const view = bubble.ownerDocument.defaultView; positionBubble(bubble.dataset.side === 'left' ? 0 : view.innerWidth, parseFloat(bubble.style.top) || Number(state.bubbleY) || view.innerHeight - 180); }
+  function resizeBubble() { const view = bubble.ownerDocument.defaultView; positionBubble(bubble.dataset.side === 'left' ? 0 : view.innerWidth, parseFloat(bubble.style.top) || Number(state.bubbleY) || view.innerHeight / 2 - 26); }
   bubble.dataset.side = state.bubbleSide || 'right'; resizeBubble(); window.addEventListener('resize', resizeBubble);
   window.UAENA_PLAYER = {
     lyricOffset: () => settings.offset,
@@ -622,7 +622,7 @@
         controls.hidden = true;
         bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false');
         if (view === 'music') { visitedMusic = true; setCollapsed(false); }
-        else if (visitedMusic) setCollapsed(true);
+        else if (visitedMusic || (currentAudio && !currentAudio.paused)) setCollapsed(true);
         else { bubble.hidden = true; mini.classList.add('player-collapsed'); }
       };
       new MutationObserver(syncView).observe(target.body, { attributes: true, attributeFilter: ['data-active-view'] });

@@ -13,6 +13,7 @@
   const instanceId = Math.random().toString(36).slice(2);
   let suppressed = false;    // 被其他标签页/独立页接管后，本页不再回写 playing
   let restored = false;
+  let lastPlayingAt = 0;  // 最近一次确认在播的时间，防卸载时 paused 覆盖 playing
 
   const entryFor = track => {
     if (!track) return null;
@@ -34,10 +35,18 @@
     if (!entry || !currentAudio) return;
     /* 从未播过（刚进音乐页默认选中）不写，避免独立页无故出现续播条 */
     if (!restored && currentAudio.paused && currentAudio.currentTime === 0 && !window.__uaenaEverPlayed) return;
-    const queue = playbackQueueIds()
+    let queue = playbackQueueIds()
       .map(id => entryFor(tracks.find(t => t.id === id)))
-      .filter(Boolean)
-      .slice(0, 80);
+      .filter(Boolean);
+    /* 当前曲目必须在队列里且不被截断，否则独立页会显示/播放队列第一首（错歌） */
+    const cur = queue.findIndex(t => t.id === entry.id);
+    if (cur < 0) queue.unshift(entry);
+    else queue[cur] = entry;
+    if (queue.length > 80) {
+      const at = queue.findIndex(t => t.id === entry.id);
+      const start = Math.max(0, Math.min(at - 10, queue.length - 80));
+      queue = queue.slice(start, start + 80);
+    }
     const state = {
       v: 1,
       track: entry,
@@ -45,7 +54,7 @@
       mode: playbackMode,
       position: Number.isFinite(currentAudio.currentTime) ? currentAudio.currentTime : 0,
       duration: Number.isFinite(currentAudio.duration) ? currentAudio.duration : 0,
-      playing: suppressed ? false : !currentAudio.paused,
+      playing: suppressed ? false : (!currentAudio.paused || Date.now() - lastPlayingAt < 2500),
       updatedAt: Date.now(),
       instance: instanceId,
     };
@@ -103,6 +112,7 @@
     assertMediaSession();
     if (currentAudio && !currentAudio.paused) {
       window.__uaenaEverPlayed = true;
+      lastPlayingAt = Date.now();
       if (!suppressed) channel?.postMessage({ type: 'playing', instance: instanceId });
     }
     persist();

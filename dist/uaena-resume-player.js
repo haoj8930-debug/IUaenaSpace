@@ -1,4 +1,4 @@
-/* batch60: 全站持续播放 —— 独立页续播条
+/* batch65: 全站持续播放 —— 独立页悬浮球（只显示悬浮球，播放器本体只在音乐界面）
    用法：只加到独立页（merch-archive.html / wardrobe.html / endorsements.html /
    photocards.html / archive.html）</body> 前：
      <script defer src="./uaena-resume-player.js?v=20261220-batch60"></script>
@@ -22,9 +22,10 @@
   let state = candidates[0];
   if (!/^https:\/\//.test(state.track.src) && !state.track.src.startsWith(location.origin)) return;
 
-  const queue = Array.isArray(state.queue) && state.queue.length ? state.queue : [state.track];
-  let index = Math.max(0, queue.findIndex(t => t.id === state.track.id));
-  if (index < 0) index = 0;
+  let queue = Array.isArray(state.queue) && state.queue.length ? state.queue : [state.track];
+  let index = queue.findIndex(t => t.id === state.track.id);
+  if (index < 0) { queue = [state.track, ...queue]; index = 0; }  // 显示/播放必须是 state.track 本人，禁止回退队列第一首
+  else queue[index] = state.track;
   const fresh = Date.now() - (state.updatedAt || 0) < FRESH_MS;
   let wantPlay = Boolean(state.playing && fresh);
   let suppressed = false;                                     // 被其他标签页接管时不再回写 playing
@@ -33,24 +34,24 @@
   const light = (() => { try { return localStorage.getItem('iu-theme-mode-v1') === 'light'; } catch { return false; } })();
   const style = document.createElement('style');
   style.textContent = `
-    .uaena-resume{position:fixed;z-index:90;left:50%;transform:translateX(-50%);
-      bottom:calc(12px + env(safe-area-inset-bottom));width:min(680px,calc(100% - 24px));
-      display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;
-      padding:8px 10px;border-radius:18px;box-shadow:0 10px 34px rgba(20,12,34,.28);
-      background:${light ? 'rgba(243,242,246,.94)' : 'rgba(36,32,46,.94)'};
-      color:${light ? '#26222b' : '#f1eaf9'};font:inherit}
-    .uaena-resume img{width:48px;height:48px;object-fit:cover;border-radius:10px}
-    .uaena-resume .meta{min-width:0;cursor:pointer}
+    .uaena-resume{position:fixed;z-index:90;width:56px;height:56px;padding:3px;border-radius:50%;
+      border:1px solid rgba(255,255,255,.8);box-shadow:0 3px 12px rgba(34,21,52,.25);cursor:pointer;
+      touch-action:none;user-select:none;-webkit-touch-callout:none;
+      background:conic-gradient(#9c7ad0 var(--progress,0%),#eee9f5 0)}
+    .uaena-resume>img{width:100%;height:100%;object-fit:cover;border-radius:50%;pointer-events:none}
+    .uaena-resume .pop{position:absolute;right:0;bottom:calc(100% + 8px);display:flex;flex-direction:column;gap:6px;
+      padding:8px;border-radius:16px;box-shadow:0 10px 34px rgba(20,12,34,.28);min-width:180px;
+      background:${light ? 'rgba(243,242,246,.96)' : 'rgba(36,32,46,.96)'};color:${light ? '#26222b' : '#f1eaf9'}}
+    .uaena-resume .pop[hidden]{display:none!important}
+    .uaena-resume .meta{cursor:pointer;padding:2px 6px}
     .uaena-resume strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
     .uaena-resume small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.72;font-size:12px}
-    .uaena-resume .controls{display:flex;align-items:center;gap:2px}
-    .uaena-resume button{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:inherit;
-      font-size:17px;cursor:pointer;display:grid;place-items:center}
-    .uaena-resume button.play{background:#7858a4;color:#fff}
+    .uaena-resume .controls{display:flex;align-items:center;justify-content:space-between}
+    .uaena-resume button{width:40px;height:40px;border:0;border-radius:50%;background:rgba(140,120,170,.18);color:inherit;
+      font-size:16px;cursor:pointer;display:grid;place-items:center}
+    .uaena-resume button.play{background:linear-gradient(145deg,#9c7ad0,#6d4fa1);color:#fff;box-shadow:0 4px 12px rgba(109,79,161,.45)} .uaena-resume button.play svg{display:block} .uaena-resume button{transition:transform .15s ease} .uaena-resume button:active{transform:scale(.92)}
     .uaena-resume button.play.needs-tap{animation:uaenaResumePulse 1.6s ease-in-out infinite}
-    @keyframes uaenaResumePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
-    .uaena-resume .bar{grid-column:1/-1;height:4px;border-radius:2px;background:rgba(140,120,170,.35);cursor:pointer}
-    .uaena-resume .bar i{display:block;height:100%;width:0;border-radius:2px;background:#9c7ad0}`;
+    @keyframes uaenaResumePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}`;
   document.head.append(style);
 
   const bar = document.createElement('div');
@@ -59,21 +60,43 @@
   bar.setAttribute('aria-label', '正在播放');
   bar.innerHTML = `
     <img alt="">
-    <div class="meta" title="打开音乐页"><strong></strong><small></small></div>
-    <div class="controls">
-      <button type="button" class="prev" aria-label="上一首">‹</button>
-      <button type="button" class="play" aria-label="播放">▶</button>
-      <button type="button" class="next" aria-label="下一首">›</button>
-      <button type="button" class="close" aria-label="停止播放并关闭">×</button>
-    </div>
-    <div class="bar" aria-hidden="true"><i></i></div>`;
+    <div class="pop" hidden>
+      <div class="meta" title="打开音乐页"><strong></strong><small></small></div>
+      <div class="controls">
+        <button type="button" class="prev" aria-label="上一首">‹</button>
+        <button type="button" class="play" aria-label="播放">▶</button>
+        <button type="button" class="next" aria-label="下一首">›</button>
+        <button type="button" class="close" aria-label="停止播放并关闭">×</button>
+      </div>
+    </div>`;
   document.body.append(bar);
   const prevBodyPadding = document.body.style.paddingBottom;
-  document.body.style.paddingBottom = '104px';
+  /* 悬浮球位置（拖动后记住，默认右下） */
+  const POS_KEY = 'uaena-bubble-pos-v1';
+  const place = (x, y) => {
+    const side = x < innerWidth / 2 ? 'left' : 'right';
+    bar.style.left = side === 'left' ? '12px' : `${Math.max(12, innerWidth - 68)}px`;
+    bar.style.top = `${Math.max(12, Math.min(y, innerHeight - 140))}px`;
+    bar.dataset.side = side;
+  };
+  let savedPos = null;
+  try { savedPos = JSON.parse(localStorage.getItem(POS_KEY) || 'null'); } catch {}
+  if (savedPos) place(savedPos.side === 'left' ? 0 : innerWidth, savedPos.y); else { bar.style.left = 'auto'; bar.style.right = '12px'; bar.style.top = '50%'; bar.style.transform = 'translateY(-50%)'; bar.dataset.side = 'right'; }
+  addEventListener('resize', () => { if (bar.style.transform) return; place(bar.dataset.side === 'left' ? 0 : innerWidth, parseFloat(bar.style.top) || innerHeight / 2 - 28); });
+  let drag = null, suppressClick = false;
+  bar.addEventListener('pointerdown', e => { if (e.button !== 0 || e.target.closest('.pop')) return; bar.style.transform = ''; bar.style.right = 'auto'; bar.style.left = `${bar.offsetLeft}px`; bar.style.top = `${bar.offsetTop}px`; drag = { id: e.pointerId, x: e.clientX, y: e.clientY, left: bar.offsetLeft, top: bar.offsetTop, moved: false }; suppressClick = false; });
+  bar.addEventListener('pointermove', e => { if (!drag || drag.id !== e.pointerId) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.hypot(dx, dy) > 6) { drag.moved = true; bar.setPointerCapture(e.pointerId); } if (!drag.moved) return; e.preventDefault(); bar.style.left = `${drag.left + dx}px`; bar.style.top = `${drag.top + dy}px`; });
+  const endDrag = e => { if (!drag || drag.id !== e.pointerId) return; suppressClick = drag.moved; place(bar.offsetLeft + 28, bar.offsetTop); drag = null; try { localStorage.setItem(POS_KEY, JSON.stringify({ side: bar.dataset.side, y: parseFloat(bar.style.top) })); } catch {} };
+  bar.addEventListener('pointerup', endDrag); bar.addEventListener('pointercancel', endDrag);
+  bar.addEventListener('click', e => {
+    if (suppressClick || e.target.closest('.pop')) return;
+    const pop = bar.querySelector('.pop'); pop.hidden = !pop.hidden;
+  });
+  bar.oncontextmenu = e => e.preventDefault();
 
   const img = bar.querySelector('img'), titleEl = bar.querySelector('strong'),
         subEl = bar.querySelector('small'), playBtn = bar.querySelector('.play'),
-        fill = bar.querySelector('.bar i');
+        fill = null;
 
   const audio = new Audio();
   audio.preload = 'auto';
@@ -113,7 +136,7 @@
     img.src = track.cover || '';
     titleEl.textContent = track.title || '';
     subEl.textContent = audio.paused && wantPlay ? '点播放继续' : (track.sub || 'IU');
-    playBtn.textContent = audio.paused ? '▶' : '❚❚';
+    playBtn.innerHTML = audio.paused ? '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .8.9 1.3 1.6.9l10-6.5c.6-.4.6-1.4 0-1.8l-10-6.5C8.9 4.2 8 4.7 8 5.5z"/></svg>' : '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>';
     playBtn.setAttribute('aria-label', audio.paused ? '播放' : '暂停');
     playBtn.classList.toggle('needs-tap', audio.paused && wantPlay);
     if ('mediaSession' in navigator && window.MediaMetadata) {
@@ -171,18 +194,12 @@
     bar.remove(); style.remove();
     document.body.style.paddingBottom = prevBodyPadding;
   };
-  bar.querySelector('.bar').onclick = e => {
-    if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
-    const rect = e.currentTarget.getBoundingClientRect();
-    audio.currentTime = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)) * audio.duration;
-    persist(true);
-  };
 
   audio.addEventListener('playing', () => { syncUi(); persist(true); });
   audio.addEventListener('pause', () => { syncUi(); persist(true); });
   audio.addEventListener('timeupdate', () => {
     if (Number.isFinite(audio.duration) && audio.duration > 0) {
-      fill.style.width = `${audio.currentTime / audio.duration * 100}%`;
+      bar.style.setProperty('--progress', `${audio.currentTime / audio.duration * 100}%`);
     }
     persist();
   });
@@ -218,4 +235,8 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) persist(true); });
 
   load(index, Number(state.position) || 0, wantPlay);
+  if (wantPlay) {
+    setTimeout(() => { if (wantPlay && audio.paused) tryPlay(); }, 800);
+    addEventListener('pageshow', () => { if (wantPlay && audio.paused) tryPlay(); });
+  }
 })();
