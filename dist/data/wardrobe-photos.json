@@ -2596,6 +2596,17 @@
   "confidence": "high"
  },
  {
+  "date": "2015-11-22",
+  "label": "浅粉荷叶边衬衫奶油色长裙",
+  "image": "2015-11-22-chatshire-seoul-pink-ruffle-blouse-cream-skirt-800x1200.jpg",
+  "sourcePath": "batch87-supplement/images/2015-11-22-chatshire-seoul-pink-ruffle-blouse-cream-skirt-800x1200.jpg",
+  "source": "https://4goldfly.tistory.com/5",
+  "sourceType": "粉丝直拍原帖（标题明标2015.11.22 CHAT-SHIRE 서울 2일차 포토타임 외）",
+  "event": "2015 IU Concert Chat-Shire 首尔 Day2",
+  "note": "800x1200持粉麦，与站内现有花环纱裙不同的第二套，IU本人清晰，原图未裁，摄影者水印保留",
+  "confidence": "high"
+ },
+ {
   "date": "2015-11-21",
   "label": "彩色印花短裙",
   "image": "2015-11-21_pan-151121-1063342892906291_hd.jpg",
@@ -2700,6 +2711,28 @@
   "confidence": "high"
  },
  {
+  "date": "2014-05-25",
+  "label": "白蕾丝袖衬衫连衣裙",
+  "image": "2014-05-25-justonestep-white-lace-shirt-dress-close-800x1200.jpg",
+  "sourcePath": "batch87-supplement/images/2014-05-25-justonestep-white-lace-shirt-dress-close-800x1200.jpg",
+  "source": "https://all-idol.tistory.com/1522",
+  "sourceType": "粉丝直拍原帖（标题明标14/05/25 소극장 콘서트 4일차）",
+  "event": "2014 소극장 콘서트 Just One Step... That Much More",
+  "note": "800x1200近景比V，IU本人清晰，原图未裁，摄影者水印保留；站内原无此日期（复查移除糊图后无图）",
+  "confidence": "high"
+ },
+ {
+  "date": "2014-05-25",
+  "label": "白蕾丝袖衬衫连衣裙(全身)",
+  "image": "2014-05-25-justonestep-white-lace-shirt-dress-full-800x1200.jpg",
+  "sourcePath": "batch87-supplement/images/2014-05-25-justonestep-white-lace-shirt-dress-full-800x1200.jpg",
+  "source": "https://all-idol.tistory.com/1522",
+  "sourceType": "粉丝直拍原帖（同上）",
+  "event": "2014 소극장 콘서트 Just One Step... That Much More",
+  "note": "800x1200全身持铃鼓，同套第二角度",
+  "confidence": "high"
+ },
+ {
   "date": "2014-05-24",
   "label": "白蕾丝连衣裙金腰带",
   "image": "2014-05-24-justonestep-white-lace-dress-close-800x1201.jpg",
@@ -2771,6 +2804,28 @@
   "sourceType": "粉丝图/媒体转载(chadservicesolutions.com;官方供图未找到同服装高清,不冒充官方)",
   "event": "2013 IU Concert Modern Times",
   "note": "浅灰LOVE印花上衣+棒球帽,釜山场同服装",
+  "confidence": "high"
+ },
+ {
+  "date": "2013-11-24",
+  "label": "黑泰迪熊印花宽松T恤裙",
+  "image": "2013-11-24-moderntimes-seoul-teddybear-tshirt-dress-1000x1258.jpg",
+  "sourcePath": "batch87-supplement/images/2013-11-24-moderntimes-seoul-teddybear-tshirt-dress-1000x1258.jpg",
+  "source": "https://all-idol.tistory.com/1478",
+  "sourceType": "粉丝直拍原帖（标题明标13/11/24 Modern Times 2일차）",
+  "event": "2013 IU Concert Modern Times 首尔 Day2",
+  "note": "1000x1258全身举麦比V，IU本人清晰，原图未裁，摄影者水印保留；站内原无此日期",
+  "confidence": "high"
+ },
+ {
+  "date": "2013-11-24",
+  "label": "橙红毛绒毛衣",
+  "image": "2013-11-24-moderntimes-seoul-orange-sweater-1000x1215.jpg",
+  "sourcePath": "batch87-supplement/images/2013-11-24-moderntimes-seoul-orange-sweater-1000x1215.jpg",
+  "source": "https://all-idol.tistory.com/1478",
+  "sourceType": "粉丝直拍原帖（同上，帖内后段第二套）",
+  "event": "2013 IU Concert Modern Times 首尔 Day2",
+  "note": "1000x1215持麦半身，同场第二套，原图未裁",
   "confidence": "high"
  },
  {
