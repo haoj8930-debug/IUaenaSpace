@@ -3,7 +3,7 @@
   const year = document.getElementById('year');
 
   async function loadData(file) {
-    const response = await fetch('./data/' + file + '?v=20261220-batch59');
+    const response = await fetch('./data/' + file + '?v=20261220-batch60');
     if (!response.ok) throw new Error(response.statusText);
     return response.json();
   }

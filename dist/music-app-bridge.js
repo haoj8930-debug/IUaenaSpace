@@ -41,7 +41,9 @@ function mountMusicApp() {
 }
 musicAppFrame.addEventListener('load', mountMusicApp);
 new MutationObserver(syncMusicAppTheme).observe(document.body, { attributes: true, attributeFilter: ['class', 'data-active-view'] });
-if (document.body.dataset.activeView === 'music' || requestedTrack || entryParams.get('album')) ensureMusicApp();
+let resumePlaying = false;
+try { resumePlaying = JSON.parse(sessionStorage.getItem('uaena-playback-v1') || 'null')?.playing || JSON.parse(localStorage.getItem('uaena-playback-v1') || 'null')?.playing; } catch {}
+if (document.body.dataset.activeView === 'music' || requestedTrack || entryParams.get('album') || resumePlaying) ensureMusicApp();
 addEventListener('message', event => {
   if (event.origin !== location.origin || event.source !== musicAppFrame.contentWindow) return;
   if (event.data?.type === 'uaena-player-ready') mountMusicApp();
@@ -72,3 +74,10 @@ document.querySelector('.homeMusicActions')?.addEventListener('click', event => 
   if (musicAppFrame.contentWindow?.UAENA_PLAYER) showHelp();
   else { musicAppFrame.addEventListener('load', showHelp, { once: true }); ensureMusicApp(); }
 });
+
+/* batch60: lock screen prev/next only, parent document registration */
+if ('mediaSession' in navigator) {
+  const mediaAction = action => () => { ensureMusicApp(); musicAppFrame.contentWindow?.postMessage({ type: 'uaena-media-action', action }, location.origin); };
+  for (const action of ['play','pause','previoustrack','nexttrack']) { try { navigator.mediaSession.setActionHandler(action, mediaAction(action)); } catch {} }
+  for (const action of ['seekbackward','seekforward','seekto']) { try { navigator.mediaSession.setActionHandler(action, null); } catch {} }
+}

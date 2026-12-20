@@ -1599,6 +1599,16 @@
   "confidence": "high"
  },
  {
+  "date": "2019-12-13",
+  "label": "紫色亮片长裙",
+  "image": "2019-12-13-lovepoem-manila-purple-long-dress.jpg",
+  "sourcePath": "batch60-supplement/images/2019-12-13-lovepoem-manila-purple-long-dress.jpg",
+  "source": "https://www.hallyulife.com/iu-%EC%95%84%EC%9D%B4%EC%9C%A0-love-poem-concert-tour-in-manila-hq-photos-set-4-20191213/7747",
+  "sourceType": "媒体现场图(HallyuLife/AMG Images，带媒体水印)",
+  "event": "2019 IU Tour Concert <Love, Poem> in Manila (Araneta Coliseum)",
+  "note": "单套补第二套：与站内紫开衫安可装为不同造型；图集页标题标注20191213马尼拉场，2560x1707，逐张视觉核对IU本人清晰"
+ },
+ {
   "date": "2019-12-07",
   "label": "粉针织上衣安可大屏",
   "image": "2019-12-07-lovepoem-singapore-encore-fancam-nyFRDaDMzuA-650x720.jpg",
@@ -1627,6 +1637,16 @@
   "event": "2019 IU Tour Concert Love, Poem in Taipei(Taoyuan) Day 2",
   "note": "标题标注 191201 Love,Poem in Taipei",
   "confidence": "high"
+ },
+ {
+  "date": "2019-11-30",
+  "label": "浅色亮片长裙",
+  "image": "2019-11-30-love-poem-taoyuan-pale-dress.jpg",
+  "sourcePath": "batch60-supplement/images/2019-11-30-love-poem-taoyuan-pale-dress.jpg",
+  "source": "https://www.nownews.com/news/3789274",
+  "sourceType": "媒体现场图(NOWnews记者林调逊摄，右下带媒体水印)",
+  "event": "2019 IU Tour Concert <Love, Poem> in Taipei (NTSU Arena)",
+  "note": "无图场补图：报道2019-11-30 22:31发布，正文明确今（30日）林口体育馆第一场，图注IU台北演唱会；696x1044，IU本人清晰、开场长裙造型（ETtoday同晚报道称粉绿小洋装开场）"
  },
  {
   "date": "2019-11-24",
@@ -1718,6 +1738,16 @@
   "sourceType": "kpopping图集饭拍(带饭拍水印;Kakao M供图未找到同服装高清)",
   "event": "2019 IU Tour Concert Love, Poem in Busan",
   "note": "白色蕾丝浅色短裙同服装另一张,图集标191116"
+ },
+ {
+  "date": "2019-11-09",
+  "label": "紫色运动外套二安装",
+  "image": "2019-11-09-love-poem-incheon-purple-tracksuit-encore.jpg",
+  "sourcePath": "batch60-supplement/images/2019-11-09-love-poem-incheon-purple-tracksuit-encore.jpg",
+  "source": "https://www.youtube.com/watch?v=QG31tbElk1I",
+  "sourceType": "饭拍直拍封面帧(달빛마차，派生裁切)",
+  "event": "2019 IU Tour Concert <Love, Poem> in Incheon (Namdong Gymnasium)",
+  "note": "无图场补图：直拍标题191109 Love, Poem 인천 콘서트 앵앵콜 Black out；原图1280x720左侧伴舞模糊入镜，派生裁右幅740x720只留IU，裁切已标注；蓝发紫运动外套二安造型清晰"
  },
  {
   "date": "2019-11-03",
@@ -2242,6 +2272,16 @@
   "confidence": "medium"
  },
  {
+  "date": "2015-12-06",
+  "label": "黑蕾丝连衣裙红腰带",
+  "image": "2015-12-06-chatshire-daegu-black-lace-dress.jpg",
+  "sourcePath": "batch60-supplement/images/2015-12-06-chatshire-daegu-black-lace-dress.jpg",
+  "source": "https://saokpop.com/k-chanel/hinh-anh-album-chatshire-cua-iu-bi-nghi-ngo-la-dao-nhai.html",
+  "sourceType": "现场图转载(原图文件名151206-IU-CHAT-SHIRE-Concert-at-Daegu)",
+  "event": "2015 IU Tour Concert <CHAT-SHIRE> in Daegu (EXCO)",
+  "note": "无图场补图：图片直链文件名明确151206 CHAT-SHIRE Daegu，848x840，IU本人清晰、黑蕾丝裙红腰带粉麦头饰造型；非LOEN官方图，不冒充官方"
+ },
+ {
   "date": "2015-11-29",
   "label": "红黑花卉连衣裙",
   "image": "2015-11-29_pan-151129-124773675584934_hd.jpg",
@@ -2571,6 +2611,36 @@
   "event": "2012 IU Concert Real Fantasy",
   "note": "黑色背心+亮面短裤,水原场同服装",
   "confidence": "high"
+ },
+ {
+  "date": "2012-06-30",
+  "label": "黑上衣金色短裤蓝高跟",
+  "image": "2012-06-30-realfantasy-suwon-black-top-gold-shorts.jpg",
+  "sourcePath": "batch60-supplement/images/2012-06-30-realfantasy-suwon-black-top-gold-shorts.jpg",
+  "source": "https://ameblo.jp/iuremi/entry-11291303301.html",
+  "sourceType": "饭拍(오돌체비소，IUフォトブログ转载)",
+  "event": "2012 IU Concert <Real Fantasy> in Suwon (Gyeonggi Arts Center)",
+  "note": "无图场补图：页面标题120630 Real Fantasy in Suwon，正文6/30水原第一天photo time；800x1200，IU本人全身清晰"
+ },
+ {
+  "date": "2012-06-30",
+  "label": "黑色无袖上衣",
+  "image": "2012-06-30-realfantasy-suwon-black-sleeveless.jpg",
+  "sourcePath": "batch60-supplement/images/2012-06-30-realfantasy-suwon-black-sleeveless.jpg",
+  "source": "https://ameblo.jp/iuremi/entry-11291265728.html",
+  "sourceType": "饭拍(Sangmi，左下带摄影者水印，IUフォトブログ转载)",
+  "event": "2012 IU Concert <Real Fantasy> in Suwon (Gyeonggi Arts Center)",
+  "note": "同场第二套：页面标题120630 Real Fantasy in Suwon，正文6/30水原第一天；800x1200，黑色无袖钉珠肩造型与金色短裤套不同，IU本人清晰"
+ },
+ {
+  "date": "2012-06-16",
+  "label": "黑骷髅印花背心黑短裤",
+  "image": "2012-06-16-realfantasy-jeonju-black-skull-top.jpg",
+  "sourcePath": "batch60-supplement/images/2012-06-16-realfantasy-jeonju-black-skull-top.jpg",
+  "source": "https://ameblo.jp/iuremi/entry-11279739487.html",
+  "sourceType": "饭拍(Moonlight/달빛마차，IUフォトブログ转载)",
+  "event": "2012 IU Concert <Real Fantasy> in Jeonju",
+  "note": "无图场补图：页面标题120616 Real Fantasy in Jeonju，正文6/16全州photo time，图注文件名含120616-Jeonju-Moonlight；700x1069，IU本人全身清晰"
  },
  {
   "date": "2012-06-10",

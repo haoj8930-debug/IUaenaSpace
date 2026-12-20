@@ -623,7 +623,7 @@
         bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false');
         if (view === 'music') { visitedMusic = true; setCollapsed(false); }
         else if (visitedMusic) setCollapsed(true);
-        else bubble.hidden = true;
+        else { bubble.hidden = true; mini.classList.add('player-collapsed'); }
       };
       new MutationObserver(syncView).observe(target.body, { attributes: true, attributeFilter: ['data-active-view'] });
       syncView(); syncLyricsVisibility();

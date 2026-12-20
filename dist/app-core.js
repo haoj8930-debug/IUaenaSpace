@@ -646,17 +646,11 @@ if ('mediaSession' in mediaNavigator) {
     pause: () => currentAudio?.pause(),
     previoustrack: () => stepTrack(-1),
     nexttrack: () => stepTrack(1),
-    seekto: details => {
-      if (!currentAudio || !Number.isFinite(details.seekTime)) return;
-      currentAudio.currentTime = Math.max(0, Math.min(details.seekTime, currentAudio.duration || details.seekTime));
-      syncProgress();
-      syncLyricsAt(currentAudio.currentTime, true);
-    }
   };
   for (const [action, handler] of Object.entries(handlers)) {
     try { mediaNavigator.mediaSession.setActionHandler(action, handler); } catch {}
   }
-  for (const action of ['seekbackward', 'seekforward']) {
+  for (const action of ['seekbackward', 'seekforward', 'seekto']) {
     try { mediaNavigator.mediaSession.setActionHandler(action, null); } catch {}
   }
 }
