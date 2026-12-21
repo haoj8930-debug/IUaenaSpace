@@ -37,6 +37,7 @@
   /* batch55b: album type labels (正规一..五/迷你一..六/花书签一..三/OST/黑胶) + filter tags.
      Japanese releases are labelled 日版… and appear under 全部 only (no extra filter). */
   const ALBUM_TYPES = {
+    'album-unknown-person': ['正规六', ['正规']],
     'album-251': ['花书签三', ['花书签']],
     'album-257': ['迷你六', ['迷你']],
     'edam-1000001955': ['花书签一 · 黑胶', ['花书签', '黑胶']],
@@ -67,6 +68,14 @@
   };
   const albumLabel = row => ALBUM_TYPES[row.id]?.[0] || '';
   const albumTags = row => ALBUM_TYPES[row.id]?.[1] || [];
+  const priceShort = row => {
+    const p = row.price || '';
+    if (!p) return '';
+    if (p.startsWith('非卖品')) return '非卖品（赠品）';
+    if (p.includes('未公布')) return '标价未公布';
+    const first = p.match(/[₩¥][\d,]+/);
+    return first ? first[0] : p.replace('官方标价：', '');
+  };
   const aspectByCategory = {calendars:'1-1',members:'1-1',entry:'1-1',souvenirs:'1-1',venue:'1-1',cities:'1-1',albums:'1-1',vinyl:'1-1','concert-media':'1-1',other:'1-1'};
   const withFallback = (img, orig) => { img.onerror = () => { if (orig && img.src !== new URL(orig, location.href).href) { img.src = orig; } else { img.onerror = null; img.style.display = 'none'; if (img.parentElement) img.parentElement.style.display = 'none'; } }; return img; };
   function tile(text, href, subtitle, cardImage, aspect, cardPreview, overlay) {
@@ -210,6 +219,9 @@
       if (item && category.id === 'albums' && albumLabel(item)) {
         children.push(element('p', albumLabel(item), 'album-type-label'));
       }
+      if (item && item.price) {
+        children.push(element('p', item.price + ' · 人民币按 2026-12-20 汇率约算', 'merch-price'));
+      }
     }
 
     if (!item) {
@@ -275,7 +287,7 @@
             const list = element('div', '', 'campaigns');
             if (series) section.append(element('h2', series, 'gallery-title'));
             else if (hasSeries) section.append(element('h2', '其他', 'gallery-title'));
-            list.append(...items.map(row => tile(row.title, '#' + category.id + '/' + row.id, category.id === 'albums' && albumLabel(row) ? albumLabel(row) + (row.year ? ' · ' + row.year : '') : row.year, row.cardImage, aspectByCategory[category.id], row.cardPreview)));
+            list.append(...items.map(row => tile(row.title, '#' + category.id + '/' + row.id, [category.id === 'albums' && albumLabel(row) ? albumLabel(row) : '', row.year || '', priceShort(row)].filter(Boolean).join(' · '), row.cardImage, aspectByCategory[category.id], row.cardPreview)));
             section.append(list);
             sections.push(section);
           }
