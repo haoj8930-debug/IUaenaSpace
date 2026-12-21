@@ -13,7 +13,7 @@ let queueIds = Array.isArray(saved.queueIds) ? saved.queueIds.filter(id => track
 let queueSource = saved.queueSource === 'favorites' ? 'favorites' : 'custom';
 let visibleTrackIds = [];
 let actionTrackId = '';
-let selected = 0, mode = 'songs', query = '', request = 0, deferredInstall = null, currentAudio = null;
+let selected = 0, mode = 'fanchants', query = '', request = 0, deferredInstall = null, currentAudio = null;
 let suppressChooseAudioPreparation = false;
 let activeLyricTime = null;
 let audioErrorToastTimer = 0;
@@ -22,6 +22,8 @@ let render, choose, renderShelf, syncCardActions;
 const $ = selector => document.querySelector(selector) || (window.parent !== window ? parent.document.querySelector(selector) : null);
 const mediaNavigator = window.parent !== window ? parent.navigator : navigator;
 const coverFor = t => t.cover || 'assets/covers/palette.jpg';
+const coverPreviewFor = t => t.coverPreview || coverFor(t);
+document.addEventListener('error', e => { const img = e.target; if (img && img.tagName === 'IMG' && img.dataset && img.dataset.orig && !img.dataset.fellBack) { img.dataset.fellBack = '1'; img.src = img.dataset.orig; } }, true);
 const titleFor = t => t.displayTitle || t.originalTitle || t.title;
 const save = () => localStorage.setItem(storeKey, JSON.stringify({ favorites: [...favorites], audioMap, playbackMode, queueIds, queueSource }));
 function toast(text) {
@@ -115,7 +117,7 @@ function renderQueue() {
   list.innerHTML = ids.map((id, index) => {
     const track = tracks.find(entry => entry.id === id);
     const active = id === tracks[selected]?.id;
-    return `<div class="queue-row${active ? ' is-current' : ''}" data-queue-id="${esc(id)}"><span class="queue-index">${active ? '▶' : index + 1}</span><button class="queue-song" type="button" data-queue-play="${esc(id)}"><img src="${esc(coverFor(track))}" alt=""><span><strong>${esc(titleFor(track))}</strong><small>${esc(track.zh || track.release || 'IU')}</small></span></button>${queueSource === 'custom' ? `<button class="queue-remove" type="button" data-queue-remove="${esc(id)}" aria-label="从播放列表移除 ${esc(titleFor(track))}">×</button>` : ''}</div>`;
+    return `<div class="queue-row${active ? ' is-current' : ''}" data-queue-id="${esc(id)}"><span class="queue-index">${active ? '▶' : index + 1}</span><button class="queue-song" type="button" data-queue-play="${esc(id)}"><img src="${esc(coverPreviewFor(track))}" data-orig="${esc(coverFor(track))}" alt=""><span><strong>${esc(titleFor(track))}</strong><small>${esc(track.zh || track.release || 'IU')}</small></span></button>${queueSource === 'custom' ? `<button class="queue-remove" type="button" data-queue-remove="${esc(id)}" aria-label="从播放列表移除 ${esc(titleFor(track))}">×</button>` : ''}</div>`;
   }).join('');
   requestAnimationFrame(() => list.querySelector('.is-current')?.scrollIntoView({ block: 'nearest' }));
 }
@@ -553,8 +555,13 @@ $('#lyrics').onclick = event => {
 };
 $('#side .close').onclick = () => $('#side').classList.remove('open');
 document.addEventListener('keydown', event => { if (event.key === 'Escape') $('#side').classList.remove('open'); });
-$('.nav').innerHTML = '<span class="nav-indicator"></span>' + [['home', 'Home', '首页'], ['headphones', 'Music', '音乐'], ['tv', 'Tv', '影像'], ['heart', 'Present', '收藏'], ['search', 'Search', '搜索']].map(([icon, name, label]) => `<button class="${name === 'Music' ? 'active' : ''}" data-nav="${name}" aria-label="${label}" title="${label}"><span class="navIcon navIcon--${icon}" aria-hidden="true"></span><span class="nav-label">${label}</span></button>`).join('');
-$('.nav').style.setProperty('--active-index', '1');
+/* batch55b: embedded in the site shell, the shell's current bottom nav is the only nav;
+   never build the old in-page 5-item nav there (it flashed before player-features hid the dock).
+   Standalone app-preview.html keeps its nav. */
+if (window.parent === window) {
+  $('.nav').innerHTML = '<span class="nav-indicator"></span>' + [['home', 'Home', '首页'], ['headphones', 'Music', '音乐'], ['tv', 'Tv', '影像'], ['heart', 'Present', '收藏'], ['search', 'Search', '搜索']].map(([icon, name, label]) => `<button class="${name === 'Music' ? 'active' : ''}" data-nav="${name}" aria-label="${label}" title="${label}"><span class="navIcon navIcon--${icon}" aria-hidden="true"></span><span class="nav-label">${label}</span></button>`).join('');
+  $('.nav').style.setProperty('--active-index', '1');
+}
 function enablePressDragNavigation(nav, selector) {
   const buttons = [...nav.querySelectorAll(selector)];
   const indicator = nav.querySelector('.nav-indicator');
@@ -623,7 +630,7 @@ function enablePressDragNavigation(nav, selector) {
     buttons.forEach((entry, itemIndex) => entry.classList.toggle('active', itemIndex === index));
   }, true);
 }
-enablePressDragNavigation($('.nav'), '[data-nav]');
+if (window.parent === window) enablePressDragNavigation($('.nav'), '[data-nav]');
 window.addEventListener('beforeinstallprompt', event => {
   event.preventDefault(); deferredInstall = event; $('.install').classList.remove('hidden');
 });
@@ -639,17 +646,11 @@ if ('mediaSession' in mediaNavigator) {
     pause: () => currentAudio?.pause(),
     previoustrack: () => stepTrack(-1),
     nexttrack: () => stepTrack(1),
-    seekto: details => {
-      if (!currentAudio || !Number.isFinite(details.seekTime)) return;
-      currentAudio.currentTime = Math.max(0, Math.min(details.seekTime, currentAudio.duration || details.seekTime));
-      syncProgress();
-      syncLyricsAt(currentAudio.currentTime, true);
-    }
   };
   for (const [action, handler] of Object.entries(handlers)) {
     try { mediaNavigator.mediaSession.setActionHandler(action, handler); } catch {}
   }
-  for (const action of ['seekbackward', 'seekforward']) {
+  for (const action of ['seekbackward', 'seekforward', 'seekto']) {
     try { mediaNavigator.mediaSession.setActionHandler(action, null); } catch {}
   }
 }

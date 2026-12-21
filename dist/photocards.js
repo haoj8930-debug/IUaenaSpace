@@ -19,6 +19,7 @@
     } catch { return new Set(); }
   }
   let owned = readOwned();
+  const ownedHas = row => owned.has(row.id) || Boolean(row.mergedFrom?.scansId && owned.has(row.mergedFrom.scansId));
   let dark = window.uaenaInitialTheme === 'dark';
   try { if (!window.uaenaInitialTheme) dark = localStorage.getItem('iu-photocard-theme') === 'dark'; } catch {}
   const applyTheme = () => document.body.classList.toggle('dark', dark);
@@ -28,7 +29,7 @@
     applyTheme();
     try { localStorage.setItem('iu-photocard-theme', dark ? 'dark' : 'light'); } catch {}
   };
-  const text = (id, value) => { $(id).textContent = value; };
+  const text = (id, value) => { const el = $(id); if (el) el.textContent = value; };
   const sizeText = size => size ? `${size[0]} × ${size[1]} px` : '';
   const formatDate = timestamp => new Intl.DateTimeFormat('zh-CN', {year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date(timestamp * 1000));
   const signedExpiry = url => {
@@ -48,15 +49,25 @@
     }
   }
 
+  function renderChips() {
+    const box = $('catChips'); if (!box || !data) return;
+    const counts = {};
+    for (const r of data[collection]) counts[r.category] = (counts[r.category]||0)+1;
+    const order = ['专辑','演唱会','会员','代言','年历','周边','活动','其他'];
+    box.replaceChildren();
+    const mk = (label, val) => { const b=document.createElement('button'); b.type='button'; b.className='cat-chip'+(($('category').value===val)?' on':''); b.textContent=label; b.onclick=()=>{ $('category').value=val; render(); renderChips(); }; box.append(b); };
+    mk('全部 '+data[collection].length,'');
+    for (const c of order) if (counts[c]) mk(c+' '+counts[c], c);
+  }
   function updateProgress() {
     if (!data) return;
     const rows = data[collection];
-    const ownedCount = rows.filter(row => owned.has(row.id)).length;
+    const ownedCount = rows.filter(row => ownedHas(row)).length;
     const bySeries = new Map();
     for (const row of rows) {
       const group = bySeries.get(row.series) || {total:0, owned:0};
       group.total++;
-      if (owned.has(row.id)) group.owned++;
+      if (ownedHas(row)) group.owned++;
       bySeries.set(row.series, group);
     }
     const completed = [...bySeries.values()].filter(group => group.owned === group.total).length;
@@ -77,13 +88,13 @@
   function render(reset = true) {
     if (!data) return;
     if (reset) {
-      const query = $('query').value.trim().toLowerCase();
+      const tokens = $('query').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       const ownership = $('ownership').value;
       filtered = data[collection].filter(row =>
-        (!query || [row.title, row.series, row.id].join(' ').toLowerCase().includes(query)) &&
+        (!tokens.length || tokens.every(t => [row.title, row.series, row.id, row.category, row.kind, row.year, row.searchText || '', (row.aliases || []).join(' ')].join(' ').toLowerCase().includes(t))) &&
         fields.every(key => !$(key).value || String(key === 'year' ? row.year || '待确认' : row[key]) === $(key).value) &&
         (!$('missing').checked || !row.back) &&
-        (!ownership || (ownership === 'owned') === owned.has(row.id))
+        (!ownership || (ownership === 'owned') === ownedHas(row))
       ).sort((a, b) => Number(a.year || 9999) - Number(b.year || 9999) ||
         a.series.localeCompare(b.series, 'zh-CN', {numeric:true}) || a.id.localeCompare(b.id));
       shown = 0;
@@ -95,7 +106,7 @@
       button.type = 'button';
       button.className = 'card';
       button.dataset.id = row.id;
-      button.setAttribute('aria-label', `查看 ${row.title}${owned.has(row.id) ? '，已收藏' : ''}`);
+      button.setAttribute('aria-label', `查看 ${row.title}${ownedHas(row) ? '，已收藏' : ''}`);
       const art = document.createElement('div');
       art.className = 'art';
       const img = new Image();
@@ -110,7 +121,7 @@
       badge.className = 'badge';
       badge.textContent = row.back ? '正反面' : '正面';
       art.append(badge);
-      if (owned.has(row.id)) {
+      if (ownedHas(row)) {
         const saved = document.createElement('span');
         saved.className = 'owned-badge';
         saved.textContent = '已收藏';
@@ -143,7 +154,7 @@
 
   function updateOwnedDetail() {
     if (!detailRecord) return;
-    const saved = owned.has(detailRecord.id);
+    const saved = ownedHas(detailRecord);
     $('toggleOwned').setAttribute('aria-pressed', String(saved));
     $('toggleOwned').disabled = !storageAvailable;
     text('toggleOwned', saved ? '✓ 已收藏 · 点击移除' : '＋ 加入我的收藏');
@@ -228,6 +239,20 @@
     text('detailTitle', row.title);
     text('detailSeries', row.series);
     text('detailNote', '');
+    const extraBox = $('detailExtra');
+    if (extraBox) {
+      extraBox.replaceChildren();
+      for (const extra of row.extraImages || []) {
+        const a = document.createElement('a');
+        a.href = extra.path; a.target = '_blank'; a.rel = 'noopener';
+        const im = document.createElement('img');
+        im.src = extra.path; im.alt = extra.label || '另一角度'; im.loading = 'lazy';
+        im.style.cssText = 'width:96px;border-radius:8px;display:block;margin-top:10px';
+        const cap = document.createElement('span');
+        cap.textContent = extra.label || '另一角度';
+        a.append(im, cap); extraBox.append(a);
+      }
+    }
     text('detailSourceType', '');
     $('source').href = row.source;
     $('back').disabled = !row.back;
@@ -237,26 +262,22 @@
   }
 
   function setCollection(next) {
-    if (!data || !['catalog', 'scans'].includes(next)) return;
-    collection = next;
+    if (!data) return;
+    collection = 'catalog';
     for (const button of document.querySelectorAll('[data-collection]'))
       button.setAttribute('aria-pressed', String(button.dataset.collection === collection));
-    $('filters').reset(); populate(); render();
-    const temporary = data.scans.filter(row => signedExpiry(row.front) || signedExpiry(row.back));
-    const expiry = Math.min(...temporary.flatMap(row => [signedExpiry(row.front), signedExpiry(row.back)].filter(Boolean)));
-    text('scanNotice', temporary.length
-      ? `部分图片来自外部，预计有效至 ${formatDate(expiry)}。`
-      : '高清扫描图');
-    $('scanNotice').hidden = collection !== 'scans';
+    $('filters').reset(); populate(); renderChips(); render();
+    $('scanNotice').hidden = true;
   }
 
   function openById(nextCollection, id) {
-    if (typeof id !== 'string' || !['catalog', 'scans'].includes(nextCollection)) return;
-    if (!data[nextCollection].some(row => row.id === id)) return;
-    setCollection(nextCollection);
-    const index = filtered.findIndex(row => row.id === id);
+    if (typeof id !== 'string') return;
+    const target = data.catalog.find(row => row.id === id || row.mergedFrom?.scansId === id);
+    if (!target) return;
+    setCollection('catalog');
+    const index = filtered.findIndex(row => row.id === target.id);
     if (index < 0) return;
-    opener = document.querySelector(`.card[data-id="${CSS.escape(id)}"]`) || $('query');
+    opener = document.querySelector(`.card[data-id="${CSS.escape(target.id)}"]`) || $('query');
     open(index);
   }
 
@@ -290,14 +311,14 @@
   $('toggleOwned').onclick = () => {
     if (!detailRecord || !storageAvailable) return;
     const next = new Set(owned);
-    if (next.has(detailRecord.id)) next.delete(detailRecord.id);
+    if (ownedHas(detailRecord)) { next.delete(detailRecord.id); if (detailRecord.mergedFrom?.scansId) next.delete(detailRecord.mergedFrom.scansId); }
     else next.add(detailRecord.id);
     try { localStorage.setItem(ownedKey, JSON.stringify([...next])); owned = next; }
     catch { storageAvailable = false; }
     render(); updateOwnedDetail(); updateNav();
   };
   $('filters').onsubmit = event => event.preventDefault();
-  for (const id of ['query', ...fields, 'ownership', 'missing']) $(id).addEventListener('input', () => { render(); updateNav(); });
+  for (const id of ['query', ...fields, 'ownership', 'missing']) $(id).addEventListener('input', () => { render(); renderChips(); updateNav(); });
   $('clearFilters').onclick = () => { $('filters').reset(); render(); updateNav(); };
   $('more').onclick = () => render(false);
   for (const button of document.querySelectorAll('[data-collection]')) button.onclick = () => setCollection(button.dataset.collection);
@@ -313,7 +334,7 @@
   async function load() {
     try {
       $('error').hidden = true;
-      const response = await fetch('./data/photocards.json?v=20261121-card-faces-1');
+      const response = await fetch('./data/photocards.json?v=20261218-batch36-cardbacks');
       if (!response.ok) throw Error(response.status);
       data = await response.json();
       if (!Array.isArray(data.catalog) || !Array.isArray(data.scans)) throw Error('invalid catalog');
@@ -322,8 +343,8 @@
       text('catalogMissing', data.catalog.filter(row => !row.back).length);
       for (const button of document.querySelectorAll('[data-collection]')) button.querySelector('span').textContent = data[button.dataset.collection].length;
       const params = new URLSearchParams(location.search);
-      setCollection(['catalog', 'scans'].includes(params.get('collection')) ? params.get('collection') : 'scans');
-      const hero = data.scans.find(row => row.front && !signedExpiry(row.front) && !isWatermarkedPreview(row.front));
+      setCollection('catalog');
+      const hero = data.catalog.find(row => row.front && !signedExpiry(row.front) && !isWatermarkedPreview(row.front));
       if (hero) { $('heroImage').referrerPolicy = referrerPolicy(hero.front); $('heroImage').src = hero.front; }
       if (params.get('card')) openById(collection, params.get('card'));
     } catch {

@@ -361,4 +361,5 @@
     document.querySelector('#side').classList.remove('open');
     syncChant(tracks[selected]); applyMarks(); renderShelf(); render();
   };
+  button.onclick();
 })();

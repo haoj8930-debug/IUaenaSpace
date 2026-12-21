@@ -747,6 +747,84 @@ const screenMeta = {
     description: "早期固定综艺出演，记录 IU 综艺感和大众曝光积累的起点之一。",
     palette: ["#2a1a1b", "#d85f63", "#fff2df"],
   },
+  "유희열의 스케치북 (柳熙烈的写生簿)": {
+    zh: "柳熙烈的写生簿",
+    roleZh: "固定嘉宾",
+    description: "KBS2 音乐节目，2010 年 11 至 12 月以「IU 与叔叔们」组合固定出演 4 期；2020 年出道 12 周年另有单独特辑。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "불후의 명곡 2 (不朽的名曲2)": {
+    zh: "不朽的名曲2",
+    roleZh: "固定出演",
+    description: "KBS2《自由宣言星期六》竞演节目，2011 年 6 月 4 日出演，因行程 1 期后下车。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "아이유의 스타포유 (IU的Star For You)": {
+    zh: "IU的Star For You",
+    roleZh: "主持人",
+    description: "MBC Game 节目，IU 担任主持人，是早期主持档案之一。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "곰tv 뮤직 차트 쇼 (GomTV音乐榜单秀)": {
+    zh: "GomTV音乐榜单秀",
+    roleZh: "VJ/主持人",
+    description: "GOM Player 音乐榜单节目，2009 至 2010 年担任 VJ 与主持人。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "윤두준·아이유의 친한친구 (亲密朋友)": {
+    zh: "亲密朋友",
+    roleZh: "临时DJ/共同DJ",
+    description: "MBC FM4U 电台节目，2010 年与尹斗俊临时 DJ 14 期，其后共同 DJ 4 期。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "제28회 MBC 창작동요제 (第28届MBC创作童谣祭)": {
+    zh: "第28届MBC创作童谣祭",
+    roleZh: "主持人",
+    description: "2010 年 MBC 创作童谣祭，IU 担任主持人。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "TV50년 예능로드 (TV 50年综艺之路)": {
+    zh: "TV 50年综艺之路",
+    roleZh: "主持人",
+    description: "KBS 2TV 特辑节目，与全炫茂共同主持。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "SBS 인기가요 (SBS人气歌谣)": {
+    zh: "SBS人气歌谣",
+    roleZh: "固定MC",
+    description: "SBS 音乐节目固定 MC，2011 年 3 月 20 日起至 2013 年 7 月 28 日，中间 2012 年 6 至 8 月短暂缺席。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "최강연승 퀴즈쇼 Q (最强连胜Quiz Show Q)": {
+    zh: "最强连胜Quiz Show Q",
+    roleZh: "主持人",
+    description: "2012 年 MBC 问答节目，IU 担任主持人。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "SBS 가요대전 (SBS歌谣大战)": {
+    zh: "SBS歌谣大战",
+    roleZh: "主持人",
+    description: "2012、2015、2017 三年担任 SBS 歌谣大战 MC，合并为一条记录。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "쟁반 릴레이송 (托盘接力歌)": {
+    zh: "托盘接力歌",
+    roleZh: "主持人",
+    description: "KBS 2TV 节目，2014 年与申东烨共同主持。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "틈만 나면, (只要有空)": {
+    zh: "只要有空",
+    roleZh: "嘉宾",
+    description: "SBS 节目，与 ILLIT 沅禧共同出演，SBS 于 2026 年 12 月 16 日确认拍摄，播出日期未公布。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
+  "초대받지 못한 손님 (未受邀请的客人)": {
+    zh: "未受邀请的客人",
+    roleZh: "本人/姐妹之一",
+    description: "《英雄豪杰》电影制作任务的智能手机短片，参加第 1 届 olleh-乐天智能手机电影节，与刘仁娜饰姐妹。",
+    palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+  },
 };
 
 const trackZh = {
@@ -1071,7 +1149,6 @@ function concertVideoItems() {
       role: "Performer",
       notes: "集中整理 Golden Hour 演唱会电影、官方片段、舞台剪辑和公开预告入口。",
       image: screenMeta["IU Concert: The Golden Hour"]?.image || "",
-      source: youtubeSearchLink("IU The Golden Hour concert official trailer live clip"),
       resourceLinks: [{ label: "Bilibili 全场中字", url: userConcertLinks.goldenHour }],
       kind: "concert-video",
     },
@@ -1084,7 +1161,6 @@ function concertVideoItems() {
       role: "Performer",
       notes: "IU 2024 世界巡回演唱会官方影像入口，按巡演公开物料整理。",
       image: "https://static.wikia.nocookie.net/kpop/images/0/0f/IU_HEREH_World_Tour_main_poster_1.png/revision/latest/scale-to-width-down/1200?cb=20240805175546",
-      source: youtubeSearchLink("IU HEREH World Tour official concert"),
       resourceLinks: [{ label: "Bilibili 全场中字", url: userConcertLinks.hereh }],
       kind: "concert-video",
     },
@@ -1097,7 +1173,6 @@ function concertVideoItems() {
       role: "Performer",
       notes: "2019 IU Tour Concert [Love, poem] in Seoul 演唱会影像。封面采用正式 DVD 封面，不使用歌曲专辑图。",
       image: "./assets/screen-landscape/concert-love-poem-original.jpg?v=20261005-love-poem",
-      source: youtubeSearchLink("IU Love Poem concert official live clip"),
       resourceLinks: [{ label: "Bilibili 全场中字", url: userConcertLinks.lovePoem }],
       kind: "concert-video",
     },
@@ -1110,7 +1185,6 @@ function concertVideoItems() {
       role: "Performer",
       notes: "The Winning 演唱会官方蓝光全场入口，单独保留为演唱会视频条目。",
       image: screenMeta["IU Concert: The Winning"]?.image || "",
-      source: youtubeSearchLink("IU The Winning concert official full concert"),
       resourceLinks: [{ label: "Bilibili 官方蓝光全场", url: userConcertLinks.theWinning }],
       kind: "concert-video",
     },
@@ -1120,7 +1194,7 @@ function concertVideoItems() {
 function screenItems() {
   const screen = window.IU_SCREEN_ARCHIVE || catalog?.screen || {};
   return [
-    ...(screen.programs || []).map((item) => ({ ...item, kind: "program" })),
+    ...(screen.programs || []).map((item) => ({ ...item, kind: item.kind || "program" })),
     ...musicStageItems(),
     ...concertVideoItems().map(item => ({ ...item, kind: "film" })),
     ...(screen.tv || []).map((item) => ({ ...item, kind: "tv" })),
@@ -1141,32 +1215,108 @@ function screenKindLabel(kind) {
 }
 
 function screenSearchLinks(item) {
-  if (item.videoId) return [];
-  const queryText = ('IU ' + item.title + ' ' + (item.meta?.zh || item.zh || '')).trim();
-  const query = encodeURIComponent(queryText);
-  return [
-    { label: "YouTube 官方/舞台", url: 'https://www.youtube.com/results?search_query=' + query + '%20official%20stage%20trailer' },
-    { label: "Bilibili", url: 'https://search.bilibili.com/all?keyword=' + query },
-  ];
+  return [];
 }
 
 const screenPanLinks = {
-  "You Are the Best!": { label: "百度网盘：最佳李顺心", url: "https://pan.baidu.com/s/1_Y_EvXCjWe8_kv71O-hS8Q?pwd=0516", code: "0516" },
-  "My Mister": { label: "百度网盘：我的大叔 4K", url: "https://pan.baidu.com/s/1AOsb-6kTkf8x65q_TqzaIA?pwd=0516", code: "0516" },
-  Persona: { label: "百度网盘：人格四重奏", url: "https://pan.baidu.com/s/1gUXdJI9JRO8BksFw2HvP9A?pwd=0516", code: "0516" },
-  "When Life Gives You Tangerines": { label: "百度网盘：苦尽甘来遇见你", url: "https://pan.baidu.com/s/1c5AfyHiKQzvMgL4uN6roNA?pwd=0516", code: "0516" },
-  "Hotel del Luna": { label: "百度网盘：德鲁纳酒店 4K", url: "https://pan.baidu.com/s/1wuuSOx92C9HOjJseGPX4JA?pwd=0516", code: "0516" },
-  "Moon Lovers: Scarlet Heart Ryeo": { label: "百度网盘：步步惊心：丽", url: "https://pan.baidu.com/s/1xUc-a1C5w1TdxNTl1G2LWw?pwd=0516", code: "0516" },
-  "Dream High": { label: "百度网盘：追梦高中", url: "https://pan.baidu.com/s/1TZN0MDWMlrV1UBXB7kNn1Q?pwd=0516", code: "0516" },
-  "The Producers": { label: "百度网盘：制作人", url: "https://pan.baidu.com/s/1BQjPk2ovm_kYoGv01DbPSw?pwd=0516", code: "0516" },
-  Broker: { label: "百度网盘：掮客", url: "https://pan.baidu.com/s/1FUPLciOj43JH8NHTyt-hdA?pwd=0516", code: "0516" },
-  Dream: { label: "百度网盘：梦想", url: "https://pan.baidu.com/s/1vkcZp9lDWtjLNkq8FEV85Q?pwd=0516", code: "0516" },
+  "You Are the Best!": { label: "百度网盘：最佳李顺心", url: "https://pan.baidu.com/s/1l_IxjaPUDakAPXlBiO68mg", code: "0516" },
+  "Hyori's Homestay (Season 1)": { label: "百度网盘：孝利家民宿", url: "https://pan.baidu.com/s/1zdRZmB74vuShFYVo--cxHg", code: "0516" },
+  "My Mister": { label: "百度网盘：我的大叔", url: "https://pan.baidu.com/s/1jjNHuMhJxqnGQFQq2sfTZA", code: "0516" },
+  Persona: { label: "百度网盘：人格四重奏", url: "https://pan.baidu.com/s/1KwsJGl7ju1j5vEyxf_Rx7A", code: "0516" },
+  "Bel Ami": { label: "百度网盘：漂亮男人", url: "https://pan.baidu.com/s/1PEaS6HI0mx60D0DATcUp4g", code: "0516" },
+  "When Life Gives You Tangerines": { label: "百度网盘：苦尽甘来遇见你", url: "https://pan.baidu.com/s/11ht8s0x73ozPx4t9Dk0vaA", code: "0516" },
+  "Hotel del Luna": { label: "百度网盘：德鲁纳酒店", url: "https://pan.baidu.com/s/1Eas46RQHmAzQMhC-FrPu0g", code: "0516" },
+  "Moon Lovers: Scarlet Heart Ryeo": { label: "百度网盘：步步惊心：丽", url: "https://pan.baidu.com/s/1UFoeTDumllHzA9JLS2URfg", code: "0516" },
+  "Dream High": { label: "百度网盘：追梦高中", url: "https://pan.baidu.com/s/1YgngAgrKZtMn46r1Ro7tvw", code: "0516" },
+  "The Producers": { label: "百度网盘：制作人", url: "https://pan.baidu.com/s/1661VdBEnktzV1QS6uYR-pQ", code: "0516" },
+  Broker: { label: "百度网盘：掮客", url: "https://pan.baidu.com/s/19fWKSd_s9p7v3bfbWoqPmw", code: "0516" },
+  Dream: { label: "百度网盘：梦想", url: "https://pan.baidu.com/s/1FfyxtnNRav_UBTsSSPwZ-A", code: "0516" },
+};
+
+const screenBilibiliLinks = {
+  "SBS 가요대전 (SBS歌谣大战)": [
+    {
+      "label": "Bilibili：2012 SBS歌谣大战 IU主持CUT",
+      "url": "https://www.bilibili.com/video/BV15a411w7uu/"
+    },
+    {
+      "label": "Bilibili：2015 SBS歌谣大战 IU主持CUT",
+      "url": "https://www.bilibili.com/video/BV1K3411t7mU/"
+    }
+  ],
+  "Kim Yuna's Kiss & Cry": [
+    {
+      "label": "Bilibili：金妍儿的Kiss&Cry IU CUT（全集）",
+      "url": "https://www.bilibili.com/video/BV1db41127J1/"
+    }
+  ],
+  "불후의 명곡 2 (不朽的名曲2)": [
+    {
+      "label": "Bilibili：不朽的名曲2 IU舞台 110604",
+      "url": "https://www.bilibili.com/video/BV1ub411q7vR/"
+    }
+  ],
+  "TV50년 예능로드 (TV 50年综艺之路)": [
+    {
+      "label": "Bilibili：TV 50年综艺之路 IU主持CUT",
+      "url": "https://www.bilibili.com/video/BV1d54y1L7uy/"
+    }
+  ],
+  "SBS 인기가요 (SBS人气歌谣)": [
+    {
+      "label": "Bilibili：人气歌谣 IU MC主持CUT合集",
+      "url": "https://www.bilibili.com/video/BV1kW411s7Co/"
+    }
+  ],
+  "Heroes（英雄豪杰）": [
+    {
+      "label": "Bilibili：英雄豪杰 第1集",
+      "url": "https://www.bilibili.com/video/BV1xWhHzPEaz/"
+    }
+  ],
+  "유희열의 스케치북 (柳熙烈的写生簿)": [
+    {
+      "label": "Bilibili：柳熙烈的写生簿 E509 IU特辑开场",
+      "url": "https://www.bilibili.com/video/BV14k4y117P4/"
+    }
+  ],
+  "제28회 MBC 창작동요제 (第28届MBC创作童谣祭)": [
+    {
+      "label": "Bilibili：MBC创作童谣祭 IU CUT",
+      "url": "https://www.bilibili.com/video/BV14K4y137tn/"
+    }
+  ],
+  "Perfect Crown（21世纪大君夫人）": [
+    {
+      "label": "Bilibili：21世纪大君夫人 第1集（正片）",
+      "url": "https://www.bilibili.com/video/BV1rsQPBVEaS/"
+    }
+  ],
+  "IU Concert: The Winning": [
+    {
+      "label": "Bilibili：IU演唱会：胜利时刻 正式预告",
+      "url": "https://www.bilibili.com/video/BV1E9wPegEcY/"
+    }
+  ],
+  "Real（真实）": [
+    {
+      "label": "Bilibili：Real 一分钟预告",
+      "url": "https://www.bilibili.com/video/BV1zx41187u9/"
+    }
+  ],
+  "A Turtle's Tale 2: Sammy's Escape from Paradise（萨米大冒险2）": [
+    {
+      "label": "Bilibili：韩版萨米大冒险2主题曲（IU配音）",
+      "url": "https://www.bilibili.com/video/BV1DS4y1P7EY/"
+    }
+  ]
 };
 
 function screenResourceLinks(item) {
   const pan = screenPanLinks[item.title];
   return [
     ...(item.resourceLinks || []),
+    ...(screenBilibiliLinks[item.title] || []),
     ...(pan ? [{ label: `${pan.label}（提取码 ${pan.code}）`, url: pan.url }] : []),
   ];
 }
@@ -1327,7 +1477,7 @@ function renderScreen() {
               <div class="trackLinks">
                 ${links.map((link) => `<a href="${link.url}" target="_blank" rel="noreferrer">${escapeHtml(link.label)}</a>`).join("")}
                 ${resourceLinks.map((link) => `<a class="trackLinkButton--primary" href="${link.url}" target="_blank" rel="noreferrer">${escapeHtml(link.label)}</a>`).join("")}
-                ${item.source && /(?:youtu\.be|youtube\.com|bilibili\.com)/i.test(item.source) ? `<a href="${item.source}" target="_blank" rel="noreferrer">${item.videoId ? 'YouTube · 官方视频' : /results\?/.test(item.source) ? 'YouTube 搜索' : '视频来源'}</a>` : ""}
+                ${item.videoId && item.source ? `<a href="${item.source}" target="_blank" rel="noreferrer">YouTube · 官方视频</a>` : ""}
                 <button class="trackLinkButton trackLinkButton--primary" type="button" data-screen-detail="${escapeHtml(item.id || item.title)}">详细信息</button>
               </div>
             </div>
@@ -1416,7 +1566,7 @@ function renderSectionTabs() {
 }
 
 const viewData = {
-  screen: ['./data/screen-archive.js?v=20261121-startup-1', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261005-love-poem'],
+  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261218-batch29-screen'],
   merch: ['./data/merch.js?v=20260928-4'],
 };
 const viewDownloads = new Map();
@@ -1511,7 +1661,8 @@ function localMusicTracks() {
     iuCreationRole: "",
     source: "",
     cover: {
-      image: track.cover,
+      image: track.coverPreview || track.cover,
+      fallback: track.cover,
       colors: ["#efe8ff", "#d7c7f7", "#3b245f"],
       initials: "IU",
     },
@@ -1531,7 +1682,7 @@ async function loadPhotocardsForSearch() {
   if (photocardSearchStatus !== "idle") return;
   photocardSearchStatus = "loading";
   try {
-    const response = await fetch("./data/photocards.json?v=20261002-1");
+    const response = await fetch("./data/photocards.json?v=20261218-batch36-merge");
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     photocardSearchRows = ["catalog", "scans"].flatMap((collection) =>
@@ -1543,7 +1694,7 @@ async function loadPhotocardsForSearch() {
         subtitle: `${card.year || "年份待核实"} · ${card.series || "系列待核实"} · ${collection === "scans" ? "高清扫描" : card.category || "小卡目录"}`,
         description: card.note || (collection === "scans" ? "查看高清扫描与来源" : "查看目录与来源"),
         image: /^https:\/\//.test(card.front || "") && !/\/watermarked\/|[?&]expires=/i.test(card.front) ? card.front : "",
-        searchText: [card.title, card.series, card.year, card.category, card.kind, card.id].join(" "),
+        searchText: [card.title, card.series, card.year, card.category, card.kind, card.id, card.searchText || "", (card.aliases || []).join(" ")].join(" "),
         photocardId: card.id,
         photocardCollection: collection,
       })),
@@ -1566,6 +1717,7 @@ function globalSearchItems() {
     subtitle: `${track.year} · ${track.release} · ${categoryLabel(trackCategory(track))}`,
     description: trackIntro(track),
     image: track.cover?.image,
+    imageFallback: track.cover?.fallback,
     searchText: [
       track.title,
       track.originalTitle,
@@ -1582,7 +1734,7 @@ function globalSearchItems() {
   }));
   const releases = window.IU_LOCAL_ALBUMS?.length ? window.IU_LOCAL_ALBUMS.map(album => ({
     ...album, year: album.publishTime ? new Date(album.publishTime).getUTCFullYear() : '',
-    type: album.category, track_count: album.audioCount, cover: { image: album.cover },
+    type: album.category, track_count: album.audioCount, cover: { image: album.coverPreview || album.cover, fallback: album.cover },
   })) : catalog.releases;
   const releaseItems = releases
     .filter((release) => release.title !== "Collaborations, Covers & Specials")
@@ -1594,6 +1746,7 @@ function globalSearchItems() {
       subtitle: `${release.year} · ${release.type} · ${release.track_count} 首`,
       description: `${release.type || "发行"} · ${release.track_count || 0} 首曲目`,
       image: release.cover?.image,
+      imageFallback: release.cover?.fallback,
       searchText: [release.title, release.year, release.type, release.language, release.cover?.provider].join(" "),
       releaseTitle: release.title,
       albumId: release.id,
@@ -1698,7 +1851,7 @@ function renderGlobalSearch() {
       .map(
         (item) => `
         <article class="globalResult ${item.image ? "hasImage" : ""}">
-          <div class="globalResult__cover" style="${item.image ? `background-image: linear-gradient(180deg, rgba(9, 13, 24, 0.04), rgba(9, 13, 24, 0.72)), url('${item.image}')` : ""}">
+          <div class="globalResult__cover" style="${item.image ? `background-image: linear-gradient(180deg, rgba(9, 13, 24, 0.04), rgba(9, 13, 24, 0.72)), url('${item.image}')${item.imageFallback && item.imageFallback !== item.image ? `, url('${item.imageFallback}')` : ''}` : ""}">
             <span>${escapeHtml(globalKindLabel(item.kind))}</span>
           </div>
           <div class="globalResult__body">
@@ -1719,7 +1872,7 @@ function renderGlobalSearch() {
               }
               ${
                 item.kind === "screen"
-                  ? `<button class="trackLinkButton trackLinkButton--primary" type="button" data-search-screen="${escapeHtml(item.screenKind)}">查看分类</button>`
+                  ? `<button class="trackLinkButton trackLinkButton--primary" type="button" data-search-screen="${escapeHtml(item.screenKind)}" data-screen-title="${escapeHtml(item.title)}">查看详情</button>`
                   : ""
               }
               ${
@@ -1774,11 +1927,7 @@ function renderDetailLinks(title, links) {
 function openScreenDetail(item) {
   const image = screenCoverImage(item);
   const resourceLinks = screenResourceLinks(item);
-  const links = [
-    ...screenSearchLinks(item),
-    ...resourceLinks,
-    ...(item.source ? [{ label: "原始资料 / 视频入口", url: item.source }] : []),
-  ];
+  const links = [...resourceLinks];
   screenDetailTitle.textContent = item.title;
   screenDetailBody.innerHTML = `
     <div class="detailHero ${image ? "hasImage" : "detailHero--missing"}" style="${screenCoverStyle(item)}">
@@ -1792,11 +1941,11 @@ function openScreenDetail(item) {
       ${detailRow("发布时间", item.year)}
       ${detailRow("类型", item.type)}
       ${detailRow("身份", item.meta?.roleZh || item.role || "Host / Performer")}
-      ${detailRow("网盘资源", resourceLinks.length ? "已添加，提取码 0516" : "")}
+      ${detailRow("网盘资源", screenPanLinks[item.title] ? "已添加，提取码 0516" : "")}
       ${detailRow("封面状态", image ? "已设置对应封面" : "未找到可确认封面，等待补图")}
     </div>
     <p class="lyricsNote">${escapeHtml(item.meta?.description || item.notes || "中文介绍待补。")}</p>
-    ${renderDetailLinks("视频 / 资料入口", links)}
+    ${links.length ? renderDetailLinks("网盘 / B站入口", links) : ""}
   `;
   showDialogSafely(screenDetailDialog);
 }
@@ -1861,9 +2010,12 @@ globalSearchResults?.addEventListener("click", (event) => {
   if (screenButton) {
     setView("screen");
     screenFilter = screenButton.dataset.searchScreen;
-    renderScreen();
+    renderArchive("screen");
     renderSectionTabs();
-    document.querySelector("#screen").scrollIntoView({ behavior: "smooth", block: "start" });
+    loadViewData("screen").then(() => {
+      const item = screenItems().find((candidate) => candidate.title === screenButton.dataset.screenTitle);
+      if (item) openScreenDetail(item);
+    }).catch(() => {});
     return;
   }
   if (merchButton) {
@@ -2053,6 +2205,14 @@ document.querySelectorAll("dialog").forEach((dialog) => {
 applyTheme(themeMode);
 
 setView("home");
+const screenParam = new URLSearchParams(location.search).get("screen");
+if (screenParam) {
+  setView("screen");
+  loadViewData("screen").then(() => {
+    const item = screenItems().find((candidate) => candidate.title === screenParam || String(candidate.id || "") === screenParam);
+    if (item) { screenFilter = item.kind; renderScreen(); renderSectionTabs(); openScreenDetail(item); }
+  }).catch(() => {});
+}
 
 const homePlanetLink = document.querySelector('.homePlanetLink');
 homePlanetLink?.addEventListener('dragstart', event => event.preventDefault());

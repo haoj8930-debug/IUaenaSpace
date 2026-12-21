@@ -7,7 +7,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-129-celebrity-1815389717.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1611676800000
+    "publishTime": 1611676800000,
+    "coverPreview": "assets/previews/local-albums/album-129-celebrity-1815389717.webp"
   },
   {
     "id": "album-130-dear-my-crazy-soulmate-3431697108",
@@ -17,7 +18,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-130-dear-my-crazy-soulmate-3431697108.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1788969600000
+    "publishTime": 1788969600000,
+    "coverPreview": "assets/previews/local-albums/album-130-dear-my-crazy-soulmate-3431697108.webp"
   },
   {
     "id": "album-131-ganadara-1927437962",
@@ -27,7 +29,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-131-ganadara-1927437962.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1646928000000
+    "publishTime": 1646928000000,
+    "coverPreview": "assets/previews/local-albums/album-131-ganadara-1927437962.webp"
   },
   {
     "id": "album-132-i-know-22844646",
@@ -47,7 +50,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-133-love-poem-1400436688.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1572537600000
+    "publishTime": 1572537600000,
+    "coverPreview": "assets/previews/local-albums/album-133-love-poem-1400436688.webp"
   },
   {
     "id": "album-134-love-wins-all-2120465975",
@@ -57,7 +61,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-134-love-wins-all-2120465975.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1706025600000
+    "publishTime": 1706025600000,
+    "coverPreview": "assets/previews/local-albums/album-134-love-wins-all-2120465975.webp"
   },
   {
     "id": "album-135-mother-nature-h2o-1915589592",
@@ -67,7 +72,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-135-mother-nature-h2o-1915589592.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1643212800000
+    "publishTime": 1643212800000,
+    "coverPreview": "assets/previews/local-albums/album-135-mother-nature-h2o-1915589592.webp"
   },
   {
     "id": "album-136-rain-drop-5346725",
@@ -77,7 +83,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-136-rain-drop-5346725.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1275494400000
+    "publishTime": 1275494400000,
+    "coverPreview": "assets/previews/local-albums/album-136-rain-drop-5346725.webp"
   },
   {
     "id": "album-137-soulmate-1297486027",
@@ -87,7 +94,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-137-soulmate-1297486027.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1532880000000
+    "publishTime": 1532880000000,
+    "coverPreview": "assets/previews/local-albums/album-137-soulmate-1297486027.webp"
   },
   {
     "id": "album-138-strawberry-moon-1888097124",
@@ -97,7 +105,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-138-strawberry-moon-1888097124.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1634572800000
+    "publishTime": 1634572800000,
+    "coverPreview": "assets/previews/local-albums/album-138-strawberry-moon-1888097124.webp"
   },
   {
     "id": "album-139-suga-love-kg-e26b9aae",
@@ -117,7 +126,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-140-5346655.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1336665600000
+    "publishTime": 1336665600000,
+    "coverPreview": "assets/previews/local-albums/album-140-5346655.webp"
   },
   {
     "id": "album-141-5294582",
@@ -127,7 +137,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-141-5294582.jpg",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1285603200000
+    "publishTime": 1285603200000,
+    "coverPreview": "assets/previews/local-albums/album-141-5294582.webp"
   },
   {
     "id": "album-142-song-by-1338701842",
@@ -137,7 +148,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-142-song-by-1338701842.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1547049600000
+    "publishTime": 1547049600000,
+    "coverPreview": "assets/previews/local-albums/album-142-song-by-1338701842.webp"
   },
   {
     "id": "album-143-1864073262",
@@ -147,7 +159,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-143-1864073262.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1627228800000
+    "publishTime": 1627228800000,
+    "coverPreview": "assets/previews/local-albums/album-143-1864073262.webp"
   },
   {
     "id": "album-144-莱昂-kg-870898e9",
@@ -167,7 +180,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-145-32102396.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1431878400007
+    "publishTime": 1431878400007,
+    "coverPreview": "assets/previews/local-albums/album-145-32102396.webp"
   },
   {
     "id": "album-146-2744335543",
@@ -177,7 +191,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-146-2744335543.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1757433600000
+    "publishTime": 1757433600000,
+    "coverPreview": "assets/previews/local-albums/album-146-2744335543.webp"
   },
   {
     "id": "album-147-467590816-夜信",
@@ -187,7 +202,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-147-467590816-夜信.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1490284800000
+    "publishTime": 1490284800000,
+    "coverPreview": "assets/previews/local-albums/album-147-467590816-夜信.webp"
   },
   {
     "id": "album-148-5346651",
@@ -197,7 +213,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-148-5346651.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1336665600000
+    "publishTime": 1336665600000,
+    "coverPreview": "assets/previews/local-albums/album-148-5346651.webp"
   },
   {
     "id": "album-149-28391219",
@@ -207,7 +224,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-149-28391219.jpg",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1396886400000
+    "publishTime": 1396886400000,
+    "coverPreview": "assets/previews/local-albums/album-149-28391219.webp"
   },
   {
     "id": "album-150-1316563427",
@@ -217,7 +235,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-150-1316563427.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1539100800000
+    "publishTime": 1539100800000,
+    "coverPreview": "assets/previews/local-albums/album-150-1316563427.webp"
   },
   {
     "id": "album-151-5346722",
@@ -247,7 +266,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-153-29460315.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1412179200000
+    "publishTime": 1412179200000,
+    "coverPreview": "assets/previews/local-albums/album-153-29460315.webp"
   },
   {
     "id": "album-154-28738351",
@@ -267,7 +287,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-155-prod-feat-suga-of-bts-1446251500.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1588694400000
+    "publishTime": 1588694400000,
+    "coverPreview": "assets/previews/local-albums/album-155-prod-feat-suga-of-bts-1446251500.webp"
   },
   {
     "id": "album-156-514051696",
@@ -277,7 +298,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-156-514051696.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1508688000000
+    "publishTime": 1508688000000,
+    "coverPreview": "assets/previews/local-albums/album-156-514051696.webp"
   },
   {
     "id": "album-157-kg-217f9487",
@@ -297,7 +319,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-158-3431697106.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1788969600000
+    "publishTime": 1788969600000,
+    "coverPreview": "assets/previews/local-albums/album-158-3431697106.webp"
   },
   {
     "id": "album-159-5346723-嘮叨",
@@ -307,7 +330,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-159-5346723-嘮叨.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1275494400000
+    "publishTime": 1275494400000,
+    "coverPreview": "assets/previews/local-albums/album-159-5346723-嘮叨.webp"
   },
   {
     "id": "album-160-1408601892",
@@ -317,7 +341,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-160-1408601892.jpg",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1575820800000
+    "publishTime": 1575820800000,
+    "coverPreview": "assets/previews/local-albums/album-160-1408601892.webp"
   },
   {
     "id": "album-161-22842266",
@@ -337,7 +362,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-162-5346653.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1336665600000
+    "publishTime": 1336665600000,
+    "coverPreview": "assets/previews/local-albums/album-162-5346653.webp"
   },
   {
     "id": "album-209-12-24-d-ear-cover-32857121",
@@ -387,7 +413,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-236-流星坠落-i-do-live-2156155126.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-236-流星坠落-i-do-live-2156155126.webp"
   },
   {
     "id": "album-231-唯一-2024-台北-live",
@@ -457,7 +484,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-213-dolphin-live-short-ver-1474644158.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-213-dolphin-live-short-ver-1474644158.webp"
   },
   {
     "id": "album-214-dolphin-kg-e936f7fa",
@@ -477,7 +505,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-215-equal-sign-live-1967980994.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-215-equal-sign-live-1967980994.webp"
   },
   {
     "id": "album-216-fate-2025-iu的调色盘现场-kg-00097076",
@@ -607,7 +636,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-228-rainism-live-1492023703.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-228-rainism-live-1492023703.webp"
   },
   {
     "id": "album-229-santa-tell-me-kg-627a37ef",
@@ -667,7 +697,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-241-live-22677863.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-241-live-22677863.webp"
   },
   {
     "id": "album-242-相爱不可以吗-kg-ac83c0df",
@@ -707,7 +738,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-245-live-1474673660.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp"
   },
   {
     "id": "album-246-iu-cover-85秒片段",
@@ -747,7 +779,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-249-01-花书签.jpg",
     "audioCount": 8,
     "fileCount": 25,
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/album-249-01-花书签.webp"
   },
   {
     "id": "album-250-02-花书签2-花書籤2",
@@ -757,7 +790,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
     "audioCount": 6,
     "fileCount": 18,
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/album-250-02-花书签2-花書籤2.webp"
   },
   {
     "id": "album-251-03-花书签3",
@@ -767,7 +801,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-251-03-花书签3.jpg",
     "audioCount": 6,
     "fileCount": 18,
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/album-251-03-花书签3.webp"
   },
   {
     "id": "album-201-爱情不太顺-with-吴赫-1996896559",
@@ -1017,7 +1052,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-252-01-lost-and-found.jpg",
     "audioCount": 6,
     "fileCount": 18,
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/album-252-01-lost-and-found.webp"
   },
   {
     "id": "album-253-02-iu-im",
@@ -1027,7 +1063,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-253-02-iu-im.jpg",
     "audioCount": 7,
     "fileCount": 21,
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/album-253-02-iu-im.webp"
   },
   {
     "id": "album-254-03-real",
@@ -1037,7 +1074,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-254-03-real.jpg",
     "audioCount": 7,
     "fileCount": 21,
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/album-254-03-real.webp"
   },
   {
     "id": "album-255-04-chat-shire",
@@ -1047,7 +1085,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-255-04-chat-shire.jpg",
     "audioCount": 7,
     "fileCount": 21,
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/album-255-04-chat-shire.webp"
   },
   {
     "id": "album-256-05-love-poem-83487317",
@@ -1057,7 +1096,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-256-05-love-poem-83487317.jpg",
     "audioCount": 6,
     "fileCount": 18,
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/album-256-05-love-poem-83487317.webp"
   },
   {
     "id": "album-257-06-the-winning",
@@ -1067,7 +1107,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-257-06-the-winning.jpg",
     "audioCount": 5,
     "fileCount": 15,
-    "publishTime": 1708358400000
+    "publishTime": 1708358400000,
+    "coverPreview": "assets/previews/local-albums/album-257-06-the-winning.webp"
   },
   {
     "id": "album-258-real",
@@ -1077,7 +1118,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-258-real.jpg",
     "audioCount": 3,
     "fileCount": 9,
-    "publishTime": 1297872000000
+    "publishTime": 1297872000000,
+    "coverPreview": "assets/previews/local-albums/album-258-real.webp"
   },
   {
     "id": "album-259-特别ep-pieces",
@@ -1087,7 +1129,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-259-特别ep-pieces.jpg",
     "audioCount": 5,
     "fileCount": 15,
-    "publishTime": 1640707200000
+    "publishTime": 1640707200000,
+    "coverPreview": "assets/previews/local-albums/album-259-特别ep-pieces.webp"
   },
   {
     "id": "album-174-01-can-you-hear-me-日本迷你专辑",
@@ -1137,7 +1180,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-178-i-u-日本出道前精选迷你专辑.png",
     "audioCount": 6,
     "fileCount": 19,
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
   },
   {
     "id": "album-163-someday-2651565640",
@@ -1147,7 +1191,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-163-someday-2651565640.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293984000000
+    "publishTime": 1293984000000,
+    "coverPreview": "assets/previews/local-albums/album-163-someday-2651565640.webp"
   },
   {
     "id": "album-164-那样的你-kg-1596d797",
@@ -1177,7 +1222,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-166-5346685.jpg",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1306252800000
+    "publishTime": 1306252800000,
+    "coverPreview": "assets/previews/local-albums/album-166-5346685.webp"
   },
   {
     "id": "album-167-2687186481",
@@ -1187,7 +1233,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-167-2687186481.jpg",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1742572800000
+    "publishTime": 1742572800000,
+    "coverPreview": "assets/previews/local-albums/album-167-2687186481.webp"
   },
   {
     "id": "album-168-5346726",
@@ -1197,7 +1244,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-168-5346726.jpg",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1266940800000
+    "publishTime": 1266940800000,
+    "coverPreview": "assets/previews/local-albums/album-168-5346726.webp"
   },
   {
     "id": "album-169-2651565639",
@@ -1207,7 +1255,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-169-2651565639.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293984000000
+    "publishTime": 1293984000000,
+    "coverPreview": "assets/previews/local-albums/album-169-2651565639.webp"
   },
   {
     "id": "album-170-1423511231",
@@ -1217,7 +1266,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-170-1423511231.png",
     "audioCount": 2,
     "fileCount": 6,
-    "publishTime": 1581696000000
+    "publishTime": 1581696000000,
+    "coverPreview": "assets/previews/local-albums/album-170-1423511231.webp"
   },
   {
     "id": "album-171-2687186482",
@@ -1227,7 +1277,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-171-2687186482.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1742572800000
+    "publishTime": 1742572800000,
+    "coverPreview": "assets/previews/local-albums/album-171-2687186482.webp"
   },
   {
     "id": "album-172-26111431",
@@ -1237,7 +1288,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-172-26111431.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1279036800000
+    "publishTime": 1279036800000,
+    "coverPreview": "assets/previews/local-albums/album-172-26111431.webp"
   },
   {
     "id": "album-173-piano-ver-26111432",
@@ -1247,7 +1299,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-173-piano-ver-26111432.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1279036800000
+    "publishTime": 1279036800000,
+    "coverPreview": "assets/previews/local-albums/album-173-piano-ver-26111432.webp"
   },
   {
     "id": "album-179-01-growing-up",
@@ -1257,7 +1310,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-179-01-growing-up.jpg",
     "audioCount": 16,
     "fileCount": 48,
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/album-179-01-growing-up.webp"
   },
   {
     "id": "album-180-02-last-fantasy-最終幻想",
@@ -1267,7 +1321,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-180-02-last-fantasy-最終幻想.jpg",
     "audioCount": 13,
     "fileCount": 39,
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/album-180-02-last-fantasy-最終幻想.webp"
   },
   {
     "id": "album-181-03-modern-times",
@@ -1277,7 +1332,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-181-03-modern-times.jpg",
     "audioCount": 13,
     "fileCount": 39,
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/album-181-03-modern-times.webp"
   },
   {
     "id": "album-182-03-modern-times-epilogue-再版",
@@ -1287,7 +1343,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-182-03-modern-times-epilogue-再版.jpg",
     "audioCount": 15,
     "fileCount": 45,
-    "publishTime": 1387468800000
+    "publishTime": 1387468800000,
+    "coverPreview": "assets/previews/local-albums/album-182-03-modern-times-epilogue-再版.webp"
   },
   {
     "id": "album-183-04-palette",
@@ -1297,7 +1354,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-183-04-palette.jpg",
     "audioCount": 10,
     "fileCount": 30,
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/album-183-04-palette.webp"
   },
   {
     "id": "album-184-05-iu-5th-album-lilac",
@@ -1307,7 +1365,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-184-05-iu-5th-album-lilac.jpg",
     "audioCount": 10,
     "fileCount": 30,
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/album-184-05-iu-5th-album-lilac.webp"
   },
   {
     "id": "album-123-into-the-i-land-1456676789",
@@ -1317,7 +1376,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-123-into-the-i-land-1456676789.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1592496000000
+    "publishTime": 1592496000000,
+    "coverPreview": "assets/previews/local-albums/album-123-into-the-i-land-1456676789.webp"
   },
   {
     "id": "album-124-english-version-28429860",
@@ -1357,7 +1417,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-127-26085809.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1355414400007
+    "publishTime": 1355414400007,
+    "coverPreview": "assets/previews/local-albums/album-127-26085809.webp"
   },
   {
     "id": "album-128-卡特拉姆之歌-kg-2d205569",
@@ -1377,7 +1438,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp"
   },
   {
     "id": "album-001-60-121017摩登演唱会-410518136",
@@ -1387,7 +1449,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-001-60-121017摩登演唱会-410518136.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-001-60-121017摩登演唱会-410518136.webp"
   },
   {
     "id": "album-002-7-live-38673497",
@@ -1397,7 +1460,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-002-7-live-38673497.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-002-7-live-38673497.webp"
   },
   {
     "id": "album-055-爱情-399552413",
@@ -1407,7 +1471,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-055-爱情-399552413.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp"
   },
   {
     "id": "album-054-爱-35848274",
@@ -1417,7 +1482,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-054-爱-35848274.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-054-爱-35848274.webp"
   },
   {
     "id": "album-050-斑马-斑马-39443443",
@@ -1427,7 +1493,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-050-斑马-斑马-39443443.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-050-斑马-斑马-39443443.webp"
   },
   {
     "id": "album-047-宝贝-cover-1335456764",
@@ -1437,7 +1504,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-047-宝贝-cover-1335456764.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp"
   },
   {
     "id": "album-058-车站-1336866105",
@@ -1447,7 +1515,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-058-车站-1336866105.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-058-车站-1336866105.webp"
   },
   {
     "id": "album-046-孤独的总和-live-1407773557",
@@ -1457,7 +1526,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-046-孤独的总和-live-1407773557.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp"
   },
   {
     "id": "album-049-挥着翅膀的女孩-422094011",
@@ -1467,7 +1537,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-049-挥着翅膀的女孩-422094011.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-049-挥着翅膀的女孩-422094011.webp"
   },
   {
     "id": "album-053-济州岛的蓝夜-1336864150",
@@ -1477,7 +1548,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-053-济州岛的蓝夜-1336864150.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-053-济州岛的蓝夜-1336864150.webp"
   },
   {
     "id": "album-051-某些梦想-401250081",
@@ -1487,7 +1559,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-051-某些梦想-401250081.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-051-某些梦想-401250081.webp"
   },
   {
     "id": "album-042-你-view-submsg3-4-408532272",
@@ -1497,7 +1570,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-042-你-view-submsg3-4-408532272.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-042-你-view-submsg3-4-408532272.webp"
   },
   {
     "id": "album-041-三寸天堂-live-421423061",
@@ -1507,7 +1581,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-041-三寸天堂-live-421423061.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp"
   },
   {
     "id": "album-043-喜欢你-447279395",
@@ -1517,7 +1592,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-043-喜欢你-447279395.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-043-喜欢你-447279395.webp"
   },
   {
     "id": "album-044-囍帖街-live-35847131",
@@ -1527,7 +1603,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-044-囍帖街-live-35847131.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp"
   },
   {
     "id": "album-056-相爱的话不行吗-401250083",
@@ -1537,7 +1614,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-056-相爱的话不行吗-401250083.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp"
   },
   {
     "id": "album-048-小幸运-live-451981202",
@@ -1547,7 +1625,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-048-小幸运-live-451981202.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-048-小幸运-live-451981202.webp"
   },
   {
     "id": "album-045-孝利-知恩song-1336866163",
@@ -1557,7 +1636,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-045-孝利-知恩song-1336866163.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-045-孝利-知恩song-1336866163.webp"
   },
   {
     "id": "album-052-样-young-live-36492786",
@@ -1567,7 +1647,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-052-样-young-live-36492786.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-052-样-young-live-36492786.webp"
   },
   {
     "id": "album-060-长夜-夜信粤语版-1321385626",
@@ -1577,7 +1658,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-060-长夜-夜信粤语版-1321385626.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-060-长夜-夜信粤语版-1321385626.webp"
   },
   {
     "id": "album-057-至少有那天-你的意义-中文版-420500387",
@@ -1587,7 +1669,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-057-至少有那天-你的意义-中文版-420500387.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp"
   },
   {
     "id": "album-059-重逢-live-401249074",
@@ -1597,7 +1680,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-059-重逢-live-401249074.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-059-重逢-live-401249074.webp"
   },
   {
     "id": "album-003-alicia-401250080",
@@ -1607,7 +1691,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-003-alicia-401250080.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-003-alicia-401250080.webp"
   },
   {
     "id": "album-004-almost-lover-live-35847235",
@@ -1617,7 +1702,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-004-almost-lover-live-35847235.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp"
   },
   {
     "id": "album-005-almost-lover-live-413812723",
@@ -1627,7 +1713,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-005-almost-lover-live-413812723.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp"
   },
   {
     "id": "album-006-bad-girl-live-401250087",
@@ -1637,7 +1724,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-006-bad-girl-live-401250087.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-006-bad-girl-live-401250087.webp"
   },
   {
     "id": "album-007-beautiful-song-401250068",
@@ -1647,7 +1735,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-007-beautiful-song-401250068.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-007-beautiful-song-401250068.webp"
   },
   {
     "id": "album-008-beautiful-world-live-401249085",
@@ -1657,7 +1746,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-008-beautiful-world-live-401249085.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-008-beautiful-world-live-401249085.webp"
   },
   {
     "id": "album-009-better-in-time-39443964",
@@ -1667,7 +1757,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-009-better-in-time-39443964.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-009-better-in-time-39443964.webp"
   },
   {
     "id": "album-010-butterfly-live-401250070",
@@ -1677,7 +1768,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-010-butterfly-live-401250070.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp"
   },
   {
     "id": "album-011-drama-live-35848265",
@@ -1687,7 +1779,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-011-drama-live-35848265.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-011-drama-live-35848265.webp"
   },
   {
     "id": "album-012-dreaming-live-38673496",
@@ -1697,7 +1790,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-012-dreaming-live-38673496.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-012-dreaming-live-38673496.webp"
   },
   {
     "id": "album-013-festival-live-401249086",
@@ -1707,7 +1801,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-013-festival-live-401249086.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-013-festival-live-401249086.webp"
   },
   {
     "id": "album-014-gee-谎言-sorry-sorry-live-38673495",
@@ -1717,7 +1812,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.webp"
   },
   {
     "id": "album-015-happy-ending-1385193274",
@@ -1727,7 +1823,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-015-happy-ending-1385193274.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-015-happy-ending-1385193274.webp"
   },
   {
     "id": "album-016-i-don-t-wanna-love-somebody-else-live-405599610",
@@ -1737,7 +1834,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.webp"
   },
   {
     "id": "album-017-i-feel-you-36871379",
@@ -1747,7 +1845,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-017-i-feel-you-36871379.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp"
   },
   {
     "id": "album-018-i-need-a-boy-35847269",
@@ -1757,7 +1856,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-018-i-need-a-boy-35847269.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp"
   },
   {
     "id": "album-019-if-you-live-35847234",
@@ -1767,7 +1867,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-019-if-you-live-35847234.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp"
   },
   {
     "id": "album-020-kissing-you-live-401386381",
@@ -1777,7 +1878,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-020-kissing-you-live-401386381.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-020-kissing-you-live-401386381.webp"
   },
   {
     "id": "album-021-lean-on-me-11周年fm-cover-1392784900",
@@ -1787,7 +1889,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-021-lean-on-me-11周年fm-cover-1392784900.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-021-lean-on-me-11周年fm-cover-1392784900.webp"
   },
   {
     "id": "album-022-lemon-tree-422094585",
@@ -1797,7 +1900,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-022-lemon-tree-422094585.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-022-lemon-tree-422094585.webp"
   },
   {
     "id": "album-023-let-s-catch-the-bus-35848226",
@@ -1807,7 +1911,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-023-let-s-catch-the-bus-35848226.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-023-let-s-catch-the-bus-35848226.webp"
   },
   {
     "id": "album-024-like-you-live-401382445",
@@ -1817,7 +1922,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-024-like-you-live-401382445.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-024-like-you-live-401382445.webp"
   },
   {
     "id": "album-025-loving-you-live-35847245",
@@ -1827,7 +1933,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-025-loving-you-live-35847245.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp"
   },
   {
     "id": "album-026-marry-you-live-402073830",
@@ -1837,7 +1944,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-026-marry-you-live-402073830.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-026-marry-you-live-402073830.webp"
   },
   {
     "id": "album-027-marry-you-36841447",
@@ -1847,7 +1955,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-027-marry-you-36841447.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-027-marry-you-36841447.webp"
   },
   {
     "id": "album-028-officially-missing-you-live-38679486",
@@ -1857,7 +1966,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-028-officially-missing-you-live-38679486.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-028-officially-missing-you-live-38679486.webp"
   },
   {
     "id": "album-029-palette-acoustic-ver-feat-uaena-1329734352",
@@ -1867,7 +1977,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-029-palette-acoustic-ver-feat-uaena-1329734352.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-029-palette-acoustic-ver-feat-uaena-1329734352.webp"
   },
   {
     "id": "album-030-say-you-love-me-399341436",
@@ -1877,7 +1988,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-030-say-you-love-me-399341436.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp"
   },
   {
     "id": "album-031-slow-jam-live-401249075",
@@ -1887,7 +1999,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-031-slow-jam-live-401249075.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-031-slow-jam-live-401249075.webp"
   },
   {
     "id": "album-032-slow-motion-live-401382444",
@@ -1897,7 +2010,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-032-slow-motion-live-401382444.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-032-slow-motion-live-401382444.webp"
   },
   {
     "id": "album-033-take-care-of-my-dad-401249082",
@@ -1907,7 +2021,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-033-take-care-of-my-dad-401249082.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-033-take-care-of-my-dad-401249082.webp"
   },
   {
     "id": "album-034-tears-35847619",
@@ -1917,7 +2032,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-034-tears-35847619.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp"
   },
   {
     "id": "album-035-the-moon-song-live-400161172",
@@ -1927,7 +2043,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-035-the-moon-song-live-400161172.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-035-the-moon-song-live-400161172.webp"
   },
   {
     "id": "album-036-twenty-three-399342983",
@@ -1937,7 +2054,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-036-twenty-three-399342983.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-036-twenty-three-399342983.webp"
   },
   {
     "id": "album-037-uaena-song-36586584",
@@ -1947,7 +2065,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-037-uaena-song-36586584.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-037-uaena-song-36586584.webp"
   },
   {
     "id": "album-038-video-killed-the-radio-star-live-401249073",
@@ -1957,7 +2076,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-038-video-killed-the-radio-star-live-401249073.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-038-video-killed-the-radio-star-live-401249073.webp"
   },
   {
     "id": "album-039-ruk-1361744843",
@@ -1967,7 +2087,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-039-ruk-1361744843.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-039-ruk-1361744843.webp"
   },
   {
     "id": "album-061-live-35848235",
@@ -1977,7 +2098,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-061-live-35848235.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-061-live-35848235.webp"
   },
   {
     "id": "album-062-live-401250069",
@@ -1987,7 +2109,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-062-live-401250069.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-062-live-401250069.webp"
   },
   {
     "id": "album-063-live-35847232",
@@ -1997,7 +2120,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-063-live-35847232.jpg",
     "audioCount": 1,
     "fileCount": 5,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp"
   },
   {
     "id": "album-064-live-399353386",
@@ -2007,7 +2131,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-064-live-399353386.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-064-live-399353386.webp"
   },
   {
     "id": "album-065-live-399342339",
@@ -2017,7 +2142,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-065-live-399342339.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-065-live-399342339.webp"
   },
   {
     "id": "album-066-小剧场版-399368004",
@@ -2027,7 +2153,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-066-小剧场版-399368004.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp"
   },
   {
     "id": "album-068-合成版-36102204",
@@ -2037,7 +2164,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-068-合成版-36102204.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp"
   },
   {
     "id": "album-067-live-36308724",
@@ -2047,7 +2175,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-067-live-36308724.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp"
   },
   {
     "id": "album-069-443277087",
@@ -2057,7 +2186,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-069-443277087.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-069-443277087.webp"
   },
   {
     "id": "album-070-orchestra-ver-415793150",
@@ -2067,7 +2197,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-070-orchestra-ver-415793150.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-070-orchestra-ver-415793150.webp"
   },
   {
     "id": "album-071-live-401250086",
@@ -2077,7 +2208,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-071-live-401250086.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp"
   },
   {
     "id": "album-072-411921582",
@@ -2087,7 +2219,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-072-411921582.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-072-411921582.webp"
   },
   {
     "id": "album-073-live-401250645",
@@ -2097,7 +2230,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-073-live-401250645.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-073-live-401250645.webp"
   },
   {
     "id": "album-074-399366141",
@@ -2107,7 +2241,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-074-399366141.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-074-399366141.webp"
   },
   {
     "id": "album-075-guitar-ver-419115171-膝蓋",
@@ -2117,7 +2252,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-075-guitar-ver-419115171-膝蓋.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp"
   },
   {
     "id": "album-076-diva-concert-409060889",
@@ -2127,7 +2263,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-076-diva-concert-409060889.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp"
   },
   {
     "id": "album-077-live-399342405",
@@ -2137,7 +2274,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-077-live-399342405.jpg",
     "audioCount": 1,
     "fileCount": 5,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp"
   },
   {
     "id": "album-078-399341446",
@@ -2147,7 +2285,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-078-399341446.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-078-399341446.webp"
   },
   {
     "id": "album-079-401250085",
@@ -2157,7 +2296,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-079-401250085.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-079-401250085.webp"
   },
   {
     "id": "album-080-live-38679485",
@@ -2167,7 +2307,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-080-live-38679485.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp"
   },
   {
     "id": "album-081-400161862",
@@ -2177,7 +2318,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-081-400161862.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-081-400161862.webp"
   },
   {
     "id": "album-082-live-480768591-愛情不太順",
@@ -2187,7 +2329,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-082-live-480768591-愛情不太順.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-082-live-480768591-愛情不太順.webp"
   },
   {
     "id": "album-083-小剧场版-418603259",
@@ -2197,7 +2340,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-083-小剧场版-418603259.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp"
   },
   {
     "id": "album-084-491943448",
@@ -2207,7 +2351,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-084-491943448.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-084-491943448.webp"
   },
   {
     "id": "album-085-35847284",
@@ -2217,7 +2362,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-085-35847284.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-085-35847284.webp"
   },
   {
     "id": "album-086-415793628",
@@ -2227,7 +2373,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-086-415793628.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-086-415793628.webp"
   },
   {
     "id": "album-087-1313107896",
@@ -2237,7 +2384,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-087-1313107896.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-087-1313107896.webp"
   },
   {
     "id": "album-088-live-35847243",
@@ -2247,7 +2395,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-088-live-35847243.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp"
   },
   {
     "id": "album-089-live-409031083",
@@ -2257,7 +2406,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-089-live-409031083.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-089-live-409031083.webp"
   },
   {
     "id": "album-090-399340427",
@@ -2267,7 +2417,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-090-399340427.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-090-399340427.webp"
   },
   {
     "id": "album-091-431096228",
@@ -2277,7 +2428,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-091-431096228.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-091-431096228.webp"
   },
   {
     "id": "album-092-live-412175996",
@@ -2287,7 +2439,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-092-live-412175996.jpg",
     "audioCount": 1,
     "fileCount": 5,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-092-live-412175996.webp"
   },
   {
     "id": "album-093-399341437",
@@ -2297,7 +2450,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-093-399341437.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-093-399341437.webp"
   },
   {
     "id": "album-094-415792030",
@@ -2307,7 +2461,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-094-415792030.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-094-415792030.webp"
   },
   {
     "id": "album-095-401386434",
@@ -2317,7 +2472,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-095-401386434.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-095-401386434.webp"
   },
   {
     "id": "album-096-live-399354811",
@@ -2327,7 +2483,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-096-live-399354811.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-096-live-399354811.webp"
   },
   {
     "id": "album-097-blueming-2029145169",
@@ -2337,7 +2494,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-097-blueming-2029145169.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-097-blueming-2029145169.webp"
   },
   {
     "id": "album-098-bye-summer-2634595541",
@@ -2347,7 +2505,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-098-bye-summer-2634595541.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-098-bye-summer-2634595541.webp"
   },
   {
     "id": "album-099-celebrity-2082103500",
@@ -2357,7 +2516,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-099-celebrity-2082103500.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-099-celebrity-2082103500.webp"
   },
   {
     "id": "album-100-eight-2020308928",
@@ -2367,7 +2527,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-100-eight-2020308928.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-100-eight-2020308928.webp"
   },
   {
     "id": "album-101-havana-2115732939",
@@ -2377,7 +2538,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-101-havana-2115732939.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-101-havana-2115732939.webp"
   },
   {
     "id": "album-102-love-poem-2027984220",
@@ -2387,7 +2549,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-102-love-poem-2027984220.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-102-love-poem-2027984220.webp"
   },
   {
     "id": "album-103-love-wins-all-2657409454",
@@ -2397,7 +2560,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-103-love-wins-all-2657409454.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-103-love-wins-all-2657409454.webp"
   },
   {
     "id": "album-104-my-sea-2077498707",
@@ -2407,7 +2571,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-104-my-sea-2077498707.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-104-my-sea-2077498707.webp"
   },
   {
     "id": "album-105-shh-2652646383",
@@ -2417,7 +2582,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-105-shh-2652646383.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-105-shh-2652646383.webp"
   },
   {
     "id": "album-106-shopper-2154794466",
@@ -2427,7 +2593,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-106-shopper-2154794466.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-106-shopper-2154794466.webp"
   },
   {
     "id": "album-107-sleepless-rainy-night-2093177213-無法入睡的雨夜",
@@ -2437,7 +2604,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-107-sleepless-rainy-night-2093177213-無法入睡的雨夜.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-107-sleepless-rainy-night-2093177213-無法入睡的雨夜.webp"
   },
   {
     "id": "album-108-strawberry-moon-2020530940",
@@ -2447,7 +2615,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-108-strawberry-moon-2020530940.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-108-strawberry-moon-2020530940.webp"
   },
   {
     "id": "album-109-winter-sleep-2021450406",
@@ -2457,7 +2626,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-109-winter-sleep-2021450406.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-109-winter-sleep-2021450406.webp"
   },
   {
     "id": "album-110-missing-you-g-dragon-iu-live",
@@ -2477,7 +2647,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-111-time-after-time-live-22677867.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-111-time-after-time-live-22677867.webp"
   },
   {
     "id": "album-112-womanizer-live-22677871",
@@ -2487,7 +2658,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-112-womanizer-live-22677871.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-112-womanizer-live-22677871.webp"
   },
   {
     "id": "album-113-live-22677870",
@@ -2497,7 +2669,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-113-live-22677870.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-113-live-22677870.webp"
   },
   {
     "id": "album-114-live-22677862",
@@ -2507,7 +2680,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-114-live-22677862.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-114-live-22677862.webp"
   },
   {
     "id": "album-115-live-22677866",
@@ -2517,7 +2691,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-115-live-22677866.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-115-live-22677866.webp"
   },
   {
     "id": "album-116-live-22677868",
@@ -2527,7 +2702,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-116-live-22677868.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-116-live-22677868.webp"
   },
   {
     "id": "album-117-live-22677865",
@@ -2537,7 +2713,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-117-live-22677865.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-117-live-22677865.webp"
   },
   {
     "id": "album-118-29600221",
@@ -2547,7 +2724,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-118-29600221.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1414684800000
+    "publishTime": 1414684800000,
+    "coverPreview": "assets/previews/local-albums/album-118-29600221.webp"
   },
   {
     "id": "album-119-live-22677869",
@@ -2557,7 +2735,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-119-live-22677869.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-119-live-22677869.webp"
   },
   {
     "id": "album-120-live-1475664830",
@@ -2567,7 +2746,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-120-live-1475664830.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp"
   },
   {
     "id": "album-121-live-1487502478",
@@ -2577,7 +2757,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-121-live-1487502478.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-121-live-1487502478.webp"
   },
   {
     "id": "album-122-live-22677864",
@@ -2587,7 +2768,8 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-122-live-22677864.png",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-122-live-22677864.webp"
   }
 ];
 window.IU_LOCAL_TRACKS = [
@@ -2606,7 +2788,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-129-celebrity-1815389717.jpg",
     "neteaseId": "1815389717",
-    "publishTime": 1611676800000
+    "publishTime": 1611676800000,
+    "coverPreview": "assets/previews/local-albums/album-129-celebrity-1815389717.webp"
   },
   {
     "id": "track-131-dear-my-crazy-soulmate-3431697108-dear-my-crazy-soulma",
@@ -2623,7 +2806,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-130-dear-my-crazy-soulmate-3431697108.jpg",
     "neteaseId": "3431697108",
-    "publishTime": 1788969600000
+    "publishTime": 1788969600000,
+    "coverPreview": "assets/previews/local-albums/album-130-dear-my-crazy-soulmate-3431697108.webp"
   },
   {
     "id": "track-132-ganadara-1927437962-ganadara-朴宰范-iu-1927437962-flac",
@@ -2640,7 +2824,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-131-ganadara-1927437962.jpg",
     "neteaseId": "1927437962",
-    "publishTime": 1646928000000
+    "publishTime": 1646928000000,
+    "coverPreview": "assets/previews/local-albums/album-131-ganadara-1927437962.webp"
   },
   {
     "id": "track-133-i-know-22844646-i-know-胜利-iu-22844646-flac",
@@ -2674,7 +2859,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-133-love-poem-1400436688.jpg",
     "neteaseId": "1400436688",
-    "publishTime": 1572537600000
+    "publishTime": 1572537600000,
+    "coverPreview": "assets/previews/local-albums/album-133-love-poem-1400436688.webp"
   },
   {
     "id": "track-135-love-wins-all-2120465975-love-wins-all-iu-2120465975-f",
@@ -2691,7 +2877,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-134-love-wins-all-2120465975.png",
     "neteaseId": "2120465975",
-    "publishTime": 1706025600000
+    "publishTime": 1706025600000,
+    "coverPreview": "assets/previews/local-albums/album-134-love-wins-all-2120465975.webp"
   },
   {
     "id": "track-136-mother-nature-h2o-1915589592-mother-nature-h2o-iu-姜胜元-",
@@ -2708,7 +2895,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-135-mother-nature-h2o-1915589592.jpg",
     "neteaseId": "1915589592",
-    "publishTime": 1643212800000
+    "publishTime": 1643212800000,
+    "coverPreview": "assets/previews/local-albums/album-135-mother-nature-h2o-1915589592.webp"
   },
   {
     "id": "track-137-rain-drop-5346725-rain-drop-iu-5346725-flac",
@@ -2725,7 +2913,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-136-rain-drop-5346725.jpg",
     "neteaseId": "5346725",
-    "publishTime": 1275494400000
+    "publishTime": 1275494400000,
+    "coverPreview": "assets/previews/local-albums/album-136-rain-drop-5346725.webp"
   },
   {
     "id": "track-138-soulmate-1297486027-soulmate-zico-iu-1297486027-flac",
@@ -2742,7 +2931,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-137-soulmate-1297486027.jpg",
     "neteaseId": "1297486027",
-    "publishTime": 1532880000000
+    "publishTime": 1532880000000,
+    "coverPreview": "assets/previews/local-albums/album-137-soulmate-1297486027.webp"
   },
   {
     "id": "track-139-strawberry-moon-1888097124-strawberry-moon-iu-18880971",
@@ -2759,7 +2949,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-138-strawberry-moon-1888097124.jpg",
     "neteaseId": "1888097124",
-    "publishTime": 1634572800000
+    "publishTime": 1634572800000,
+    "coverPreview": "assets/previews/local-albums/album-138-strawberry-moon-1888097124.webp"
   },
   {
     "id": "track-140-suga-love-kg-e26b9aae-suga-love-iu-bizniz-mp3",
@@ -2770,7 +2961,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "Suga Love - IU、Bizniz",
     "originalTitle": "Suga Love - IU、Bizniz",
     "zh": "",
-    "year": "",
+    "year": 2009,
     "type": "单曲",
     "language": "资料待补",
     "length": "",
@@ -2793,7 +2984,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-140-5346655.jpg",
     "neteaseId": "5346655",
-    "publishTime": 1336665600000
+    "publishTime": 1336665600000,
+    "coverPreview": "assets/previews/local-albums/album-140-5346655.webp"
   },
   {
     "id": "track-142-5294582-成始璄-iu-5294582-flac",
@@ -2810,7 +3002,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-141-5294582.jpg",
     "neteaseId": "5294582",
-    "publishTime": 1285603200000
+    "publishTime": 1285603200000,
+    "coverPreview": "assets/previews/local-albums/album-141-5294582.webp"
   },
   {
     "id": "track-143-5294582-inst-成始璄-iu-5294586-flac",
@@ -2827,7 +3020,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-141-5294582.jpg",
     "neteaseId": "5294586",
-    "publishTime": 1285603200000
+    "publishTime": 1285603200000,
+    "coverPreview": "assets/previews/local-albums/album-141-5294582.webp"
   },
   {
     "id": "track-144-song-by-1338701842-song-by-god-iu-henry刘宪华-赵贤雅-yang-da",
@@ -2844,7 +3038,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-142-song-by-1338701842.jpg",
     "neteaseId": "1338701842",
-    "publishTime": 1547049600000
+    "publishTime": 1547049600000,
+    "coverPreview": "assets/previews/local-albums/album-142-song-by-1338701842.webp"
   },
   {
     "id": "track-145-1864073262-akmu-iu-1864073262-flac",
@@ -2861,7 +3056,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-143-1864073262.png",
     "neteaseId": "1864073262",
-    "publishTime": 1627228800000
+    "publishTime": 1627228800000,
+    "coverPreview": "assets/previews/local-albums/album-143-1864073262.webp"
   },
   {
     "id": "track-146-莱昂-kg-870898e9-莱昂-朴明秀-iu-mp3",
@@ -2872,7 +3068,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "레옹 (莱昂) - 朴明秀、IU",
     "originalTitle": "레옹 (莱昂) - 朴明秀、IU",
     "zh": "",
-    "year": "",
+    "year": 2015,
     "type": "单曲",
     "language": "韩语",
     "length": "",
@@ -2895,7 +3091,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-145-32102396.jpg",
     "neteaseId": "32102396",
-    "publishTime": 1431878400007
+    "publishTime": 1431878400007,
+    "coverPreview": "assets/previews/local-albums/album-145-32102396.webp"
   },
   {
     "id": "track-148-2744335543-iu-2744335543-flac",
@@ -2912,7 +3109,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-146-2744335543.jpg",
     "neteaseId": "2744335543",
-    "publishTime": 1757433600000
+    "publishTime": 1757433600000,
+    "coverPreview": "assets/previews/local-albums/album-146-2744335543.webp"
   },
   {
     "id": "track-149-467590816-夜信-iu-467590816-夜信-flac",
@@ -2929,7 +3127,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-147-467590816-夜信.jpg",
     "neteaseId": "467590816",
-    "publishTime": 1490284800000
+    "publishTime": 1490284800000,
+    "coverPreview": "assets/previews/local-albums/album-147-467590816-夜信.webp"
   },
   {
     "id": "track-150-5346651-iu-5346651-flac",
@@ -2946,7 +3145,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-148-5346651.jpg",
     "neteaseId": "5346651",
-    "publishTime": 1336665600000
+    "publishTime": 1336665600000,
+    "coverPreview": "assets/previews/local-albums/album-148-5346651.webp"
   },
   {
     "id": "track-151-28391219-high4-iu-28391219-flac",
@@ -2963,7 +3163,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-149-28391219.jpg",
     "neteaseId": "28391219",
-    "publishTime": 1396886400000
+    "publishTime": 1396886400000,
+    "coverPreview": "assets/previews/local-albums/album-149-28391219.webp"
   },
   {
     "id": "track-152-28391219-inst-high4-iu-28391220-flac",
@@ -2980,7 +3181,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-149-28391219.jpg",
     "neteaseId": "28391220",
-    "publishTime": 1396886400000
+    "publishTime": 1396886400000,
+    "coverPreview": "assets/previews/local-albums/album-149-28391219.webp"
   },
   {
     "id": "track-153-1316563427-iu-1316563427-flac",
@@ -2997,7 +3199,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-150-1316563427.jpg",
     "neteaseId": "1316563427",
-    "publishTime": 1539100800000
+    "publishTime": 1539100800000,
+    "coverPreview": "assets/previews/local-albums/album-150-1316563427.webp"
   },
   {
     "id": "track-154-5346722-iu-俞承豪-5346722-flac",
@@ -3048,7 +3251,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-153-29460315.jpg",
     "neteaseId": "29460315",
-    "publishTime": 1412179200000
+    "publishTime": 1412179200000,
+    "coverPreview": "assets/previews/local-albums/album-153-29460315.webp"
   },
   {
     "id": "track-157-28738351-ulala-session-iu-28738351-flac",
@@ -3099,7 +3303,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-155-prod-feat-suga-of-bts-1446251500.jpg",
     "neteaseId": "1446251500",
-    "publishTime": 1588694400000
+    "publishTime": 1588694400000,
+    "coverPreview": "assets/previews/local-albums/album-155-prod-feat-suga-of-bts-1446251500.webp"
   },
   {
     "id": "track-160-514051696-epik-high-iu-514051696-flac",
@@ -3116,7 +3321,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-156-514051696.jpg",
     "neteaseId": "514051696",
-    "publishTime": 1508688000000
+    "publishTime": 1508688000000,
+    "coverPreview": "assets/previews/local-albums/album-156-514051696.webp"
   },
   {
     "id": "track-161-kg-217f9487-iu-mp3",
@@ -3150,7 +3356,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-158-3431697106.jpg",
     "neteaseId": "3431697106",
-    "publishTime": 1788969600000
+    "publishTime": 1788969600000,
+    "coverPreview": "assets/previews/local-albums/album-158-3431697106.webp"
   },
   {
     "id": "track-163-5346723-嘮叨-iu-任瑟雍-5346723-嘮叨-flac",
@@ -3167,7 +3374,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-159-5346723-嘮叨.jpg",
     "neteaseId": "5346723",
-    "publishTime": 1275494400000
+    "publishTime": 1275494400000,
+    "coverPreview": "assets/previews/local-albums/album-159-5346723-嘮叨.webp"
   },
   {
     "id": "track-164-1408601892-成始璄-iu-1408601892-flac",
@@ -3184,7 +3392,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-160-1408601892.jpg",
     "neteaseId": "1408601892",
-    "publishTime": 1575820800000
+    "publishTime": 1575820800000,
+    "coverPreview": "assets/previews/local-albums/album-160-1408601892.webp"
   },
   {
     "id": "track-165-1408601892-inst-成始璄-iu-1408601893-flac",
@@ -3201,7 +3410,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-160-1408601892.jpg",
     "neteaseId": "1408601893",
-    "publishTime": 1575820800000
+    "publishTime": 1575820800000,
+    "coverPreview": "assets/previews/local-albums/album-160-1408601892.webp"
   },
   {
     "id": "track-166-22842266-iu-罗润权-22842266-flac",
@@ -3252,7 +3462,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-162-5346653.jpg",
     "neteaseId": "5346653",
-    "publishTime": 1336665600000
+    "publishTime": 1336665600000,
+    "coverPreview": "assets/previews/local-albums/album-162-5346653.webp"
   },
   {
     "id": "track-309-12-24-d-ear-cover-32857121-12-24-d-ear-cover-iu-328571",
@@ -3297,7 +3508,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "宝贝 (2018年这一刻亚洲巡演台湾站) - IU",
     "originalTitle": "宝贝 (2018年这一刻亚洲巡演台湾站) - IU",
     "zh": "",
-    "year": "",
+    "year": 2018,
     "type": "翻唱",
     "language": "资料待补",
     "length": "",
@@ -3337,7 +3548,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-236-流星坠落-i-do-live-2156155126.png",
     "neteaseId": "2156155126",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-236-流星坠落-i-do-live-2156155126.webp"
   },
   {
     "id": "track-331-唯一-2024-台北-live-唯一-2024-台北-live-iu-mp3",
@@ -3348,7 +3560,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "唯一 (2024 台北 Live) - IU",
     "originalTitle": "唯一 (2024 台北 Live) - IU",
     "zh": "",
-    "year": "",
+    "year": 2024,
     "type": "翻唱",
     "language": "资料待补",
     "length": "",
@@ -3416,7 +3628,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "Butterfly (2025 IU的调色盘现场)(Live) - IU",
     "originalTitle": "Butterfly (2025 IU的调色盘现场)(Live) - IU",
     "zh": "",
-    "year": "",
+    "year": 2025,
     "type": "翻唱",
     "language": "资料待补",
     "length": "",
@@ -3456,7 +3668,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-213-dolphin-live-short-ver-1474644158.png",
     "neteaseId": "1474644158",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-213-dolphin-live-short-ver-1474644158.webp"
   },
   {
     "id": "track-314-dolphin-kg-e936f7fa-dolphin-iu-mp3",
@@ -3490,7 +3703,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-215-equal-sign-live-1967980994.png",
     "neteaseId": "1967980994",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-215-equal-sign-live-1967980994.webp"
   },
   {
     "id": "track-316-fate-2025-iu的调色盘现场-kg-00097076-fate-2025-iu的调色盘现场-iu-m",
@@ -3501,7 +3715,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "Fate (2025 IU的调色盘现场) - IU",
     "originalTitle": "Fate (2025 IU的调色盘现场) - IU",
     "zh": "",
-    "year": "",
+    "year": 2025,
     "type": "翻唱",
     "language": "资料待补",
     "length": "",
@@ -3569,7 +3783,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "I Believe (2010 KBS - 82秒片段) - IU、申胜勋",
     "originalTitle": "I Believe (2010 KBS - 82秒片段) - IU、申胜勋",
     "zh": "",
-    "year": "",
+    "year": 2010,
     "type": "翻唱",
     "language": "资料待补",
     "length": "",
@@ -3688,7 +3902,7 @@ window.IU_LOCAL_TRACKS = [
     "title": "Lucky (IU & Bobby Kim - 20120815) - IU & Bobby Kim",
     "originalTitle": "Lucky (IU & Bobby Kim - 20120815) - IU & Bobby Kim",
     "zh": "",
-    "year": "",
+    "year": 2012,
     "type": "翻唱",
     "language": "资料待补",
     "length": "",
@@ -3711,7 +3925,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-228-rainism-live-1492023703.png",
     "neteaseId": "1492023703",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-228-rainism-live-1492023703.webp"
   },
   {
     "id": "track-329-santa-tell-me-kg-627a37ef-santa-tell-me-iu-mp3",
@@ -3813,7 +4028,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-241-live-22677863.png",
     "neteaseId": "22677863",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-241-live-22677863.webp"
   },
   {
     "id": "track-342-相爱不可以吗-kg-ac83c0df-相爱不可以吗-金秀贤-iu-mp3",
@@ -3881,7 +4097,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-245-live-1474673660.png",
     "neteaseId": "1474673660",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp"
   },
   {
     "id": "track-346-iu-cover-85秒片段-iu-cover-85秒片段-iu-mp3",
@@ -3949,7 +4166,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
     "neteaseId": "508053141",
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/album-250-02-花书签2-花書籤2.webp"
   },
   {
     "id": "track-358-02-花书签2-花書籤2-508053145-iu-508053145-flac",
@@ -3966,7 +4184,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-358-02-花书签2-花書籤2-508053145-iu-508053145-flac.jpg",
     "neteaseId": "508053145",
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/track-358-02-花书签2-花書籤2-508053145-iu-508053145-flac.webp"
   },
   {
     "id": "track-359-02-花书签2-花書籤2-508053146-每天與你-iu-508053146-每天與你-flac",
@@ -3983,7 +4202,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-359-02-花书签2-花書籤2-508053146-每天與你-iu-508053146-每天與你-flac.jpg",
     "neteaseId": "508053146",
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/track-359-02-花书签2-花書籤2-508053146-每天與你-iu-508053146-每天與你-flac.webp"
   },
   {
     "id": "track-360-02-花书签2-花書籤2-508053142-秘密花園-iu-508053142-秘密花園-flac",
@@ -4000,7 +4220,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-360-02-花书签2-花書籤2-508053142-秘密花園-iu-508053142-秘密花園-flac.jpg",
     "neteaseId": "508053142",
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/track-360-02-花书签2-花書籤2-508053142-秘密花園-iu-508053142-秘密花園-flac.webp"
   },
   {
     "id": "track-361-02-花书签2-花書籤2-508053144-昨晚的故事-iu-508053144-昨晚的故事-flac",
@@ -4017,7 +4238,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-361-02-花书签2-花書籤2-508053144-昨晚的故事-iu-508053144-昨晚的故事-flac.jpg",
     "neteaseId": "508053144",
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/track-361-02-花书签2-花書籤2-508053144-昨晚的故事-iu-508053144-昨晚的故事-flac.webp"
   },
   {
     "id": "track-362-02-花书签2-花書籤2-508053143-無法入睡的雨夜-iu-508053143-無法入睡的雨夜-fl",
@@ -4034,7 +4256,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-362-02-花书签2-花書籤2-508053143-無法入睡的雨夜-iu-508053143-無法入睡的雨夜-fl.jpg",
     "neteaseId": "508053143",
-    "publishTime": 1506009600000
+    "publishTime": 1506009600000,
+    "coverPreview": "assets/previews/local-albums/track-362-02-花书签2-花書籤2-508053143-無法入睡的雨夜-iu-508053143-無法入睡的雨夜-fl.webp"
   },
   {
     "id": "track-363-03-花书签3-10-4-2707033506-10-4-iu-2707033506-flac",
@@ -4051,7 +4274,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-251-03-花书签3.jpg",
     "neteaseId": "2707033506",
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/album-251-03-花书签3.webp"
   },
   {
     "id": "track-364-03-花书签3-last-scene-feat-2707033507-last-scene-feat-iu-",
@@ -4068,7 +4292,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-364-03-花书签3-last-scene-feat-2707033507-last-scene-feat-iu-.jpg",
     "neteaseId": "2707033507",
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/track-364-03-花书签3-last-scene-feat-2707033507-last-scene-feat-iu-.webp"
   },
   {
     "id": "track-365-03-花书签3-never-ending-story-2707034280-never-ending-sto",
@@ -4085,7 +4310,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-365-03-花书签3-never-ending-story-2707034280-never-ending-sto.jpg",
     "neteaseId": "2707034280",
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/track-365-03-花书签3-never-ending-story-2707034280-never-ending-sto.webp"
   },
   {
     "id": "track-366-03-花书签3-2707034282-iu-2707034282-flac",
@@ -4102,7 +4328,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-366-03-花书签3-2707034282-iu-2707034282-flac.jpg",
     "neteaseId": "2707034282",
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/track-366-03-花书签3-2707034282-iu-2707034282-flac.webp"
   },
   {
     "id": "track-367-03-花书签3-feat-balming-tiger-2707034281-feat-balming-tig",
@@ -4119,7 +4346,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-367-03-花书签3-feat-balming-tiger-2707034281-feat-balming-tig.jpg",
     "neteaseId": "2707034281",
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/track-367-03-花书签3-feat-balming-tiger-2707034281-feat-balming-tig.webp"
   },
   {
     "id": "track-368-03-花书签3-2707034274-iu-2707034274-flac",
@@ -4136,7 +4364,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-368-03-花书签3-2707034274-iu-2707034274-flac.jpg",
     "neteaseId": "2707034274",
-    "publishTime": 1748275200000
+    "publishTime": 1748275200000,
+    "coverPreview": "assets/previews/local-albums/track-368-03-花书签3-2707034274-iu-2707034274-flac.webp"
   },
   {
     "id": "track-349-01-花书签-28557033-iu-28557033-flac",
@@ -4153,7 +4382,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-249-01-花书签.jpg",
     "neteaseId": "28557033",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/album-249-01-花书签.webp"
   },
   {
     "id": "track-350-01-花书签-28557038-iu-酷龙-28557038-flac",
@@ -4170,7 +4400,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-350-01-花书签-28557038-iu-酷龙-28557038-flac.jpg",
     "neteaseId": "28557038",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-350-01-花书签-28557038-iu-酷龙-28557038-flac.webp"
   },
   {
     "id": "track-351-01-花书签-28557032-iu-28557032-flac",
@@ -4187,7 +4418,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-351-01-花书签-28557032-iu-28557032-flac.jpg",
     "neteaseId": "28557032",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-351-01-花书签-28557032-iu-28557032-flac.webp"
   },
   {
     "id": "track-352-01-花书签-28557036-iu-金昌万-28557036-flac",
@@ -4204,7 +4436,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-352-01-花书签-28557036-iu-金昌万-28557036-flac.jpg",
     "neteaseId": "28557036",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-352-01-花书签-28557036-iu-金昌万-28557036-flac.webp"
   },
   {
     "id": "track-353-01-花书签-28557034-iu-28557034-flac",
@@ -4221,7 +4454,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-353-01-花书签-28557034-iu-28557034-flac.jpg",
     "neteaseId": "28557034",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-353-01-花书签-28557034-iu-28557034-flac.webp"
   },
   {
     "id": "track-354-01-花书签-28557035-當愛已逝去-iu-28557035-當愛已逝去-flac",
@@ -4238,7 +4472,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-354-01-花书签-28557035-當愛已逝去-iu-28557035-當愛已逝去-flac.jpg",
     "neteaseId": "28557035",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-354-01-花书签-28557035-當愛已逝去-iu-28557035-當愛已逝去-flac.webp"
   },
   {
     "id": "track-355-01-花书签-黑胶版-34228576-黑胶版-iu-34228576-mp3",
@@ -4255,7 +4490,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-355-01-花书签-黑胶版-34228576-黑胶版-iu-34228576-mp3.jpg",
     "neteaseId": "34228576",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-355-01-花书签-黑胶版-34228576-黑胶版-iu-34228576-mp3.webp"
   },
   {
     "id": "track-356-01-花书签-28557037-iu-28557037-flac",
@@ -4272,7 +4508,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-356-01-花书签-28557037-iu-28557037-flac.jpg",
     "neteaseId": "28557037",
-    "publishTime": 1400169600000
+    "publishTime": 1400169600000,
+    "coverPreview": "assets/previews/local-albums/track-356-01-花书签-28557037-iu-28557037-flac.webp"
   },
   {
     "id": "track-301-爱情不太顺-with-吴赫-1996896559-爱情不太顺-with-吴赫-iu-吴赫-199689655",
@@ -4697,7 +4934,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-255-04-chat-shire.jpg",
     "neteaseId": "35847041",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/album-255-04-chat-shire.webp"
   },
   {
     "id": "track-390-04-chat-shire-zeze-35847040-zeze-iu-35847040-flac",
@@ -4714,7 +4952,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-390-04-chat-shire-zeze-35847040-zeze-iu-35847040-flac.jpg",
     "neteaseId": "35847040",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/track-390-04-chat-shire-zeze-35847040-zeze-iu-35847040-flac.webp"
   },
   {
     "id": "track-391-04-chat-shire-35847042-膝蓋-iu-35847042-膝蓋-flac",
@@ -4731,7 +4970,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-391-04-chat-shire-35847042-膝蓋-iu-35847042-膝蓋-flac.jpg",
     "neteaseId": "35847042",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/track-391-04-chat-shire-35847042-膝蓋-iu-35847042-膝蓋-flac.webp"
   },
   {
     "id": "track-392-04-chat-shire-35847039-iu-35847039-flac",
@@ -4748,7 +4988,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-392-04-chat-shire-35847039-iu-35847039-flac.jpg",
     "neteaseId": "35847039",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/track-392-04-chat-shire-35847039-iu-35847039-flac.webp"
   },
   {
     "id": "track-393-04-chat-shire-35848032-iu-35848032-flac",
@@ -4765,7 +5006,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-393-04-chat-shire-35848032-iu-35848032-flac.jpg",
     "neteaseId": "35848032",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/track-393-04-chat-shire-35848032-iu-35848032-flac.webp"
   },
   {
     "id": "track-394-04-chat-shire-35847043-iu-35847043-flac",
@@ -4782,7 +5024,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-394-04-chat-shire-35847043-iu-35847043-flac.jpg",
     "neteaseId": "35847043",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/track-394-04-chat-shire-35847043-iu-35847043-flac.webp"
   },
   {
     "id": "track-395-04-chat-shire-35848033-iu-35848033-flac",
@@ -4799,7 +5042,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-395-04-chat-shire-35848033-iu-35848033-flac.jpg",
     "neteaseId": "35848033",
-    "publishTime": 1445529600000
+    "publishTime": 1445529600000,
+    "coverPreview": "assets/previews/local-albums/track-395-04-chat-shire-35848033-iu-35848033-flac.webp"
   },
   {
     "id": "track-375-02-iu-im-love-attack-22677877-love-attack-iu-22677877-",
@@ -4816,7 +5060,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-253-02-iu-im.jpg",
     "neteaseId": "22677877",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/album-253-02-iu-im.webp"
   },
   {
     "id": "track-376-02-iu-im-22677873-坐火車-iu-22677873-坐火車-flac",
@@ -4833,7 +5078,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-376-02-iu-im-22677873-坐火車-iu-22677873-坐火車-flac.jpg",
     "neteaseId": "22677873",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/track-376-02-iu-im-22677873-坐火車-iu-22677873-坐火車-flac.webp"
   },
   {
     "id": "track-377-02-iu-im-22677873-坐火車-inst-iu-22677875-坐火車-flac",
@@ -4850,7 +5096,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-377-02-iu-im-22677873-坐火車-inst-iu-22677875-坐火車-flac.jpg",
     "neteaseId": "22677875",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/track-377-02-iu-im-22677873-坐火車-inst-iu-22677875-坐火車-flac.webp"
   },
   {
     "id": "track-378-02-iu-im-22677878-iu-22677878-flac",
@@ -4867,7 +5114,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-378-02-iu-im-22677878-iu-22677878-flac.jpg",
     "neteaseId": "22677878",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/track-378-02-iu-im-22677878-iu-22677878-flac.webp"
   },
   {
     "id": "track-379-02-iu-im-22677874-iu-22677874-flac",
@@ -4884,7 +5132,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-379-02-iu-im-22677874-iu-22677874-flac.jpg",
     "neteaseId": "22677874",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/track-379-02-iu-im-22677874-iu-22677874-flac.webp"
   },
   {
     "id": "track-380-02-iu-im-22677872-iu-22677872-flac",
@@ -4901,7 +5150,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-380-02-iu-im-22677872-iu-22677872-flac.jpg",
     "neteaseId": "22677872",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/track-380-02-iu-im-22677872-iu-22677872-flac.webp"
   },
   {
     "id": "track-381-02-iu-im-22677872-inst-iu-22677876-flac",
@@ -4918,7 +5168,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-381-02-iu-im-22677872-inst-iu-22677876-flac.jpg",
     "neteaseId": "22677876",
-    "publishTime": 1257955200000
+    "publishTime": 1257955200000,
+    "coverPreview": "assets/previews/local-albums/track-381-02-iu-im-22677872-inst-iu-22677876-flac.webp"
   },
   {
     "id": "track-369-01-lost-and-found-every-sweet-day-22677880-every-sweet",
@@ -4935,7 +5186,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-252-01-lost-and-found.jpg",
     "neteaseId": "22677880",
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/album-252-01-lost-and-found.webp"
   },
   {
     "id": "track-370-01-lost-and-found-feel-so-good-22677882-feel-so-good-i",
@@ -4952,7 +5204,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-370-01-lost-and-found-feel-so-good-22677882-feel-so-good-i.jpg",
     "neteaseId": "22677882",
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/track-370-01-lost-and-found-feel-so-good-22677882-feel-so-good-i.webp"
   },
   {
     "id": "track-371-01-lost-and-found-22677883-iu-22677883-flac",
@@ -4969,7 +5222,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-371-01-lost-and-found-22677883-iu-22677883-flac.jpg",
     "neteaseId": "22677883",
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/track-371-01-lost-and-found-22677883-iu-22677883-flac.webp"
   },
   {
     "id": "track-372-01-lost-and-found-22677883-inst-iu-22677884-flac",
@@ -4986,7 +5240,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-372-01-lost-and-found-22677883-inst-iu-22677884-flac.jpg",
     "neteaseId": "22677884",
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/track-372-01-lost-and-found-22677883-inst-iu-22677884-flac.webp"
   },
   {
     "id": "track-373-01-lost-and-found-22677879-醜小鴨-iu-22677879-醜小鴨-flac",
@@ -5003,7 +5258,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-373-01-lost-and-found-22677879-醜小鴨-iu-22677879-醜小鴨-flac.jpg",
     "neteaseId": "22677879",
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/track-373-01-lost-and-found-22677879-醜小鴨-iu-22677879-醜小鴨-flac.webp"
   },
   {
     "id": "track-374-01-lost-and-found-22677881-不是嗎-iu-22677881-不是嗎-flac",
@@ -5020,7 +5276,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-374-01-lost-and-found-22677881-不是嗎-iu-22677881-不是嗎-flac.jpg",
     "neteaseId": "22677881",
-    "publishTime": 1222099200000
+    "publishTime": 1222099200000,
+    "coverPreview": "assets/previews/local-albums/track-374-01-lost-and-found-22677881-不是嗎-iu-22677881-不是嗎-flac.webp"
   },
   {
     "id": "track-396-05-love-poem-83487317-blueming-1404511131-blueming-iu-",
@@ -5037,7 +5294,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-256-05-love-poem-83487317.jpg",
     "neteaseId": "1404511131",
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/album-256-05-love-poem-83487317.webp"
   },
   {
     "id": "track-397-05-love-poem-83487317-love-poem-1404511139-love-poem-i",
@@ -5054,7 +5312,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-397-05-love-poem-83487317-love-poem-1404511139-love-poem-i.jpg",
     "neteaseId": "1404511139",
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/track-397-05-love-poem-83487317-love-poem-1404511139-love-poem-i.webp"
   },
   {
     "id": "track-398-05-love-poem-83487317-unlucky-1404506704-unlucky-iu-14",
@@ -5071,7 +5330,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-398-05-love-poem-83487317-unlucky-1404506704-unlucky-iu-14.jpg",
     "neteaseId": "1404506704",
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/track-398-05-love-poem-83487317-unlucky-1404506704-unlucky-iu-14.webp"
   },
   {
     "id": "track-399-05-love-poem-83487317-1404506717-iu-1404506717-flac",
@@ -5088,7 +5348,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-399-05-love-poem-83487317-1404506717-iu-1404506717-flac.jpg",
     "neteaseId": "1404506717",
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/track-399-05-love-poem-83487317-1404506717-iu-1404506717-flac.webp"
   },
   {
     "id": "track-400-05-love-poem-83487317-1404511134-iu-1404511134-flac",
@@ -5105,7 +5366,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-400-05-love-poem-83487317-1404511134-iu-1404511134-flac.jpg",
     "neteaseId": "1404511134",
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/track-400-05-love-poem-83487317-1404511134-iu-1404511134-flac.webp"
   },
   {
     "id": "track-401-05-love-poem-83487317-1404506729-iu-1404506729-flac",
@@ -5122,7 +5384,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-401-05-love-poem-83487317-1404506729-iu-1404506729-flac.jpg",
     "neteaseId": "1404506729",
-    "publishTime": 1574006400000
+    "publishTime": 1574006400000,
+    "coverPreview": "assets/previews/local-albums/track-401-05-love-poem-83487317-1404506729-iu-1404506729-flac.webp"
   },
   {
     "id": "track-382-03-real-22677855-慢慢做的事-iu-22677855-慢慢做的事-flac",
@@ -5139,7 +5402,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-254-03-real.jpg",
     "neteaseId": "22677855",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/album-254-03-real.webp"
   },
   {
     "id": "track-383-03-real-22677856-預祝聖誕快樂-iu-天动-22677856-預祝聖誕快樂-flac",
@@ -5156,7 +5420,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-383-03-real-22677856-預祝聖誕快樂-iu-天动-22677856-預祝聖誕快樂-flac.jpg",
     "neteaseId": "22677856",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/track-383-03-real-22677856-預祝聖誕快樂-iu-天动-22677856-預祝聖誕快樂-flac.webp"
   },
   {
     "id": "track-384-03-real-22677857-iu-22677857-flac",
@@ -5173,7 +5438,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-384-03-real-22677857-iu-22677857-flac.jpg",
     "neteaseId": "22677857",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/track-384-03-real-22677857-iu-22677857-flac.webp"
   },
   {
     "id": "track-385-03-real-22677859-iu-22677859-flac",
@@ -5190,7 +5456,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-385-03-real-22677859-iu-22677859-flac.jpg",
     "neteaseId": "22677859",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/track-385-03-real-22677859-iu-22677859-flac.webp"
   },
   {
     "id": "track-386-03-real-22677859-inst-iu-22677860-flac",
@@ -5207,7 +5474,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-386-03-real-22677859-inst-iu-22677860-flac.jpg",
     "neteaseId": "22677860",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/track-386-03-real-22677859-inst-iu-22677860-flac.webp"
   },
   {
     "id": "track-387-03-real-22677858-iu-22677858-flac",
@@ -5224,7 +5492,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-387-03-real-22677858-iu-22677858-flac.jpg",
     "neteaseId": "22677858",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/track-387-03-real-22677858-iu-22677858-flac.webp"
   },
   {
     "id": "track-388-03-real-22677861-iu-22677861-flac",
@@ -5241,7 +5510,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-388-03-real-22677861-iu-22677861-flac.jpg",
     "neteaseId": "22677861",
-    "publishTime": 1291824000000
+    "publishTime": 1291824000000,
+    "coverPreview": "assets/previews/local-albums/track-388-03-real-22677861-iu-22677861-flac.webp"
   },
   {
     "id": "track-407-real-with-pianist-5346696-with-pianist-iu-5346696-flac",
@@ -5258,7 +5528,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-258-real.jpg",
     "neteaseId": "5346696",
-    "publishTime": 1297872000000
+    "publishTime": 1297872000000,
+    "coverPreview": "assets/previews/local-albums/album-258-real.webp"
   },
   {
     "id": "track-408-real-5346694-iu-5346694-flac",
@@ -5275,7 +5546,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-408-real-5346694-iu-5346694-flac.jpg",
     "neteaseId": "5346694",
-    "publishTime": 1297872000000
+    "publishTime": 1297872000000,
+    "coverPreview": "assets/previews/local-albums/track-408-real-5346694-iu-5346694-flac.webp"
   },
   {
     "id": "track-409-real-5346695-iu-5346695-flac",
@@ -5292,7 +5564,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-409-real-5346695-iu-5346695-flac.jpg",
     "neteaseId": "5346695",
-    "publishTime": 1297872000000
+    "publishTime": 1297872000000,
+    "coverPreview": "assets/previews/local-albums/track-409-real-5346695-iu-5346695-flac.webp"
   },
   {
     "id": "track-402-06-the-winning-love-wins-all-2128223741-love-wins-all-",
@@ -5309,7 +5582,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-257-06-the-winning.jpg",
     "neteaseId": "2128223741",
-    "publishTime": 1708358400000
+    "publishTime": 1708358400000,
+    "coverPreview": "assets/previews/local-albums/album-257-06-the-winning.webp"
   },
   {
     "id": "track-403-06-the-winning-shh-2128222771-shh-iu-hyein-赵元善-2128222",
@@ -5326,7 +5600,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-403-06-the-winning-shh-2128222771-shh-iu-hyein-赵元善-2128222.jpg",
     "neteaseId": "2128222771",
-    "publishTime": 1708358400000
+    "publishTime": 1708358400000,
+    "coverPreview": "assets/previews/local-albums/track-403-06-the-winning-shh-2128222771-shh-iu-hyein-赵元善-2128222.webp"
   },
   {
     "id": "track-404-06-the-winning-shopper-2128222769-shopper-iu-212822276",
@@ -5343,7 +5618,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-404-06-the-winning-shopper-2128222769-shopper-iu-212822276.jpg",
     "neteaseId": "2128222769",
-    "publishTime": 1708358400000
+    "publishTime": 1708358400000,
+    "coverPreview": "assets/previews/local-albums/track-404-06-the-winning-shopper-2128222769-shopper-iu-212822276.webp"
   },
   {
     "id": "track-405-06-the-winning-i-stan-u-2128223742-i-stan-u-iu-2128223",
@@ -5360,7 +5636,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-405-06-the-winning-i-stan-u-2128223742-i-stan-u-iu-2128223.jpg",
     "neteaseId": "2128223742",
-    "publishTime": 1708358400000
+    "publishTime": 1708358400000,
+    "coverPreview": "assets/previews/local-albums/track-405-06-the-winning-i-stan-u-2128223742-i-stan-u-iu-2128223.webp"
   },
   {
     "id": "track-406-06-the-winning-2128222770-iu-2128222770-flac",
@@ -5377,7 +5654,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-406-06-the-winning-2128222770-iu-2128222770-flac.jpg",
     "neteaseId": "2128222770",
-    "publishTime": 1708358400000
+    "publishTime": 1708358400000,
+    "coverPreview": "assets/previews/local-albums/track-406-06-the-winning-2128222770-iu-2128222770-flac.webp"
   },
   {
     "id": "track-410-特别ep-pieces-1907522329-iu-1907522329-flac",
@@ -5394,7 +5672,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-259-特别ep-pieces.jpg",
     "neteaseId": "1907522329",
-    "publishTime": 1640707200000
+    "publishTime": 1640707200000,
+    "coverPreview": "assets/previews/local-albums/album-259-特别ep-pieces.webp"
   },
   {
     "id": "track-411-特别ep-pieces-1907520589-iu-1907520589-flac",
@@ -5411,7 +5690,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-411-特别ep-pieces-1907520589-iu-1907520589-flac.jpg",
     "neteaseId": "1907520589",
-    "publishTime": 1640707200000
+    "publishTime": 1640707200000,
+    "coverPreview": "assets/previews/local-albums/track-411-特别ep-pieces-1907520589-iu-1907520589-flac.webp"
   },
   {
     "id": "track-412-特别ep-pieces-1907522328-iu-1907522328-flac",
@@ -5428,7 +5708,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-412-特别ep-pieces-1907522328-iu-1907522328-flac.jpg",
     "neteaseId": "1907522328",
-    "publishTime": 1640707200000
+    "publishTime": 1640707200000,
+    "coverPreview": "assets/previews/local-albums/track-412-特别ep-pieces-1907522328-iu-1907522328-flac.webp"
   },
   {
     "id": "track-413-特别ep-pieces-1907520590-iu-1907520590-flac",
@@ -5445,7 +5726,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-413-特别ep-pieces-1907520590-iu-1907520590-flac.jpg",
     "neteaseId": "1907520590",
-    "publishTime": 1640707200000
+    "publishTime": 1640707200000,
+    "coverPreview": "assets/previews/local-albums/track-413-特别ep-pieces-1907520590-iu-1907520590-flac.webp"
   },
   {
     "id": "track-414-特别ep-pieces-1907520588-iu-1907520588-flac",
@@ -5462,7 +5744,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-414-特别ep-pieces-1907520588-iu-1907520588-flac.jpg",
     "neteaseId": "1907520588",
-    "publishTime": 1640707200000
+    "publishTime": 1640707200000,
+    "coverPreview": "assets/previews/local-albums/track-414-特别ep-pieces-1907520588-iu-1907520588-flac.webp"
   },
   {
     "id": "track-184-01-can-you-hear-me-日本迷你专辑-beautiful-dancer-26155925-be",
@@ -5649,7 +5932,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-202-i-u-日本出道前精选迷你专辑-私-知-22677838-私-知-iu-22677838-flac.png",
     "neteaseId": "22677838",
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/track-202-i-u-日本出道前精选迷你专辑-私-知-22677838-私-知-iu-22677838-flac.webp"
   },
   {
     "id": "track-203-i-u-日本出道前精选迷你专辑-good-day-22677837-good-day-iu-22677837",
@@ -5666,7 +5950,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-178-i-u-日本出道前精选迷你专辑.png",
     "neteaseId": "22677837",
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
   },
   {
     "id": "track-204-i-u-日本出道前精选迷你专辑-last-fantasy-22677833-最終幻想-last-fantas",
@@ -5683,7 +5968,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-204-i-u-日本出道前精选迷你专辑-last-fantasy-22677833-最終幻想-last-fantas.png",
     "neteaseId": "22677833",
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/track-204-i-u-日本出道前精选迷你专辑-last-fantasy-22677833-最終幻想-last-fantas.webp"
   },
   {
     "id": "track-205-i-u-日本出道前精选迷你专辑-lost-child-22677836-lost-child-iu-2267",
@@ -5700,7 +5986,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-205-i-u-日本出道前精选迷你专辑-lost-child-22677836-lost-child-iu-2267.png",
     "neteaseId": "22677836",
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/track-205-i-u-日本出道前精选迷你专辑-lost-child-22677836-lost-child-iu-2267.webp"
   },
   {
     "id": "track-206-i-u-日本出道前精选迷你专辑-rain-drop-22677835-rain-drop-iu-226778",
@@ -5717,7 +6004,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-206-i-u-日本出道前精选迷你专辑-rain-drop-22677835-rain-drop-iu-226778.png",
     "neteaseId": "22677835",
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/track-206-i-u-日本出道前精选迷你专辑-rain-drop-22677835-rain-drop-iu-226778.webp"
   },
   {
     "id": "track-207-i-u-日本出道前精选迷你专辑-with-2am-seulong-22677834-with-2am-seu",
@@ -5734,7 +6022,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-207-i-u-日本出道前精选迷你专辑-with-2am-seulong-22677834-with-2am-seu.png",
     "neteaseId": "22677834",
-    "publishTime": 1323792000007
+    "publishTime": 1323792000007,
+    "coverPreview": "assets/previews/local-albums/track-207-i-u-日本出道前精选迷你专辑-with-2am-seulong-22677834-with-2am-seu.webp"
   },
   {
     "id": "track-198-03-monday-afternoon-日本单曲-follow-the-moon-27713704-foll",
@@ -5887,7 +6176,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-163-someday-2651565640.jpg",
     "neteaseId": "2651565640",
-    "publishTime": 1293984000000
+    "publishTime": 1293984000000,
+    "coverPreview": "assets/previews/local-albums/album-163-someday-2651565640.webp"
   },
   {
     "id": "track-170-那样的你-kg-1596d797-那样的你-iu-mp3",
@@ -5938,7 +6228,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-166-5346685.jpg",
     "neteaseId": "5346685",
-    "publishTime": 1306252800000
+    "publishTime": 1306252800000,
+    "coverPreview": "assets/previews/local-albums/album-166-5346685.webp"
   },
   {
     "id": "track-173-5346685-inst-iu-5346686-flac",
@@ -5955,7 +6246,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-166-5346685.jpg",
     "neteaseId": "5346686",
-    "publishTime": 1306252800000
+    "publishTime": 1306252800000,
+    "coverPreview": "assets/previews/local-albums/album-166-5346685.webp"
   },
   {
     "id": "track-174-2687186481-2687186481-flac",
@@ -5972,7 +6264,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-167-2687186481.jpg",
     "neteaseId": "2687186481",
-    "publishTime": 1742572800000
+    "publishTime": 1742572800000,
+    "coverPreview": "assets/previews/local-albums/album-167-2687186481.webp"
   },
   {
     "id": "track-175-2687186481-inst-2687187275-flac",
@@ -5989,7 +6282,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-167-2687186481.jpg",
     "neteaseId": "2687187275",
-    "publishTime": 1742572800000
+    "publishTime": 1742572800000,
+    "coverPreview": "assets/previews/local-albums/album-167-2687186481.webp"
   },
   {
     "id": "track-176-5346726-iu-5346726-flac",
@@ -6006,7 +6300,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-168-5346726.jpg",
     "neteaseId": "5346726",
-    "publishTime": 1266940800000
+    "publishTime": 1266940800000,
+    "coverPreview": "assets/previews/local-albums/album-168-5346726.webp"
   },
   {
     "id": "track-177-5346726-instrumental-iu-5346728-flac",
@@ -6023,7 +6318,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-168-5346726.jpg",
     "neteaseId": "5346728",
-    "publishTime": 1266940800000
+    "publishTime": 1266940800000,
+    "coverPreview": "assets/previews/local-albums/album-168-5346726.webp"
   },
   {
     "id": "track-178-2651565639-泽演-2651565639-flac",
@@ -6040,7 +6336,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-169-2651565639.jpg",
     "neteaseId": "2651565639",
-    "publishTime": 1293984000000
+    "publishTime": 1293984000000,
+    "coverPreview": "assets/previews/local-albums/album-169-2651565639.webp"
   },
   {
     "id": "track-179-1423511231-iu-1423511231-flac",
@@ -6057,7 +6354,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-170-1423511231.png",
     "neteaseId": "1423511231",
-    "publishTime": 1581696000000
+    "publishTime": 1581696000000,
+    "coverPreview": "assets/previews/local-albums/album-170-1423511231.webp"
   },
   {
     "id": "track-180-1423511231-inst-iu-1423501973-flac",
@@ -6074,7 +6372,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-170-1423511231.png",
     "neteaseId": "1423501973",
-    "publishTime": 1581696000000
+    "publishTime": 1581696000000,
+    "coverPreview": "assets/previews/local-albums/album-170-1423511231.webp"
   },
   {
     "id": "track-181-2687186482-iu-2687186482-flac",
@@ -6091,7 +6390,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-171-2687186482.jpg",
     "neteaseId": "2687186482",
-    "publishTime": 1742572800000
+    "publishTime": 1742572800000,
+    "coverPreview": "assets/previews/local-albums/album-171-2687186482.webp"
   },
   {
     "id": "track-183-piano-ver-26111432-piano-ver-iu-26111432-flac",
@@ -6108,7 +6408,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-173-piano-ver-26111432.jpg",
     "neteaseId": "26111432",
-    "publishTime": 1279036800000
+    "publishTime": 1279036800000,
+    "coverPreview": "assets/previews/local-albums/album-173-piano-ver-26111432.webp"
   },
   {
     "id": "track-182-26111431-iu-26111431-flac",
@@ -6125,7 +6426,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-172-26111431.jpg",
     "neteaseId": "26111431",
-    "publishTime": 1279036800000
+    "publishTime": 1279036800000,
+    "coverPreview": "assets/previews/local-albums/album-172-26111431.webp"
   },
   {
     "id": "track-208-01-growing-up-a-dreamer-5346789-a-dreamer-iu-5346789-f",
@@ -6142,7 +6444,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-179-01-growing-up.jpg",
     "neteaseId": "5346789",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/album-179-01-growing-up.webp"
   },
   {
     "id": "track-209-01-growing-up-boo-5346787-boo-iu-5346787-flac",
@@ -6159,7 +6462,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-209-01-growing-up-boo-5346787-boo-iu-5346787-flac.jpg",
     "neteaseId": "5346787",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-209-01-growing-up-boo-5346787-boo-iu-5346787-flac.webp"
   },
   {
     "id": "track-210-01-growing-up-boo-5346787-boo-inst-iu-5346800-flac",
@@ -6176,7 +6480,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-210-01-growing-up-boo-5346787-boo-inst-iu-5346800-flac.jpg",
     "neteaseId": "5346800",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-210-01-growing-up-boo-5346787-boo-inst-iu-5346800-flac.webp"
   },
   {
     "id": "track-211-01-growing-up-every-sweet-day-5346790-every-sweet-day-",
@@ -6193,7 +6498,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-211-01-growing-up-every-sweet-day-5346790-every-sweet-day-.jpg",
     "neteaseId": "5346790",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-211-01-growing-up-every-sweet-day-5346790-every-sweet-day-.webp"
   },
   {
     "id": "track-212-01-growing-up-feel-so-good-5346795-feel-so-good-iu-534",
@@ -6210,7 +6516,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-212-01-growing-up-feel-so-good-5346795-feel-so-good-iu-534.jpg",
     "neteaseId": "5346795",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-212-01-growing-up-feel-so-good-5346795-feel-so-good-iu-534.webp"
   },
   {
     "id": "track-213-01-growing-up-5346788-iu-5346788-flac",
@@ -6227,7 +6534,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-213-01-growing-up-5346788-iu-5346788-flac.jpg",
     "neteaseId": "5346788",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-213-01-growing-up-5346788-iu-5346788-flac.webp"
   },
   {
     "id": "track-214-01-growing-up-5346788-inst-iu-5346801-flac",
@@ -6244,7 +6552,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-214-01-growing-up-5346788-inst-iu-5346801-flac.jpg",
     "neteaseId": "5346801",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-214-01-growing-up-5346788-inst-iu-5346801-flac.webp"
   },
   {
     "id": "track-215-01-growing-up-5346792-iu-5346792-flac",
@@ -6261,7 +6570,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-215-01-growing-up-5346792-iu-5346792-flac.jpg",
     "neteaseId": "5346792",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-215-01-growing-up-5346792-iu-5346792-flac.webp"
   },
   {
     "id": "track-216-01-growing-up-5346797-iu-5346797-flac",
@@ -6278,7 +6588,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-216-01-growing-up-5346797-iu-5346797-flac.jpg",
     "neteaseId": "5346797",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-216-01-growing-up-5346797-iu-5346797-flac.webp"
   },
   {
     "id": "track-217-01-growing-up-5346791-iu-5346791-flac",
@@ -6295,7 +6606,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-217-01-growing-up-5346791-iu-5346791-flac.jpg",
     "neteaseId": "5346791",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-217-01-growing-up-5346791-iu-5346791-flac.webp"
   },
   {
     "id": "track-218-01-growing-up-acoustic-ver-5346798-acoustic-ver-iu-534",
@@ -6312,7 +6624,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-218-01-growing-up-acoustic-ver-5346798-acoustic-ver-iu-534.jpg",
     "neteaseId": "5346798",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-218-01-growing-up-acoustic-ver-5346798-acoustic-ver-iu-534.webp"
   },
   {
     "id": "track-219-01-growing-up-5346796-醜小鴨-iu-5346796-醜小鴨-flac",
@@ -6329,7 +6642,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-219-01-growing-up-5346796-醜小鴨-iu-5346796-醜小鴨-flac.jpg",
     "neteaseId": "5346796",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-219-01-growing-up-5346796-醜小鴨-iu-5346796-醜小鴨-flac.webp"
   },
   {
     "id": "track-220-01-growing-up-5346786-iu-5346786-flac",
@@ -6346,7 +6660,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-220-01-growing-up-5346786-iu-5346786-flac.jpg",
     "neteaseId": "5346786",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-220-01-growing-up-5346786-iu-5346786-flac.webp"
   },
   {
     "id": "track-221-01-growing-up-5346793-不是嗎-iu-5346793-不是嗎-flac",
@@ -6363,7 +6678,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-221-01-growing-up-5346793-不是嗎-iu-5346793-不是嗎-flac.jpg",
     "neteaseId": "5346793",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-221-01-growing-up-5346793-不是嗎-iu-5346793-不是嗎-flac.webp"
   },
   {
     "id": "track-222-01-growing-up-rock-ver-5346799-不是嗎-rock-ver-iu-5346799",
@@ -6380,7 +6696,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-222-01-growing-up-rock-ver-5346799-不是嗎-rock-ver-iu-5346799.jpg",
     "neteaseId": "5346799",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-222-01-growing-up-rock-ver-5346799-不是嗎-rock-ver-iu-5346799.webp"
   },
   {
     "id": "track-223-01-growing-up-5346794-iu-5346794-flac",
@@ -6397,7 +6714,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-223-01-growing-up-5346794-iu-5346794-flac.jpg",
     "neteaseId": "5346794",
-    "publishTime": 1240416000000
+    "publishTime": 1240416000000,
+    "coverPreview": "assets/previews/local-albums/track-223-01-growing-up-5346794-iu-5346794-flac.webp"
   },
   {
     "id": "track-275-05-iu-5th-album-lilac-celebrity-1832402777-celebrity-i",
@@ -6414,7 +6732,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-184-05-iu-5th-album-lilac.jpg",
     "neteaseId": "1832402777",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/album-184-05-iu-5th-album-lilac.webp"
   },
   {
     "id": "track-276-05-iu-5th-album-lilac-coin-1832399154-coin-iu-18323991",
@@ -6431,7 +6750,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-276-05-iu-5th-album-lilac-coin-1832399154-coin-iu-18323991.jpg",
     "neteaseId": "1832399154",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-276-05-iu-5th-album-lilac-coin-1832399154-coin-iu-18323991.webp"
   },
   {
     "id": "track-277-05-iu-5th-album-lilac-flu-1832402701-flu-iu-1832402701",
@@ -6448,7 +6768,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-277-05-iu-5th-album-lilac-flu-1832402701-flu-iu-1832402701.jpg",
     "neteaseId": "1832402701",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-277-05-iu-5th-album-lilac-flu-1832402701-flu-iu-1832402701.webp"
   },
   {
     "id": "track-278-05-iu-5th-album-lilac-1832399260-iu-dean-1832399260-fl",
@@ -6465,7 +6786,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-278-05-iu-5th-album-lilac-1832399260-iu-dean-1832399260-fl.jpg",
     "neteaseId": "1832399260",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-278-05-iu-5th-album-lilac-1832399260-iu-dean-1832399260-fl.webp"
   },
   {
     "id": "track-279-05-iu-5th-album-lilac-1832402687-iu-1832402687-flac",
@@ -6482,7 +6804,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-279-05-iu-5th-album-lilac-1832402687-iu-1832402687-flac.jpg",
     "neteaseId": "1832402687",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-279-05-iu-5th-album-lilac-1832402687-iu-1832402687-flac.webp"
   },
   {
     "id": "track-280-05-iu-5th-album-lilac-1832399204-iu-1832399204-flac",
@@ -6499,7 +6822,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-280-05-iu-5th-album-lilac-1832399204-iu-1832399204-flac.jpg",
     "neteaseId": "1832399204",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-280-05-iu-5th-album-lilac-1832399204-iu-1832399204-flac.webp"
   },
   {
     "id": "track-281-05-iu-5th-album-lilac-1832402831-iu-1832402831-flac",
@@ -6516,7 +6840,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-281-05-iu-5th-album-lilac-1832402831-iu-1832402831-flac.jpg",
     "neteaseId": "1832402831",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-281-05-iu-5th-album-lilac-1832402831-iu-1832402831-flac.webp"
   },
   {
     "id": "track-282-05-iu-5th-album-lilac-1832402833-iu-1832402833-flac",
@@ -6533,7 +6858,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-282-05-iu-5th-album-lilac-1832402833-iu-1832402833-flac.jpg",
     "neteaseId": "1832402833",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-282-05-iu-5th-album-lilac-1832402833-iu-1832402833-flac.webp"
   },
   {
     "id": "track-283-05-iu-5th-album-lilac-1832399272-iu-1832399272-flac",
@@ -6550,7 +6876,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-283-05-iu-5th-album-lilac-1832399272-iu-1832399272-flac.jpg",
     "neteaseId": "1832399272",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-283-05-iu-5th-album-lilac-1832399272-iu-1832399272-flac.webp"
   },
   {
     "id": "track-284-05-iu-5th-album-lilac-1832399273-iu-1832399273-flac",
@@ -6567,7 +6894,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-284-05-iu-5th-album-lilac-1832399273-iu-1832399273-flac.jpg",
     "neteaseId": "1832399273",
-    "publishTime": 1616601600000
+    "publishTime": 1616601600000,
+    "coverPreview": "assets/previews/local-albums/track-284-05-iu-5th-album-lilac-1832399273-iu-1832399273-flac.webp"
   },
   {
     "id": "track-224-02-last-fantasy-最終幻想-4am-5346680-4am-iu-5346680-flac",
@@ -6584,7 +6912,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-180-02-last-fantasy-最終幻想.jpg",
     "neteaseId": "5346680",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/album-180-02-last-fantasy-最終幻想.webp"
   },
   {
     "id": "track-225-02-last-fantasy-最終幻想-everything-s-alright-5346676-一切都好",
@@ -6601,7 +6930,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-225-02-last-fantasy-最終幻想-everything-s-alright-5346676-一切都好.jpg",
     "neteaseId": "5346676",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-225-02-last-fantasy-最終幻想-everything-s-alright-5346676-一切都好.webp"
   },
   {
     "id": "track-226-02-last-fantasy-最終幻想-last-fantasy-5346677-最終幻想-last-fa",
@@ -6618,7 +6948,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-226-02-last-fantasy-最終幻想-last-fantasy-5346677-最終幻想-last-fa.jpg",
     "neteaseId": "5346677",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-226-02-last-fantasy-最終幻想-last-fantasy-5346677-最終幻想-last-fa.webp"
   },
   {
     "id": "track-227-02-last-fantasy-最終幻想-teacher-5346678-老師-teacher-iu-ra-",
@@ -6635,7 +6966,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-227-02-last-fantasy-最終幻想-teacher-5346678-老師-teacher-iu-ra-.jpg",
     "neteaseId": "5346678",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-227-02-last-fantasy-最終幻想-teacher-5346678-老師-teacher-iu-ra-.webp"
   },
   {
     "id": "track-228-02-last-fantasy-最終幻想-5346679-迷路的小狗-iu-5346679-迷路的小狗-fl",
@@ -6652,7 +6984,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-228-02-last-fantasy-最終幻想-5346679-迷路的小狗-iu-5346679-迷路的小狗-fl.jpg",
     "neteaseId": "5346679",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-228-02-last-fantasy-最終幻想-5346679-迷路的小狗-iu-5346679-迷路的小狗-fl.webp"
   },
   {
     "id": "track-229-02-last-fantasy-最終幻想-5346672-我和你-iu-5346672-我和你-flac",
@@ -6669,7 +7002,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-229-02-last-fantasy-最終幻想-5346672-我和你-iu-5346672-我和你-flac.jpg",
     "neteaseId": "5346672",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-229-02-last-fantasy-最終幻想-5346672-我和你-iu-5346672-我和你-flac.webp"
   },
   {
     "id": "track-230-02-last-fantasy-最終幻想-the-lover-5346681-情人-the-lover-iu",
@@ -6686,7 +7020,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-230-02-last-fantasy-最終幻想-the-lover-5346681-情人-the-lover-iu.jpg",
     "neteaseId": "5346681",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-230-02-last-fantasy-最終幻想-the-lover-5346681-情人-the-lover-iu.webp"
   },
   {
     "id": "track-231-02-last-fantasy-最終幻想-5346673-壁紙花紋-iu-5346673-壁紙花紋-flac",
@@ -6703,7 +7038,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-231-02-last-fantasy-最終幻想-5346673-壁紙花紋-iu-5346673-壁紙花紋-flac.jpg",
     "neteaseId": "5346673",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-231-02-last-fantasy-最終幻想-5346673-壁紙花紋-iu-5346673-壁紙花紋-flac.webp"
   },
   {
     "id": "track-232-02-last-fantasy-最終幻想-5346671-尋找星星的孩子-iu-金光振-5346671-尋找",
@@ -6720,7 +7056,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-232-02-last-fantasy-最終幻想-5346671-尋找星星的孩子-iu-金光振-5346671-尋找.jpg",
     "neteaseId": "5346671",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-232-02-last-fantasy-最終幻想-5346671-尋找星星的孩子-iu-金光振-5346671-尋找.webp"
   },
   {
     "id": "track-233-02-last-fantasy-最終幻想-5346669-秘密-iu-5346669-秘密-flac",
@@ -6737,7 +7074,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-233-02-last-fantasy-最終幻想-5346669-秘密-iu-5346669-秘密-flac.jpg",
     "neteaseId": "5346669",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-233-02-last-fantasy-最終幻想-5346669-秘密-iu-5346669-秘密-flac.webp"
   },
   {
     "id": "track-234-02-last-fantasy-最終幻想-5346675-智齒-iu-5346675-智齒-flac",
@@ -6754,7 +7092,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-234-02-last-fantasy-最終幻想-5346675-智齒-iu-5346675-智齒-flac.jpg",
     "neteaseId": "5346675",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-234-02-last-fantasy-最終幻想-5346675-智齒-iu-5346675-智齒-flac.webp"
   },
   {
     "id": "track-235-02-last-fantasy-最終幻想-5346674-叔叔-iu-李笛-5346674-叔叔-flac",
@@ -6771,7 +7110,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-235-02-last-fantasy-最終幻想-5346674-叔叔-iu-李笛-5346674-叔叔-flac.jpg",
     "neteaseId": "5346674",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-235-02-last-fantasy-最終幻想-5346674-叔叔-iu-李笛-5346674-叔叔-flac.webp"
   },
   {
     "id": "track-236-02-last-fantasy-最終幻想-5346670-iu-尹尚-5346670-flac",
@@ -6788,7 +7128,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-236-02-last-fantasy-最終幻想-5346670-iu-尹尚-5346670-flac.jpg",
     "neteaseId": "5346670",
-    "publishTime": 1322496000000
+    "publishTime": 1322496000000,
+    "coverPreview": "assets/previews/local-albums/track-236-02-last-fantasy-最終幻想-5346670-iu-尹尚-5346670-flac.webp"
   },
   {
     "id": "track-250-03-modern-times-epilogue-再版-bonus-track-voice-mail-kor",
@@ -6805,7 +7146,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-182-03-modern-times-epilogue-再版.jpg",
     "neteaseId": "27804351",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/album-182-03-modern-times-epilogue-再版.webp"
   },
   {
     "id": "track-251-03-modern-times-epilogue-再版-havana-28126854-havana-iu-",
@@ -6822,7 +7164,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-251-03-modern-times-epilogue-再版-havana-28126854-havana-iu-.jpg",
     "neteaseId": "27804347",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-251-03-modern-times-epilogue-再版-havana-28126854-havana-iu-.webp"
   },
   {
     "id": "track-252-03-modern-times-epilogue-再版-modern-times-28126841-mode",
@@ -6839,7 +7182,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-252-03-modern-times-epilogue-再版-modern-times-28126841-mode.jpg",
     "neteaseId": "27804343",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-252-03-modern-times-epilogue-再版-modern-times-28126841-mode.webp"
   },
   {
     "id": "track-253-03-modern-times-epilogue-再版-obliviate-28126847-oblivia",
@@ -6856,7 +7200,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-253-03-modern-times-epilogue-再版-obliviate-28126847-oblivia.jpg",
     "neteaseId": "27804345",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-253-03-modern-times-epilogue-再版-obliviate-28126847-oblivia.webp"
   },
   {
     "id": "track-254-03-modern-times-epilogue-再版-28126835-iu-张利贞-28126835-f",
@@ -6873,7 +7218,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-254-03-modern-times-epilogue-再版-28126835-iu-张利贞-28126835-f.jpg",
     "neteaseId": "28126835",
-    "publishTime": 1387468800000
+    "publishTime": 1387468800000,
+    "coverPreview": "assets/previews/local-albums/track-254-03-modern-times-epilogue-再版-28126835-iu-张利贞-28126835-f.webp"
   },
   {
     "id": "track-255-03-modern-times-epilogue-再版-28126862-iu-28126862-flac",
@@ -6890,7 +7236,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-255-03-modern-times-epilogue-再版-28126862-iu-28126862-flac.jpg",
     "neteaseId": "27804350",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-255-03-modern-times-epilogue-再版-28126862-iu-28126862-flac.webp"
   },
   {
     "id": "track-256-03-modern-times-epilogue-再版-28126838-iu-佳仁-28126838-fl",
@@ -6907,7 +7254,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-256-03-modern-times-epilogue-再版-28126838-iu-佳仁-28126838-fl.jpg",
     "neteaseId": "27804340",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-256-03-modern-times-epilogue-再版-28126838-iu-佳仁-28126838-fl.webp"
   },
   {
     "id": "track-257-03-modern-times-epilogue-再版-28126840-iu-28126840-flac",
@@ -6924,7 +7272,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-257-03-modern-times-epilogue-再版-28126840-iu-28126840-flac.jpg",
     "neteaseId": "27804342",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-257-03-modern-times-epilogue-再版-28126840-iu-28126840-flac.webp"
   },
   {
     "id": "track-258-03-modern-times-epilogue-再版-28126843-壞日子-iu-28126843-壞",
@@ -6941,7 +7290,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-258-03-modern-times-epilogue-再版-28126843-壞日子-iu-28126843-壞.jpg",
     "neteaseId": "28126843",
-    "publishTime": 1387468800000
+    "publishTime": 1387468800000,
+    "coverPreview": "assets/previews/local-albums/track-258-03-modern-times-epilogue-再版-28126843-壞日子-iu-28126843-壞.webp"
   },
   {
     "id": "track-259-03-modern-times-epilogue-再版-28126851-iu-崔白虎-28126851-f",
@@ -6958,7 +7308,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-259-03-modern-times-epilogue-再版-28126851-iu-崔白虎-28126851-f.jpg",
     "neteaseId": "27804346",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-259-03-modern-times-epilogue-再版-28126851-iu-崔白虎-28126851-f.webp"
   },
   {
     "id": "track-260-03-modern-times-epilogue-再版-28126859-iu-钟铉-28126859-fl",
@@ -6975,7 +7326,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-260-03-modern-times-epilogue-再版-28126859-iu-钟铉-28126859-fl.jpg",
     "neteaseId": "27804348",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-260-03-modern-times-epilogue-再版-28126859-iu-钟铉-28126859-fl.webp"
   },
   {
     "id": "track-261-03-modern-times-epilogue-再版-28126837-iu-朴朱元-28126837-f",
@@ -6992,7 +7344,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-261-03-modern-times-epilogue-再版-28126837-iu-朴朱元-28126837-f.jpg",
     "neteaseId": "27804339",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-261-03-modern-times-epilogue-再版-28126837-iu-朴朱元-28126837-f.webp"
   },
   {
     "id": "track-262-03-modern-times-epilogue-再版-50cm-28126839-雙唇之間-50cm-iu",
@@ -7009,7 +7362,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-262-03-modern-times-epilogue-再版-50cm-28126839-雙唇之間-50cm-iu.jpg",
     "neteaseId": "28126839",
-    "publishTime": 1387468800000
+    "publishTime": 1387468800000,
+    "coverPreview": "assets/previews/local-albums/track-262-03-modern-times-epilogue-再版-50cm-28126839-雙唇之間-50cm-iu.webp"
   },
   {
     "id": "track-263-03-modern-times-epilogue-再版-28126836-iu-28126836-flac",
@@ -7026,7 +7380,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-263-03-modern-times-epilogue-再版-28126836-iu-28126836-flac.jpg",
     "neteaseId": "28126836",
-    "publishTime": 1387468800000
+    "publishTime": 1387468800000,
+    "coverPreview": "assets/previews/local-albums/track-263-03-modern-times-epilogue-再版-28126836-iu-28126836-flac.webp"
   },
   {
     "id": "track-264-03-modern-times-epilogue-再版-28126861-iu-杨熙恩-28126861-f",
@@ -7043,7 +7398,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-264-03-modern-times-epilogue-再版-28126861-iu-杨熙恩-28126861-f.jpg",
     "neteaseId": "27804349",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-264-03-modern-times-epilogue-再版-28126861-iu-杨熙恩-28126861-f.webp"
   },
   {
     "id": "track-237-03-modern-times-bonus-track-voice-mail-korean-ver-2780",
@@ -7060,7 +7416,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-181-03-modern-times.jpg",
     "neteaseId": "27804351",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/album-181-03-modern-times.webp"
   },
   {
     "id": "track-238-03-modern-times-havana-27804347-havana-iu-27804347-fla",
@@ -7077,7 +7434,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-238-03-modern-times-havana-27804347-havana-iu-27804347-fla.jpg",
     "neteaseId": "27804347",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-238-03-modern-times-havana-27804347-havana-iu-27804347-fla.webp"
   },
   {
     "id": "track-239-03-modern-times-modern-times-27804343-modern-times-iu-",
@@ -7094,7 +7452,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-239-03-modern-times-modern-times-27804343-modern-times-iu-.jpg",
     "neteaseId": "27804343",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-239-03-modern-times-modern-times-27804343-modern-times-iu-.webp"
   },
   {
     "id": "track-240-03-modern-times-obliviate-27804345-obliviate-iu-278043",
@@ -7111,7 +7470,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-240-03-modern-times-obliviate-27804345-obliviate-iu-278043.jpg",
     "neteaseId": "27804345",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-240-03-modern-times-obliviate-27804345-obliviate-iu-278043.webp"
   },
   {
     "id": "track-241-03-modern-times-27804350-iu-27804350-flac",
@@ -7128,7 +7488,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-241-03-modern-times-27804350-iu-27804350-flac.jpg",
     "neteaseId": "27804350",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-241-03-modern-times-27804350-iu-27804350-flac.webp"
   },
   {
     "id": "track-242-03-modern-times-27804340-iu-佳仁-27804340-flac",
@@ -7145,7 +7506,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-242-03-modern-times-27804340-iu-佳仁-27804340-flac.jpg",
     "neteaseId": "27804340",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-242-03-modern-times-27804340-iu-佳仁-27804340-flac.webp"
   },
   {
     "id": "track-243-03-modern-times-27804342-iu-27804342-flac",
@@ -7162,7 +7524,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-243-03-modern-times-27804342-iu-27804342-flac.jpg",
     "neteaseId": "27804342",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-243-03-modern-times-27804342-iu-27804342-flac.webp"
   },
   {
     "id": "track-244-03-modern-times-27804344-壞日子-iu-27804344-壞日子-flac",
@@ -7179,7 +7542,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-244-03-modern-times-27804344-壞日子-iu-27804344-壞日子-flac.jpg",
     "neteaseId": "27804344",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-244-03-modern-times-27804344-壞日子-iu-27804344-壞日子-flac.webp"
   },
   {
     "id": "track-245-03-modern-times-27804346-iu-崔白虎-27804346-flac",
@@ -7196,7 +7560,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-245-03-modern-times-27804346-iu-崔白虎-27804346-flac.jpg",
     "neteaseId": "27804346",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-245-03-modern-times-27804346-iu-崔白虎-27804346-flac.webp"
   },
   {
     "id": "track-246-03-modern-times-27804348-iu-钟铉-27804348-flac",
@@ -7213,7 +7578,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-246-03-modern-times-27804348-iu-钟铉-27804348-flac.jpg",
     "neteaseId": "27804348",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-246-03-modern-times-27804348-iu-钟铉-27804348-flac.webp"
   },
   {
     "id": "track-247-03-modern-times-27804339-iu-朴朱元-27804339-flac",
@@ -7230,7 +7596,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-247-03-modern-times-27804339-iu-朴朱元-27804339-flac.jpg",
     "neteaseId": "27804339",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-247-03-modern-times-27804339-iu-朴朱元-27804339-flac.webp"
   },
   {
     "id": "track-248-03-modern-times-50cm-27804341-雙唇之間-50cm-iu-27804341-雙唇",
@@ -7247,7 +7614,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-248-03-modern-times-50cm-27804341-雙唇之間-50cm-iu-27804341-雙唇.jpg",
     "neteaseId": "27804341",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-248-03-modern-times-50cm-27804341-雙唇之間-50cm-iu-27804341-雙唇.webp"
   },
   {
     "id": "track-249-03-modern-times-27804349-iu-杨熙恩-27804349-flac",
@@ -7264,7 +7632,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-249-03-modern-times-27804349-iu-杨熙恩-27804349-flac.jpg",
     "neteaseId": "27804349",
-    "publishTime": 1381161600000
+    "publishTime": 1381161600000,
+    "coverPreview": "assets/previews/local-albums/track-249-03-modern-times-27804349-iu-杨熙恩-27804349-flac.webp"
   },
   {
     "id": "track-265-04-palette-black-out-473873435-black-out-iu-473873435-",
@@ -7281,7 +7650,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-183-04-palette.jpg",
     "neteaseId": "473873435",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/album-183-04-palette.webp"
   },
   {
     "id": "track-266-04-palette-473873438-iu-473873438-flac",
@@ -7298,7 +7668,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-266-04-palette-473873438-iu-473873438-flac.jpg",
     "neteaseId": "473873438",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-266-04-palette-473873438-iu-473873438-flac.webp"
   },
   {
     "id": "track-267-04-palette-473873436-iu-473873436-flac",
@@ -7315,7 +7686,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-267-04-palette-473873436-iu-473873436-flac.jpg",
     "neteaseId": "473873436",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-267-04-palette-473873436-iu-473873436-flac.webp"
   },
   {
     "id": "track-268-04-palette-473873437-夜信-iu-473873437-夜信-flac",
@@ -7332,7 +7704,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-268-04-palette-473873437-夜信-iu-473873437-夜信-flac.jpg",
     "neteaseId": "473873437",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-268-04-palette-473873437-夜信-iu-473873437-夜信-flac.webp"
   },
   {
     "id": "track-269-04-palette-473873433-愛情不太順-iu-吴赫-473873433-愛情不太順-flac",
@@ -7349,7 +7722,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-269-04-palette-473873433-愛情不太順-iu-吴赫-473873433-愛情不太順-flac.jpg",
     "neteaseId": "473873433",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-269-04-palette-473873433-愛情不太順-iu-吴赫-473873433-愛情不太順-flac.webp"
   },
   {
     "id": "track-270-04-palette-473873430-這一刻-iu-473873430-這一刻-flac",
@@ -7366,7 +7740,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-270-04-palette-473873430-這一刻-iu-473873430-這一刻-flac.jpg",
     "neteaseId": "473873430",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-270-04-palette-473873430-這一刻-iu-473873430-這一刻-flac.webp"
   },
   {
     "id": "track-271-04-palette-473873432-這樣的ending-iu-473873432-這樣的ending-",
@@ -7383,7 +7758,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-271-04-palette-473873432-這樣的ending-iu-473873432-這樣的ending-.jpg",
     "neteaseId": "473873432",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-271-04-palette-473873432-這樣的ending-iu-473873432-這樣的ending-.webp"
   },
   {
     "id": "track-272-04-palette-473873439-致名字-iu-473873439-致名字-flac",
@@ -7400,7 +7776,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-272-04-palette-473873439-致名字-iu-473873439-致名字-flac.jpg",
     "neteaseId": "473873439",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-272-04-palette-473873439-致名字-iu-473873439-致名字-flac.webp"
   },
   {
     "id": "track-273-04-palette-473873434-iu-473873434-flac",
@@ -7417,7 +7794,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-273-04-palette-473873434-iu-473873434-flac.jpg",
     "neteaseId": "473873434",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-273-04-palette-473873434-iu-473873434-flac.webp"
   },
   {
     "id": "track-274-04-palette-473873431-iu-g-dragon-473873431-flac",
@@ -7434,7 +7812,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/track-274-04-palette-473873431-iu-g-dragon-473873431-flac.jpg",
     "neteaseId": "473873431",
-    "publishTime": 1492704000000
+    "publishTime": 1492704000000,
+    "coverPreview": "assets/previews/local-albums/track-274-04-palette-473873431-iu-g-dragon-473873431-flac.webp"
   },
   {
     "id": "track-123-into-the-i-land-1456676789-into-the-i-land-iu-14566767",
@@ -7451,7 +7830,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-123-into-the-i-land-1456676789.jpg",
     "neteaseId": "1456676789",
-    "publishTime": 1592496000000
+    "publishTime": 1592496000000,
+    "coverPreview": "assets/previews/local-albums/album-123-into-the-i-land-1456676789.webp"
   },
   {
     "id": "track-124-english-version-28429860-english-version-iu-28429860-m",
@@ -7536,7 +7916,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-127-26085809.png",
     "neteaseId": "26085809",
-    "publishTime": 1355414400007
+    "publishTime": 1355414400007,
+    "coverPreview": "assets/previews/local-albums/album-127-26085809.webp"
   },
   {
     "id": "track-129-卡特拉姆之歌-kg-2d205569-卡特拉姆之歌-iu-mp3",
@@ -7570,7 +7951,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.jpg",
     "neteaseId": "423407723",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp"
   },
   {
     "id": "track-001-60-121017摩登演唱会-410518136-60-121017摩登演唱会-iu-410518136-m",
@@ -7587,7 +7969,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-001-60-121017摩登演唱会-410518136.jpg",
     "neteaseId": "410518136",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-001-60-121017摩登演唱会-410518136.webp"
   },
   {
     "id": "track-002-7-live-38673497-7-live-iu-38673497-mp3",
@@ -7604,7 +7987,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-002-7-live-38673497.jpg",
     "neteaseId": "38673497",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-002-7-live-38673497.webp"
   },
   {
     "id": "track-055-爱情-399552413-爱情-iu-399552413-mp3",
@@ -7621,7 +8005,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-055-爱情-399552413.jpg",
     "neteaseId": "399552413",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp"
   },
   {
     "id": "track-054-爱-35848274-爱-iu-35848274-flac",
@@ -7638,7 +8023,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-054-爱-35848274.jpg",
     "neteaseId": "35848274",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-054-爱-35848274.webp"
   },
   {
     "id": "track-050-斑马-斑马-39443443-斑马-斑马-iu-39443443-mp3",
@@ -7655,7 +8041,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-050-斑马-斑马-39443443.jpg",
     "neteaseId": "39443443",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-050-斑马-斑马-39443443.webp"
   },
   {
     "id": "track-047-宝贝-cover-1335456764-宝贝-cover-iu-1335456764-mp3",
@@ -7672,7 +8059,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-047-宝贝-cover-1335456764.jpg",
     "neteaseId": "1335456764",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp"
   },
   {
     "id": "track-058-车站-1336866105-车站-iu-1336866105-mp3",
@@ -7689,7 +8077,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-058-车站-1336866105.jpg",
     "neteaseId": "1336866105",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-058-车站-1336866105.webp"
   },
   {
     "id": "track-046-孤独的总和-live-1407773557-孤独的总和-live-iu-1407773557-mp3",
@@ -7706,7 +8095,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-046-孤独的总和-live-1407773557.jpg",
     "neteaseId": "1407773557",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp"
   },
   {
     "id": "track-049-挥着翅膀的女孩-422094011-挥着翅膀的女孩-iu-422094011-mp3",
@@ -7723,7 +8113,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-049-挥着翅膀的女孩-422094011.jpg",
     "neteaseId": "422094011",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-049-挥着翅膀的女孩-422094011.webp"
   },
   {
     "id": "track-053-济州岛的蓝夜-1336864150-济州岛的蓝夜-iu-1336864150-mp3",
@@ -7740,7 +8131,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-053-济州岛的蓝夜-1336864150.jpg",
     "neteaseId": "1336864150",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-053-济州岛的蓝夜-1336864150.webp"
   },
   {
     "id": "track-051-某些梦想-401250081-某些梦想-iu-401250081-mp3",
@@ -7757,7 +8149,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-051-某些梦想-401250081.jpg",
     "neteaseId": "401250081",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-051-某些梦想-401250081.webp"
   },
   {
     "id": "track-042-你-view-submsg3-4-408532272-你-view-submsg3-4-iu-4085322",
@@ -7774,7 +8167,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-042-你-view-submsg3-4-408532272.jpg",
     "neteaseId": "408532272",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-042-你-view-submsg3-4-408532272.webp"
   },
   {
     "id": "track-041-三寸天堂-live-421423061-三寸天堂-live-iu-421423061-mp3",
@@ -7791,7 +8185,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-041-三寸天堂-live-421423061.jpg",
     "neteaseId": "421423061",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp"
   },
   {
     "id": "track-043-喜欢你-447279395-喜欢你-iu-447279395-flac",
@@ -7808,7 +8203,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-043-喜欢你-447279395.jpg",
     "neteaseId": "447279395",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-043-喜欢你-447279395.webp"
   },
   {
     "id": "track-044-囍帖街-live-35847131-囍帖街-live-iu-35847131-mp3",
@@ -7825,7 +8221,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-044-囍帖街-live-35847131.jpg",
     "neteaseId": "35847131",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp"
   },
   {
     "id": "track-056-相爱的话不行吗-401250083-相爱的话不行吗-iu-金秀贤-401250083-mp3",
@@ -7842,7 +8239,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-056-相爱的话不行吗-401250083.jpg",
     "neteaseId": "401250083",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp"
   },
   {
     "id": "track-048-小幸运-live-451981202-小幸运-live-iu-451981202-mp3",
@@ -7859,7 +8257,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-048-小幸运-live-451981202.jpg",
     "neteaseId": "451981202",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-048-小幸运-live-451981202.webp"
   },
   {
     "id": "track-045-孝利-知恩song-1336866163-孝利-知恩song-iu-李孝利-1336866163-flac",
@@ -7876,7 +8275,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-045-孝利-知恩song-1336866163.jpg",
     "neteaseId": "1336866163",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-045-孝利-知恩song-1336866163.webp"
   },
   {
     "id": "track-052-样-young-live-36492786-样-young-live-iu-36492786-flac",
@@ -7893,7 +8293,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-052-样-young-live-36492786.jpg",
     "neteaseId": "36492786",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-052-样-young-live-36492786.webp"
   },
   {
     "id": "track-060-长夜-夜信粤语版-1321385626-长夜-夜信粤语版-iu-1321385626-mp3",
@@ -7910,7 +8311,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-060-长夜-夜信粤语版-1321385626.jpg",
     "neteaseId": "1321385626",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-060-长夜-夜信粤语版-1321385626.webp"
   },
   {
     "id": "track-057-至少有那天-你的意义-中文版-420500387-至少有那天-你的意义-中文版-iu-420500387-m",
@@ -7927,7 +8329,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-057-至少有那天-你的意义-中文版-420500387.jpg",
     "neteaseId": "420500387",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp"
   },
   {
     "id": "track-059-重逢-live-401249074-重逢-live-iu-尹尚-401249074-mp3",
@@ -7944,7 +8347,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-059-重逢-live-401249074.jpg",
     "neteaseId": "401249074",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-059-重逢-live-401249074.webp"
   },
   {
     "id": "track-003-alicia-401250080-alicia-iu-401250080-flac",
@@ -7961,7 +8365,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-003-alicia-401250080.jpg",
     "neteaseId": "401250080",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-003-alicia-401250080.webp"
   },
   {
     "id": "track-004-almost-lover-live-35847235-almost-lover-live-iu-358472",
@@ -7978,7 +8383,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-004-almost-lover-live-35847235.jpg",
     "neteaseId": "35847235",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp"
   },
   {
     "id": "track-005-almost-lover-live-413812723-almost-lover-live-iu-41381",
@@ -7995,7 +8401,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-005-almost-lover-live-413812723.jpg",
     "neteaseId": "35847235",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp"
   },
   {
     "id": "track-006-bad-girl-live-401250087-bad-girl-live-iu-one-two-40125",
@@ -8012,7 +8419,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-006-bad-girl-live-401250087.jpg",
     "neteaseId": "401250087",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-006-bad-girl-live-401250087.webp"
   },
   {
     "id": "track-007-beautiful-song-401250068-beautiful-song-iu-曹政奭-4012500",
@@ -8029,7 +8437,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-007-beautiful-song-401250068.jpg",
     "neteaseId": "401250068",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-007-beautiful-song-401250068.webp"
   },
   {
     "id": "track-008-beautiful-world-live-401249085-beautiful-world-live-iu",
@@ -8046,7 +8455,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-008-beautiful-world-live-401249085.jpg",
     "neteaseId": "401249085",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-008-beautiful-world-live-401249085.webp"
   },
   {
     "id": "track-009-better-in-time-39443964-better-in-time-iu-39443964-mp3",
@@ -8063,7 +8473,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-009-better-in-time-39443964.jpg",
     "neteaseId": "39443964",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-009-better-in-time-39443964.webp"
   },
   {
     "id": "track-010-butterfly-live-401250070-butterfly-live-iu-朴基英-花耀飞-401",
@@ -8080,7 +8491,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-010-butterfly-live-401250070.jpg",
     "neteaseId": "401250070",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp"
   },
   {
     "id": "track-011-drama-live-35848265-drama-live-iu-35848265-mp3",
@@ -8097,7 +8509,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-011-drama-live-35848265.jpg",
     "neteaseId": "35848265",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-011-drama-live-35848265.webp"
   },
   {
     "id": "track-012-dreaming-live-38673496-dreaming-live-iu-38673496-mp3",
@@ -8114,7 +8527,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-012-dreaming-live-38673496.jpg",
     "neteaseId": "38673496",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-012-dreaming-live-38673496.webp"
   },
   {
     "id": "track-013-festival-live-401249086-festival-live-iu-luna-40124908",
@@ -8131,7 +8545,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-013-festival-live-401249086.jpg",
     "neteaseId": "401249086",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-013-festival-live-401249086.webp"
   },
   {
     "id": "track-014-gee-谎言-sorry-sorry-live-38673495-gee-谎言-sorry-sorry-li",
@@ -8148,7 +8563,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.jpg",
     "neteaseId": "38673495",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.webp"
   },
   {
     "id": "track-015-happy-ending-1385193274-happy-ending-iu-1385193274-mp3",
@@ -8165,7 +8581,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-015-happy-ending-1385193274.jpg",
     "neteaseId": "1385193274",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-015-happy-ending-1385193274.webp"
   },
   {
     "id": "track-016-i-don-t-wanna-love-somebody-else-live-405599610-i-don-",
@@ -8182,7 +8599,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.jpg",
     "neteaseId": "405599610",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.webp"
   },
   {
     "id": "track-017-i-feel-you-36871379-i-feel-you-iu-36871379-mp3",
@@ -8199,7 +8617,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-017-i-feel-you-36871379.jpg",
     "neteaseId": "36871379",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp"
   },
   {
     "id": "track-018-i-need-a-boy-35847269-i-need-a-boy-iu-35847269-mp3",
@@ -8216,7 +8635,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-018-i-need-a-boy-35847269.jpg",
     "neteaseId": "35847269",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp"
   },
   {
     "id": "track-019-if-you-live-35847234-if-you-live-iu-35847234-mp3",
@@ -8233,7 +8653,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-019-if-you-live-35847234.jpg",
     "neteaseId": "35847234",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp"
   },
   {
     "id": "track-020-kissing-you-live-401386381-kissing-you-live-iu-teen-to",
@@ -8250,7 +8671,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-020-kissing-you-live-401386381.jpg",
     "neteaseId": "401386381",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-020-kissing-you-live-401386381.webp"
   },
   {
     "id": "track-021-lean-on-me-11周年fm-cover-1392784900-lean-on-me-11周年fm-c",
@@ -8267,7 +8689,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-021-lean-on-me-11周年fm-cover-1392784900.jpg",
     "neteaseId": "1392784900",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-021-lean-on-me-11周年fm-cover-1392784900.webp"
   },
   {
     "id": "track-022-lemon-tree-422094585-lemon-tree-iu-422094585-mp3",
@@ -8284,7 +8707,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-022-lemon-tree-422094585.jpg",
     "neteaseId": "422094585",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-022-lemon-tree-422094585.webp"
   },
   {
     "id": "track-023-let-s-catch-the-bus-35848226-let-s-catch-the-bus-iu-35",
@@ -8301,7 +8725,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-023-let-s-catch-the-bus-35848226.jpg",
     "neteaseId": "35848226",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-023-let-s-catch-the-bus-35848226.webp"
   },
   {
     "id": "track-024-like-you-live-401382445-like-you-live-iu-wanted-401382",
@@ -8318,7 +8743,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-024-like-you-live-401382445.jpg",
     "neteaseId": "401382445",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-024-like-you-live-401382445.webp"
   },
   {
     "id": "track-025-loving-you-live-35847245-loving-you-live-iu-35847245-f",
@@ -8335,7 +8761,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-025-loving-you-live-35847245.jpg",
     "neteaseId": "35847245",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp"
   },
   {
     "id": "track-026-marry-you-live-402073830-marry-you-live-iu-张杰-40207383",
@@ -8352,7 +8779,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-026-marry-you-live-402073830.jpg",
     "neteaseId": "402073830",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-026-marry-you-live-402073830.webp"
   },
   {
     "id": "track-027-marry-you-36841447-marry-you-iu-36841447-mp3",
@@ -8369,7 +8797,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-027-marry-you-36841447.jpg",
     "neteaseId": "36841447",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-027-marry-you-36841447.webp"
   },
   {
     "id": "track-028-officially-missing-you-live-38679486-officially-missin",
@@ -8386,7 +8815,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-028-officially-missing-you-live-38679486.jpg",
     "neteaseId": "38679486",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-028-officially-missing-you-live-38679486.webp"
   },
   {
     "id": "track-029-palette-acoustic-ver-feat-uaena-1329734352-palette-aco",
@@ -8403,7 +8833,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-029-palette-acoustic-ver-feat-uaena-1329734352.jpg",
     "neteaseId": "1329734352",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-029-palette-acoustic-ver-feat-uaena-1329734352.webp"
   },
   {
     "id": "track-030-say-you-love-me-399341436-say-you-love-me-iu-399341436",
@@ -8420,7 +8851,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-030-say-you-love-me-399341436.jpg",
     "neteaseId": "399341436",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp"
   },
   {
     "id": "track-031-slow-jam-live-401249075-slow-jam-live-iu-taeyang-40124",
@@ -8437,7 +8869,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-031-slow-jam-live-401249075.jpg",
     "neteaseId": "401249075",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-031-slow-jam-live-401249075.webp"
   },
   {
     "id": "track-032-slow-motion-live-401382444-slow-motion-live-iu-tom-tom",
@@ -8454,7 +8887,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-032-slow-motion-live-401382444.jpg",
     "neteaseId": "401382444",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-032-slow-motion-live-401382444.webp"
   },
   {
     "id": "track-033-take-care-of-my-dad-401249082-take-care-of-my-dad-iu-4",
@@ -8471,7 +8905,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-033-take-care-of-my-dad-401249082.jpg",
     "neteaseId": "401249082",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-033-take-care-of-my-dad-401249082.webp"
   },
   {
     "id": "track-034-tears-35847619-tears-iu-35847619-mp3",
@@ -8488,7 +8923,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-034-tears-35847619.jpg",
     "neteaseId": "35847619",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp"
   },
   {
     "id": "track-035-the-moon-song-live-400161172-the-moon-song-live-iu-400",
@@ -8505,7 +8941,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-035-the-moon-song-live-400161172.jpg",
     "neteaseId": "400161172",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-035-the-moon-song-live-400161172.webp"
   },
   {
     "id": "track-036-twenty-three-399342983-twenty-three-iu-399342983-mp3",
@@ -8522,7 +8959,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-036-twenty-three-399342983.jpg",
     "neteaseId": "399342983",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-036-twenty-three-399342983.webp"
   },
   {
     "id": "track-037-uaena-song-36586584-uaena-song-iu-36586584-mp3",
@@ -8539,7 +8977,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-037-uaena-song-36586584.jpg",
     "neteaseId": "36586584",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-037-uaena-song-36586584.webp"
   },
   {
     "id": "track-038-video-killed-the-radio-star-live-401249073-video-kille",
@@ -8556,7 +8995,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-038-video-killed-the-radio-star-live-401249073.jpg",
     "neteaseId": "401249073",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-038-video-killed-the-radio-star-live-401249073.webp"
   },
   {
     "id": "track-039-ruk-1361744843-ruk-iu-1361744843-flac",
@@ -8573,7 +9013,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-039-ruk-1361744843.jpg",
     "neteaseId": "1361744843",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-039-ruk-1361744843.webp"
   },
   {
     "id": "track-061-live-35848235-live-iu-35848235-mp3",
@@ -8590,7 +9031,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-061-live-35848235.jpg",
     "neteaseId": "35848235",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-061-live-35848235.webp"
   },
   {
     "id": "track-062-live-401250069-live-iu-401250069-mp3",
@@ -8607,7 +9049,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-062-live-401250069.jpg",
     "neteaseId": "401250069",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-062-live-401250069.webp"
   },
   {
     "id": "track-063-live-35847232-live-iu-35847232-mp3",
@@ -8624,7 +9067,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-063-live-35847232.jpg",
     "neteaseId": "35847232",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp"
   },
   {
     "id": "track-064-live-399353386-live-iu-吴赫-399353386-mp3",
@@ -8641,7 +9085,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-064-live-399353386.jpg",
     "neteaseId": "399353386",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-064-live-399353386.webp"
   },
   {
     "id": "track-065-live-399342339-live-iu-宋旻浩-399342339-mp3",
@@ -8658,7 +9103,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-065-live-399342339.jpg",
     "neteaseId": "399342339",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-065-live-399342339.webp"
   },
   {
     "id": "track-066-小剧场版-399368004-小剧场版-iu-399368004-mp3",
@@ -8675,7 +9121,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-066-小剧场版-399368004.jpg",
     "neteaseId": "399368004",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp"
   },
   {
     "id": "track-068-合成版-36102204-合成版-iu-太妍-36102204-mp3",
@@ -8692,7 +9139,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-068-合成版-36102204.jpg",
     "neteaseId": "36102204",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp"
   },
   {
     "id": "track-067-live-36308724-live-iu-36308724-mp3",
@@ -8709,7 +9157,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-067-live-36308724.jpg",
     "neteaseId": "36308724",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp"
   },
   {
     "id": "track-069-443277087-iu-崔白虎-443277087-flac",
@@ -8726,7 +9175,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-069-443277087.jpg",
     "neteaseId": "443277087",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-069-443277087.webp"
   },
   {
     "id": "track-070-orchestra-ver-415793150-orchestra-ver-iu-415793150-mp3",
@@ -8743,7 +9193,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-070-orchestra-ver-415793150.jpg",
     "neteaseId": "415793150",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-070-orchestra-ver-415793150.webp"
   },
   {
     "id": "track-071-live-401250086-live-iu-key-401250086-mp3",
@@ -8760,7 +9211,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-071-live-401250086.jpg",
     "neteaseId": "401250086",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp"
   },
   {
     "id": "track-072-411921582-iu-金昌万-411921582-mp3",
@@ -8777,7 +9229,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-072-411921582.jpg",
     "neteaseId": "411921582",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-072-411921582.webp"
   },
   {
     "id": "track-073-live-401250645-live-iu-401250645-mp3",
@@ -8794,7 +9247,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-073-live-401250645.jpg",
     "neteaseId": "401250645",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-073-live-401250645.webp"
   },
   {
     "id": "track-074-399366141-iu-399366141-mp3",
@@ -8811,7 +9265,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-074-399366141.jpg",
     "neteaseId": "399366141",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-074-399366141.webp"
   },
   {
     "id": "track-075-guitar-ver-419115171-膝蓋-guitar-ver-iu-419115171-膝蓋-mp3",
@@ -8828,7 +9283,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-075-guitar-ver-419115171-膝蓋.jpg",
     "neteaseId": "419115171",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp"
   },
   {
     "id": "track-076-diva-concert-409060889-diva-concert-iu-409060889-mp3",
@@ -8845,7 +9301,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-076-diva-concert-409060889.jpg",
     "neteaseId": "409060889",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp"
   },
   {
     "id": "track-077-live-399342405-live-iu-399342405-mp3",
@@ -8862,7 +9319,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-077-live-399342405.jpg",
     "neteaseId": "399342405",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp"
   },
   {
     "id": "track-078-399341446-iu-399341446-mp3",
@@ -8879,7 +9337,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-078-399341446.jpg",
     "neteaseId": "399341446",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-078-399341446.webp"
   },
   {
     "id": "track-079-401250085-iu-河佑镇-401250085-mp3",
@@ -8896,7 +9355,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-079-401250085.jpg",
     "neteaseId": "401250085",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-079-401250085.webp"
   },
   {
     "id": "track-080-live-38679485-live-iu-38679485-mp3",
@@ -8913,7 +9373,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-080-live-38679485.jpg",
     "neteaseId": "38679485",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp"
   },
   {
     "id": "track-081-400161862-iu-400161862-flac",
@@ -8930,7 +9391,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-081-400161862.jpg",
     "neteaseId": "400161862",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-081-400161862.webp"
   },
   {
     "id": "track-082-live-480768591-愛情不太順-live-iu-吴赫-480768591-愛情不太順-mp3",
@@ -8947,7 +9409,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-082-live-480768591-愛情不太順.jpg",
     "neteaseId": "480768591",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-082-live-480768591-愛情不太順.webp"
   },
   {
     "id": "track-083-小剧场版-418603259-小剧场版-iu-418603259-mp3",
@@ -8964,7 +9427,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-083-小剧场版-418603259.jpg",
     "neteaseId": "418603259",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp"
   },
   {
     "id": "track-084-491943448-iu-491943448-mp3",
@@ -8981,7 +9445,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-084-491943448.jpg",
     "neteaseId": "491943448",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-084-491943448.webp"
   },
   {
     "id": "track-085-35847284-iu-35847284-mp3",
@@ -8998,7 +9463,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-085-35847284.jpg",
     "neteaseId": "35847284",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-085-35847284.webp"
   },
   {
     "id": "track-086-415793628-iu-415793628-mp3",
@@ -9015,7 +9481,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-086-415793628.jpg",
     "neteaseId": "415793628",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-086-415793628.webp"
   },
   {
     "id": "track-087-1313107896-iu-1313107896-mp3",
@@ -9032,7 +9499,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-087-1313107896.jpg",
     "neteaseId": "1313107896",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-087-1313107896.webp"
   },
   {
     "id": "track-088-live-35847243-live-iu-35847243-mp3",
@@ -9049,7 +9517,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-088-live-35847243.jpg",
     "neteaseId": "35847243",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp"
   },
   {
     "id": "track-089-live-409031083-live-iu-409031083-mp3",
@@ -9066,7 +9535,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-089-live-409031083.jpg",
     "neteaseId": "409031083",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-089-live-409031083.webp"
   },
   {
     "id": "track-090-399340427-iu-399340427-mp3",
@@ -9083,7 +9553,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-090-399340427.jpg",
     "neteaseId": "399340427",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-090-399340427.webp"
   },
   {
     "id": "track-091-431096228-iu-431096228-flac",
@@ -9100,7 +9571,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-091-431096228.jpg",
     "neteaseId": "431096228",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-091-431096228.webp"
   },
   {
     "id": "track-092-live-412175996-live-iu-412175996-mp3",
@@ -9117,7 +9589,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-092-live-412175996.jpg",
     "neteaseId": "412175996",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-092-live-412175996.webp"
   },
   {
     "id": "track-093-399341437-iu-399341437-mp3",
@@ -9134,7 +9607,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-093-399341437.jpg",
     "neteaseId": "399341437",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-093-399341437.webp"
   },
   {
     "id": "track-094-415792030-iu-415792030-mp3",
@@ -9151,7 +9625,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-094-415792030.jpg",
     "neteaseId": "399341437",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-094-415792030.webp"
   },
   {
     "id": "track-095-401386434-iu-401386434-flac",
@@ -9168,7 +9643,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-095-401386434.jpg",
     "neteaseId": "401386434",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-095-401386434.webp"
   },
   {
     "id": "track-096-live-399354811-live-iu-akmu-399354811-mp3",
@@ -9185,7 +9661,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-096-live-399354811.jpg",
     "neteaseId": "399354811",
-    "publishTime": 1293811200000
+    "publishTime": 1293811200000,
+    "coverPreview": "assets/previews/local-albums/album-096-live-399354811.webp"
   },
   {
     "id": "track-097-blueming-2029145169-blueming-iu-2029145169-mp3",
@@ -9202,7 +9679,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-097-blueming-2029145169.png",
     "neteaseId": "2029145169",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-097-blueming-2029145169.webp"
   },
   {
     "id": "track-098-bye-summer-2634595541-bye-summer-iu-2634595541-mp3",
@@ -9219,7 +9697,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-098-bye-summer-2634595541.png",
     "neteaseId": "2634595541",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-098-bye-summer-2634595541.webp"
   },
   {
     "id": "track-099-celebrity-2082103500-celebrity-iu-2082103500-mp3",
@@ -9236,7 +9715,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-099-celebrity-2082103500.png",
     "neteaseId": "2082103500",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-099-celebrity-2082103500.webp"
   },
   {
     "id": "track-100-eight-2020308928-eight-iu-2020308928-mp3",
@@ -9253,7 +9733,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-100-eight-2020308928.png",
     "neteaseId": "2020308928",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-100-eight-2020308928.webp"
   },
   {
     "id": "track-101-havana-2115732939-havana-iu-2115732939-mp3",
@@ -9270,7 +9751,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-101-havana-2115732939.png",
     "neteaseId": "2115732939",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-101-havana-2115732939.webp"
   },
   {
     "id": "track-102-love-poem-2027984220-love-poem-iu-2027984220-flac",
@@ -9287,7 +9769,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-102-love-poem-2027984220.png",
     "neteaseId": "2027984220",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-102-love-poem-2027984220.webp"
   },
   {
     "id": "track-103-love-wins-all-2657409454-love-wins-all-iu-2657409454-f",
@@ -9304,7 +9787,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-103-love-wins-all-2657409454.png",
     "neteaseId": "2657409454",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-103-love-wins-all-2657409454.webp"
   },
   {
     "id": "track-104-my-sea-2077498707-my-sea-iu-2077498707-mp3",
@@ -9321,7 +9805,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-104-my-sea-2077498707.png",
     "neteaseId": "2077498707",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-104-my-sea-2077498707.webp"
   },
   {
     "id": "track-105-shh-2652646383-shh-iu-2652646383-mp3",
@@ -9338,7 +9823,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-105-shh-2652646383.png",
     "neteaseId": "2652646383",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-105-shh-2652646383.webp"
   },
   {
     "id": "track-106-shopper-2154794466-shopper-iu-2154794466-mp3",
@@ -9355,7 +9841,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-106-shopper-2154794466.png",
     "neteaseId": "2154794466",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-106-shopper-2154794466.webp"
   },
   {
     "id": "track-107-sleepless-rainy-night-2093177213-無法入睡的雨夜-sleepless-rai",
@@ -9372,7 +9859,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-107-sleepless-rainy-night-2093177213-無法入睡的雨夜.png",
     "neteaseId": "2093177213",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-107-sleepless-rainy-night-2093177213-無法入睡的雨夜.webp"
   },
   {
     "id": "track-108-strawberry-moon-2020530940-strawberry-moon-iu-20205309",
@@ -9389,7 +9877,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-108-strawberry-moon-2020530940.png",
     "neteaseId": "2020530940",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-108-strawberry-moon-2020530940.webp"
   },
   {
     "id": "track-109-winter-sleep-2021450406-winter-sleep-iu-2021450406-mp3",
@@ -9406,7 +9895,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-109-winter-sleep-2021450406.png",
     "neteaseId": "2021450406",
-    "publishTime": 1644076800000
+    "publishTime": 1644076800000,
+    "coverPreview": "assets/previews/local-albums/album-109-winter-sleep-2021450406.webp"
   },
   {
     "id": "track-110-missing-you-g-dragon-iu-live-missing-you-g-dragon-iu-l",
@@ -9440,7 +9930,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-111-time-after-time-live-22677867.png",
     "neteaseId": "22677867",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-111-time-after-time-live-22677867.webp"
   },
   {
     "id": "track-112-womanizer-live-22677871-womanizer-live-iu-22677871-mp3",
@@ -9457,7 +9948,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-112-womanizer-live-22677871.png",
     "neteaseId": "22677871",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-112-womanizer-live-22677871.webp"
   },
   {
     "id": "track-113-live-22677870-live-iu-22677870-mp3",
@@ -9474,7 +9966,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-113-live-22677870.png",
     "neteaseId": "22677870",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-113-live-22677870.webp"
   },
   {
     "id": "track-114-live-22677862-live-iu-22677862-mp3",
@@ -9491,7 +9984,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-114-live-22677862.png",
     "neteaseId": "22677862",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-114-live-22677862.webp"
   },
   {
     "id": "track-115-live-22677866-live-iu-22677866-mp3",
@@ -9508,7 +10002,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-115-live-22677866.png",
     "neteaseId": "22677866",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-115-live-22677866.webp"
   },
   {
     "id": "track-116-live-22677868-live-iu-李英贤-22677868-mp3",
@@ -9525,7 +10020,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-116-live-22677868.png",
     "neteaseId": "22677868",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-116-live-22677868.webp"
   },
   {
     "id": "track-117-live-22677865-live-iu-22677865-mp3",
@@ -9542,7 +10038,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-117-live-22677865.png",
     "neteaseId": "22677865",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-117-live-22677865.webp"
   },
   {
     "id": "track-118-29600221-尹贤尚-iu-29600221-flac",
@@ -9559,7 +10056,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-118-29600221.jpg",
     "neteaseId": "29600221",
-    "publishTime": 1414684800000
+    "publishTime": 1414684800000,
+    "coverPreview": "assets/previews/local-albums/album-118-29600221.webp"
   },
   {
     "id": "track-119-live-22677869-live-iu-22677869-mp3",
@@ -9576,7 +10074,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-119-live-22677869.png",
     "neteaseId": "22677869",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-119-live-22677869.webp"
   },
   {
     "id": "track-120-live-1475664830-live-iu-郑宰沅-1475664830-mp3",
@@ -9593,7 +10092,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-120-live-1475664830.png",
     "neteaseId": "1475664830",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp"
   },
   {
     "id": "track-121-live-1487502478-live-loco-iu-1487502478-mp3",
@@ -9610,7 +10110,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-121-live-1487502478.png",
     "neteaseId": "1487502478",
-    "publishTime": 0
+    "publishTime": 0,
+    "coverPreview": "assets/previews/local-albums/album-121-live-1487502478.webp"
   },
   {
     "id": "track-122-live-22677864-live-iu-22677864-mp3",
@@ -9627,6 +10128,7 @@ window.IU_LOCAL_TRACKS = [
     "length": "",
     "cover": "assets/local-albums/album-122-live-22677864.png",
     "neteaseId": "22677864",
-    "publishTime": 1262275200004
+    "publishTime": 1262275200004,
+    "coverPreview": "assets/previews/local-albums/album-122-live-22677864.webp"
   }
 ];

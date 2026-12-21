@@ -82,7 +82,7 @@ function renderAlbumOverview() {
   const albums = libraryAlbums.filter(album => (!libraryCategory || album.category === libraryCategory) && `${album.title} ${album.category}`.toLowerCase().includes(query)).slice().sort(byNewest);
   albumOverview.innerHTML = `<header class="record-shelf-head"><h2>${esc(libraryCategory || '全部发行')}</h2><small>${albums.length} 张 · 最新在前</small></header><div class="record-grid">${albums.map(album => {
     const year = album.publishTime > 0 ? new Date(album.publishTime).getUTCFullYear() : '';
-    return `<button type="button" class="record-card" data-record-id="${esc(album.id)}" aria-label="查看 ${esc(album.title)}"><span class="record-sleeve"><img src="${esc(album.cover || '')}" alt="${esc(album.title)}" loading="lazy" decoding="async"></span><strong>${esc(album.title)}</strong><small>${esc(album.category)}${year ? ` · ${year}` : ''}</small></button>`;
+    return `<button type="button" class="record-card" data-record-id="${esc(album.id)}" aria-label="查看 ${esc(album.title)}"><span class="record-sleeve"><img src="${esc(album.coverPreview || album.cover || '')}" data-orig="${esc(album.cover || '')}" alt="${esc(album.title)}" loading="lazy" decoding="async"></span><strong>${esc(album.title)}</strong><small>${esc(album.category)}${year ? ` · ${year}` : ''}</small></button>`;
   }).join('')}</div>${albums.length ? '' : '<p class="record-empty">没有匹配的发行，试试其他关键词。</p>'}`;
 }
 albumOverview.onclick = event => {
@@ -94,15 +94,16 @@ albumOverview.onclick = event => {
 };
 const libraryCategories = window.UAENA_LIBRARY_ORDER.categories([...new Set(libraryAlbums.map(a => a.category))].map(category => {
   const releases = libraryAlbums.filter(a => a.category === category).sort(byNewest);
-  return { category, title: category, cover: releases.find(a => a.cover)?.cover, publishTime: releases[0]?.publishTime || 0 };
+  const firstCover = releases.find(a => a.coverPreview) || releases.find(a => a.cover);
+  return { category, title: category, cover: firstCover?.cover, coverPreview: firstCover?.coverPreview, publishTime: releases[0]?.publishTime || 0 };
 }));
 
 renderShelf = function () {
   $('#shelf').classList.toggle('hidden', mode !== 'albums');
-  $('#shelf').innerHTML = libraryCategories.map(c => `<button type="button" data-category="${esc(c.category)}" class="${c.category === libraryCategory ? 'active' : ''}" aria-pressed="${c.category === libraryCategory}"><img src="${esc(c.cover)}" alt="" loading="lazy"><small>${esc(c.category)}</small></button>`).join('');
+  $('#shelf').innerHTML = libraryCategories.map(c => `<button type="button" data-category="${esc(c.category)}" class="${c.category === libraryCategory ? 'active' : ''}" aria-pressed="${c.category === libraryCategory}"><img src="${esc(c.coverPreview || c.cover)}" data-orig="${esc(c.cover)}" alt="" loading="lazy"><small>${esc(c.category)}</small></button>`).join('');
   const showChildren = mode === 'albums' && nestedCategories.has(libraryCategory);
   subShelf.classList.toggle('hidden', !showChildren);
-  subShelf.innerHTML = showChildren ? libraryAlbums.filter(a => a.category === libraryCategory).sort(byNewest).map(a => `<button type="button" data-library-album="${esc(a.id)}" class="${a.id === libraryAlbum ? 'active' : ''}" aria-pressed="${a.id === libraryAlbum}"><img src="${esc(a.cover)}" alt="" loading="lazy"><small title="${esc(a.title)}">${esc(a.title)}</small></button>`).join('') : '';
+  subShelf.innerHTML = showChildren ? libraryAlbums.filter(a => a.category === libraryCategory).sort(byNewest).map(a => `<button type="button" data-library-album="${esc(a.id)}" class="${a.id === libraryAlbum ? 'active' : ''}" aria-pressed="${a.id === libraryAlbum}"><img src="${esc(a.coverPreview || a.cover)}" data-orig="${esc(a.cover)}" alt="" loading="lazy"><small title="${esc(a.title)}">${esc(a.title)}</small></button>`).join('') : '';
 };
 
 render = function () {
@@ -143,7 +144,7 @@ render = function () {
       const melonLabel = melonOrder ? `<span class="song-melon"${melon ? ` title="数据截至 ${esc(melon.asOf)}"` : ''}>Melon · ${melon ? `${melon.likes.toLocaleString('zh-CN')} 人喜欢` : '暂无数据'}</span>` : '';
       const youtubeLabel = youtubeOrder ? `<span class="song-melon"${youtube ? ` title="${esc(youtube.title)} · 数据截至 ${esc(youtube.asOf)}"` : ''}>YouTube · ${youtube ? `${youtube.views.toLocaleString('zh-CN')} 次播放` : '暂无数据'}</span>` : '';
       const mobileActions = `<div class="card-mobile-actions" aria-label="快捷操作"><button type="button" data-card-action="play" aria-label="播放 ${esc(name)}" title="播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button><button type="button" data-card-action="pause" aria-label="暂停 ${esc(name)}" title="暂停" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button><button type="button" data-card-action="more" aria-label="更多 ${esc(name)} 操作" title="更多操作">⋯</button></div>`;
-      return `<div class="card" data-id="${esc(t.id)}" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(name)}，${esc(t.zh)}${esc(note)}"><div class="art"><img src="${esc(coverFor(t))}" alt="${esc(t.release)}" loading="lazy" decoding="async"><div class="card-actions" aria-label="歌曲操作"><button type="button" data-card-action="play" title="播放" aria-label="播放 ${esc(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button><button type="button" data-card-action="pause" title="暂停" aria-label="暂停 ${esc(name)}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button><button type="button" data-card-action="add" title="加入播放列表" aria-label="将 ${esc(name)} 加入播放列表"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v2H5zm0 4h14v2H5zm0 4h14v2H5z"/></svg></button></div></div><strong title="${esc(name)}">${esc(name)}</strong><small title="${esc(t.zh)}${esc(note)}">${esc(t.zh)}${versionLabel ? ` · ${versionLabel}` : ''}</small>${melonLabel}${youtubeLabel}${mobileActions}</div>`;
+      return `<div class="card" data-id="${esc(t.id)}" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(name)}，${esc(t.zh)}${esc(note)}"><div class="art"><img src="${esc(coverPreviewFor(t))}" data-orig="${esc(coverFor(t))}" alt="${esc(t.release)}" loading="lazy" decoding="async"><div class="card-actions" aria-label="歌曲操作"><button type="button" data-card-action="play" title="播放" aria-label="播放 ${esc(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg></button><button type="button" data-card-action="pause" title="暂停" aria-label="暂停 ${esc(name)}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button><button type="button" data-card-action="add" title="加入播放列表" aria-label="将 ${esc(name)} 加入播放列表"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v2H5zm0 4h14v2H5zm0 4h14v2H5z"/></svg></button></div></div><strong title="${esc(name)}">${esc(name)}</strong><small title="${esc(t.zh)}${esc(note)}">${esc(t.zh)}${versionLabel ? ` · ${versionLabel}` : ''}</small>${melonLabel}${youtubeLabel}${mobileActions}</div>`;
     }).join('');
   }
   $('#grid').querySelectorAll('.card').forEach(card => {
@@ -169,7 +170,10 @@ choose = async function (index, userAction = true) {
   $('.mini').classList.remove('hidden');
   if (librarySelectedId === t.id) { render(); renderQueue(); return; }
   librarySelectedId = t.id;
-  for (const cover of [$('#cover'), $('#minicover')]) if (cover.getAttribute('src') !== coverFor(t)) cover.src = coverFor(t);
+  const bigCover = $('#cover'), miniCoverEl = $('#minicover');
+  if (bigCover.getAttribute('src') !== coverFor(t)) bigCover.src = coverFor(t);
+  miniCoverEl.dataset.orig = coverFor(t); delete miniCoverEl.dataset.fellBack;
+  if (miniCoverEl.getAttribute('src') !== coverPreviewFor(t)) miniCoverEl.src = coverPreviewFor(t);
   $('#title').textContent = t.displayTitle || t.originalTitle || t.title;
   $('#subtitle').textContent = t.zh;
   $('#subtitle').title = t.zh || '';

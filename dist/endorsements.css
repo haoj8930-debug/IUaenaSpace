@@ -41,3 +41,13 @@ h1 { margin: 0 0 20px; font-size: clamp(31px, 5vw, 46px); font-weight: 550; }
 #viewer img { display: block; max-width: 100%; max-height: 75dvh; margin: auto; object-fit: contain; }
 #picture-caption { margin: 8px 0 0; text-align: center; }
 @media (max-width: 560px) { .photo img { height: 170px; } }
+
+.card-tile { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding: 0; overflow: hidden; min-height: 0; }
+.card-media { display: block; width: 100%; overflow: hidden; background: var(--media); }
+.card-media.aspect-4-5 { aspect-ratio: 4/5; }
+.card-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card-label { display: grid; gap: 4px; padding: 10px 12px 12px; }
+.card-label .campaign-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; line-height: 1.4; }
+.card-label small { color: var(--muted); min-height: 1.4em; }
+@media (max-width: 560px) { .card-label { padding: 8px 9px 10px; } .card-label .campaign-name { font-size: 13px; } }
+

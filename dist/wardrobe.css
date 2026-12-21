@@ -3,4 +3,7 @@
 .gallery figure{margin:0}
 .show{overflow:hidden}.show-head{padding:16px}.show-head strong,.show-head small{display:block}.show-head small{margin-top:5px;color:#817580}.show-photos{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:0 16px 16px;-webkit-overflow-scrolling:touch}.show-photos figure{flex:0 0 min(78%,270px);margin:0;scroll-snap-align:start}.show-photos img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:7px}.show-photos figcaption{padding-top:6px;color:#817580;font-size:11px;line-height:1.4}.show-photos .show-empty{width:100%;margin:0;padding:18px 0;border-top:1px solid #ded6df;color:#817580;font-size:13px}body:not(.theme-light) .show-head small,body:not(.theme-light) .show-photos figcaption,body:not(.theme-light) .show-photos .show-empty{color:#bcb1be}body:not(.theme-light) .show-photos .show-empty{border-color:#5a535e}
 
-.show-photos img{aspect-ratio:3/4!important;object-fit:contain!important;background:var(--card,#eee)}
+.show-photos figure{overflow:hidden;border-radius:7px}.show-photos img{width:100%;height:100%;aspect-ratio:3/4!important;object-fit:cover!important;object-position:center 20%}.gallery img{object-fit:cover}
+
+/* batch53: all wardrobe images cover-fill 3/4, no white borders (portrait too) */
+.show-photos img.portrait{aspect-ratio:3/4!important;height:100%!important;object-fit:cover!important;object-position:center 20%}

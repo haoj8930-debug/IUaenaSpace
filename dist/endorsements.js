@@ -39,8 +39,9 @@
     return [states[row.status], row.endedAt].filter(Boolean).join(' · ');
   }
 
-  function preview(src, text) {
+  function preview(src, text, orig) {
     const image = createElement('img');
+    image.onerror = () => { image.onerror = null; if (orig && image.src !== new URL(orig, location.href).href) image.src = orig; };
     image.src = src;
     image.alt = text;
     image.loading = 'lazy';
@@ -49,12 +50,18 @@
   }
 
   function campaignCard(row) {
-    const link = createElement('a', null, 'campaign');
+    const link = createElement('a', null, 'campaign card-tile');
     link.href = '#' + row.id;
-    link.append(createElement('span', row.name, 'campaign-name'));
-    const arrow = createElement('span', '›', 'campaign-arrow');
-    arrow.setAttribute('aria-hidden', 'true');
-    link.append(arrow);
+    const src = row.cardPreview || row.cardImage || row.image || row.photos?.[0]?.image;
+    if (src) {
+      const media = createElement('span', null, 'card-media aspect-4-5');
+      const img = preview(src, row.name, row.cardImage || row.image || row.photos?.[0]?.image);
+      media.append(img); link.append(media);
+    }
+    const label = createElement('span', null, 'card-label');
+    label.append(createElement('span', row.name, 'campaign-name'));
+    if (row.year) label.append(createElement('small', row.year));
+    link.append(label);
     return link;
   }
 
@@ -80,7 +87,7 @@
     const zoom = createElement('button');
     zoom.type = 'button';
     zoom.setAttribute('aria-label', '放大查看 ' + photo.caption);
-    zoom.append(preview(photo.image, photo.caption));
+    zoom.append(preview(photo.preview || photo.image, photo.caption, photo.image));
     zoom.onclick = () => { selectPhoto(index); viewer.showModal(); };
     const label = createElement('figcaption', photo.caption);
     if (photo.source) label.append(document.createElement('br'), sourceLink('图片出处', photo.source));
@@ -130,7 +137,7 @@
   }
 
   status.textContent = '正在加载代言档案…';
-  fetch('./data/endorsements.json?v=20261120-gallery-1').then(response => {
+  fetch('./data/endorsements.json?v=20261220-batch70').then(response => {
     if (!response.ok) throw new Error('Could not load campaign data');
     return response.json();
   }).then(rows => {

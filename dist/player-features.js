@@ -18,7 +18,7 @@
     value.plays = Math.max(0, Number(value.plays) || 0);
     value.tracks = value.tracks && typeof value.tracks === 'object' ? value.tracks : {};
   }
-  let activePlaylist = '', activeConcert = '';
+  let activePlaylist = '', activeConcert = '', concertYear = '';
   let calendarMonth = new Date(); calendarMonth.setDate(1); calendarMonth.setHours(0, 0, 0, 0);
   let calendarDay = '';
   const settings = { size: 20, translation: true, offset: 0, blur: 0.8, transition: 'gapless', ...state.settings };
@@ -31,7 +31,7 @@
   const mini = $('.mini');
   const bubble = document.createElement('div');
   bubble.className = 'player-bubble';
-  bubble.innerHTML = '<button type="button" class="bubble-expand" aria-label="显示播放控制" aria-expanded="false"><img alt="当前歌曲封面"></button><span class="bubble-controls" hidden><button type="button" class="bubble-status" aria-label="播放">▶</button><button type="button" class="bubble-close" aria-label="关闭小球">×</button></span>';
+  bubble.innerHTML = '<button type="button" class="bubble-expand" aria-label="显示播放控制" aria-expanded="false"><img alt="当前歌曲封面"></button><span class="bubble-controls" hidden><button type="button" class="bubble-status" aria-label="播放"></button><button type="button" class="bubble-close" aria-label="关闭小球">×</button></span>';
   document.body.append(bubble);
   const miniCover = document.createElement('button');
   miniCover.type = 'button'; miniCover.className = 'mini-cover-toggle'; miniCover.setAttribute('aria-label', '点击封面收起播放器');
@@ -71,8 +71,11 @@
   personalPanel.className = 'personal-library hidden'; $('#grid').before(personalPanel);
   const tabs = $('.tabs');
   for (const [tab, label] of [['playlists', '歌单'], ['concerts', '演唱会'], ['stats', '统计']]) {
-    const button = document.createElement('button'); button.type = 'button'; button.dataset.tab = tab; button.textContent = label;
-    tabs.append(button);
+    let button = tabs.querySelector(`[data-tab="${tab}"]`);
+    if (!button) {
+      button = document.createElement('button'); button.type = 'button'; button.dataset.tab = tab; button.textContent = label;
+      tabs.append(button);
+    }
     button.onclick = () => {
       mode = tab; query = ''; $('#searchInput').value = ''; activePlaylist = ''; activeConcert = ''; libraryRows = 4;
       tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === button));
@@ -164,7 +167,7 @@
     const id = `concert-${set.dir}-${file}`;
     let track = tracks.find(item => item.id === id);
     if (!track) {
-      track = { ...base, id, cover: concert.cover, release: `${set.label} · 现场版`, category: '演唱会', concertVariant: file === 'holssi-rock' ? 'rock' : (song[0].includes('（Bonus）') ? 'bonus' : ''), concertLabel: `${set.label}${file === 'holssi-rock' ? ' · Rock' : ''}`, chantReferenceId: base.id };
+      track = { ...base, id, cover: concert.cover, coverPreview: concert.coverPreview, release: `${set.label} · 现场版`, category: '演唱会', concertVariant: file === 'holssi-rock' ? 'rock' : (song[0].includes('（Bonus）') ? 'bonus' : ''), concertLabel: `${set.label}${file === 'holssi-rock' ? ' · Rock' : ''}`, chantReferenceId: base.id };
       const alignment = window.UAENA_LIVE_LYRIC_TIMINGS?.[id];
       const lyric = window.IU_LOCAL_LYRICS?.[alignment?.reference || base.id];
       if (alignment?.reference) track.chantReferenceId = alignment.reference;
@@ -226,7 +229,7 @@
       const level = seconds <= 0 ? 0 : Math.max(1, Math.min(4, Math.ceil(seconds / maxSeconds * 4)));
       cells.push(`<button type="button" data-calendar-day="${key}" data-level="${level}" class="${key === calendarDay ? 'is-selected' : ''}${key === today ? ' is-today' : ''}" aria-label="${month + 1}月${date}日，${shortTime(seconds)}"><span>${date}</span></button>`);
     }
-    return `<section class="listening-calendar"><div class="calendar-heading"><div><small>LISTENING CALENDAR</small><h3>${year} 年 ${month + 1} 月</h3></div><div>${button('‹', 'data-calendar-move="-1" aria-label="上个月"')}${button('今天', 'data-calendar-today')}${button('›', 'data-calendar-move="1" aria-label="下个月"')}</div></div><div class="calendar-summary"><span>连续听歌 <strong>${listeningStreak()} 天</strong></span><span>本月最常听 <strong>${favorite ? esc(titleFor(favorite)) : '暂无'}</strong></span></div><div class="calendar-week"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div><div class="calendar-grid">${cells.join('')}</div><div class="calendar-detail"><h4>${Number(calendarDay.slice(5, 7))} 月 ${Number(calendarDay.slice(8, 10))} 日</h4><p>${shortTime(selectedDay.seconds)} · ${Math.round(Number(selectedDay.plays) || 0)} 次播放</p>${selectedTracks.slice(0, 5).map(item => `<button type="button" data-personal-play="${esc(item.track.id)}"><img src="${esc(coverFor(item.track))}" alt=""><span><strong>${esc(titleFor(item.track))}</strong><small>${shortTime(item.seconds)} · ${item.plays} 次</small></span></button>`).join('') || '<p class="feature-note">这一天还没有听歌记录。</p>'}</div></section>`;
+    return `<section class="listening-calendar"><div class="calendar-heading"><div><small>LISTENING CALENDAR</small><h3>${year} 年 ${month + 1} 月</h3></div><div>${button('‹', 'data-calendar-move="-1" aria-label="上个月"')}${button('今天', 'data-calendar-today')}${button('›', 'data-calendar-move="1" aria-label="下个月"')}</div></div><div class="calendar-summary"><span>连续听歌 <strong>${listeningStreak()} 天</strong></span><span>本月最常听 <strong>${favorite ? esc(titleFor(favorite)) : '暂无'}</strong></span></div><div class="calendar-week"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div><div class="calendar-grid">${cells.join('')}</div><div class="calendar-detail"><h4>${Number(calendarDay.slice(5, 7))} 月 ${Number(calendarDay.slice(8, 10))} 日</h4><p>${shortTime(selectedDay.seconds)} · ${Math.round(Number(selectedDay.plays) || 0)} 次播放</p>${selectedTracks.slice(0, 5).map(item => `<button type="button" data-personal-play="${esc(item.track.id)}"><img src="${esc(coverPreviewFor(item.track))}" data-orig="${esc(coverFor(item.track))}" alt=""><span><strong>${esc(titleFor(item.track))}</strong><small>${shortTime(item.seconds)} · ${item.plays} 次</small></span></button>`).join('') || '<p class="feature-note">这一天还没有听歌记录。</p>'}</div></section>`;
   }
   const oldRender = render;
   render = function () {
@@ -246,24 +249,26 @@
     $('#shelf').classList.add('hidden'); subShelf.classList.add('hidden'); more.classList.add('hidden'); $('#empty').classList.add('hidden');
     const p = playlists.find(p => p.id === activePlaylist);
     if (mode === 'concerts') {
-      const concerts = (window.UAENA_CONCERT_SETLISTS || []).map(resolvedConcert).sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
+      const concerts = (window.UAENA_CONCERT_SETLISTS || []).map(resolvedConcert).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
       const concert = concerts.find(item => item.id === activeConcert);
       if (!concert) {
-        const matches = concerts.filter(item => `${item.title} ${item.subtitle} ${item.date}`.toLowerCase().includes(query));
+        const years = [...new Set(concerts.map(item => String(item.date || '').slice(0, 4)).filter(Boolean))].sort().reverse();
+        const matches = concerts.filter(item => (!concertYear || String(item.date || '').startsWith(concertYear)) && `${item.title} ${item.subtitle} ${item.date}`.toLowerCase().includes(query));
         visibleTrackIds = []; $('#count').textContent = `${matches.length} 套曲序`;
-        personalPanel.innerHTML = `<div class="feature-toolbar"><h2>演唱会歌单</h2></div><div class="concert-grid">${matches.map(item => { const available = item.songs.filter(song => song.track).length; return `<button type="button" class="concert-card" data-open-concert="${esc(item.id)}"><img src="${esc(item.cover)}" alt=""><span><small>${esc(item.date)} · ${esc(item.subtitle)}</small><strong>${esc(item.title)}</strong><em>${item.songs.length} 首</em></span></button>`; }).join('')}</div>`;
+        const yearChips = `<div class="concert-year-chips" role="group" aria-label="按年份筛选演唱会">${['', ...years].map(y => `<button type="button" class="concert-year-chip${y === concertYear ? ' is-active' : ''}" data-concert-year="${y}" aria-pressed="${y === concertYear}">${y || '全部'} ${y ? concerts.filter(item => String(item.date || '').startsWith(y)).length : concerts.length}</button>`).join('')}</div>`;
+        personalPanel.innerHTML = `<div class="feature-toolbar"><h2>演唱会歌单</h2></div>${yearChips}<div class="concert-grid">${matches.map(item => { const available = item.songs.filter(song => song.track).length; return `<button type="button" class="concert-card" data-open-concert="${esc(item.id)}"><img src="${esc(item.coverPreview || item.cover)}" data-orig="${esc(item.cover)}" alt=""><span><small>${esc(item.date)} · ${esc(item.subtitle)}</small><strong>${esc(item.title)}</strong><em>${item.songs.length} 首</em></span></button>`; }).join('')}</div>`;
         return;
       }
       const availableIds = concert.songs.filter(song => song.track).map(song => song.track.id);
       visibleTrackIds = availableIds; $('#count').textContent = `${availableIds.length} / ${concert.songs.length} 首可播放`;
-      personalPanel.innerHTML = `<div class="feature-toolbar"><button type="button" data-concert-back>← 演唱会</button><h2>${esc(concert.title)}</h2>${concert.id === 'the-winning-seoul-2024-09-22' ? '' : `<a class="concert-source" href="${esc(concert.source)}" target="_blank" rel="noopener noreferrer">曲序来源</a>`}</div><div class="concert-hero"><img src="${esc(concert.cover)}" alt=""><div><small>${esc(concert.date)} · ${esc(concert.subtitle)}</small><button type="button" data-concert-play-all>从头播放</button></div></div><ol class="concert-setlist">${concert.songs.map(song => `<li class="${song.track ? '' : 'is-missing'}"><span>${song.index + 1}</span>${song.track ? `<img class="concert-track-cover" src="${esc(coverFor(song.track))}" alt="">` : '<span class="concert-track-cover is-missing-cover" aria-hidden="true"></span>'}<button type="button" ${song.track ? `data-personal-play="${esc(song.track.id)}"` : 'disabled'}><strong>${esc(song.title)}</strong><small>${song.track ? esc(song.note || song.track.zh || song.track.release || 'IU') : ''}</small></button></li>`).join('')}</ol>`;
+      personalPanel.innerHTML = `<div class="feature-toolbar"><button type="button" data-concert-back>← 演唱会</button><h2>${esc(concert.title)}</h2>${concert.id === 'the-winning-seoul-2024-09-22' ? '' : `<a class="concert-source" href="${esc(concert.source)}" target="_blank" rel="noopener noreferrer">曲序来源</a>`}</div><div class="concert-hero"><img src="${esc(concert.cover)}" alt=""><div><small>${esc(concert.date)} · ${esc(concert.subtitle)}</small><button type="button" data-concert-play-all>从头播放</button></div></div><ol class="concert-setlist">${concert.songs.map(song => `<li class="${song.track ? '' : 'is-missing'}"><span>${song.index + 1}</span>${song.track ? `<img class="concert-track-cover" src="${esc(coverPreviewFor(song.track))}" data-orig="${esc(coverFor(song.track))}" alt="">` : '<span class="concert-track-cover is-missing-cover" aria-hidden="true"></span>'}<button type="button" ${song.track ? `data-personal-play="${esc(song.track.id)}"` : 'disabled'}><strong>${esc(song.title)}</strong><small>${song.track ? esc(song.note || song.track.zh || song.track.release || 'IU') : ''}</small></button></li>`).join('')}</ol>`;
       return;
     }
     if (mode === 'stats') {
       const top = Object.entries(stats.tracks).map(([id, item]) => ({ track: tracks.find(t => t.id === id), seconds: Math.max(0, Number(item?.seconds) || 0), plays: Math.max(0, Number(item?.plays) || 0) })).filter(item => item.track && item.seconds > 0).sort((a, b) => b.seconds - a.seconds).slice(0, 10);
       const time = shortTime;
       visibleTrackIds = top.map(item => item.track.id); $('#count').textContent = '本机记录';
-      personalPanel.innerHTML = `<div class="feature-toolbar"><h2>听歌统计</h2>${button('清空统计', 'data-clear-stats')}</div><p class="feature-note">只保存在当前浏览器，不会上传听歌记录；日历从本次更新后开始记录。</p><div class="listening-stats"><article><small>累计听歌</small><strong>${time(stats.totalSeconds)}</strong></article><article><small>播放次数</small><strong>${Math.round(stats.plays)}</strong></article><article><small>听过歌曲</small><strong>${top.length ? Object.keys(stats.tracks).filter(id => stats.tracks[id]?.seconds > 0).length : 0}</strong></article></div>${renderCalendar()}<div class="stats-ranking"><h3>最常听</h3><div class="stats-ranking-grid">${top.map((item, index) => `<button type="button" data-personal-play="${esc(item.track.id)}"><span>${index + 1}</span><img src="${esc(coverFor(item.track))}" alt=""><span><strong>${esc(titleFor(item.track))}</strong><small>${time(item.seconds)} · ${item.plays} 次</small></span></button>`).join('') || '<p class="feature-note">播放歌曲后，这里会出现你的听歌排行。</p>'}</div></div>`;
+      personalPanel.innerHTML = `<div class="feature-toolbar"><h2>听歌统计</h2>${button('清空统计', 'data-clear-stats')}</div><p class="feature-note">只保存在当前浏览器，不会上传听歌记录；日历从本次更新后开始记录。</p><div class="listening-stats"><article><small>累计听歌</small><strong>${time(stats.totalSeconds)}</strong></article><article><small>播放次数</small><strong>${Math.round(stats.plays)}</strong></article><article><small>听过歌曲</small><strong>${top.length ? Object.keys(stats.tracks).filter(id => stats.tracks[id]?.seconds > 0).length : 0}</strong></article></div>${renderCalendar()}<div class="stats-ranking"><h3>最常听</h3><div class="stats-ranking-grid">${top.map((item, index) => `<button type="button" data-personal-play="${esc(item.track.id)}"><span>${index + 1}</span><img src="${esc(coverPreviewFor(item.track))}" data-orig="${esc(coverFor(item.track))}" alt=""><span><strong>${esc(titleFor(item.track))}</strong><small>${time(item.seconds)} · ${item.plays} 次</small></span></button>`).join('') || '<p class="feature-note">播放歌曲后，这里会出现你的听歌排行。</p>'}</div></div>`;
       return;
     }
     const ids = mode === 'recent' ? recent : p?.ids || [];
@@ -272,14 +277,15 @@
     if (mode === 'playlists' && !p) {
       const matches = playlists.filter(p => p.name.toLowerCase().includes(query));
       $('#count').textContent = `${matches.length} 个歌单`;
-      personalPanel.innerHTML = `<div class="feature-toolbar">${button('＋ 新建歌单', 'data-create')}</div><p class="feature-note">你的歌单保存在本浏览器。</p><div class="playlist-grid">${matches.map(p => button(`<img src="${esc(coverFor(tracks.find(t => t.id === p.ids[0]) || tracks[0]))}" alt=""><strong>${esc(p.name)}</strong><small>${p.ids.length} 首</small>`, `data-open-playlist="${esc(p.id)}"`)).join('')}</div>${matches.length ? '' : '<p class="feature-note">没有匹配的歌单。新建一个歌单，把喜欢的 IU 歌曲放在一起。</p>'}`;
+      personalPanel.innerHTML = `<div class="feature-toolbar">${button('＋ 新建歌单', 'data-create')}</div><p class="feature-note">你的歌单保存在本浏览器。</p><div class="playlist-grid">${matches.map(p => button(`<img src="${esc(coverPreviewFor(tracks.find(t => t.id === p.ids[0]) || tracks[0]))}" data-orig="${esc(coverFor(tracks.find(t => t.id === p.ids[0]) || tracks[0]))}" alt=""><strong>${esc(p.name)}</strong><small>${p.ids.length} 首</small>`, `data-open-playlist="${esc(p.id)}"`)).join('')}</div>${matches.length ? '' : '<p class="feature-note">没有匹配的歌单。新建一个歌单，把喜欢的 IU 歌曲放在一起。</p>'}`;
       return;
     }
-    personalPanel.innerHTML = `<div class="feature-toolbar">${p ? button('← 歌单', 'data-back') : ''}<h2>${esc(p?.name || '最近播放')}</h2>${p ? button('改名', 'data-rename') + button('删除', 'data-delete') : button('清空记录', 'data-clear-recent')}</div><div class="feature-toolbar">${button('播放全部', 'data-play-all')}${button('随机播放', 'data-shuffle-all')}</div><div class="personal-songs">${visible.map(t => `<div class="personal-song"><button type="button" data-personal-play="${esc(t.id)}"><img src="${esc(coverFor(t))}" alt=""><span><strong>${esc(titleFor(t))}</strong><small>${esc(t.zh || t.release)}</small></span></button>${button('＋', `data-song-add="${esc(t.id)}" aria-label="歌曲操作"`)}${p ? button('↑', `data-song-up="${esc(t.id)}" aria-label="向前移动"`) + button('↓', `data-song-down="${esc(t.id)}" aria-label="向后移动"`) + button('×', `data-song-remove="${esc(t.id)}" aria-label="从歌单移除"`) : ''}</div>`).join('')}</div>${visible.length ? '' : '<p class="feature-note">还没有歌曲。双击歌曲卡片，选择列表图标即可加入歌单。</p>'}`;
+    personalPanel.innerHTML = `<div class="feature-toolbar">${p ? button('← 歌单', 'data-back') : ''}<h2>${esc(p?.name || '最近播放')}</h2>${p ? button('改名', 'data-rename') + button('删除', 'data-delete') : button('清空记录', 'data-clear-recent')}</div><div class="feature-toolbar">${button('播放全部', 'data-play-all')}${button('随机播放', 'data-shuffle-all')}</div><div class="personal-songs">${visible.map(t => `<div class="personal-song"><button type="button" data-personal-play="${esc(t.id)}"><img src="${esc(coverPreviewFor(t))}" data-orig="${esc(coverFor(t))}" alt=""><span><strong>${esc(titleFor(t))}</strong><small>${esc(t.zh || t.release)}</small></span></button>${button('＋', `data-song-add="${esc(t.id)}" aria-label="歌曲操作"`)}${p ? button('↑', `data-song-up="${esc(t.id)}" aria-label="向前移动"`) + button('↓', `data-song-down="${esc(t.id)}" aria-label="向后移动"`) + button('×', `data-song-remove="${esc(t.id)}" aria-label="从歌单移除"`) : ''}</div>`).join('')}</div>${visible.length ? '' : '<p class="feature-note">还没有歌曲。双击歌曲卡片，选择列表图标即可加入歌单。</p>'}`;
   };
   personalPanel.onclick = async e => {
     const b = e.target.closest('button'); if (!b) return;
     const p = playlists.find(p => p.id === activePlaylist);
+    if (b.dataset.concertYear !== undefined) { concertYear = b.dataset.concertYear; render(); return; }
     if (b.dataset.openConcert) { activeConcert = b.dataset.openConcert; render(); return; }
     if (b.hasAttribute('data-concert-back')) { activeConcert = ''; render(); return; }
     if (b.hasAttribute('data-concert-play-all')) {
@@ -447,7 +453,7 @@
     collectListeningTime(!playing);
     oldPlaying(playing); bubble.classList.toggle('is-playing', playing);
     const label = playing ? '暂停' : '播放';
-    bubble.querySelector('.bubble-status').textContent = playing ? 'Ⅱ' : '▶';
+    bubble.querySelector('.bubble-status').innerHTML = playing ? '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>' : '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .8.9 1.3 1.6.9l10-6.5c.6-.4.6-1.4 0-1.8l-10-6.5C8.9 4.2 8 4.7 8 5.5z"/></svg>';
     bubble.querySelector('.bubble-status').setAttribute('aria-label', label);
     coverControls.querySelector('.lyric-cover-play').setAttribute('aria-label', label);
     coverControls.querySelector('.lyric-cover-status').textContent = playing ? 'Ⅱ' : '▶'; lyricTransport.textContent = playing ? '❚❚' : '▶'; lyricTransport.setAttribute('aria-label', label); lyricTransport.title = label;
@@ -505,7 +511,7 @@
     if (nextPreloader.src !== absolute) { nextPreloader.src = source; nextPreloader.load(); }
   }
   const oldChoose = choose;
-  choose = async function (...args) { await oldChoose(...args); bubble.querySelector('img').src = coverFor(tracks[selected]); bubble.title = `${titleFor(tracks[selected])} · 展开播放器`; syncProgress(); preloadNextTrack().catch(() => {}); };
+  choose = async function (...args) { await oldChoose(...args); const bubbleImg = bubble.querySelector('img'); bubbleImg.dataset.orig = coverFor(tracks[selected]); delete bubbleImg.dataset.fellBack; bubbleImg.src = coverPreviewFor(tracks[selected]); bubble.title = `${titleFor(tracks[selected])} · 展开播放器`; syncProgress(); preloadNextTrack().catch(() => {}); };
   const oldProgress = syncProgress;
   let transitionToken = 0, crossfadeAudio = null;
   const fadeSeconds = () => settings.transition.startsWith('fade-') ? Number(settings.transition.slice(5)) || 0 : 0;
@@ -593,7 +599,7 @@
   bubble.addEventListener('pointerup', endDrag); bubble.addEventListener('pointercancel', endDrag);
   bubble.onclick = e => { if (suppressClick) { suppressClick = false; return; } if (e.target.closest('.bubble-status')) { e.stopPropagation(); playCurrent(); return; } if (e.target.closest('.bubble-close')) { e.stopPropagation(); bubble.hidden = true; bubble.querySelector('.bubble-controls').hidden = true; bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false'); return; } const controls = bubble.querySelector('.bubble-controls'); controls.hidden = !controls.hidden; bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', String(!controls.hidden)); };
   bubble.oncontextmenu = e => e.preventDefault(); bubble.ondragstart = e => e.preventDefault();
-  function resizeBubble() { const view = bubble.ownerDocument.defaultView; positionBubble(bubble.dataset.side === 'left' ? 0 : view.innerWidth, parseFloat(bubble.style.top) || Number(state.bubbleY) || view.innerHeight - 180); }
+  function resizeBubble() { const view = bubble.ownerDocument.defaultView; positionBubble(bubble.dataset.side === 'left' ? 0 : view.innerWidth, parseFloat(bubble.style.top) || Number(state.bubbleY) || view.innerHeight / 2 - 26); }
   bubble.dataset.side = state.bubbleSide || 'right'; resizeBubble(); window.addEventListener('resize', resizeBubble);
   window.UAENA_PLAYER = {
     lyricOffset: () => settings.offset,
@@ -616,13 +622,13 @@
         controls.hidden = true;
         bubble.querySelector('.bubble-expand').setAttribute('aria-expanded', 'false');
         if (view === 'music') { visitedMusic = true; setCollapsed(false); }
-        else if (visitedMusic) setCollapsed(true);
-        else bubble.hidden = true;
+        else if (visitedMusic || (currentAudio && !currentAudio.paused)) setCollapsed(true);
+        else { bubble.hidden = true; mini.classList.add('player-collapsed'); }
       };
       new MutationObserver(syncView).observe(target.body, { attributes: true, attributeFilter: ['data-active-view'] });
       syncView(); syncLyricsVisibility();
     }
   };
-  applySettings(); setPlaybackModeUi(); renderQueue(); setCollapsed(parent === window ? false : collapsed); bubble.querySelector('img').src = coverFor(tracks[selected]); setPlayingUi(Boolean(currentAudio && !currentAudio.paused));
+  applySettings(); setPlaybackModeUi(); renderQueue(); setCollapsed(parent === window ? false : collapsed); const bubbleImg = bubble.querySelector('img'); bubbleImg.dataset.orig = coverFor(tracks[selected]); delete bubbleImg.dataset.fellBack; bubbleImg.src = coverPreviewFor(tracks[selected]); setPlayingUi(Boolean(currentAudio && !currentAudio.paused));
   if (parent !== window) parent.postMessage({ type: 'uaena-player-ready' }, location.origin);
 })();

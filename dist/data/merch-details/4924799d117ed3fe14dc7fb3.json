@@ -1,0 +1,22 @@
+{
+ "id": "hereh-seoul-ticket",
+ "title": "HEREH 首尔 · 提前取票票夹",
+ "year": "2024",
+ "summary": "首尔场提前领取门票的赠品。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/march-1.webp",
+   "caption": "左下角为提前取票票夹",
+   "type": "现场实物",
+   "source": "https://iuedelweiss.tistory.com/412",
+   "preview": "assets/previews/merch-archive/march-1.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "查看现场记录",
+   "url": "https://iuedelweiss.tistory.com/412"
+  }
+ ],
+ "cardImage": "assets/merch-archive/march-1.webp"
+}
