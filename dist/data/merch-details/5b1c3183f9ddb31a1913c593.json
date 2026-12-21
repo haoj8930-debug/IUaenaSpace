@@ -2,18 +2,55 @@
  "id": "album-unknown-person",
  "title": "Unknown Person",
  "year": "2027",
- "summary": "IU 正规六辑《Unknown Person》，2027-01-04 18:00 KST 发布。Track List 已于 2026-12-21 00:00 KST 公布，单主打 Good girl recipe，12 首全词 IU。预售版本、配置与价格以 EDAM 官方预售公告为准，公布后补齐。",
- "photos": [],
- "links": [
+ "summary": "IU 正规六辑《Unknown Person》，2027-01-04 18:00 KST 数字发行、01-05 实体发行。预售已于 2026-12-21 12:00 KST 开启，Main / White / Black 三版。单主打 Good girl recipe，12 首全词 IU，三版 CD 另含 CD ONLY 隐藏曲 13. stranger (Demo ver.)。",
+ "photos": [
   {
-   "title": "EDAM 官方日程（预售公告）",
-   "url": "https://www.facebook.com/iu.loen/posts/pfbid02ETkpHjQc917xKu1ARsXB8nfspt3bbRq4XJJj9QRJn7HvQjAB6ZiM7MKS9BLESkzel"
+   "image": "assets/merch-archive/unknown-person-main-config.jpg",
+   "caption": "Main Ver. 官方配置图",
+   "type": "官方概念与详情",
+   "source": "https://www.ktown4u.com/iteminfo?goods_no=173754"
+  },
+  {
+   "image": "assets/merch-archive/unknown-person-white-config.jpg",
+   "caption": "White Ver. 官方配置图",
+   "type": "官方概念与详情",
+   "source": "https://www.ktown4u.com/iteminfo?goods_no=173756"
+  },
+  {
+   "image": "assets/merch-archive/unknown-person-black-config.jpg",
+   "caption": "Black Ver. 官方配置图",
+   "type": "官方概念与详情",
+   "source": "https://www.ktown4u.com/iteminfo?goods_no=173757"
   }
  ],
+ "links": [
+  {
+   "title": "Berriz 官方预售公告",
+   "url": "https://berriz.in/ko/iu/notice/3024/"
+  },
+  {
+   "title": "Ktown4u Main Ver.",
+   "url": "https://www.ktown4u.com/iteminfo?goods_no=173754"
+  },
+  {
+   "title": "Ktown4u White Ver.",
+   "url": "https://www.ktown4u.com/iteminfo?goods_no=173756"
+  },
+  {
+   "title": "Ktown4u Black Ver.",
+   "url": "https://www.ktown4u.com/iteminfo?goods_no=173757"
+  }
+ ],
+ "cardImage": "assets/merch-archive/unknown-person-main-config.jpg",
  "details": {
-  "发售日期": "2027-01-04 18:00 KST",
+  "发售日期": "数字 2027-01-04 18:00 KST / 实体 2027-01-05",
+  "预售": "2026-12-21 12:00 KST 起（Berriz 公告 3024）",
   "发行厂牌": "EDAM Entertainment",
-  "曲目": "01 White Blackberry / 02 Good girl recipe (TITLE) / 03 B-movie / 04 문제아에게 / 05 Dear my crazy soulmate / 06 스테레오 클럽 / 07 릴스 테니스 / 08 이 별로부터 / 09 stranger / 10 페르세우스 / 11 문간에 선 슬픔 / 12 모노레일",
-  "官方价格": "未公布（预售公告发布后补版本、配置与韩元价+人民币换算）"
+  "版本": "Main Ver. / White Ver. / Black Ver. 三版",
+  "Main Ver. 配置": "Slide Outbox、感温变色写真书 96p、CD Sleeve+CD-R、信封、Fitting 贴纸、Film Mount 卡 2 种、Lenticular 磁铁、Film 书签、海报、普通小卡 5 种整套、预售小卡 4 种随机 2 种",
+  "White Ver. 配置": "塑料外盒+活页夹、Photo 51P+Diary 87P、PVC 内页、CD-R、人像明信片 2 种整套、透明书签 3 种、Logo 贴纸 12 种、纸胶带、普通小卡 3 种整套、预售小卡 3 种随机 1 种",
+  "Black Ver. 配置": "塑料外盒+活页夹、Photo 51P+Diary 87P、PVC 内页、CD-R、人像明信片 2 种整套、Title 贴纸 12 种、纸胶带、普通小卡 3 种整套、预售小卡 3 种随机 1 种（无透明书签与 Logo 贴纸）",
+  "曲目": "01 White Blackberry / 02 Good girl recipe (TITLE) / 03 B-movie / 04 문제아에게 / 05 Dear my crazy soulmate / 06 스테레오 클럽 / 07 릴스 테니스 / 08 이 별로부터 / 09 stranger / 10 페르세우스 / 11 문간에 선 슬픔 / 12 모노레일 / 13 stranger (Demo ver.)（CD ONLY）",
+  "官方价格": "Main Ver. ₩23,800（约 ¥119）；White / Black Ver. ₩25,200（约 ¥126）"
  }
 }
