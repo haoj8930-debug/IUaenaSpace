@@ -10518,7 +10518,7 @@
      "销售渠道": "Melon Ticket预购、仅所选场次现场MD处领取，每场每人限10个",
      "制造商": "（주）로엔엔터테인먼트（LOEN）",
      "资料来源": "https://ticket.melon.com/performance/index.htm?prodId=201050；现站配置清单（LOEN/FAVE 官方全图转录；Melon Ticket 应援棒页 https://ticket.melon.com/performance/index.htm?prodId=201050 ）；材质未找到官方标注，留空；现站 photos Melon Ticket 官方详情图 batch6/palette-2017-detail-201050.jpg（prodId 201050）本地看图转录：ABS, PC, 스텐레스 / 크기 220 X 67 mm；官方 MD 全图 palette-2017-1.webp 仅品名/价格，无其他材质尺寸",
-     "官方价格": "8类合计（每类1件）167,000韩元",
+     "官方价格": "8类合计（每类1件）187,000韩元",
      "购买方式": "现场官方MD摊位购买；应援棒另有Melon Ticket预购、所选场次现场领取（每场每人限10个）",
      "规格": "8类：官方应援棒 Ver.1（220×67mm，RGBW 4W、2.4GHz 无线控制、AAA 电池 3EA 另购）、挂绳钥匙扣4种、手工花书签、半透明相框2种、方块便利贴2种、移动电源、连帽衫、棒球帽（其余各件尺寸/容量未在官方全图及 Melon 详情图中找到）",
      "材质": "官方应援棒：ABS、PC、不锈钢（스텐레스，Melon Ticket 官方详情图明示）；印刷品（方块便利贴）；挂绳钥匙扣、手工花书签（HANDMADE FLOWER BOOK-MARK）、半透明相框、移动电源、连帽衫、棒球帽材质未标注，不推断"
@@ -10820,7 +10820,7 @@
      "发售日期": "巡演2012-06-02至09-23（安可首尔战争纪念馆和平广场09-22至23）",
      "销售渠道": "现场官方MD摊位；釜山场图录售罄、该场未售官方应援棒（粉丝后记）",
      "资料来源": "https://blaze006.tistory.com/130 ；Namuwiki；现站配置清单（Namuwiki 转载官方公告图；https://blaze006.tistory.com/130 ）；官方价格/材质本批复查仍未找到（仅二手挂牌），留空勿用二手价；现站 photos 官方 MD 公告图 real-fantasy-2012-2.webp 及 batch8 单品裁切图本地看图转录，公告图只有品名/图样、无材质尺寸文字；韩文检索（리얼판타지 버튼세트/L홀더/미니노트）无材质标注",
-     "配置清单": "安可场官方MD公告图构成：PHOTOCARD A、PHOTOCARD B、L-HOLDER SET、MININOTE、BUTTON SET、POSTCARD（Namuwiki转载官方公告图）；巡演场另有官方荧光棒、海报3张装、相框、明信片、笔记本、写真集（各场次供货不一，见summary）；官方价格未在公告图中找到、留空勿用二手价",
+     "配置清单": "安可场官方MD公告图构成：PHOTOCARD A、PHOTOCARD B、L-HOLDER SET、MININOTE、BUTTON SET、POSTCARD（Namuwiki转载官方公告图）；巡演场另有官方荧光棒、海报3张装、相框、明信片、笔记本、写真集（各场次供货不一，见summary）；主巡演5件官方价格合计59,000韩元（Arm Band 9,000韩元）；安可6件官方价格未公布",
      "购买方式": "现场官方MD摊位购买；各场次供货不一、部分售罄（粉丝后记）",
      "规格": "安可场公告图6种：PHOTOCARD A、PHOTOCARD B、L-HOLDER SET、MININOTE、BUTTON SET、POSTCARD；巡演场另有官方荧光棒、海报3张装、相框、明信片、笔记本、写真集（各件尺寸未找到）",
      "材质": "印刷品（PHOTOCARD A/B、POSTCARD、MININOTE；巡演场海报、笔记本、写真集）；L-HOLDER SET、BUTTON SET、官方荧光棒、相框材质未标注，不推断"
@@ -12823,7 +12823,8 @@
     "details": {
      "配置清单": "身份核实：未发现独立日本《IU》专辑，高度疑似与album-178《I□U》重复（2011-12-14 EMI Music Japan，CD+DVD，TOCT-22322，JAN 4988006229129，CD 6首+DVD，初回封入2012-01-24 IU JAPAN PREMIUM SPECIAL LIVE应募券）；现站B站标题“IU 第一张日专《IU》”及合集位置与I□U吻合。条目保留，待确认后合并",
      "not_found": "独立于I□U的日本《IU》商品未找到（查EMI Japan、Oricon、CDJapan、BARKS、PR TIMES、HMV、纪伊国屋）",
-     "备注": "价格两源：含税2,500日元（PR TIMES/BARKS发售报道）与2,619日元（Oricon/HMV页面），引用须分来源"
+     "备注": "价格两源：含税2,500日元（PR TIMES/BARKS发售报道）与2,619日元（Oricon/HMV页面），引用须分来源",
+     "官方价格": "含税2,500日元（《I□U》当时发售报道价；Oricon/HMV页面记2,619日元；疑似与已有《I□U》条目重复，待合并）"
     },
     "cardPreview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
    }
@@ -14160,7 +14161,7 @@
      "销售渠道": "EDAM公告（2025-08-28）/现场",
      "备注": "公告共8图，现站已有4图，无法确定哪4张已收，8张全下，集成时去重；单品现站已有约29条",
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
-     "官方价格": "单品5,000~39,000韩元（现站30件单品价格区间，总览条目无单一售价，单品价见各单品条目）",
+     "官方价格": "单品5,000~220,000韩元（共29件，最高为限量迷你吉他套装220,000韩元；总览条目无单一售价，单品价见各单品条目）",
      "资料来源": "第17批：现站merch.json Found at Eight单品30条官方价格汇总（最低Acrylic Keyring 5,000、最高Face Cushion 39,000韩元）；EDAM官方公告sno=128（现站购买方式已记）；现站 live.json Found at Eight 单品30条（edam-1000002139~2169）规格/材质逐件汇总（made EDAM 各商品页长图转录，见各单品条目）；总览条目无单一规格/材质",
      "规格": "T-shirt (White)：M：总长67、肩宽46、袖长22.5、胸宽52.5、袖口20.5cm；L：69/48/23.5/55/21.5cm；XL：73/52/25.5/60/23.5cm；T-shirt (Black)：M：总长67、肩宽46、袖长22.5、胸宽52.5、袖口20.5cm；L：69/48/23.5/55/21.5cm；XL：73/52/25.5/60/23.5cm；Ball Cap：SIZE：FREE；String Bag：400×400mm；L-Holder Set：220×310mm；Acrylic Stand：底座宽50mm；Metal Pendant Keyring：吊坠32×35mm；Postcard Set：102×152mm；Poster Set：420×594mm；Open Type Keyring：80×73mm；Resin Smart TOK (8LIEN ver.)：38×38×20mm；Acrylic Smart TOK (8LIEN ver.)：91×90mm；Acrylic Keyring (4 types of random)：约43–48×54mm；Pixel Carabiner：60×50mm；Umbrella (8LIEN ver.)：54×8K，330g，UV阻隔率99%以上；Wappen Set：AIL ver.：60×57mm、50×50mm、50×34mm；IEN ver.：60×55mm、50×50mm、50×30mm；Reusable Bag (Bye, Summer ver.)：560×385mm；Reusable Bag (8LIEN ver.)：560×385mm；Cap Keyring：80×120×60mm；Desk Pad：800×300mm；Stationery Set (8LIEN ver.)：PEN长146mm；STICKY NOTE 90×120mm；NOTE PAD 90×90mm；STICKER 90×160mm；MASKING TAPE标注40mm、宽15mm；Mirror Keyring：70×80×10mm；Wash Headband：总长700mm、宽90mm；I-KE Parts Set (8LIEN ver.)：AIL ver. 50×42mm；IEN ver. 51×41mm；Face Cushion：高360mm；Sitting Doll：250×300mm；Square Stress Ball：80×80mm；Plush Photo Holder：90×160mm；I-KE Cover (8LIEN ver.)：120×120mm；10cm Doll Keyring：约60×110mm",
      "材质": "T-shirt (White)：COTTON 100%（棉100%）；T-shirt (Black)：COTTON 100%（棉100%）；Ball Cap：COTTON, METAL（棉、金属）；String Bag：POLYESTER, METAL（聚酯纤维、金属）；L-Holder Set：PP（聚丙烯）；Acrylic Stand：ACRYLIC（亚克力）；Metal Pendant Keyring：METAL, MAGNET, PAPER（金属、磁铁、纸）；Postcard Set：PAPER（纸）；Poster Set：PAPER（纸）；Open Type Keyring：ACRYLIC, METAL, MAGNET（亚克力、金属、磁铁）；Resin Smart TOK (8LIEN ver.)：ACRYLIC, RESIN（亚克力、树脂）；Acrylic Smart TOK (8LIEN ver.)：ACRYLIC（亚克力）；Acrylic Keyring (4 types of random)：ACRYLIC, METAL（亚克力、金属）；Pixel Carabiner：ACRYLIC, METAL（亚克力、金属）；Umbrella (8LIEN ver.)：POLYESTER, ALUMINUM, ABS（聚酯纤维、铝、ABS）；Wappen Set：POLYESTER, FABRIC GLUE（聚酯纤维、织物胶）；Reusable Bag (Bye, Summer ver.)：R-PET（再生塑料）；Reusable Bag (8LIEN ver.)：R-PET（再生塑料）；Cap Keyring：POLYESTER, COTTON, METAL（聚酯纤维、棉、金属）；Desk Pad：POLYESTER, RUBBER（聚酯纤维、橡胶）；Stationery Set (8LIEN ver.)：ACRYLIC, PAPER, ABS（亚克力、纸、ABS）；Mirror Keyring：PU, METAL, GLASS MIRROR（PU、金属、玻璃镜）；Wash Headband：POLYESTER, WIRE（聚酯纤维、金属丝）；I-KE Parts Set (8LIEN ver.)：PC（聚碳酸酯）；Face Cushion：POLYESTER（聚酯纤维）；Sitting Doll：POLYESTER（聚酯纤维）；Square Stress Ball：POLYESTER（聚酯纤维）；Plush Photo Holder：POLYESTER, METAL（聚酯纤维、金属）；I-KE Cover (8LIEN ver.)：POLYESTER（聚酯纤维）；10cm Doll Keyring：POLYESTER（聚酯纤维）"
@@ -18401,6 +18402,7 @@
      "重量": "460g",
      "销售渠道": "made EDAM 공식 스토어 (madeedam.com)",
      "官方商品名": "[MOMENT,] EXHIBITION CATALOGUE（展览图录，made EDAM 1000001966）",
+     "日期备注": "发售日期2023-10-26存疑：展期为2023-07-21至08-20，此日期可能是线上补售日，待复核",
      "配置清单": "图录460g，EDAM ent.，KOREA；MD单品现站已有8个条目（1000001962~1969），本图为图录配置长图",
      "规格": "展览图录：185×260mm，80p",
      "材质": "POST STAMP：纸；MASKING TAPE SET：纸；POSTCARD：纸；MOUNT FILM SET：纸, PET；EXHIBITION CATALOGUE：纸；LYRICS BOOK：纸；PHOTO FILM KEYRING：PET, 塑料；POSTER SET：纸",
