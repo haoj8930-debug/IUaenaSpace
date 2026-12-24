@@ -1,1 +1,89 @@
-{"id": "album-259", "title": "Pieces · 碎片集", "year": "2021", "summary": "IU 纪录片《《碎片集》》套装，含 DVD、蓝光、Pieces CD、160 页写真集与小卡等。", "photos": [{"image": "assets/merch-archive/batch6/album-259-detail-synnara-long.jpg", "caption": "Synnara商品详情长图（配置展开）", "type": "官方概念与详情", "source": "https://sfs.synnara.co.kr/App/ImageViewerEShop?IID=M000388342&FMT=2&ATTACH=E&TYPE=1", "preview": "assets/previews/merch-archive/batch6/album-259-detail-synnara-long.webp"}, {"image": "assets/merch-archive/batch6/album-259-large-contents.jpg", "caption": "套装内容展开图", "type": "官方概念与详情", "source": "https://m.media-amazon.com/images/I/61f4KWJR0VL._SL500_.jpg"}, {"image": "assets/merch-archive/batch6/album-259-physical-bluray-disc.webp", "caption": "蓝光 碟面实拍", "type": "实物图", "source": "https://static.mercdn.net/item/detail/orig/photos/m23920661355_3.jpg"}, {"image": "assets/merch-archive/batch6/album-259-physical-open-binder.webp", "caption": "打开的活页包装实拍", "type": "实物图", "source": "https://static.mercdn.net/item/detail/orig/photos/m23920661355_2.jpg"}, {"image": "assets/merch-archive/batch6/album-259-product-musickorea.jpg", "caption": "套装外盒商品图", "type": "官方概念与详情", "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2024/10/O/product.43222.164205708789964.jpg"}, {"image": "assets/merch-archive/batch5/album-259-edam-1000001839-1.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001839", "preview": "assets/previews/merch-archive/batch5/album-259-edam-1000001839-1.webp"}, {"image": "assets/merch-archive/batch5/album-259-cover-apple.jpg", "caption": "专辑封面（唱片公司供图）", "type": "专辑封面", "source": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/d7/03/b6d70395-380c-42b1-6cab-04d51c1c4d9d/cover_KM0014526_1.jpg/3000x3000bb.jpg", "preview": "assets/previews/merch-archive/batch5/album-259-cover-apple.webp"}, {"image": "assets/local-albums/album-259-特别ep-pieces.jpg", "caption": "发行封面", "type": "专辑封面", "source": "", "preview": "assets/previews/local-albums/album-259-特别ep-pieces.webp"}, {"image": "./assets/merch/BV1tmJrzcEx6.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV1tmJrzcEx6?spm_id_from=333.1387.collection.video_card.click"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV1tmJrzcEx6?spm_id_from=333.1387.collection.video_card.click"}], "details": {"配置清单": "DVD+蓝光+Pieces CD(가사북 12p)+写真集 160p+미니북 20p+앨범커버 小卡 套装+시크릿레터+아코디언 海报+小卡 3종", "资料来源": "YesAsia 상품 설명(EDAM 발매) + made EDAM；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；YesAsia/made EDAM", "官方商品名": "Pieces · 碎片集", "官方价格": "69,800韩元", "发售日期": "2022-03-23", "制造商": "EDAM 公司", "产地": "韩国", "重量": "1,700g", "销售渠道": "made EDAM 官方商店", "发行厂牌": "EDAM 公司", "版本": "纪录片套装单一版本", "未找到的资料": "官方购买方式图未找到；本批补Synnara详情长图与实拍", "规格": "Package W220×H260×T60mm；DVD 1光盘、蓝光 1光盘；Pieces CD信封W180×H250mm、歌词册W148×H210mm/12p；照片 册 W180×H250mm/160p；迷你 册 W150×H150mm/20p；Album 保护套 小卡 套装卡套W180×H250mm、小卡W55×H85mm等。", "材质": "DVD、蓝光、CD光盘、纸品（160P写真集、迷你书、歌词册、专辑封面小卡套装、秘密信、手风琴海报、小卡）"}, "cardImage": "assets/local-albums/album-259-特别ep-pieces.jpg"}
+{
+ "id": "album-259",
+ "title": "Pieces · 碎片集",
+ "year": "2021",
+ "summary": "IU 纪录片《碎片集》套装，含 DVD、蓝光、Pieces CD、160 页写真集与小卡等。专辑本身 2021-12-29 数字发行，实体 CD 只收录在此套装。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-259-detail-synnara-long.jpg",
+   "caption": "Synnara商品详情长图（配置展开）",
+   "type": "官方概念与详情",
+   "source": "https://sfs.synnara.co.kr/App/ImageViewerEShop?IID=M000388342&FMT=2&ATTACH=E&TYPE=1",
+   "preview": "assets/previews/merch-archive/batch6/album-259-detail-synnara-long.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-259-large-contents.jpg",
+   "caption": "套装内容展开图",
+   "type": "官方概念与详情",
+   "source": "https://m.media-amazon.com/images/I/61f4KWJR0VL._SL500_.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-259-physical-bluray-disc.webp",
+   "caption": "蓝光 碟面实拍",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m23920661355_3.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-259-physical-open-binder.webp",
+   "caption": "打开的活页包装实拍",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m23920661355_2.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-259-product-musickorea.jpg",
+   "caption": "套装外盒商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2024/10/O/product.43222.164205708789964.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch5/album-259-edam-1000001839-1.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001839",
+   "preview": "assets/previews/merch-archive/batch5/album-259-edam-1000001839-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/album-259-cover-apple.jpg",
+   "caption": "专辑封面（唱片公司供图）",
+   "type": "专辑封面",
+   "source": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/d7/03/b6d70395-380c-42b1-6cab-04d51c1c4d9d/cover_KM0014526_1.jpg/3000x3000bb.jpg",
+   "preview": "assets/previews/merch-archive/batch5/album-259-cover-apple.webp"
+  },
+  {
+   "image": "assets/local-albums/album-259-特别ep-pieces.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": "",
+   "preview": "assets/previews/local-albums/album-259-特别ep-pieces.webp"
+  },
+  {
+   "image": "./assets/merch/BV1tmJrzcEx6.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1tmJrzcEx6?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1tmJrzcEx6?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "details": {
+  "配置清单": "DVD+蓝光+Pieces CD（歌词册 12p）+写真集 160p+迷你册 20p+专辑封面小卡套装+秘密信+手风琴海报+小卡 3 种",
+  "资料来源": "YesAsia 상품 설명(EDAM 발매) + made EDAM；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；YesAsia/made EDAM",
+  "官方商品名": "Pieces · 碎片集",
+  "官方价格": "₩69,800（约 ¥349，纪录片套装价）",
+  "发售日期": "2022-03-23",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "1,700g",
+  "销售渠道": "made EDAM 官方商店",
+  "发行厂牌": "EDAM 公司",
+  "版本": "纪录片套装单一版本",
+  "未找到的资料": "官方购买方式图未找到；本批补Synnara详情长图与实拍",
+  "规格": "Package W220×H260×T60mm；DVD 1光盘、蓝光 1光盘；Pieces CD信封W180×H250mm、歌词册W148×H210mm/12p；照片 册 W180×H250mm/160p；迷你 册 W150×H150mm/20p；Album 保护套 小卡 套装卡套W180×H250mm、小卡W55×H85mm等。",
+  "材质": "DVD、蓝光、CD光盘、纸品（160P写真集、迷你书、歌词册、专辑封面小卡套装、秘密信、手风琴海报、小卡）"
+ },
+ "cardImage": "assets/local-albums/album-259-特别ep-pieces.jpg"
+}

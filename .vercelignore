@@ -1,0 +1,14 @@
+work
+outputs
+test-results
+tests
+audio-cloud
+.edgeone
+.openai
+.wrangler
+*.log
+upload-images-r2.cjs
+wrangler.jsonc
+README.md
+.env
+dist/assets/photocards/scans
