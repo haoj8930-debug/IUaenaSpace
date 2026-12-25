@@ -1219,12 +1219,12 @@ function screenSearchLinks(item) {
 }
 
 const screenPanLinks = {
-  "You Are the Best!": { label: "百度网盘：最佳李顺心", url: "https://pan.baidu.com/s/1l_IxjaPUDakAPXlBiO68mg", code: "0516" },
+  "You Are the Best!": { label: "百度网盘：最佳李纯信", url: "https://pan.baidu.com/s/1l_IxjaPUDakAPXlBiO68mg", code: "0516" },
   "Hyori's Homestay (Season 1)": { label: "百度网盘：孝利家民宿", url: "https://pan.baidu.com/s/1zdRZmB74vuShFYVo--cxHg", code: "0516" },
   "My Mister": { label: "百度网盘：我的大叔", url: "https://pan.baidu.com/s/1jjNHuMhJxqnGQFQq2sfTZA", code: "0516" },
   Persona: { label: "百度网盘：人格四重奏", url: "https://pan.baidu.com/s/1KwsJGl7ju1j5vEyxf_Rx7A", code: "0516" },
   "Bel Ami": { label: "百度网盘：漂亮男人", url: "https://pan.baidu.com/s/1PEaS6HI0mx60D0DATcUp4g", code: "0516" },
-  "When Life Gives You Tangerines": { label: "百度网盘：苦尽甘来遇见你", url: "https://pan.baidu.com/s/11ht8s0x73ozPx4t9Dk0vaA", code: "0516" },
+  "When Life Gives You Tangerines": { label: "百度网盘：苦尽柑来遇见你", url: "https://pan.baidu.com/s/11ht8s0x73ozPx4t9Dk0vaA", code: "0516" },
   "Hotel del Luna": { label: "百度网盘：德鲁纳酒店", url: "https://pan.baidu.com/s/1Eas46RQHmAzQMhC-FrPu0g", code: "0516" },
   "Moon Lovers: Scarlet Heart Ryeo": { label: "百度网盘：步步惊心：丽", url: "https://pan.baidu.com/s/1UFoeTDumllHzA9JLS2URfg", code: "0516" },
   "Dream High": { label: "百度网盘：追梦高中", url: "https://pan.baidu.com/s/1YgngAgrKZtMn46r1Ro7tvw", code: "0516" },
@@ -1566,7 +1566,7 @@ function renderSectionTabs() {
 }
 
 const viewData = {
-  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch106'],
+  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch107'],
   merch: ['./data/merch.js?v=20260928-4'],
 };
 const viewDownloads = new Map();
@@ -1682,7 +1682,7 @@ async function loadPhotocardsForSearch() {
   if (photocardSearchStatus !== "idle") return;
   photocardSearchStatus = "loading";
   try {
-    const response = await fetch("./data/photocards.json?v=20261225-batch106");
+    const response = await fetch("./data/photocards.json?v=20261225-batch107");
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     photocardSearchRows = ["catalog", "scans"].flatMap((collection) =>
