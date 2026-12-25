@@ -3778,7 +3778,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-210-best-part-iu-cover-59秒片段.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（片段类；已排除2020-06-26 mishmash第二期）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-210-best-part-iu-cover-59秒片段.webp"
   },
@@ -3996,7 +3996,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-221-im-in-love-iu-cover.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（片段类；已排除2020-06-26 mishmash第二期）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-221-im-in-love-iu-cover.webp"
   },
@@ -4016,7 +4016,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-222-kiss-me-iu-cover.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（片段类；已排除2020-06-26 mishmash第二期）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-222-kiss-me-iu-cover.webp"
   },
@@ -4096,7 +4096,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-227-lucky-iu-郑容和-live.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）",
+    "dateNote": "日期未考。候选：2014-06-01 IU小剧场演唱会末场（郑容和嘉宾，合唱曲目未获歌单确认）。原候选2011-05-14东京传说2011已排除：该场无CNBLUE出演",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-227-lucky-iu-郑容和-live.webp"
   },
@@ -4354,7 +4354,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-246-iu-cover-85秒片段.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（原曲2019年发行，IU版在此后）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-246-iu-cover-85秒片段.webp"
   },
@@ -8203,7 +8203,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "423407723",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "日期未考（候选：2016-07-30/2016-08-03）；CF主题曲，Kakao游戏《놀러와 마이홈 for Kakao》MV于2016-08-04预开服前数日公开；博客（发于2016-07-29与08-07之间）称今天公开MV、几天后8月4日预开服",
+    "dateNote": "Kakao Games《놀러와 마이홈》MV主题曲，公开日候选2016-07-30/08-03（倾向07-30），未定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -8943,7 +8943,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36871379",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp",
-    "dateNote": "日期未考（候选：2015-09-19、2015-09-20，倾向09-19）；Melody Forest Camp 2015现场翻唱Wonder Girls《I Feel You》，与IF YOU同场",
+    "dateNote": "2015 Melody Forest Camp现场翻唱，出演日候选2015-09-19/09-20（倾向09-19，IU 09-20下午在首尔有粉丝见面会），未定版",
     "datePrecision": "unknown"
   },
   {
@@ -8963,7 +8963,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847269",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考（单候选：2010-07-07 SBS《텐텐클럽》末次固定出演，推论链强无节目单直证）",
+    "dateNote": "SBS《스윗소로우의 텐텐클럽》电台翻唱，候选2010-07-07（固定出演末次，原曲07-01发行后唯一一期），无节目单直证，未定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -8983,7 +8983,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847234",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "日期未考（候选：2015-09-19、2015-09-20，倾向09-19）；Melody Forest Camp 2015现场翻唱BIGBANG《IF YOU》，与I Feel You同场",
+    "dateNote": "2015 Melody Forest Camp现场翻唱，出演日候选2015-09-19/09-20（倾向09-19，IU 09-20下午在首尔有粉丝见面会），未定版",
     "datePrecision": "unknown"
   },
   {
@@ -9203,7 +9203,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341436",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
-    "dateNote": "日期未考（候选：2019-12-13）；live翻唱MYMP版；Love, Poem马尼拉站2019-12-13 Araneta Coliseum为马尼拉专备演唱（Inquirer/BusinessMirror/GMA均记12-13）",
+    "dateNote": "候选2019-12-13 Love, Poem马尼拉站现场（IU自述只为该场准备）；片段仅1:44，未听辨确认前不写精确",
     "datePrecision": "candidate-range"
   },
   {
@@ -9303,7 +9303,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "400161172",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-035-the-moon-song-live-400161172.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（原曲为2013年电影《Her》插曲，IU版在此后）",
     "datePrecision": "unknown"
   },
   {
@@ -9563,7 +9563,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "443277087",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-069-443277087.webp",
-    "dateNote": "日期未考（弱单候选：2013-01-20崔白虎演唱会嘉宾舞台，曲目未获独立确认）",
+    "dateNote": "日期未考。弱候选2013-01-20崔白虎演唱会嘉宾舞台（曲目未获歌单确认）；亦可能为IU自己演唱会独唱",
     "datePrecision": "unknown"
   },
   {
@@ -9603,7 +9603,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250086",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "日期未考（候选：2010-01-08 KBS《뮤직뱅크》第541期表演，翻唱 MC Mong《너에게 쓰는 편지》，KEY 说唱；多个简介源称 2009 年末录制，韩文节目单/KBS 官方视频未找到互证）",
+    "dateNote": "候选2010-01-08 KBS《Music Bank》与Key合唱舞台（当日阵容含IU、SHINee），缺官方节目单，未定版；与2009年末录音室版区分",
     "datePrecision": "candidate-range"
   },
   {
@@ -9663,7 +9663,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399366141",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-074-399366141.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（原曲2008-09-19发行，IU版在此后）",
     "datePrecision": "unknown"
   },
   {
@@ -9763,7 +9763,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250085",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨",
+    "dateNote": "与H-유진合唱舞台，候选2009-12-11（Music Bank）/12-12（Music Core）/2010-01-09（Music Core第195회），本地音频场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -9883,7 +9883,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847284",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考（候选：2014-07-29 / 2014-08-15 / 2014-08-21《꽃갈피》限量 LP 发行，LP only bonus track；LP 发行日三说冲突，待官方公告定版）",
+    "dateNote": "《꽃갈피》限量LP收录曲（LP only）。LP发行日未定版：2014-06公告预定07-29，实际为2014年8月（候选08-15/08-21，倾向08-21）",
     "datePrecision": "candidate-range"
   },
   {
@@ -9903,7 +9903,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "415793628",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-086-415793628.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（原曲2009年发行，IU版在此后）",
     "datePrecision": "unknown"
   },
   {

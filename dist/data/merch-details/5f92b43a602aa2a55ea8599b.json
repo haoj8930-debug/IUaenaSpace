@@ -37,28 +37,28 @@
   },
   {
    "image": "assets/merch-archive/cardscans/9f3677ce8fb1490a9026429f.webp",
-   "caption": "年历套装 2019",
+   "caption": "Season’s Greetings 2019",
    "type": "同款附卡扫描",
    "source": "https://dlfmadltkd.tistory.com/71",
    "preview": "assets/previews/merch-archive/cardscans/9f3677ce8fb1490a9026429f.webp"
   },
   {
    "image": "assets/merch-archive/cardscans/3685c3dac4046c8f111d06de.webp",
-   "caption": "年历套装 2019",
+   "caption": "Season’s Greetings 2019",
    "type": "同款附卡扫描",
    "source": "https://dlfmadltkd.tistory.com/71",
    "preview": "assets/previews/merch-archive/cardscans/3685c3dac4046c8f111d06de.webp"
   },
   {
    "image": "assets/merch-archive/cardscans/dfec67f28dc8bbb9b12b9d19.webp",
-   "caption": "年历套装 2019",
+   "caption": "Season’s Greetings 2019",
    "type": "同款附卡扫描",
    "source": "https://dlfmadltkd.tistory.com/71",
    "preview": "assets/previews/merch-archive/cardscans/dfec67f28dc8bbb9b12b9d19.webp"
   },
   {
    "image": "assets/merch-archive/cardscans/851b55bed117cbde099baa35.webp",
-   "caption": "年历套装 2019",
+   "caption": "Season’s Greetings 2019",
    "type": "同款附卡扫描",
    "source": "https://dlfmadltkd.tistory.com/71",
    "preview": "assets/previews/merch-archive/cardscans/851b55bed117cbde099baa35.webp"
@@ -73,12 +73,13 @@
  "cardImage": "assets/merch-archive/batch5/sg-2019-cover-kpopalbums.jpg",
  "details": {
   "配置清单": "包装盒+桌历+照片卡+日记+海报日历&明信片+纸质吊饰+证件照；品番L100005539（Kakao M）",
-  "规格": "包装盒300×220×30mm；桌历280×200mm/28p；日记135×200mm/128p；照片卡54×86mm/8个；海报日历&明信片210×290mm/5个；纸质吊饰210×290mm/1个；证件照35×45mm/2个",
+  "规格": "包装盒300×220×30mm；桌历280×200mm/28p；日记135×200mm/128p；照片卡54×86mm/8ea；海报日历&明信片210×290mm/5ea；纸质吊饰210×290mm/1ea；证件照35×45mm/2ea",
   "发售日期": "2018-12-28",
   "来源": "kpopalbums商品页（海外零售价USD 33.54非官方价，不采用）",
-  "备注": "Soundwave 唱片店零售存档₩37,200为零售价、官方定价未确认；发售日2018-12-27/28两记",
-  "官方价格": "零售价37,200韩元（Soundwave 唱片店零售存档，非官方定价确认）（约 ¥186，按2026-12-20汇率）",
+  "备注": "Soundwave零售存档₩37,200为零售价、官方定价未确认；发售日2018-12-27/28两记",
+  "官方价格": "零售价37,200韩元（Soundwave零售存档，非官方定价确认）（约 ¥186，按2026-12-20汇率）",
   "资料来源": "第17批：现站merch.json备注已记Soundwave零售存档₩37,200、官方定价未确认；本批复查未找到Kakao M官方定价；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
-  "材质": "印刷品（桌历/照片卡/日记/海报日历/明信片/纸质吊饰/证件照）"
+  "材质": "印刷品（桌历/照片卡/日记/海报日历/明信片/纸质吊饰/证件照）",
+  "商品名口径": "未找到Kakao M/EDAM官方公告原文，零售标题不作官方商品名（batch106复查）"
  }
 }
