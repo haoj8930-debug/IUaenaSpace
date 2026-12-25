@@ -651,7 +651,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）；batch117：新增候选2011-03-10 Corinne Bailey Rae首尔演唱会开场翻唱（Korea Times预告+事后确认），候选集变宽不定版；batch121：2011-03-10列强候选（演出日，Corinne Bailey Rae首尔演唱会开场翻唱，Korea Times预告明写曲名、事后报道确认开场）；2008-10-24／2012-04-21／2014-03-23／2024-06-21等候选未排除，站内音频属哪场未分辨不写死；batch122：KBS World确认2011-03-10开场、事前预告明写Like a Star；候选集仍宽，需听辨分短唱/完整版；batch123：站内MP3帧数时长3:56（236.2秒）完整版，排除2008短唱版；2011-03-10/2012/2014/2024完整版场次未分辨不写死",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）；batch117：新增候选2011-03-10 Corinne Bailey Rae首尔演唱会开场翻唱（Korea Times预告+事后确认），候选集变宽不定版；batch121：2011-03-10列强候选（演出日，Corinne Bailey Rae首尔演唱会开场翻唱，Korea Times预告明写曲名、事后报道确认开场）；2008-10-24／2012-04-21／2014-03-23／2024-06-21等候选未排除，站内音频属哪场未分辨不写死；batch122：KBS World确认2011-03-10开场、事前预告明写Like a Star；候选集仍宽，需听辨分短唱/完整版；batch123：站内MP3帧数时长3:56（236.2秒）完整版，排除2008短唱版；2011-03-10/2012/2014/2024完整版场次未分辨不写死；batch125：站内3:56为完整版（原曲4:01–4:03），排除2008-10-24短唱版；候选剩2011-03-10开场/2014-03-23香港/2024-06-21伦敦等完整版场次，分场靠头尾语言听辨，不写死",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -766,7 +766,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考（不早于2020-11-06 Jannabi原曲发行；Palette嘉宾无Jannabi，疑直播/短唱片段）",
+    "dateNote": "日期未考（不早于2020-11-06 Jannabi原曲发行；Palette嘉宾无Jannabi，疑直播/短唱片段）；batch125：新增误标疑点——韩文精确检索无IU翻唱记录，Jannabi本人Killing Voice中此曲段落约1:31与站内1:21量级接近，须听辨是否误标原唱片段，只注记不删",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-239-live-short-ver-kg-f322a90e.webp"
   },
@@ -845,7 +845,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp",
-    "dateNote": "日期未考（不早于2018年Sondia原曲OST；已排除Love, Poem安可与Palette正式互唱）",
+    "dateNote": "日期未考（不早于2018年Sondia原曲OST；已排除Love, Poem安可与Palette正式互唱）；batch125：收窄为两版二选一——本人SNS自弹吉他翻唱或演唱会观众直拍，原曲2018-03-29发行；站内4:16完整长版，听辨吉他独奏（SNS）vs现场乐队/观众声可分，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -857,7 +857,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（不早于2019-03-13 Jannabi二辑发行；已排除Love, Poem巡演安可与Palette正式互唱）",
+    "dateNote": "日期未考（不早于2019-03-13 Jannabi二辑发行；已排除Love, Poem巡演安可与Palette正式互唱）；batch125：新增误标疑点——无IU翻唱记录，Jannabi Killing Voice开场段约1:35与站内1:25量级接近，疑误标原唱片段待听辨，只注记不删",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-246-iu-cover-85秒片段.webp"
   },
@@ -1469,7 +1469,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-042-你-view-submsg3-4-408532272.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch125：站内3:27与《Pieces》录音室版《너》同长（2021-12-29发行，站内album-259已有同曲同长定版条目），疑同录音重复录入，只注记不删；听辨有无现场声可判（或2016-09-18粉丝见面会现场版时长巧合）",
     "datePrecision": "unknown"
   },
   {
@@ -1625,7 +1625,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-005对应未分辨、另一条出处未明，两条不可同写；batch122：第二来源多轮检索未得，维持Namu单源强候选2011-07-22（钢琴+吉他+贝斯三重奏版）；batch123：站内时长4:28（267.8秒）；写生簿第106期嘉宾表无IU/尹尚，2011-07-22单源日期存疑加深，维持不写死",
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-005对应未分辨、另一条出处未明，两条不可同写；batch122：第二来源多轮检索未得，维持Namu单源强候选2011-07-22（钢琴+吉他+贝斯三重奏版）；batch123：站内时长4:28（267.8秒）；写生簿第106期嘉宾表无IU/尹尚，2011-07-22单源日期存疑加深，维持不写死；batch125：与album-005的neteaseId相同、时长仅差2秒，疑同源音频重复录入，只注记不删，听辨前不可分别指派日期",
     "datePrecision": "candidate-range"
   },
   {
@@ -1638,7 +1638,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-004对应未分辨、另一条出处未明，两条不可同写；batch122：第二来源多轮检索未得，维持Namu单源强候选2011-07-22，两条对应未分辨；batch123：站内FLAC时长4:26（266.2秒），与album-004近同长；2011-07-22单源存疑，维持不写死",
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-004对应未分辨、另一条出处未明，两条不可同写；batch122：第二来源多轮检索未得，维持Namu单源强候选2011-07-22，两条对应未分辨；batch123：站内FLAC时长4:26（266.2秒），与album-004近同长；2011-07-22单源存疑，维持不写死；batch125：与album-004的neteaseId相同、时长仅差2秒，疑同源音频重复录入，只注记不删，听辨前不可分别指派日期",
     "datePrecision": "candidate-range"
   },
   {
@@ -1898,7 +1898,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）；batch121：2012-01-24列强候选（演出日，东京Bunkamura Orchard Hall日本Premium Special Live安可吉他弹唱Minnie Riperton《Lovin' You》，Oricon当日报导实锤曲目）；2012年另一场、2016-07-30重庆未排除，站内音频属哪场未分辨；batch122：第二来源Navicon当日报导+DVD曲目表确认2012-01-24东京安可吉他弹唱，官方DVD版时长3:09；站内音频未听辨比对，不写死；batch123：站内FLAC文件头时长2:55（174.6秒），与官方DVD版3:09差14秒（或剪掌声），单凭时长不锁定2012-01-24，不写死",
+    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）；batch121：2012-01-24列强候选（演出日，东京Bunkamura Orchard Hall日本Premium Special Live安可吉他弹唱Minnie Riperton《Lovin' You》，Oricon当日报导实锤曲目）；2012年另一场、2016-07-30重庆未排除，站内音频属哪场未分辨；batch122：第二来源Navicon当日报导+DVD曲目表确认2012-01-24东京安可吉他弹唱，官方DVD版时长3:09；站内音频未听辨比对，不写死；batch123：站内FLAC文件头时长2:55（174.6秒），与官方DVD版3:09差14秒（或剪掌声），单凭时长不锁定2012-01-24，不写死；batch125：站内2:55与官方DVD东京安可版3:09差14秒，超出±10秒容差，2012-01-24强候选不升级；可能是裁剪版也可能非东京场，须听辨吉他独奏+假声",
     "datePrecision": "candidate-range"
   },
   {
@@ -2015,7 +2015,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch115：收窄候选2012-09-22/09-23 Real Fantasy Encore首尔两场，场次未分辨；batch121：候选2012-09-22／2012-09-23（演出日，Real Fantasy安可场首尔战争纪念馆两场歌单第7首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch115：收窄候选2012-09-22/09-23 Real Fantasy Encore首尔两场，场次未分辨；batch121：候选2012-09-22／2012-09-23（演出日，Real Fantasy安可场首尔战争纪念馆两场歌单第7首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对；batch125：负排除——Real Fantasy安可DVD（2012-09-22场影像）7首曲目表不含Tears，音频非DVD来源，原「若源自DVD则09-22」推断作废；候选仍2012-09-22/23两场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2119,7 +2119,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）；batch118：双候选维持，2009-07-03 Sketchbook首演侧证据强化，2012-09-17东京串烧节选未排除，须听辨；batch121：2009-07-03列强候选（播出日，Sketchbook第10期IU首次出演、中央日报记首演日，同期原声版广为流传）；2012-09-17东京串烧节选未排除，须听辨是原声版还是串烧节选；batch122：OhmyNews回顾确认2009年7月原声版거짓말，与中央日报首演日2009-07-03拼合日期侧实锤；东京串烧节选未排除，需听辨；batch123：站内MP3帧数时长1:18（77.9秒），属短串烧/节选形态，与2009-07-03原声短串及2012东京串烧节选均可合，未分辨不写死",
+    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）；batch118：双候选维持，2009-07-03 Sketchbook首演侧证据强化，2012-09-17东京串烧节选未排除，须听辨；batch121：2009-07-03列强候选（播出日，Sketchbook第10期IU首次出演、中央日报记首演日，同期原声版广为流传）；2012-09-17东京串烧节选未排除，须听辨是原声版还是串烧节选；batch122：OhmyNews回顾确认2009年7月原声版거짓말，与中央日报首演日2009-07-03拼合日期侧实锤；东京串烧节选未排除，需听辨；batch123：站内MP3帧数时长1:18（77.9秒），属短串烧/节选形态，与2009-07-03原声短串及2012东京串烧节选均可合，未分辨不写死；batch125：站内1:18极短版与2009-07-03写生簿原声短唱形态相容、与2012-09-17东京舞蹈串烧形态不符；但短于弱线索1:44，仍须听辨吉他独奏确认，强候选2009-07-03播出日不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -2184,7 +2184,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp",
-    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）；batch116：单一强候选2015-06-06（《프로듀사》第8集播出日，剧中演唱尹河《기다리다》），音频身份未听辨、未排除更早电台版，不写死；batch121：2015-06-06列强候选（播出日，KBS《프로듀사》第8集Cindy翻唱尹河《기다리다》，Koreaboo次日报导、第8集播出日多源一致）；未排除更早电台版、音频身份未听辨不写死；batch122：Soompi与日文剧情整理双源确认第8集2015-06-06插入曲기다리다；更早电台版未排除，需听辨；batch123：站内MP3帧数时长4:21（260.9秒）完整版长度，排除《制作人》KTV蒙太奇短版，2015-06-06剧中版指派撤销、更早电台/完整版待考，不写死",
+    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）；batch116：单一强候选2015-06-06（《프로듀사》第8集播出日，剧中演唱尹河《기다리다》），音频身份未听辨、未排除更早电台版，不写死；batch121：2015-06-06列强候选（播出日，KBS《프로듀사》第8集Cindy翻唱尹河《기다리다》，Koreaboo次日报导、第8集播出日多源一致）；未排除更早电台版、音频身份未听辨不写死；batch122：Soompi与日文剧情整理双源确认第8集2015-06-06插入曲기다리다；更早电台版未排除，需听辨；batch123：站内MP3帧数时长4:21（260.9秒）完整版长度，排除《制作人》KTV蒙太奇短版，2015-06-06剧中版指派撤销、更早电台/完整版待考，不写死；batch125：站内4:21接近原曲4:39完整长版，与《프로듀사》第8集KTV场景+蒙太奇剪辑形态不符，倾向非剧中版（电台/完整翻唱版），2015-06-06不套用此条可能性上升",
     "datePrecision": "candidate-range"
   },
   {
@@ -2301,7 +2301,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-078对应未分辨，另一条或为早期电台版",
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-078对应未分辨，另一条或为早期电台版；batch125：放送内容页明记2015-07-04 MBC《무한도전》435期IU唱《보라빛 향기》，曲目实锤补强；两条均为短版、对应哪条未分辨，另一条或早期电台版，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -2314,7 +2314,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-078-399341446.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-077对应未分辨，另一条或为早期电台版",
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-077对应未分辨，另一条或为早期电台版；batch125：放送内容页明记2015-07-04 MBC《무한도전》435期IU唱《보라빛 향기》，曲目实锤补强；两条均为短版、对应哪条未分辨，另一条或早期电台版，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -2340,7 +2340,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首；batch121：候选2012-09-22／2012-09-23（演出日，同安可场歌单第16首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首；batch121：候选2012-09-22／2012-09-23（演出日，同安可场歌单第16首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对；batch125：负排除——Real Fantasy安可DVD曲目表不含此曲，原「若源自DVD则09-22」推断作废；候选仍2012-09-22/23两场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2509,7 +2509,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派；batch121：候选含2013-11-11 Picnic Live播出（EP.23同期唱金光振《편지》）／Modern Times巡演／2015 CHAT-SHIRE等；与album-094两条无法分别指派",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派；batch121：候选含2013-11-11 Picnic Live播出（EP.23同期唱金光振《편지》）／Modern Times巡演／2015 CHAT-SHIRE等；与album-094两条无法分别指派；batch125：本条站内4:47与MBC Music《피크닉 라이브 소풍》EP.23官方剪辑《편지》4:50仅差3秒，该期播出日2013-11-11，为两条편지中更像Picnic版的一条，强候选待听辨锁定，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -4038,7 +4038,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-223-like-a-star-iu-cover.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）；batch125：站内3:56为完整版（原曲4:01–4:03），排除2008-10-24短唱版；候选剩2011-03-10开场/2014-03-23香港/2024-06-21伦敦等完整版场次，分场靠头尾语言听辨，不写死",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -4216,7 +4216,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-239-live-short-ver-kg-f322a90e.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（原曲2020-11-06发行，IU版在此之后）",
+    "dateNote": "日期未考（原曲2020-11-06发行，IU版在此之后）；batch125：新增误标疑点——韩文精确检索无IU翻唱记录，Jannabi本人Killing Voice中此曲段落约1:31与站内1:21量级接近，须听辨是否误标原唱片段，只注记不删",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-239-live-short-ver-kg-f322a90e.webp"
   },
@@ -4337,7 +4337,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1474673660",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp",
-    "dateNote": "日期未考（候选：2018-04-01 IU SNS自弹吉他翻唱公开，或2018-05-19홀가분페스티벌现场；站内版本未分辨，batch109考证）",
+    "dateNote": "日期未考（候选：2018-04-01 IU SNS自弹吉他翻唱公开，或2018-05-19홀가분페스티벌现场；站内版本未分辨，batch109考证）；batch125：收窄为两版二选一——本人SNS自弹吉他翻唱或演唱会观众直拍，原曲2018-03-29发行；站内4:16完整长版，听辨吉他独奏（SNS）vs现场乐队/观众声可分，不写死",
     "datePrecision": "unknown"
   },
   {
@@ -4356,7 +4356,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-246-iu-cover-85秒片段.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（原曲2019年发行，IU版在此后）",
+    "dateNote": "日期未考（原曲2019年发行，IU版在此后）；batch125：新增误标疑点——无IU翻唱记录，Jannabi Killing Voice开场段约1:35与站内1:25量级接近，疑误标原唱片段待听辨，只注记不删",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-246-iu-cover-85秒片段.webp"
   },
@@ -8447,7 +8447,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "408532272",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-042-你-view-submsg3-4-408532272.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch125：站内3:27与《Pieces》录音室版《너》同长（2021-12-29发行，站内album-259已有同曲同长定版条目），疑同录音重复录入，只注记不删；听辨有无现场声可判（或2016-09-18粉丝见面会现场版时长巧合）",
     "datePrecision": "unknown"
   },
   {
@@ -8687,7 +8687,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847235",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）",
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）；batch125：与album-005的neteaseId相同、时长仅差2秒，疑同源音频重复录入，只注记不删，听辨前不可分别指派日期",
     "datePrecision": "candidate-range"
   },
   {
@@ -8707,7 +8707,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847235",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）",
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）；batch125：与album-004的neteaseId相同、时长仅差2秒，疑同源音频重复录入，只注记不删，听辨前不可分别指派日期",
     "datePrecision": "candidate-range"
   },
   {
@@ -9107,7 +9107,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847245",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）",
+    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）；batch125：站内2:55与官方DVD东京安可版3:09差14秒，超出±10秒容差，2012-01-24强候选不升级；可能是裁剪版也可能非东京场，须听辨吉他独奏+假声",
     "datePrecision": "candidate-range"
   },
   {
@@ -9287,7 +9287,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847619",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch125：负排除——Real Fantasy安可DVD（2012-09-22场影像）7首曲目表不含Tears，音频非DVD来源，原「若源自DVD则09-22」推断作废；候选仍2012-09-22/23两场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -9447,7 +9447,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847232",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）",
+    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）；batch125：站内1:18极短版与2009-07-03写生簿原声短唱形态相容、与2012-09-17东京舞蹈串烧形态不符；但短于弱线索1:44，仍须听辨吉他独奏确认，强候选2009-07-03播出日不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -9547,7 +9547,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36308724",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp",
-    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）",
+    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）；batch125：站内4:21接近原曲4:39完整长版，与《프로듀사》第8集KTV场景+蒙太奇剪辑形态不符，倾向非剧中版（电台/完整翻唱版），2015-06-06不套用此条可能性上升",
     "datePrecision": "candidate-range"
   },
   {
@@ -9727,7 +9727,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399342405",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch125：放送内容页明记2015-07-04 MBC《무한도전》435期IU唱《보라빛 향기》，曲目实锤补强；两条均为短版、对应哪条未分辨，另一条或早期电台版，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -9747,7 +9747,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341446",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-078-399341446.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch125：放送内容页明记2015-07-04 MBC《무한도전》435期IU唱《보라빛 향기》，曲目实锤补强；两条均为短版、对应哪条未分辨，另一条或早期电台版，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -9787,7 +9787,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "38679485",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首；batch125：负排除——Real Fantasy安可DVD曲目表不含此曲，原「若源自DVD则09-22」推断作废；候选仍2012-09-22/23两场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -10047,7 +10047,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341437",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch125：本条站内4:47与MBC Music《피크닉 라이브 소풍》EP.23官方剪辑《편지》4:50仅差3秒，该期播出日2013-11-11，为两条편지中更像Picnic版的一条，强候选待听辨锁定，不写死",
     "datePrecision": "candidate-range"
   },
   {

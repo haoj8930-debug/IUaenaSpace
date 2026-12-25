@@ -1526,6 +1526,28 @@
   "confidence": "high"
  },
  {
+  "date": "2020-09-18",
+  "label": "格纹泡泡袖衬衫白色彼得潘领（访谈段）",
+  "image": "2020-09-18-sketchbook-plaid-blouse-xports.jpg",
+  "sourcePath": "batch125/2020-09-18-sketchbook-plaid-blouse-xports.jpg",
+  "source": "https://www.xportsnews.com/article/1327081",
+  "sourceType": "엑스포츠뉴스配图（KBS广播画面帧）",
+  "event": "유희열의 스케치북 出道12周年特辑 · KBS",
+  "note": "访谈/좋은 날段，上半身，广播画面帧带节目logo；535×303",
+  "confidence": "high"
+ },
+ {
+  "date": "2020-09-18",
+  "label": "白衬衫黑色马甲水钻胸针（시간의 바깥段）",
+  "image": "2020-09-18-sketchbook-black-vest-white-collar-mydaily.jpg",
+  "sourcePath": "batch125/2020-09-18-sketchbook-black-vest-white-collar-mydaily.jpg",
+  "source": "https://www.mydaily.co.kr/page/view/2020091909264902453",
+  "sourceType": "마이데일리配图（KBS广播画面帧）",
+  "event": "유희열의 스케치북 出道12周年特辑 · KBS",
+  "note": "시간의 바깥段，上半身，广播画面帧；另白色荷叶边套与粉色碎花裙无可靠单图/环节不明未上；520×283",
+  "confidence": "high"
+ },
+ {
   "date": "2019-12-29",
   "label": "BBIBBI 舞台装",
   "image": "2019-12-29-lovepoem-jakarta-bbibbi-fancam-dkHXKFPkMHI-640x360.jpg",
@@ -2289,6 +2311,28 @@
   "note": "中高（FAVE官方清州图组，黑皮外套）"
  },
  {
+  "date": "2017-12-02",
+  "label": "红色格纹双排扣西装外套黑迷你裙（红毯装）",
+  "image": "2017-12-02-mma-redcarpet-red-plaid-jacket-xports.jpg",
+  "sourcePath": "batch125/2017-12-02-mma-redcarpet-red-plaid-jacket-xports.jpg",
+  "source": "https://www.xportsnews.com/article/919992",
+  "sourceType": "엑스포츠뉴스红毯图",
+  "event": "Melon Music Awards 2017 · 高尺天空巨蛋",
+  "note": "红毯装，非舞台装；800×1116",
+  "confidence": "high"
+ },
+ {
+  "date": "2017-12-02",
+  "label": "白色无袖亮片长礼服裙（舞台装近景）",
+  "image": "2017-12-02-mma-stage-white-gown-closeup-mbcmusic.jpg",
+  "sourcePath": "batch125/2017-12-02-mma-stage-white-gown-closeup-mbcmusic.jpg",
+  "source": "https://www.joongang.co.kr/article/22179483",
+  "sourceType": "MBC MUSIC供图（중앙일보报道）",
+  "event": "Melon Music Awards 2017 · 高尺天空巨蛋",
+  "note": "舞台装上半身近景，粉色麦克风，全裙未入画；韩媒全裙图均为拼图未上；559×314",
+  "confidence": "high"
+ },
+ {
   "date": "2017-11-25",
   "label": "绿色长裙(与嘉宾方大同同框)",
   "image": "2017-11-25-palette-hongkong-greendress-1200x628.jpg",
@@ -2643,6 +2687,17 @@
   "sourceType": "饭拍（todayhumor/미뉴）"
  },
  {
+  "date": "2015-12-27",
+  "label": "黑色丝绒露脐上衣短裤（舞台装）",
+  "image": "2015-12-27-sbs-gayo-stage-black-velvet-sbs.jpg",
+  "sourcePath": "batch125/2015-12-27-sbs-gayo-stage-black-velvet-sbs.jpg",
+  "source": "https://segye.com/newsView/20151228000791",
+  "sourceType": "SBS供图（세계일보报道，图注사진=SBS）",
+  "event": "SBS歌谣大战2015 · COEX",
+  "note": "스물셋首演舞台装，紫色羽毛边领口+choker；MC白色蕾丝装只有拼图未上，红毯装未找到可靠单图；500×795",
+  "confidence": "high"
+ },
+ {
   "date": "2015-12-20",
   "label": "白上衣红亮片短裙",
   "image": "2015-12-20-iu-beijing-red-sequin.jpg",
@@ -2776,6 +2831,39 @@
   "sourceType": "Mnet官方频道缩略图",
   "event": "2014 MAMA · AsiaWorld-Arena",
   "note": "2014 MAMA舞台",
+  "confidence": "high"
+ },
+ {
+  "date": "2014-11-13",
+  "label": "杏色透视蕾丝长礼服裙（舞台装）",
+  "image": "2014-11-13-mma-stage-apricot-long-dress-osen.jpg",
+  "sourcePath": "batch125/2014-11-13-mma-stage-apricot-long-dress-osen.jpg",
+  "source": "http://www.osen.co.kr/article/G1110007926",
+  "sourceType": "OSEN现场图（角标水印）",
+  "event": "Melon Music Awards 2014 · 奥林匹克体操竞技场",
+  "note": "开场舞台装，立领系带，与红毯装不同；530×763",
+  "confidence": "high"
+ },
+ {
+  "date": "2014-11-13",
+  "label": "黑色红花印花透视拖尾长裙（红毯装）",
+  "image": "2014-11-13-mma-redcarpet-black-red-floral-dress-osen.jpg",
+  "sourcePath": "batch125/2014-11-13-mma-redcarpet-black-red-floral-dress-osen.jpg",
+  "source": "http://www.osen.co.kr/article/G1110007835",
+  "sourceType": "OSEN红毯图（角标水印）",
+  "event": "Melon Music Awards 2014 · 奥林匹克体操竞技场",
+  "note": "红毯装，手持红玫瑰，非舞台装；530×725",
+  "confidence": "high"
+ },
+ {
+  "date": "2014-08-09",
+  "label": "白色长袖蕾丝连衣裙红高跟鞋（舞台装）",
+  "image": "2014-08-09-kcon-la-white-lace-dress-red-heels-mnet.jpg",
+  "sourcePath": "batch125/2014-08-09-kcon-la-white-lace-dress-red-heels-mnet.jpg",
+  "source": "https://www.topstarnews.net/news/articleView.html?idxno=69401",
+  "sourceType": "Mnet엠카운트다운供图（톱스타뉴스报道，图底小号水印）",
+  "event": "KCON 2014 LA · LA Memorial Sports Arena",
+  "note": "M COUNTDOWN 2 Nights in LA首日舞台装，收腰蓬摆，头发盘起；860×1290",
   "confidence": "high"
  },
  {
@@ -3236,6 +3324,17 @@
   "event": "2012 IU Concert Real Fantasy",
   "note": "黄色连衣裙同服装推定,吉他未入镜,集成前核旧图；batch102定版：定版",
   "confidence": "medium"
+ },
+ {
+  "date": "2012-01-24",
+  "label": "黑色长袖蕾丝连衣裙（舞台装）",
+  "image": "2012-01-24-japan-premium-black-lace-dress-loen.jpg",
+  "sourcePath": "batch125/2012-01-24-japan-premium-black-lace-dress-loen.jpg",
+  "source": "https://www.news2day.co.kr/3207",
+  "sourceType": "LOEN Entertainment供图（뉴스투데이报道，图注사진=로엔엔터테인먼트）",
+  "event": "IU JAPAN PREMIUM SPECIAL LIVE · Bunkamura Orchard Hall",
+  "note": "日本出道showcase同日两场舞台装，透视蕾丝袖蓬裙摆，长直发；570×855",
+  "confidence": "high"
  },
  {
   "date": "2011-12-30",

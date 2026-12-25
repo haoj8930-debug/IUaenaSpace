@@ -11466,6 +11466,147 @@ window.UAENA_CONCERT_SETLISTS = [
     ]
   },
   {
+    "id": "iu-plus-2018-09-15-part1",
+    "title": "2018 IU十周年见面会 IU+ Part 1",
+    "subtitle": "Seoul · Universal Art Center",
+    "date": "2018-09-15",
+    "cover": "assets/screen-landscape/concert-cover-dlwlrma-seoul-2018-11-18.jpg",
+    "source": "https://sbsstar.net/article/N1004937917/iu-successfully-wraps-up-her-fan-meeting-celebrating-her-10th-anniversary",
+    "sources": [
+      "https://sbsstar.net/article/N1004937917/iu-successfully-wraps-up-her-fan-meeting-celebrating-her-10th-anniversary",
+      "https://www.soompi.com/article/1231727wpp/undefined"
+    ],
+    "notes": "残缺记录：下午场（青少年粉丝场）；报道以 songs like 列举，非完整歌单，顺序与全曲目未核实，缺完整曲目与顺序。封面为十周年巡演 dlwlrma 海报（同年共用，未找到见面会官方海报）。",
+    "songs": [
+      [
+        "꿈꾸는 소녀",
+        [
+          "A Dreamer"
+        ]
+      ],
+      [
+        "Someday",
+        [
+          "Someday"
+        ]
+      ],
+      [
+        "선생님",
+        [
+          "Teacher"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "iu-plus-2018-09-15-part2",
+    "title": "2018 IU十周年见面会 IU+ Part 2",
+    "subtitle": "Seoul · Universal Art Center",
+    "date": "2018-09-15",
+    "cover": "assets/screen-landscape/concert-cover-dlwlrma-seoul-2018-11-18.jpg",
+    "source": "https://sbsstar.net/article/N1004937917/iu-successfully-wraps-up-her-fan-meeting-celebrating-her-10th-anniversary",
+    "sources": [
+      "https://sbsstar.net/article/N1004937917/iu-successfully-wraps-up-her-fan-meeting-celebrating-her-10th-anniversary",
+      "https://www.soompi.com/article/1231727wpp/undefined"
+    ],
+    "notes": "残缺记录：晚场（20代以上粉丝场），特别 MC 유재환；报道列举非完整歌单，顺序与全曲目未核实，缺完整曲目与顺序。封面为十周年巡演 dlwlrma 海报（同年共用）。",
+    "songs": [
+      [
+        "가을 아침",
+        [
+          "Autumn Morning"
+        ]
+      ],
+      [
+        "무릎",
+        [
+          "Knees"
+        ]
+      ],
+      [
+        "밤편지",
+        [
+          "Through the Night"
+        ]
+      ],
+      [
+        "마음",
+        [
+          "Heart"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "gda-2018-01-10",
+    "title": "第32届金唱片 Day 1",
+    "subtitle": "高阳 · KINTEX",
+    "date": "2018-01-10",
+    "cover": "assets/wardrobe/2018-01-10-golden-disc-white-suit.jpg",
+    "source": "https://en.wikipedia.org/wiki/32nd_Golden_Disc_Awards",
+    "sources": [
+      "https://en.wikipedia.org/wiki/32nd_Golden_Disc_Awards",
+      "https://en.wikipedia.org/wiki/Autumn_Morning",
+      "https://en.wikipedia.org/wiki/Through_the_Night_(IU_song)",
+      "https://www.soompi.com/article/1106045wpp/iu-wins-grand-prize-day-1-32nd-golden-disc-awards"
+    ],
+    "notes": "残缺记录：三首均有来源，舞台内顺序未完全核实，缺确切顺序；获大赏后 encore 再唱 밤편지（Soompi）。사랑이 잘 原唱合作者 오혁 是否同台未核实，不标注。封面为当场衣橱图。",
+    "songs": [
+      [
+        "가을 아침",
+        [
+          "Autumn Morning"
+        ]
+      ],
+      [
+        "사랑이 잘",
+        [
+          "Can't Love You Anymore"
+        ]
+      ],
+      [
+        "밤편지",
+        [
+          "Through the Night"
+        ]
+      ],
+      [
+        "밤편지 (Encore)",
+        [
+          "Through the Night"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "sbs-gayo-2017-12-25",
+    "title": "SBS歌谣大祭典2017",
+    "subtitle": "Seoul · 高尺天空巨蛋",
+    "date": "2017-12-25",
+    "cover": "assets/wardrobe/2017-12-25-sbs-gayo-mc-black-velvet.jpg",
+    "source": "https://www.joongang.co.kr/article/22234033",
+    "sources": [
+      "https://www.joongang.co.kr/article/22234033",
+      "https://www.soompi.com/article/1097753wpp/2017-sbs-gayo-daejun-mcs-yoo-hee-yeol-iu-also-preparing-special-duet-performance",
+      "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+    ],
+    "notes": "残缺记录：IU 任 MC；两首均有报道/视频列表证实，先后顺序未核实，缺确切顺序。내 사랑 내 곁에 与 유희열 合唱。封面为当晚 MC 装衣橱图（非特别舞台装）。",
+    "songs": [
+      [
+        "이 지금",
+        [
+          "dlwlrma"
+        ]
+      ],
+      [
+        "내 사랑 내 곁에 (with 유희열)",
+        [
+          "My Love by My Side"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "palette-seoul-2017-12-10",
     "title": "2017 IU Tour Concert <Palette>",
     "subtitle": "Seoul · Jamsil Indoor Stadium",
@@ -16638,6 +16779,35 @@ window.UAENA_CONCERT_SETLISTS = [
     "notes": "namu 基准场（2013-11-23 首尔周六场 25 首）；嘉宾 형돈이와 대준이/최백호。 本场嘉宾 형돈이와 대준이，嘉宾曲 올림픽대로、안 좋을 때 들으면 더 안 좋은 노래；최백호 为首尔场嘉宾、巡演中与 IU 合唱 아이야 나랑 걷자，但其具体出演日期未查到可靠来源独立证实。"
   },
   {
+    "id": "modern-times-showcase-2013-10-07",
+    "title": "Modern Times comeback showcase",
+    "subtitle": "Seoul · 奥林匹克公园 K-Art Hall",
+    "date": "2013-10-07",
+    "cover": "assets/wardrobe/2013-10-07-modern-times-showcase-black.jpg",
+    "source": "https://en.wikipedia.org/wiki/Modern_Times_(IU_album)",
+    "notes": "残缺记录：来源用词为 including，已确认三首、可能不止三首，顺序未核实，缺完整曲目与顺序。封面为当场衣橱图。",
+    "songs": [
+      [
+        "Modern Times",
+        [
+          "Modern Times"
+        ]
+      ],
+      [
+        "입술 사이 (50cm)",
+        [
+          "Between the Lips (50cm)"
+        ]
+      ],
+      [
+        "분홍신",
+        [
+          "The Red Shoes"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "real-fantasy-encore-seoul-2012-09-23",
     "title": "2012 IU Concert <Real Fantasy> Encore",
     "subtitle": "Seoul · War Memorial of Korea Peace Plaza",
@@ -18879,9 +19049,10 @@ window.UAENA_CONCERT_SETLISTS = [
     "sources": [
       "https://www.play-asia.com/en/good-day-cddvdphoto-booklet-limited-edition-type-a/13/704izc",
       "http://www.oricon.co.jp/news/2006179/full/",
-      "https://en.wikipedia.org/wiki/List_of_IU_concert_tours"
+      "https://en.wikipedia.org/wiki/List_of_IU_concert_tours",
+      "https://www.koreatimes.co.kr/lifestyle/people-events/20120125/iu-performs-solo-in-japan"
     ],
-    "notes": "日本出道showcase，同日两场共约4000人，本条按日期合并一场。曲序据日版单曲《Good Day》初回盘A附赠DVD官方曲目（该场完整收录）：Lost Child/Rain Drop/Good Day日版/Last Fantasy/愛してる(Encore)/Lovin' You(Encore)共6首。Oricon当场报道只提4首、韩媒称6首，以官方DVD曲目为准。封面为Oricon当场现场照（313×470，无水印；未找到官方海报高清图）。",
+    "notes": "日本出道showcase，同日两场共约4000人，本条按日期合并一场。曲序据日版单曲《Good Day》初回盘A附赠DVD官方曲目（该场完整收录）：Lost Child/Rain Drop/Good Day日版/Last Fantasy/愛してる(Encore)/Lovin' You(Encore)共6首。Oricon当场报道只提4首、韩媒称6首，以官方DVD曲目为准。封面为Oricon当场现场照（313×470，无水印；未找到官方海报高清图）。（batch125合并原重复条目 japan-premium-2012-01-24：曲目同一场、仅语言标注不同，韩文/日文曲名已并入别名，Korea Times 来源已并入 sources；原条目注「昼夜两场曲目是否相同未核、个别转引称含安可5首」与本条官方DVD 6首口径并存标注。）",
     "songs": [
       [
         "Lost Child",
@@ -18898,7 +19069,8 @@ window.UAENA_CONCERT_SETLISTS = [
       [
         "Good Day (Japanese ver.)",
         [
-          "좋은 날"
+          "좋은 날",
+          "좋은 날 (Japanese Ver.)"
         ]
       ],
       [
@@ -18922,48 +19094,74 @@ window.UAENA_CONCERT_SETLISTS = [
     ]
   },
   {
-    "id": "japan-premium-2012-01-24",
-    "title": "IU Japan Premium Special Live",
-    "subtitle": "Tokyo · Orchard Hall",
-    "date": "2012-01-24",
-    "cover": "assets/screen-landscape/stage-good-day.jpg",
-    "source": "https://www.koreatimes.co.kr/lifestyle/people-events/20120125/iu-performs-solo-in-japan",
-    "notes": "日本出道showcase（昼夜两场，曲目是否相同未核）；DVD曲目表6首，个别转引称含安可5首，分歧标注。",
+    "id": "kbs-gayo-2011-12-30",
+    "title": "KBS歌谣大祝祭2011",
+    "subtitle": "Seoul · KBS Hall",
+    "date": "2011-12-30",
+    "cover": "assets/wardrobe/2011-12-30-kbs-goodday-pinkskirt-1000x1461.jpg",
+    "source": "https://www.soompi.com/article/369585wpp/recap-2011-kbs-gayo-daejukchae",
+    "sources": [
+      "https://www.soompi.com/article/369585wpp/recap-2011-kbs-gayo-daejukchae",
+      "https://en.wikipedia.org/wiki/KBS_Song_Festival"
+    ],
+    "notes": "完整（recap 所列 IU 舞台即此两首连唱）。封面为当场衣橱图。",
     "songs": [
       [
-        "미아",
+        "너랑 나",
         [
-          "미아"
+          "You and I"
         ]
       ],
       [
-        "Rain Drop",
+        "좋은 날",
         [
-          "Rain Drop"
+          "Good Day"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "mma-2011-11-24",
+    "title": "Melon Music Awards 2011",
+    "subtitle": "Seoul · 奥林匹克体操竞技场",
+    "date": "2011-11-24",
+    "cover": "assets/wardrobe/2011-11-24-mma-peach-dress-osen.jpg",
+    "source": "https://en.wikipedia.org/wiki/2011_Melon_Music_Awards",
+    "notes": "完整（按颁奖舞台表）；좋은 날 特别嘉宾 김경진。封面为当场舞台装衣橱图。",
+    "songs": [
+      [
+        "잔혹동화",
+        [
+          "Cruel Fairytale"
         ]
       ],
       [
-        "좋은 날 (Japanese Ver.)",
+        "좋은 날 (with 김경진)",
         [
-          "좋은 날"
+          "Good Day"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "mma-2010-12-15",
+    "title": "Melon Music Awards 2010",
+    "subtitle": "Seoul · 庆熙大学和平殿堂",
+    "date": "2010-12-15",
+    "cover": "assets/wardrobe/2010-12-15-mma-pink-stage.jpg",
+    "source": "https://en.wikipedia.org/wiki/2010_Melon_Music_Awards",
+    "notes": "完整（按颁奖舞台表）；잔소리 原唱合作者瑟雍是否同台未核实，不标注。封面为当场舞台装衣橱图。",
+    "songs": [
+      [
+        "좋은 날",
+        [
+          "Good Day"
         ]
       ],
       [
-        "Last Fantasy",
+        "잔소리",
         [
-          "Last Fantasy"
-        ]
-      ],
-      [
-        "愛してる",
-        [
-          "愛してる"
-        ]
-      ],
-      [
-        "Lovin' You (Encore)",
-        [
-          "Lovin' You"
+          "Nagging"
         ]
       ]
     ]
