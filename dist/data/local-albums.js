@@ -612,7 +612,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 1262304000000,
-    "dateNote": "2010年（确切日期未考）",
+    "dateNote": "2010年（确切日期未考；疑为与俞承豪对唱《사랑을 믿어요》，2010-07-24 KBS特辑先公开、数字单曲2010-08-02，片段身份待听辨）",
     "datePrecision": "year",
     "coverPreview": "assets/previews/local-albums/album-220-i-believe-2010-kbs-82秒片段.webp"
   },
@@ -1612,7 +1612,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 1293840000000,
     "coverPreview": "assets/previews/local-albums/album-003-alicia-401250080.webp",
-    "dateNote": "2011年（确切日期未考）",
+    "dateNote": "2011年2月（游戏《말과 나의 이야기, 앨리샤》OST经官网公开，开放测试2011-02-24；精确公开日未考）",
     "datePrecision": "year"
   },
   {
@@ -1662,9 +1662,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-007-beautiful-song-401250068.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1356998400000,
+    "publishTime": 1377388800000,
     "coverPreview": "assets/previews/local-albums/album-007-beautiful-song-401250068.webp",
-    "dateNote": "2013年（确切日期未考）",
+    "dateNote": "2013-08-25公开（《최고다 이순신》终映日IU在DC Inside该剧Gallery公开与曹政奭合唱《예쁘다송》，未被剧中采用、非OST；东亚日报2013-08-26报道）",
     "datePrecision": "year"
   },
   {
@@ -1703,7 +1703,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：2025-03-27《IU Palette》Ep.32公开翻唱G-Dragon《Butterfly》；若为Loveholics版则不适用，身份待听辨）",
     "datePrecision": "unknown"
   },
   {
@@ -1716,7 +1716,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-011-drama-live-35848265.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：2014-05-22小剧场演唱会首唱，Namu记公开日，未见韩媒/官方歌单原文）",
     "datePrecision": "unknown"
   },
   {
