@@ -2184,7 +2184,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp",
-    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）",
+    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）；batch116：单一强候选2015-06-06（《프로듀사》第8集播出日，剧中演唱尹河《기다리다》），音频身份未听辨、未排除更早电台版，不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -2470,7 +2470,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 1290124800000,
     "coverPreview": "assets/previews/local-albums/album-090-399340427.webp",
-    "dateNote": "2010-11-19 KBS《유희열의 스케치북》第75期“루시드폴의 사연을 만지다”环节翻唱성시경《좋을 텐데》（batch114考证定版，深夜播出口径按播出日；原五期注记更正为四期固定）",
+    "dateNote": "2010-11-19 KBS《유희열의 스케치북》第75期“루시드폴의 사연을 만지다”环节翻唱성시경《좋을 텐데》（batch114考证定版，深夜播出口径按播出日；原五期注记更正为四期固定）；batch116：期数锁定第75期，日期口径差一日（周五播出日2010-11-19/零点后周六2010-11-20），站内按播出日2010-11-19，候选口径注记不改日期",
     "datePrecision": "day"
   },
   {
