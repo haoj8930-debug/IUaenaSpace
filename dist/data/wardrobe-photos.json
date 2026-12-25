@@ -2186,6 +2186,17 @@
   "sourceType": "饭拍视频封面帧（YouTube Box，BOX水印保留）"
  },
  {
+  "date": "2018-02-14",
+  "label": "藏青露肩上衣牛仔铅笔裙（红毯装）",
+  "image": "2018-02-14-gaon-redcarpet.jpg",
+  "sourcePath": "batch123/2018-02-14-gaon-redcarpet.jpg",
+  "source": "",
+  "sourceType": "이투데이韩媒图",
+  "event": "Gaon Chart Music Awards 2018",
+  "note": "Gaon红毯装，非舞台装；舞台팔레트坐唱为黑西装套装",
+  "confidence": "high"
+ },
+ {
   "date": "2018-01-10",
   "label": "白色西装套装荷叶边袖",
   "image": "2018-01-10-golden-disc-white-suit.jpg",
@@ -2194,6 +2205,17 @@
   "sourceType": "中央日报韩媒图",
   "event": "第32届金唱片 · KINTEX",
   "note": "金唱片音源大赏领奖与밤편지安可同装",
+  "confidence": "high"
+ },
+ {
+  "date": "2017-12-25",
+  "label": "黑丝绒连衣裙白蕾丝袖口（MC装）",
+  "image": "2017-12-25-sbs-gayo-mc-black-velvet.jpg",
+  "sourcePath": "batch123/2017-12-25-sbs-gayo-mc-black-velvet.jpg",
+  "source": "",
+  "sourceType": "SBS韩媒照片墙图",
+  "event": "SBS歌谣大战2017 MC · 高尺天空巨蛋",
+  "note": "SBS歌谣大战2017 MC装；特别舞台与柳熙烈合唱내 사랑 내 곁에",
   "confidence": "high"
  },
  {
@@ -2315,6 +2337,17 @@
   "source": "https://www.xportsnews.com/article/911159",
   "sourceType": "媒体供图(Xports News，FAVE Entertainment供图)",
   "note": "单套补第二套：与站内白色蕾丝礼裙不同；Xports News 2017-11-05报道明确11月3日釜山社稷室内体育馆Palette首场、사진=페이브 엔터테인먼트(FAVE供图)，原拼图550x549左上格派生裁切275x335（分辨率偏低），逐张视觉核对IU本人清晰、无同图重复"
+ },
+ {
+  "date": "2017-09-24",
+  "label": "灰色毛衣牛仔裤",
+  "image": "2017-09-24-fanmeet-9th-grey.jpg",
+  "sourcePath": "batch123/2017-09-24-fanmeet-9th-grey.jpg",
+  "source": "https://vop.co.kr/A00001205586.html",
+  "sourceType": "민중의소리韩媒图",
+  "event": "9周年粉丝见面会 아홉 갈피",
+  "note": "9周年粉丝见面会舞台装",
+  "confidence": "high"
  },
  {
   "date": "2017-04-21",
@@ -2610,6 +2643,17 @@
   "sourceType": "饭拍（todayhumor/미뉴）"
  },
  {
+  "date": "2015-12-20",
+  "label": "白上衣红亮片短裙",
+  "image": "2015-12-20-iu-beijing-red-sequin.jpg",
+  "sourcePath": "batch123/2015-12-20-iu-beijing-red-sequin.jpg",
+  "source": "https://www.mk.co.kr/news/hot-issues/7125674",
+  "sourceType": "매일경제韩媒图",
+  "event": "I&U 北京 · 五棵松",
+  "note": "I&U北京舞台装",
+  "confidence": "high"
+ },
+ {
   "date": "2015-12-13",
   "label": "红色上衣与黑色短裙",
   "image": "2015-12-13_pan-151213-1026291278849340_hd.webp",
@@ -2691,6 +2735,17 @@
   "sourceType": "粉丝图/媒体转载(i.pinimg.com;官方供图未找到同服装高清,不冒充官方)",
   "event": "2015 IU Concert Chat-Shire",
   "note": "黄色印花背心上衣,首尔场同服装",
+  "confidence": "high"
+ },
+ {
+  "date": "2015-11-08",
+  "label": "黑色连衣裙红腰带",
+  "image": "2015-11-08-iu-shanghai-black-red.jpg",
+  "sourcePath": "batch123/2015-11-08-iu-shanghai-black-red.jpg",
+  "source": "https://www.xportsnews.com/article/656543",
+  "sourceType": "엑스포츠뉴스韩媒图",
+  "event": "I&U 上海",
+  "note": "I&U上海舞台装",
   "confidence": "high"
  },
  {
@@ -2851,6 +2906,17 @@
   "sourceType": "媒体报道核对日期场次（파이낸셜뉴스次日报道）"
  },
  {
+  "date": "2014-03-23",
+  "label": "黑上衣银色亮面短裙",
+  "image": "2014-03-23-hk-showcase-silver-skirt.jpg",
+  "sourcePath": "batch123/2014-03-23-hk-showcase-silver-skirt.jpg",
+  "source": "https://www.kpopn.com/2014/03/25/直擊-iu-香港首次-showcase",
+  "sourceType": "Kpopn舞台图（水印保留）",
+  "event": "Modern Times Showcase 香港",
+  "note": "香港Modern Times Showcase舞台装",
+  "confidence": "high"
+ },
+ {
   "date": "2013-12-01",
   "label": "红玫瑰印花T恤短裤兔耳发箍",
   "image": "2013-12-01-moderntimes-busan-redfloral-2000x3000.jpg",
@@ -2947,6 +3013,17 @@
   "sourceType": "Wikitree韩媒图集",
   "event": "Modern Times 回归Showcase · The K艺术厅",
   "note": "Modern Times回归Showcase",
+  "confidence": "high"
+ },
+ {
+  "date": "2012-12-29",
+  "label": "深蓝短裙彩珠领口（MC装）",
+  "image": "2012-12-29-sbs-gayo-mc.jpg",
+  "sourcePath": "batch123/2012-12-29-sbs-gayo-mc.jpg",
+  "source": "https://www.sportschosun.com/entertainment/2012-12-30/2012123101001829000153481",
+  "sourceType": "스포츠조선韩媒图",
+  "event": "SBS歌谣大战2012 MC",
+  "note": "SBS歌谣大战2012 MC装，与秀智、郑糠云共同主持",
   "confidence": "high"
  },
  {
@@ -3172,6 +3249,17 @@
   "confidence": "high"
  },
  {
+  "date": "2011-12-29",
+  "label": "米白薄纱长礼服黑腰饰（照片墙/红毯装）",
+  "image": "2011-12-29-sbs-gayo-redcarpet.jpg",
+  "sourcePath": "batch123/2011-12-29-sbs-gayo-redcarpet.jpg",
+  "source": "",
+  "sourceType": "韩媒照片墙图",
+  "event": "SBS歌谣大战2011",
+  "note": "SBS歌谣大战2011照片墙装，非舞台装；舞台与梁耀燮合唱애인 있어요",
+  "confidence": "high"
+ },
+ {
   "date": "2011-11-24",
   "label": "蜜桃粉荷叶边层叠连衣裙",
   "image": "2011-11-24-mma-peach-dress-osen.jpg",
@@ -3183,6 +3271,17 @@
   "confidence": "high"
  },
  {
+  "date": "2011-06-18",
+  "label": "黑色亮片无袖米色蕾丝前片连衣裙",
+  "image": "2011-06-18-fanmeet-1004day.jpg",
+  "sourcePath": "batch123/2011-06-18-fanmeet-1004day.jpg",
+  "source": "http://www.osen.co.kr/article/G1106180191",
+  "sourceType": "OSEN韩媒图（水印保留）",
+  "event": "出道1004天粉丝见面会 · AX-Korea",
+  "note": "出道1004天粉丝见面会",
+  "confidence": "high"
+ },
+ {
   "date": "2010-12-24",
   "label": "珊瑚红上衣同色短裙红袜",
   "image": "2010-12-24-goodday-musicbank-red-starnews-1200x1800.jpg",
@@ -3191,6 +3290,28 @@
   "sourceType": "StarNews媒体图,非官方",
   "event": "KBS Music Bank 좋은 날 1위",
   "note": "2010-12-24报道뮤직뱅크1위;补2010零条",
+  "confidence": "high"
+ },
+ {
+  "date": "2010-12-15",
+  "label": "粉色层叠短裙黑腰带（舞台装）",
+  "image": "2010-12-15-mma-pink-stage.jpg",
+  "sourcePath": "batch123/2010-12-15-mma-pink-stage.jpg",
+  "source": "https://www.starnewskorea.com/music/2010/12/15/2010121521271762834",
+  "sourceType": "Starnews韩媒舞台图",
+  "event": "Melon Music Awards 2010",
+  "note": "MMA 2010 좋은 날/잔소리舞台装，与红毯装不同",
+  "confidence": "high"
+ },
+ {
+  "date": "2010-12-15",
+  "label": "品红长袖连衣裙蓝丝袜（红毯装）",
+  "image": "2010-12-15-mma-magenta-redcarpet.jpg",
+  "sourcePath": "batch123/2010-12-15-mma-magenta-redcarpet.jpg",
+  "source": "https://www.starnewskorea.com/music/2010/12/15/2010121521271762834",
+  "sourceType": "Wikimedia红毯图",
+  "event": "Melon Music Awards 2010",
+  "note": "MMA 2010红毯装，非舞台装",
   "confidence": "high"
  },
  {

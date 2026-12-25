@@ -597,18 +597,18 @@ const sectionTabConfig = {
 
 const screenMeta = {
   "Perfect Crown": {
-    zh: "完美王冠",
+    zh: "21世纪大君夫人",
     roleZh: "成熙珠",
     description: "2026 年电视剧档案条目，IU 饰演成熙珠，人物关系和权力叙事更偏成熟剧集方向。",
     palette: ["#1b2038", "#9b6b5d", "#f8ead6"],
-    image: "./assets/covers/perfect-crown-user.png",
+    image: "./assets/covers/perfect-crown-poster-hd.jpg",
   },
   "When Life Gives You Tangerines": {
     zh: "苦尽柑来遇见你",
     roleZh: "吴爱纯 / 梁金明",
     description: "Netflix 剧集，跨越岁月的济州人生故事。IU 一人分饰两代女性，把少女、母亲与时代命运串在一起。",
     palette: ["#173b31", "#f0a23b", "#fff2d4"],
-    image: "https://contigo.com.br/media/uploads/2025/03/glm1kkzwoaaocpc.jpg",
+    image: "./assets/covers/tangerines-poster-hd.jpg",
   },
   "IU Concert: The Winning": {
     zh: "IU 演唱会：The Winning",
@@ -662,7 +662,7 @@ const screenMeta = {
     roleZh: "张满月",
     description: "奇幻爱情剧代表作，IU 饰演张满月。造型、角色层次和 OST 传播度都很高。",
     palette: ["#221728", "#9a65a8", "#fff0dd"],
-    image: "./assets/covers/hotel-del-luna-ost-user.png",
+    image: "./assets/covers/hotel-del-luna-poster-hd.jpg",
   },
   Persona: {
     zh: "人格四重奏",
@@ -676,32 +676,35 @@ const screenMeta = {
     roleZh: "李至安",
     description: "现实题材代表剧，IU 饰演李至安。角色压抑、坚韧，是大众评价很高的表演节点。",
     palette: ["#192229", "#6f7f84", "#f7ead2"],
-    image: "https://image.tmdb.org/t/p/original/gE9tZDycsA31wvtzUcDWVk6Nf7t.jpg",
+    image: "./assets/covers/my-mister-poster-hd.jpg",
   },
   "Moon Lovers: Scarlet Heart Ryeo": {
     zh: "步步惊心：丽",
     roleZh: "高夏珍 / 解树",
     description: "古装穿越爱情剧，IU 饰演现代人高夏珍与高丽少女解树，关联多首热门 OST 记忆。",
     palette: ["#2b1823", "#b65c6d", "#fff1dd"],
-    image: "https://image.tmdb.org/t/p/w780/jPKWlnvhJg0Yxw5poJbr2UjjKQx.jpg",
+    image: "./assets/covers/moon-lovers-poster-hd.jpg",
   },
   "The Producers": {
     zh: "制作人",
     roleZh: "Cindy",
     description: "职场喜剧剧集，IU 饰演顶级歌手 Cindy，角色与偶像产业观察紧密相关。",
     palette: ["#182038", "#6a8dd6", "#eef4ff"],
+    image: "./assets/covers/producers-poster-hd.jpg",
   },
   "Bel Ami": {
     zh: "漂亮男人",
     roleZh: "金普通",
     description: "浪漫喜剧剧集，IU 饰演金普通，角色明亮直接，属于早期主演剧集档案。",
     palette: ["#301d25", "#d98a95", "#fff4e7"],
+    image: "./assets/covers/bel-ami-poster-hd.jpg",
   },
   "You Are the Best!": {
     zh: "最佳李纯信",
     roleZh: "李纯信",
     description: "家庭成长剧，IU 首次担任长篇剧主演之一，围绕梦想、家庭和自我证明展开。",
     palette: ["#1e2b22", "#86a66d", "#f7ead2"],
+    image: "./assets/covers/you-are-best-poster-hd.jpg",
   },
   "Dream High": {
     zh: "Dream High",
@@ -1566,7 +1569,7 @@ function renderSectionTabs() {
 }
 
 const viewData = {
-  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch122'],
+  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch123'],
   merch: ['./data/merch.js?v=20260928-4'],
 };
 const viewDownloads = new Map();
@@ -1682,7 +1685,7 @@ async function loadPhotocardsForSearch() {
   if (photocardSearchStatus !== "idle") return;
   photocardSearchStatus = "loading";
   try {
-    const response = await fetch("./data/photocards.json?v=20261225-batch122");
+    const response = await fetch("./data/photocards.json?v=20261225-batch123");
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     photocardSearchRows = ["catalog", "scans"].flatMap((collection) =>
