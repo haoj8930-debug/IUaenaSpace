@@ -2273,10 +2273,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-075-guitar-ver-419115171-膝蓋.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1417618800000,
     "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp",
-    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；网络公开吉他版；Korea JoongAng Daily 2014-12-05发表称IU于周四上午上传Twitter/官方YouTube（2014-12-04为周四），倾向12-04；Namu记12-03冲突，另有2014-11-29两分钟spoiler非全曲",
-    "datePrecision": "candidate-range"
+    "dateNote": "batch119同步：与曲目日期一致（2014-12-03/04时区口径，网络公开吉他版）",
+    "datePrecision": "day"
   },
   {
     "id": "album-076-diva-concert-409060889",
@@ -8785,7 +8785,7 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:44",
     "cover": "assets/local-albums/album-009-better-in-time-39443964.jpg",
     "neteaseId": "39443964",
-    "publishTime": 0,
+    "publishTime": 1285372800000,
     "coverPreview": "assets/previews/local-albums/album-009-better-in-time-39443964.webp",
     "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live翻唱Leona Lewis；太阳SOLAR CONCERT 2010两场（庆熙大学和平殿堂）IU为嘉宾，歌单含IU独唱Better in Time",
     "datePrecision": "candidate-range"
@@ -8965,7 +8965,7 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:25",
     "cover": "assets/local-albums/album-018-i-need-a-boy-35847269.jpg",
     "neteaseId": "35847269",
-    "publishTime": 0,
+    "publishTime": 1278460800000,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
     "dateNote": "SBS《스윗소로우의 텐텐클럽》电台翻唱，高概率2010-07-07（固定出演末次，原曲07-01发行后唯一一期，Soompi同期报道，缺SBS节目单直证）",
     "datePrecision": "candidate-range"
@@ -9225,7 +9225,7 @@ window.IU_LOCAL_TRACKS = [
     "length": "5:09",
     "cover": "assets/local-albums/album-031-slow-jam-live-401249075.jpg",
     "neteaseId": "401249075",
-    "publishTime": 0,
+    "publishTime": 1285372800000,
     "coverPreview": "assets/previews/local-albums/album-031-slow-jam-live-401249075.webp",
     "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live合作翻唱，与太阳合唱Slow Jam；同上SOLAR CONCERT 2010两场，歌单记Slow Jam (duet with IU)，场次未分辨",
     "datePrecision": "candidate-range"
@@ -9405,7 +9405,7 @@ window.IU_LOCAL_TRACKS = [
     "length": "4:06",
     "cover": "assets/local-albums/album-061-live-35848235.jpg",
     "neteaseId": "35848235",
-    "publishTime": 0,
+    "publishTime": 1384095600000,
     "coverPreview": "assets/previews/local-albums/album-061-live-35848235.webp",
     "dateNote": "日期未考",
     "datePrecision": "unknown"
