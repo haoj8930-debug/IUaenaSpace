@@ -3207,7 +3207,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:21",
     "cover": "assets/local-albums/album-144-莱昂-kg-870898e9.jpg",
     "neteaseId": "",
-    "publishTime": 0,
+    "dateNote": "2015-08-22《无限挑战》歌谣祭音源发行（batch99已补专辑日期，本批同步曲目）",
+    "publishTime": 1440201600000,
     "coverPreview": "assets/previews/local-albums/album-144-莱昂-kg-870898e9.webp"
   },
   {
@@ -3477,7 +3478,8 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:48",
     "cover": "assets/local-albums/album-157-kg-217f9487.jpg",
     "neteaseId": "",
-    "publishTime": 0,
+    "dateNote": "2009-07-16发行（batch99已补专辑日期，本批同步曲目）",
+    "publishTime": 1247702400000,
     "coverPreview": "assets/previews/local-albums/album-157-kg-217f9487.webp"
   },
   {
@@ -4335,7 +4337,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1474673660",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：2018-04-01 IU SNS自弹吉他翻唱公开，或2018-05-19홀가분페스티벌现场；站内版本未分辨，batch109考证）",
     "datePrecision": "unknown"
   },
   {
@@ -4394,7 +4396,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-248-live-short-ver-kg-ebd8c0b7.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（batch109再查：未找到IU演唱成始璄《희재》的节目/广播公开记录）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-248-live-short-ver-kg-ebd8c0b7.webp"
   },
@@ -8243,7 +8245,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "38673497",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-002-7-live-38673497.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（batch109再查：未找到IU演唱《7년간의 사랑》的可核记录）",
     "datePrecision": "unknown"
   },
   {
@@ -8803,7 +8805,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250070",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（合作者为朴基英/花耀飞，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱；早期合作舞台出处未定位，batch109考证）",
     "datePrecision": "unknown"
   },
   {
@@ -8823,7 +8825,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35848265",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-011-drama-live-35848265.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：2014小剧场演唱会档期2014-05-22–25、05-29–06-01，西江大学Mary Hall；《드라마》2014-05-22首演公开，具体录制场次未分辨，batch109考证）",
     "datePrecision": "unknown"
   },
   {
@@ -9043,7 +9045,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "422094585",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-022-lemon-tree-422094585.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（batch109再查：未找到IU演唱《Lemon Tree》的公开记录）",
     "datePrecision": "unknown"
   },
   {
@@ -9201,7 +9203,7 @@ window.IU_LOCAL_TRACKS = [
     "length": "1:44",
     "cover": "assets/local-albums/album-030-say-you-love-me-399341436.jpg",
     "neteaseId": "399341436",
-    "publishTime": 0,
+    "publishTime": 1576166400000,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
     "dateNote": "2019-12-13 Love, Poem马尼拉站现场（Inquirer/GMA/BusinessMirror三源互证只为该场准备，batch108定版）",
     "datePrecision": "candidate-range"

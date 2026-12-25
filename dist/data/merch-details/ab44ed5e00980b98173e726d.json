@@ -1,58 +1,59 @@
 {
- "id": "jp-one",
- "title": "IU LOVE ONE ～New Year’s Gift from IU～（日本发行）",
- "year": "",
- "summary": "2012 年日本发行《IU LOVE ONE ～New Year's Gift from IU～》DVD+周边礼盒，含东京国际论坛现场 DVD、2013 年日历、Photo Book、迷你笔记本与贺卡，10,000 套完全生产限定。",
- "photos": [
-  {
-   "image": "assets/merch-archive/overnight-2026-12-18/jp-one-emi-pr-main.jpg",
-   "caption": "官方封面图（EMI Music Japan官方PR）",
-   "type": "官方配置图",
-   "source": "https://prtimes.jp/main/html/rd/p/000000761.000000664.html",
-   "preview": "assets/previews/merch-archive/overnight-2026-12-18/jp-one-emi-pr-main.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch6/jp-one-physical-contents.webp",
-   "caption": "IU♥ONE礼盒内容实拍：DVD、2013日历、笔记本、卡片",
-   "type": "实物图",
-   "source": "https://u-mercari-images.mercdn.net/photos/m27083772079_3.jpg",
-   "preview": "assets/previews/merch-archive/batch6/jp-one-physical-contents.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch6/jp-one-physical-open.webp",
-   "caption": "打开礼盒实拍，碟面印ONE字样",
-   "type": "实物图",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m64951301737_3.jpg",
-   "preview": "assets/previews/merch-archive/batch6/jp-one-physical-open.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch5/jp-one-cover-mercari.jpg",
-   "caption": "封面图（实拍）",
-   "type": "专辑封面",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m90904184566_1.jpg?1740651895"
-  },
-  {
-   "image": "./assets/merch/BV1LYiBYaE6T.jpg",
-   "caption": "实物开箱封面",
-   "type": "实物开箱",
-   "source": "https://www.bilibili.com/video/BV1LYiBYaE6T?spm_id_from=333.1387.collection.video_card.click"
+  "id": "jp-one",
+  "title": "IU LOVE ONE ～New Year’s Gift from IU～（日本发行）",
+  "year": "",
+  "summary": "2012 年日本发行《IU LOVE ONE ～New Year's Gift from IU～》DVD+周边礼盒，含东京国际论坛现场 DVD、2013 年日历、Photo Book、迷你笔记本与贺卡，10,000 套完全生产限定。",
+  "photos": [
+    {
+      "image": "assets/merch-archive/overnight-2026-12-18/jp-one-emi-pr-main.jpg",
+      "caption": "官方封面图（EMI Music Japan官方PR）",
+      "type": "官方配置图",
+      "source": "https://prtimes.jp/main/html/rd/p/000000761.000000664.html",
+      "preview": "assets/previews/merch-archive/overnight-2026-12-18/jp-one-emi-pr-main.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch6/jp-one-physical-contents.webp",
+      "caption": "IU♥ONE礼盒内容实拍：DVD、2013日历、笔记本、卡片",
+      "type": "实物图",
+      "source": "https://u-mercari-images.mercdn.net/photos/m27083772079_3.jpg",
+      "preview": "assets/previews/merch-archive/batch6/jp-one-physical-contents.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch6/jp-one-physical-open.webp",
+      "caption": "打开礼盒实拍，碟面印ONE字样",
+      "type": "实物图",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m64951301737_3.jpg",
+      "preview": "assets/previews/merch-archive/batch6/jp-one-physical-open.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch5/jp-one-cover-mercari.jpg",
+      "caption": "封面图（实拍）",
+      "type": "专辑封面",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m90904184566_1.jpg?1740651895"
+    },
+    {
+      "image": "./assets/merch/BV1LYiBYaE6T.jpg",
+      "caption": "实物开箱封面",
+      "type": "实物开箱",
+      "source": "https://www.bilibili.com/video/BV1LYiBYaE6T?spm_id_from=333.1387.collection.video_card.click"
+    }
+  ],
+  "links": [
+    {
+      "title": "观看开箱",
+      "url": "https://www.bilibili.com/video/BV1LYiBYaE6T?spm_id_from=333.1387.collection.video_card.click"
+    }
+  ],
+  "cardImage": "assets/merch-archive/batch5/jp-one-cover-mercari.jpg",
+  "details": {
+    "发售日期": "2012-12-26",
+    "配置清单": "东京国际论坛2012-09-17现场DVD（27分钟，5曲：Good Day/You&I/Rain Drop/Friend/愛してる）、2013年版IU原创日历（日本原创版）、Original Photo Book 100页、原创迷你笔记本24页、贺卡5种随机1枚；10,000套完全生产限定，CanCam共同企画，EMI Music Japan发行，品番TOBF-5759",
+    "销售渠道": "EMI Music Japan发行，CanCam共同企画，10,000套完全生产限定",
+    "材质": "DVD光盘、纸品（2013年版日历、Photo Book 100页、迷你笔记本24页、贺卡5种随机1枚）",
+    "规格": "DVD+周边礼盒：现场DVD 27分钟/5曲、2013年版日历、Photo Book 100页、迷你笔记本24页、贺卡随机1枚（共5种）；品番TOBF-5759",
+    "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（据卖家实拍）；发售日generasia IU页记2012-12-26 https://www.generasia.com/wiki/IU （单一来源、官方未核实，集成时标注）；整夜2026-12-18核查：https://prtimes.jp/main/html/rd/p/000000761.000000664.html",
+    "官方价格": "4,980日元（含税，约 ¥206，EMI Music Japan官方PR）；后续日本零售存档记5,217日元含税（约 ¥216）（按2026-12-20汇率）",
+    "官方商品名": "IU LOVE ONE ～New Year’s Gift from IU～",
+    "备注": "；batch108标注：DVD+周边礼盒，非纯专辑"
   }
- ],
- "links": [
-  {
-   "title": "观看开箱",
-   "url": "https://www.bilibili.com/video/BV1LYiBYaE6T?spm_id_from=333.1387.collection.video_card.click"
-  }
- ],
- "cardImage": "assets/merch-archive/batch5/jp-one-cover-mercari.jpg",
- "details": {
-  "发售日期": "2012-12-26",
-  "配置清单": "东京国际论坛2012-09-17现场DVD（27分钟，5曲：Good Day/You&I/Rain Drop/Friend/愛してる）、2013年版IU原创日历（日本原创版）、Original Photo Book 100页、原创迷你笔记本24页、贺卡5种随机1枚；10,000套完全生产限定，CanCam共同企画，EMI Music Japan发行，品番TOBF-5759",
-  "销售渠道": "EMI Music Japan发行，CanCam共同企画，10,000套完全生产限定",
-  "材质": "DVD光盘、纸品（2013年版日历、Photo Book 100页、迷你笔记本24页、贺卡5种随机1枚）",
-  "规格": "DVD+周边礼盒：现场DVD 27分钟/5曲、2013年版日历、Photo Book 100页、迷你笔记本24页、贺卡随机1枚（共5种）；品番TOBF-5759",
-  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（据卖家实拍）；发售日generasia IU页记2012-12-26 https://www.generasia.com/wiki/IU （单一来源、官方未核实，集成时标注）；整夜2026-12-18核查：https://prtimes.jp/main/html/rd/p/000000761.000000664.html",
-  "官方价格": "4,980日元（含税，EMI Music Japan官方PR）；后续日本零售存档记5,217日元含税",
-  "官方商品名": "IU LOVE ONE ～New Year’s Gift from IU～"
- }
 }
