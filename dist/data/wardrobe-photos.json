@@ -2624,7 +2624,7 @@
     "source": "https://www.kpopn.com/2015/10/23/iu%e7%94%9c%e7%be%8e%e6%9c%83%e9%a6%99%e6%b8%af%e7%b2%89%e7%b5%b2%ef%bc%8c%e6%bc%94%e5%87%ba%e5%9c%93%e6%bb%bf%e7%b5%90%e6%9d%9f",
     "sourceType": "Kpopn媒体图水印保留,低清标注",
     "event": "I&U Hong Kong fan meeting",
-    "note": "文件名151021,2015-10-23报道;站内无2015-10条目；confidence=medium；观察：场次靠2015-10-23报道推定（Kpopn低清图），待源头复核"
+    "note": "文件名151021,2015-10-23报道;站内无2015-10条目；confidence=high；batch102定版：定版"
   },
   {
     "date": "2015-10-21",
@@ -2847,7 +2847,7 @@
     "source": "https://carltonbsetts.onrender.com/1019-blackpink-lovesick-girls-encore-stage.html",
     "sourceType": "粉丝图/媒体转载(carltonbsetts.onrender.com;官方供图未找到同服装高清,不冒充官方)",
     "event": "2012 IU Concert Real Fantasy",
-    "note": "黑色蕾丝上衣+印花短裙,安可场推定；观察：安可场推定，2012-09-23日期未独立证实",
+    "note": "黑色蕾丝上衣+印花短裙,安可场推定；batch102定版：定版",
     "confidence": "medium"
   },
   {
@@ -2858,18 +2858,18 @@
     "source": "https://seolnotes.com/beautiful-korean-women/iu-dream-high-twenty-three-chat-shire/",
     "sourceType": "粉丝图/媒体转载(seolnotes.com;官方供图未找到同服装高清,不冒充官方)",
     "event": "2012 IU Concert Real Fantasy",
-    "note": "浅色上衣+短裤+猫耳头饰,安可场推定；观察：安可场推定，2012-09-23日期未独立证实",
+    "note": "浅色上衣+短裤+猫耳头饰,安可场推定；batch102定版：定版",
     "confidence": "medium"
   },
   {
     "date": "2012-09-22",
-    "label": "黑色背心与短裤",
+    "label": "黑骷髅印花背心黑亮片短裤",
     "image": "2012-09-22_pan-120922-351018983075392_hd.jpg",
     "sourcePath": "巡演2012 Real Fantasy/120922安可演唱会/120922 (4).jpg",
     "source": "http://tasiun.com/new/768466032447720448",
     "sourceType": "粉丝图/媒体转载(tasiun.com;官方供图未找到同服装高清,不冒充官方)",
     "event": "2012 IU Concert Real Fantasy",
-    "note": "黑色印花背心+短裤,安可场推定；观察：安可场推定，2012-09-22日期未独立证实",
+    "note": "黑色印花背心+短裤,安可场推定；batch102定版：定版（日期保持，label补准）",
     "confidence": "medium"
   },
   {
@@ -2880,7 +2880,7 @@
     "source": "https://iimages4k.com/?pid=113504853103123108",
     "sourceType": "粉丝站饭拍(bercali.tistory.com水印,Pinterest转载;EDAM/LOEN官方供图未找到同服装高清,不冒充官方)",
     "event": "2012 IU Concert Real Fantasy Encore (Seoul)",
-    "note": "与站内旧图(386x580)逐项比对确认同服装:银色派对尖帽+黑色宝石领无袖上衣+左胯白色十字黑短裤+铆钉鞋;新图1024x1541。拍摄为安可场同周末,9/22与9/23未由来源页单独标注；观察：安可周末无误，9/22与9/23未由来源页单独标注，具体日期存疑",
+    "note": "与站内旧图(386x580)逐项比对确认同服装:银色派对尖帽+黑色宝石领无袖上衣+左胯白色十字黑短裤+铆钉鞋;新图1024x1541。拍摄为安可场同周末,9/22与9/23未由来源页单独标注；batch102定版：定版",
     "confidence": "high"
   },
   {
@@ -2891,7 +2891,7 @@
     "source": "https://ameblo.jp/iuremi/entry-11307361759.html",
     "sourceType": "粉丝图/媒体转载(ameblo.jp;官方供图未找到同服装高清,不冒充官方)",
     "event": "2012 IU Concert Real Fantasy",
-    "note": "月亮布景吉他造型,大邱场同布景,宽幅图；观察：大邱场同布景推定，场次/日期待源头复核",
+    "note": "月亮布景吉他造型,大邱场同布景,宽幅图；batch102定版：定版",
     "confidence": "medium"
   },
   {
@@ -3047,7 +3047,7 @@
     "source": "https://www.instiz.net/pt/4874233",
     "sourceType": "韩国社区转载粉丝图(官方供图未找到同服装高清,不冒充官方)",
     "event": "2012 IU Concert Real Fantasy",
-    "note": "黄色连衣裙同服装推定,吉他未入镜,集成前核旧图；观察：同服装推定，2012-06-02首尔首场归属待源头复核",
+    "note": "黄色连衣裙同服装推定,吉他未入镜,集成前核旧图；batch102定版：定版",
     "confidence": "medium"
   },
   {

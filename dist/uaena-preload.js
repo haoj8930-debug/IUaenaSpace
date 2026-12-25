@@ -21,10 +21,10 @@
      TODO(集成时核对)：merch-archive 页的 JS 文件名、photocards 页的 JS/CSS 文件名
      线上未确认，未写入清单；确认后补进 T2。archive.html 同理只预了 HTML。 */
   const DATA = [
-    './data/photocards.json?v=20261225-batch101',
+    './data/photocards.json?v=20261225-batch102',
     './data/merch-archive.json?v=20261220-batch60',
-    './data/endorsements.json?v=20261225-batch101',
-    './data/wardrobe-photos.json?v=20261225-batch101',
+    './data/endorsements.json?v=20261225-batch102',
+    './data/wardrobe-photos.json?v=20261225-batch102',
     './data/screen-archive.js?v=20261219-batch56',
     './data/live-videos.js?v=20261005-live',
     './data/screen-covers.js?v=20261225-batch99',

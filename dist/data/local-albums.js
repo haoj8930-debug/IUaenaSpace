@@ -406,7 +406,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；setlist.fm记Baby共2次，首场2018-12-24、末场2018-12-25，均TWTC Nangang Exhibition Hall台北，候选确认无误，本地2:00属哪场未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-233-宝贝-2018年这一刻亚洲巡演台湾站-kg-8d7c8787.webp"
   },
@@ -445,7 +445,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）",
+    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）；live翻唱告五人《唯一》；setlist.fm记The One and Only共2次，2024-04-06/07 Taipei Arena，候选确认无误，场次未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-231-唯一-2024-台北-live.webp"
   },
@@ -458,7 +458,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；同album-044：两条两场对应未分辨",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
@@ -651,7 +651,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2014-03-23）；2014-03-23香港Showcase自弹自唱Like A Star有文汇报报道",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21）；翻唱Corinne Bailey Rae《Like a Star》；setlist.fm共3次：2012-04-21 Tokyo Kokusai Forum、2014-03-23香港Showcase、2024-06-21 OVO Arena Wembley伦敦",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -676,9 +676,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-225-loving-you-kg-cfd89418.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1481817600000,
+    "dateNote": "2016-12-16 live翻唱Beyond《Loving You》",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-225-loving-you-kg-cfd89418.webp"
   },
   {
@@ -690,8 +690,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-227-lucky-iu-郑容和-live.webp"
   },
   {
@@ -715,10 +715,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-228-rainism-live-1492023703.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
+    "publishTime": 1340380800000,
     "coverPreview": "assets/previews/local-albums/album-228-rainism-live-1492023703.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2012-06-23 live合作翻唱Rain《Rainism》，与MBLAQ合演",
+    "datePrecision": "day"
   },
   {
     "id": "album-229-santa-tell-me-kg-627a37ef",
@@ -778,9 +778,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-240-iu-cover-live.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1245254400000,
+    "dateNote": "2009-06-18 live翻唱，收录于MBC《음악 여행 라라라》Live Vol.5，2009-06-18发行，track 4",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-240-iu-cover-live.webp"
   },
   {
@@ -870,7 +870,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；I+UN1VER5E两天歌单均含지구가 태양을 네 번，场次未分辨",
+    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；live翻唱NELL；setlist.fm记Four Times Around the Sun共2次，2023-09-23/24 KSPO DOME首尔，候选确认无误，场次未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-247-live-kg-e060e0ab.webp"
   },
@@ -1313,7 +1313,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "日期未考（候选：2016-07、2016-08）；Kakao游戏《놀러와 마이홈 for Kakao》主题曲MV于游戏2016-08-04预开服前数日公开（2016年7月已以IU为宣传模特）",
+    "dateNote": "日期未考（候选：2016-07-30/2016-08-03）；CF主题曲，Kakao游戏《놀러와 마이홈 for Kakao》MV于2016-08-04预开服前数日公开；博客（发于2016-07-29与08-07之间）称今天公开MV、几天后8月4日预开服",
     "datePrecision": "candidate-range"
   },
   {
@@ -1352,7 +1352,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考（候选：2016-01-10、2018-12-24）；2016-01-10台湾粉丝见面会首唱闽南语版《爱情》",
+    "dateNote": "日期未考（候选：2016-01-10、2018-12-24、2018-12-25）；live翻唱莫文蔚《爱情》；setlist.fm记Love共4次：首场2016-01-10台北，2018年3次含dlwlrma台北2018-12-24/25（第三场日期未查明），末场2018-12-25",
     "datePrecision": "candidate-range"
   },
   {
@@ -1391,7 +1391,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp",
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；2018 dlwlrma台北两场均唱《宝贝》，本地音频属哪场未考（与batch100候选条目album-233同一问题）",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；同上，两条宝贝（2:36/2:00）对应两场未分辨，勿同assign",
     "datePrecision": "candidate-range"
   },
   {
@@ -1402,10 +1402,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-058-车站-1336866105.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1546617600000,
     "coverPreview": "assets/previews/local-albums/album-058-车站-1336866105.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2019-01-05 live，自作未发行曲《정거장》(Station)",
+    "datePrecision": "day"
   },
   {
     "id": "album-046-孤独的总和-live-1407773557",
@@ -1417,7 +1417,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp",
-    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；2019 Love, Poem台北两场中文翻唱吴汶芳《孤独的总和》，场次未分辨",
+    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；live翻唱吴汶芳《孤独的总和》；setlist.fm记Sum of Loneliness共2次，2019-11-30/12-01 NTSU Arena桃园，候选确认无误，场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -1441,10 +1441,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-053-济州岛的蓝夜-1336864150.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1546617600000,
     "coverPreview": "assets/previews/local-albums/album-053-济州岛的蓝夜-1336864150.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2019-01-05 live翻唱《제주도의 푸른밤》（原唱崔成元）",
+    "datePrecision": "day"
   },
   {
     "id": "album-051-某些梦想-401250081",
@@ -1482,8 +1482,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-07-16/2017-01-07）；live翻唱严艺丹《三寸天堂》；setlist.fm记Three Inches of Heaven共6次（2016年5次、2017年1次），首场2016-07-16长沙，末场2017-01-07 Xinzhuang Gymnasium台北",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-043-喜欢你-447279395",
@@ -1508,7 +1508,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；已知两场：2015-10-21香港粉丝见面会（Star Hall）与2016-12-16香港24 STEPS演唱会均唱《喜帖街》",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1690,8 +1690,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-009-better-in-time-39443964.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live翻唱Leona Lewis；太阳SOLAR CONCERT 2010两场（庆熙大学和平殿堂）IU为嘉宾，歌单含IU独唱Better in Time",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-010-butterfly-live-401250070",
@@ -1740,10 +1740,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-013-festival-live-401249086.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1325174400000,
     "coverPreview": "assets/previews/local-albums/album-013-festival-live-401249086.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2011-12-30 broadcast特别舞台翻唱S.E.S《I'm Your Girl》（本地题名Festival）",
+    "datePrecision": "day"
   },
   {
     "id": "album-014-gee-谎言-sorry-sorry-live-38673495",
@@ -1753,10 +1753,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1347811200000,
     "coverPreview": "assets/previews/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2012-09-17 live舞蹈串烧翻唱（少女时代Gee/BIGBANG거짓말/Super Junior Sorry Sorry）",
+    "datePrecision": "day"
   },
   {
     "id": "album-015-happy-ending-1385193274",
@@ -1807,7 +1807,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考（候选：2010）；Ten Ten Club电台翻唱太阳I Need A Girl的女生版I Need A Boy",
+    "dateNote": "日期未考（候选：2010-07-01/2010-07-07）；电台翻唱太阳I Need A Girl女生版；Ten Ten Club固定出演2010-04-07至07-07，Soompi 2010-07-07报道称近日在Ten Ten Club演唱",
     "datePrecision": "candidate-range"
   },
   {
@@ -1898,8 +1898,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-01-24、2016-07-30）；live翻唱Minnie Riperton《Lovin' You》；setlist.fm共3次：首场2012-01-24 Orchard Hall东京，2012年共2次（中间场日期未查明），末场2016-07-30重庆人民大礼堂",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-026-marry-you-live-402073830",
@@ -1909,10 +1909,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-026-marry-you-live-402073830.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1454342400000,
     "coverPreview": "assets/previews/local-albums/album-026-marry-you-live-402073830.webp",
-    "dateNote": "日期未考（候选：2016-02-03）；已知场次：2016-02-03湖南卫视小年夜春晚唱《好日子》与Marry You",
-    "datePrecision": "candidate-range"
+    "dateNote": "2016-02-02 broadcast合唱，与张杰",
+    "datePrecision": "day"
   },
   {
     "id": "album-027-marry-you-36841447",
@@ -1963,8 +1963,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2019-12-13）；live翻唱MYMP版；Love, Poem马尼拉站2019-12-13 Araneta Coliseum为马尼拉专备演唱（Inquirer/BusinessMirror/GMA均记12-13）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-031-slow-jam-live-401249075",
@@ -1976,8 +1976,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-031-slow-jam-live-401249075.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live合作翻唱，与太阳合唱Slow Jam；同上SOLAR CONCERT 2010两场，歌单记Slow Jam (duet with IU)，场次未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-032-slow-motion-live-401382444",
@@ -2015,7 +2015,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；Real Fantasy安可场（2012-09-22/23首尔）歌单含Tears",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2078,10 +2078,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-039-ruk-1361744843.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1544889600000,
     "coverPreview": "assets/previews/local-albums/album-039-ruk-1361744843.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2018-12-16 live翻唱（原唱Anchalee Jongkadeekij）",
+    "datePrecision": "day"
   },
   {
     "id": "album-061-live-35848235",
@@ -2119,8 +2119,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-09-17）；live翻唱BIGBANG《거짓말》，1:18疑为2012-09-17东京Gee+거짓말+Sorry Sorry舞蹈串烧的节选（见Gee串烧条）；无独立源证实本地音频即该节选，暂单候选不exact",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-064-live-399353386",
@@ -2158,7 +2158,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》（西江大学Mary Hall）共8场，录制场次未考",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选",
     "datePrecision": "candidate-range"
   },
   {
@@ -2223,8 +2223,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2009-12）；合作翻唱MC Mong《너에게 쓰는 편지》，KEY说唱，2009年末录制；未找到正式发行日记录，收窄至2009年末录制",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-072-411921582",
@@ -2275,7 +2275,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp",
-    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；무릎吉他版公开日冲突：Namu记2014-12-03 YouTube全曲，Korea JoongAng Daily 2014-12-05报道称周四上午上传（即12-04）",
+    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；网络公开吉他版；Korea JoongAng Daily 2014-12-05发表称IU于周四上午上传Twitter/官方YouTube（2014-12-04为周四），倾向12-04；Namu记12-03冲突，另有2014-11-29两分钟spoiler非全曲",
     "datePrecision": "candidate-range"
   },
   {
@@ -2327,8 +2327,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-080-live-38679485",
@@ -2340,8 +2340,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-081-400161862",
@@ -2364,10 +2364,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-082-live-480768591-愛情不太順.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1493395200000,
     "coverPreview": "assets/previews/local-albums/album-082-live-480768591-愛情不太順.webp",
-    "dateNote": "日期未考（候选：2017-11-03、2017-11-11、2017-11-25、2017-12-03、2017-12-09、2017-12-10）；2017 Palette巡演歌单含사랑이 잘，釜山场2017-11-03为DEAN嘉宾合唱版",
-    "datePrecision": "candidate-range"
+    "dateNote": "2017-04-29 broadcast合唱，与吴赫合唱Can't Love You Anymore",
+    "datePrecision": "day"
   },
   {
     "id": "album-083-小剧场版-418603259",
@@ -2379,7 +2379,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同小剧场8场，录制场次未考",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选",
     "datePrecision": "candidate-range"
   },
   {
@@ -2444,8 +2444,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-089-live-409031083",
@@ -2494,10 +2494,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-092-live-412175996.jpg",
     "audioCount": 1,
     "fileCount": 5,
-    "publishTime": 0,
+    "publishTime": 1400688000000,
     "coverPreview": "assets/previews/local-albums/album-092-live-412175996.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-05-22 live，小剧场串烧片段",
+    "datePrecision": "day"
   },
   {
     "id": "album-093-399341437",
@@ -2509,7 +2509,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；Modern Times演唱会歌单含편지",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2522,7 +2522,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同album-093",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2729,7 +2729,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）",
+    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-110-missing-you-g-dragon-iu-live.webp"
   },
@@ -3659,7 +3659,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-233-宝贝-2018年这一刻亚洲巡演台湾站-kg-8d7c8787.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；setlist.fm记Baby共2次，首场2018-12-24、末场2018-12-25，均TWTC Nangang Exhibition Hall台北，候选确认无误，本地2:00属哪场未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-233-宝贝-2018年这一刻亚洲巡演台湾站-kg-8d7c8787.webp"
   },
@@ -3719,7 +3719,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-231-唯一-2024-台北-live.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）",
+    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）；live翻唱告五人《唯一》；setlist.fm记The One and Only共2次，2024-04-06/07 Taipei Arena，候选确认无误，场次未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-231-唯一-2024-台北-live.webp"
   },
@@ -3739,7 +3739,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-232-喜帖街-live-kg-c9f9805c.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；同album-044：两条两场对应未分辨",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
@@ -4037,7 +4037,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-223-like-a-star-iu-cover.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2014-03-23）；2014-03-23香港Showcase自弹自唱Like A Star有文汇报报道",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21）；翻唱Corinne Bailey Rae《Like a Star》；setlist.fm共3次：2012-04-21 Tokyo Kokusai Forum、2014-03-23香港Showcase、2024-06-21 OVO Arena Wembley伦敦",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -4070,15 +4070,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "Loving You - IU",
     "originalTitle": "Loving You - IU",
     "zh": "",
-    "year": "",
+    "year": 2016,
     "type": "翻唱",
     "language": "资料待补",
     "length": "2:19",
     "cover": "assets/local-albums/album-225-loving-you-kg-cfd89418.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1481817600000,
+    "dateNote": "2016-12-16 live翻唱Beyond《Loving You》",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-225-loving-you-kg-cfd89418.webp"
   },
   {
@@ -4097,8 +4097,8 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-227-lucky-iu-郑容和-live.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-227-lucky-iu-郑容和-live.webp"
   },
   {
@@ -4130,16 +4130,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "Rainism (Live) - IU, MBLAQ",
     "originalTitle": "Rainism (Live) - IU, MBLAQ",
     "zh": "",
-    "year": "",
+    "year": 2012,
     "type": "翻唱",
     "language": "资料待补",
     "length": "2:15",
     "cover": "assets/local-albums/album-228-rainism-live-1492023703.png",
     "neteaseId": "1492023703",
-    "publishTime": 0,
+    "publishTime": 1340380800000,
     "coverPreview": "assets/previews/local-albums/album-228-rainism-live-1492023703.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2012-06-23 live合作翻唱Rain《Rainism》，与MBLAQ合演",
+    "datePrecision": "day"
   },
   {
     "id": "track-329-santa-tell-me-kg-627a37ef-santa-tell-me-iu-mp3",
@@ -4228,15 +4228,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "난 사랑을 아직 몰라 (IU Cover Live) - IU",
     "originalTitle": "난 사랑을 아직 몰라 (IU Cover Live) - IU",
     "zh": "",
-    "year": "",
+    "year": 2009,
     "type": "翻唱",
     "language": "韩语",
     "length": "3:18",
     "cover": "assets/local-albums/album-240-iu-cover-live.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1245254400000,
+    "dateNote": "2009-06-18 live翻唱，收录于MBC《음악 여행 라라라》Live Vol.5，2009-06-18发行，track 4",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-240-iu-cover-live.webp"
   },
   {
@@ -4375,7 +4375,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-247-live-kg-e060e0ab.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；I+UN1VER5E两天歌单均含지구가 태양을 네 번，场次未分辨",
+    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；live翻唱NELL；setlist.fm记Four Times Around the Sun共2次，2023-09-23/24 KSPO DOME首尔，候选确认无误，场次未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-247-live-kg-e060e0ab.webp"
   },
@@ -8204,7 +8204,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "423407723",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "日期未考（候选：2016-07、2016-08）；Kakao游戏《놀러와 마이홈 for Kakao》主题曲MV于游戏2016-08-04预开服前数日公开（2016年7月已以IU为宣传模特）",
+    "dateNote": "日期未考（候选：2016-07-30/2016-08-03）；CF主题曲，Kakao游戏《놀러와 마이홈 for Kakao》MV于2016-08-04预开服前数日公开；博客（发于2016-07-29与08-07之间）称今天公开MV、几天后8月4日预开服",
     "datePrecision": "candidate-range"
   },
   {
@@ -8264,7 +8264,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399552413",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考（候选：2016-01-10、2018-12-24）；2016-01-10台湾粉丝见面会首唱闽南语版《爱情》",
+    "dateNote": "日期未考（候选：2016-01-10、2018-12-24、2018-12-25）；live翻唱莫文蔚《爱情》；setlist.fm记Love共4次：首场2016-01-10台北，2018年3次含dlwlrma台北2018-12-24/25（第三场日期未查明），末场2018-12-25",
     "datePrecision": "candidate-range"
   },
   {
@@ -8324,7 +8324,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1335456764",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp",
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；2018 dlwlrma台北两场均唱《宝贝》，本地音频属哪场未考（与batch100候选条目album-233同一问题）",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；同上，两条宝贝（2:36/2:00）对应两场未分辨，勿同assign",
     "datePrecision": "candidate-range"
   },
   {
@@ -8336,16 +8336,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "车站 - IU",
     "originalTitle": "车站 - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2019,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "4:13",
     "cover": "assets/local-albums/album-058-车站-1336866105.jpg",
     "neteaseId": "1336866105",
-    "publishTime": 0,
+    "publishTime": 1546617600000,
     "coverPreview": "assets/previews/local-albums/album-058-车站-1336866105.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2019-01-05 live，自作未发行曲《정거장》(Station)",
+    "datePrecision": "day"
   },
   {
     "id": "track-046-孤独的总和-live-1407773557-孤独的总和-live-iu-1407773557-mp3",
@@ -8364,7 +8364,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1407773557",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp",
-    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；2019 Love, Poem台北两场中文翻唱吴汶芳《孤独的总和》，场次未分辨",
+    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；live翻唱吴汶芳《孤独的总和》；setlist.fm记Sum of Loneliness共2次，2019-11-30/12-01 NTSU Arena桃园，候选确认无误，场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -8396,16 +8396,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "济州岛的蓝夜 - IU",
     "originalTitle": "济州岛的蓝夜 - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2019,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "3:44",
     "cover": "assets/local-albums/album-053-济州岛的蓝夜-1336864150.jpg",
     "neteaseId": "1336864150",
-    "publishTime": 0,
+    "publishTime": 1546617600000,
     "coverPreview": "assets/previews/local-albums/album-053-济州岛的蓝夜-1336864150.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2019-01-05 live翻唱《제주도의 푸른밤》（原唱崔成元）",
+    "datePrecision": "day"
   },
   {
     "id": "track-051-某些梦想-401250081-某些梦想-iu-401250081-mp3",
@@ -8464,8 +8464,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "421423061",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-07-16/2017-01-07）；live翻唱严艺丹《三寸天堂》；setlist.fm记Three Inches of Heaven共6次（2016年5次、2017年1次），首场2016-07-16长沙，末场2017-01-07 Xinzhuang Gymnasium台北",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-043-喜欢你-447279395-喜欢你-iu-447279395-flac",
@@ -8504,7 +8504,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847131",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；已知两场：2015-10-21香港粉丝见面会（Star Hall）与2016-12-16香港24 STEPS演唱会均唱《喜帖街》",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）",
     "datePrecision": "candidate-range"
   },
   {
@@ -8784,8 +8784,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "39443964",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-009-better-in-time-39443964.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live翻唱Leona Lewis；太阳SOLAR CONCERT 2010两场（庆熙大学和平殿堂）IU为嘉宾，歌单含IU独唱Better in Time",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-010-butterfly-live-401250070-butterfly-live-iu-朴基英-花耀飞-401",
@@ -8856,16 +8856,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "Festival (Live) - IU, Luna",
     "originalTitle": "Festival (Live) - IU, Luna",
     "zh": "",
-    "year": 2010,
+    "year": 2011,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "3:21",
     "cover": "assets/local-albums/album-013-festival-live-401249086.jpg",
     "neteaseId": "401249086",
-    "publishTime": 0,
+    "publishTime": 1325174400000,
     "coverPreview": "assets/previews/local-albums/album-013-festival-live-401249086.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2011-12-30 broadcast特别舞台翻唱S.E.S《I'm Your Girl》（本地题名Festival）",
+    "datePrecision": "day"
   },
   {
     "id": "track-014-gee-谎言-sorry-sorry-live-38673495-gee-谎言-sorry-sorry-li",
@@ -8876,16 +8876,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "Gee +거짓말(谎言) + Sorry Sorry (Live) - IU",
     "originalTitle": "Gee +거짓말(谎言) + Sorry Sorry (Live) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2012,
     "type": "Covers & Unreleased Songs",
     "language": "韩语",
     "length": "3:43",
     "cover": "assets/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.jpg",
     "neteaseId": "38673495",
-    "publishTime": 0,
+    "publishTime": 1347811200000,
     "coverPreview": "assets/previews/local-albums/album-014-gee-谎言-sorry-sorry-live-38673495.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2012-09-17 live舞蹈串烧翻唱（少女时代Gee/BIGBANG거짓말/Super Junior Sorry Sorry）",
+    "datePrecision": "day"
   },
   {
     "id": "track-015-happy-ending-1385193274-happy-ending-iu-1385193274-mp3",
@@ -8964,7 +8964,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847269",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考（候选：2010）；Ten Ten Club电台翻唱太阳I Need A Girl的女生版I Need A Boy",
+    "dateNote": "日期未考（候选：2010-07-01/2010-07-07）；电台翻唱太阳I Need A Girl女生版；Ten Ten Club固定出演2010-04-07至07-07，Soompi 2010-07-07报道称近日在Ten Ten Club演唱",
     "datePrecision": "candidate-range"
   },
   {
@@ -9104,8 +9104,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847245",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-01-24、2016-07-30）；live翻唱Minnie Riperton《Lovin' You》；setlist.fm共3次：首场2012-01-24 Orchard Hall东京，2012年共2次（中间场日期未查明），末场2016-07-30重庆人民大礼堂",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-026-marry-you-live-402073830-marry-you-live-iu-张杰-40207383",
@@ -9116,16 +9116,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "Marry You (Live) - IU, 张杰",
     "originalTitle": "Marry You (Live) - IU, 张杰",
     "zh": "",
-    "year": 2010,
+    "year": 2016,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "3:48",
     "cover": "assets/local-albums/album-026-marry-you-live-402073830.jpg",
     "neteaseId": "402073830",
-    "publishTime": 0,
+    "publishTime": 1454342400000,
     "coverPreview": "assets/previews/local-albums/album-026-marry-you-live-402073830.webp",
-    "dateNote": "日期未考（候选：2016-02-03）；已知场次：2016-02-03湖南卫视小年夜春晚唱《好日子》与Marry You",
-    "datePrecision": "candidate-range"
+    "dateNote": "2016-02-02 broadcast合唱，与张杰",
+    "datePrecision": "day"
   },
   {
     "id": "track-027-marry-you-36841447-marry-you-iu-36841447-mp3",
@@ -9204,8 +9204,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341436",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2019-12-13）；live翻唱MYMP版；Love, Poem马尼拉站2019-12-13 Araneta Coliseum为马尼拉专备演唱（Inquirer/BusinessMirror/GMA均记12-13）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-031-slow-jam-live-401249075-slow-jam-live-iu-taeyang-40124",
@@ -9224,8 +9224,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401249075",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-031-slow-jam-live-401249075.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live合作翻唱，与太阳合唱Slow Jam；同上SOLAR CONCERT 2010两场，歌单记Slow Jam (duet with IU)，场次未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-032-slow-motion-live-401382444-slow-motion-live-iu-tom-tom",
@@ -9284,7 +9284,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847619",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；Real Fantasy安可场（2012-09-22/23首尔）歌单含Tears",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -9376,16 +9376,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "รัก (Ruk) - IU",
     "originalTitle": "รัก (Ruk) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2018,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "1:39",
     "cover": "assets/local-albums/album-039-ruk-1361744843.jpg",
     "neteaseId": "1361744843",
-    "publishTime": 0,
+    "publishTime": 1544889600000,
     "coverPreview": "assets/previews/local-albums/album-039-ruk-1361744843.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2018-12-16 live翻唱（原唱Anchalee Jongkadeekij）",
+    "datePrecision": "day"
   },
   {
     "id": "track-061-live-35848235-live-iu-35848235-mp3",
@@ -9444,8 +9444,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847232",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-09-17）；live翻唱BIGBANG《거짓말》，1:18疑为2012-09-17东京Gee+거짓말+Sorry Sorry舞蹈串烧的节选（见Gee串烧条）；无独立源证实本地音频即该节选，暂单候选不exact",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-064-live-399353386-live-iu-吴赫-399353386-mp3",
@@ -9504,7 +9504,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399368004",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》（西江大学Mary Hall）共8场，录制场次未考",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选",
     "datePrecision": "candidate-range"
   },
   {
@@ -9604,8 +9604,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250086",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2009-12）；合作翻唱MC Mong《너에게 쓰는 편지》，KEY说唱，2009年末录制；未找到正式发行日记录，收窄至2009年末录制",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-072-411921582-iu-金昌万-411921582-mp3",
@@ -9684,7 +9684,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "419115171",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp",
-    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；무릎吉他版公开日冲突：Namu记2014-12-03 YouTube全曲，Korea JoongAng Daily 2014-12-05报道称周四上午上传（即12-04）",
+    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；网络公开吉他版；Korea JoongAng Daily 2014-12-05发表称IU于周四上午上传Twitter/官方YouTube（2014-12-04为周四），倾向12-04；Namu记12-03冲突，另有2014-11-29两分钟spoiler非全曲",
     "datePrecision": "candidate-range"
   },
   {
@@ -9764,8 +9764,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250085",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-080-live-38679485-live-iu-38679485-mp3",
@@ -9784,8 +9784,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "38679485",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-081-400161862-iu-400161862-flac",
@@ -9816,16 +9816,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "사랑이 잘 (Live) - IU, 吴赫（愛情不太順）",
     "originalTitle": "사랑이 잘 (Live) - IU, 吴赫（愛情不太順）",
     "zh": "",
-    "year": 2010,
+    "year": 2017,
     "type": "Covers & Unreleased Songs",
     "language": "韩语",
     "length": "3:26",
     "cover": "assets/local-albums/album-082-live-480768591-愛情不太順.jpg",
     "neteaseId": "480768591",
-    "publishTime": 0,
+    "publishTime": 1493395200000,
     "coverPreview": "assets/previews/local-albums/album-082-live-480768591-愛情不太順.webp",
-    "dateNote": "日期未考（候选：2017-11-03、2017-11-11、2017-11-25、2017-12-03、2017-12-09、2017-12-10）；2017 Palette巡演歌单含사랑이 잘，釜山场2017-11-03为DEAN嘉宾合唱版",
-    "datePrecision": "candidate-range"
+    "dateNote": "2017-04-29 broadcast合唱，与吴赫合唱Can't Love You Anymore",
+    "datePrecision": "day"
   },
   {
     "id": "track-083-小剧场版-418603259-小剧场版-iu-418603259-mp3",
@@ -9844,7 +9844,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "418603259",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同小剧场8场，录制场次未考",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选",
     "datePrecision": "candidate-range"
   },
   {
@@ -9944,8 +9944,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847243",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-089-live-409031083-live-iu-409031083-mp3",
@@ -10016,16 +10016,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "콩나물송 (Live) - IU",
     "originalTitle": "콩나물송 (Live) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2014,
     "type": "Covers & Unreleased Songs",
     "language": "韩语",
     "length": "1:08",
     "cover": "assets/local-albums/album-092-live-412175996.jpg",
     "neteaseId": "412175996",
-    "publishTime": 0,
+    "publishTime": 1400688000000,
     "coverPreview": "assets/previews/local-albums/album-092-live-412175996.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-05-22 live，小剧场串烧片段",
+    "datePrecision": "day"
   },
   {
     "id": "track-093-399341437-iu-399341437-mp3",
@@ -10044,7 +10044,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341437",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；Modern Times演唱会歌单含편지",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
     "datePrecision": "candidate-range"
   },
   {
@@ -10064,7 +10064,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341437",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同album-093",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
     "datePrecision": "candidate-range"
   },
   {
@@ -10383,7 +10383,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-110-missing-you-g-dragon-iu-live.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）",
+    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-110-missing-you-g-dragon-iu-live.webp"
   },
