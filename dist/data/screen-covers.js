@@ -1,4 +1,6 @@
 window.IU_SCREEN_COVERS = {
+  "냉장고를 부탁해 since 2014 (拜托了冰箱 since 2014)": "./assets/screen-landscape/program-fridge-since2014.jpg",
+  "살롱드립 (Salon Drip)": "./assets/screen-landscape/program-salon-drip.jpg",
   "Kim Yuna's Kiss & Cry": "./assets/screen-landscape/program-kiss-cry.jpg",
   "Dream High 2": "./assets/screen-landscape/tv-dream-high-2-poster.jpg",
   "Heroes": "./assets/screen-landscape/program-heroes.jpg",
@@ -23,6 +25,7 @@ window.IU_SCREEN_COVERS = {
   "My Mister": "./assets/screen-landscape/tv-my-mister.jpg",
   "Perfect Crown": "./assets/screen-landscape/tv-perfect-crown.jpg",
   "IU Concert: The Winning Live": "./assets/screen-landscape/concert-winning.jpg",
+  "IU Concert: The Winning": "./assets/screen-landscape/concert-winning.jpg",
   "You & I Music Show Stage": "./assets/screen-landscape/stage-you-i.jpg",
   "The Red Shoes Music Show Stage": "./assets/screen-landscape/stage-red-shoes.jpg",
   "IU HEREH World Tour Concert": "./assets/screen-landscape/concert-hereh.jpg",
