@@ -1,8 +1,8 @@
 {
  "id": "album-179",
- "title": "《Growing Up》",
+ "title": "Growing Up",
  "year": "2009",
- "summary": "2009 年正规一辑《《Growing Up》》。",
+ "summary": "2009 年正规一辑《Growing Up》。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/album-179-part-booklet.webp",
@@ -44,6 +44,12 @@
    "caption": "实物开箱封面",
    "type": "实物开箱",
    "source": "https://www.bilibili.com/video/BV1BSf2BrEnW?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-179.jpg",
+   "caption": "Growing Up 构成实拍",
+   "type": "实拍",
+   "source": ""
   }
  ],
  "links": [
@@ -55,13 +61,13 @@
  "cardImage": "assets/local-albums/album-179-01-growing-up.jpg",
  "details": {
   "发售日期": "2009-04-23",
-  "发行厂牌": "LOEN 公司",
+  "发行厂牌": "LOEN Entertainment",
   "配置清单": "内含物规格未核实",
-  "版本": "单一版本",
-  "未找到的资料": "官方配置图未找到；以实拍替代",
+  "versions": "单一版本",
   "材质": "CD光盘（内含物未核实，不另写纸品）",
-  "规格": "构成：CD 16曲；条码8804775032196（MusicBrainz记为《Growing Up》 CD，同条码亦见于《IU...IM》记录，待实物侧标核对）；包装尺寸/内含物未核实",
-  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Growing Up CD 16曲、条码8804775032196，但同条码亦关联IU...IM，冲突未解）；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+  "规格": "构成：CD 16曲；条码8804775032196（MusicBrainz记为Growing Up CD，同条码亦见于IU...IM记录，待实物侧标核对）；包装尺寸/内含物未核实",
+  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Growing Up CD 16曲、条码8804775032196，但同条码亦关联IU...IM，冲突未解）；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=403918835；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+  "官方价格": "定价14,900韩元，Aladin折扣价11,900韩元（韩国零售存档，非官方定价确认）（定价约 ¥75，按2026-12-20汇率）",
   "官方商品名": "Growing Up"
  }
 }

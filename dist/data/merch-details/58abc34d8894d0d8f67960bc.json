@@ -1,1 +1,56 @@
-{"id": "hereh-seoul-cushion", "title": "《HEREH》 首尔 · 观众坐垫", "year": "2024", "summary": "3 月首尔场的观众礼。图片同时记录了同场其他领取品。", "photos": [{"image": "assets/merch-archive/march-1.webp", "caption": "坐垫、票夹与会员特典合照", "type": "现场实物", "source": "https://iuedelweiss.tistory.com/412", "preview": "assets/previews/merch-archive/march-1.webp"}, {"image": "assets/merch-archive/batch8/hereh-seoul-cushion-cards.webp", "caption": "《HEREH》 首尔坐垫上摆放的明信片、小卡与贴纸（粉丝实拍）", "type": "现场实物", "source": "https://iuedelweiss.tistory.com/412", "preview": "assets/previews/merch-archive/batch8/hereh-seoul-cushion-cards.webp"}, {"image": "assets/merch-archive/batch8/hereh-cushion-multi.webp", "caption": "多场坐垫同框：右下黄绿方垫印《HEREH》为本场坐垫，左下黄绿及上排灰/藏青为其他场次（卖家实拍，勿逐色定场次）", "type": "现场实物", "source": "https://media.bunjang.co.kr/product/386215544_1_1770531372_w1200.jpg"}, {"image": "assets/merch-archive/batch8/cushions-five-multi.webp", "caption": "历年坐垫同框：左下印《HEREH》黄绿方垫为本场，其余为其他场次（卖家实拍）", "type": "现场实物", "source": "https://media.bunjang.co.kr/product/309219183_1_1735726704_w1200.jpg?crop=0"}], "links": [{"title": "查看现场记录", "url": "https://iuedelweiss.tistory.com/412"}], "cardImage": "assets/merch-archive/march-1.webp", "details": {"配置清单": "全场观众坐垫（带提手，可带回家）；IU母亲准备", "发售日期": "2024-03-02至03-10 《HEREH》首尔场入场赠送（非售卖）", "资料来源": "https://iuedelweiss.tistory.com/412；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断", "官方价格": "非售卖（赠送/特典，无官方售价）", "销售渠道": "非售卖：现场入场/提前取票/UAENA 专区领取（以本条配置清单所注领取条件为准）", "规格": "构成：全场观众坐垫（带提手，可带回家）；尺寸未核实"}}
+{
+ "id": "hereh-seoul-cushion",
+ "title": "HEREH 首尔 · 观众坐垫",
+ "year": "2024",
+ "summary": "3 月首尔场的观众礼。图片同时记录了同场其他领取品。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/march-1.webp",
+   "caption": "坐垫、票夹与会员特典合照",
+   "type": "现场实物",
+   "source": "https://iuedelweiss.tistory.com/412",
+   "preview": "assets/previews/merch-archive/march-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch8/hereh-seoul-cushion-cards.webp",
+   "caption": "HEREH 首尔坐垫上摆放的明信片、小卡与贴纸（粉丝实拍）",
+   "type": "现场实物",
+   "source": "https://iuedelweiss.tistory.com/412",
+   "preview": "assets/previews/merch-archive/batch8/hereh-seoul-cushion-cards.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch8/hereh-cushion-multi.webp",
+   "caption": "多场坐垫同框：右下黄绿方垫印HEREH为本场坐垫，左下黄绿及上排灰/藏青为其他场次（卖家实拍，勿逐色定场次）",
+   "type": "现场实物",
+   "source": "https://media.bunjang.co.kr/product/386215544_1_1770531372_w1200.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch8/cushions-five-multi.webp",
+   "caption": "历年坐垫同框：左下印HEREH黄绿方垫为本场，其余为其他场次（卖家实拍）",
+   "type": "现场实物",
+   "source": "https://media.bunjang.co.kr/product/309219183_1_1735726704_w1200.jpg?crop=0"
+  },
+  {
+   "image": "assets/merch-archive/batch44/hereh-seoul-cushion-single-bunjang.webp",
+   "caption": "HEREH首尔黄绿方坐垫单品实拍：印HEREH·提手织带2024 IU HEREH WORLD TOUR CONCERT（二手实拍，无成分标注）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/278846029_1_1720616592_w1200.jpg?crop=0"
+  }
+ ],
+ "links": [
+  {
+   "title": "查看现场记录",
+   "url": "https://iuedelweiss.tistory.com/412"
+  }
+ ],
+ "cardImage": "assets/merch-archive/march-1.webp",
+ "details": {
+  "配置清单": "全场观众坐垫（带提手，可带回家）；IU母亲准备",
+  "发售日期": "2024-03-02至03-10 HEREH首尔场入场赠送（非售卖）",
+  "资料来源": "https://iuedelweiss.tistory.com/412；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+  "官方价格": "非售卖（赠送/特典，无官方售价）",
+  "销售渠道": "非售卖：现场入场/提前取票/UAENA ZONE领取（以本条配置清单所注领取条件为准）",
+  "规格": "构成：全场观众坐垫（带提手，可带回家）；尺寸未核实",
+  "商品名口径": "现场赠品，官方无单一商品名（batch105核查官方公告/报道，仅有构成与通用词）"
+ }
+}

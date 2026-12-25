@@ -1,1 +1,38 @@
-{"id": "hereh-seoul-ticket", "title": "《HEREH》 首尔 · 提前取票票夹", "year": "2024", "summary": "首尔场提前领取门票的赠品。", "photos": [{"image": "assets/merch-archive/march-1.webp", "caption": "左下角为提前取票票夹", "type": "现场实物", "source": "https://iuedelweiss.tistory.com/412", "preview": "assets/previews/merch-archive/march-1.webp"}, {"image": "assets/merch-archive/batch8/hereh-seoul-ticket-holder.webp", "caption": "提前取票票夹与门票局部（粉丝实拍原图裁切，个人信息已由原作者遮盖）", "type": "现场实物", "source": "https://iuedelweiss.tistory.com/412"}], "links": [{"title": "查看现场记录", "url": "https://iuedelweiss.tistory.com/412"}], "cardImage": "assets/merch-archive/march-1.webp", "details": {"配置清单": "提前取票票夹（15:00前提前取票赠送，防拥挤）", "发售日期": "2024 《HEREH》首尔场（非售卖）", "资料来源": "https://iuedelweiss.tistory.com/412 ；https://ktown4u.stibee.com/p/1989；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；现站 photos 实拍图 batch8/hereh-seoul-ticket-holder.webp 本地看图转录；粉丝后记 https://iuedelweiss.tistory.com/412 记为 조기수령자 선물인 티켓 홀더，无材质标注", "官方价格": "非售卖（赠送/特典，无官方售价）", "销售渠道": "非售卖：现场入场/提前取票/UAENA 专区领取（以本条配置清单所注领取条件为准）", "规格": "构成：提前取票票夹（15:00前提前取票赠送）；尺寸未核实", "材质": "印刷纸品类（提前取票票夹，粉丝实拍确认形制）；官方未标注纸张克重/具体材质"}}
+{
+ "id": "hereh-seoul-ticket",
+ "title": "HEREH 首尔 · 提前取票票夹",
+ "year": "2024",
+ "summary": "首尔场提前领取门票的赠品。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/march-1.webp",
+   "caption": "左下角为提前取票票夹",
+   "type": "现场实物",
+   "source": "https://iuedelweiss.tistory.com/412",
+   "preview": "assets/previews/merch-archive/march-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch8/hereh-seoul-ticket-holder.webp",
+   "caption": "提前取票票夹与门票局部（粉丝实拍原图裁切，个人信息已由原作者遮盖）",
+   "type": "现场实物",
+   "source": "https://iuedelweiss.tistory.com/412"
+  }
+ ],
+ "links": [
+  {
+   "title": "查看现场记录",
+   "url": "https://iuedelweiss.tistory.com/412"
+  }
+ ],
+ "cardImage": "assets/merch-archive/march-1.webp",
+ "details": {
+  "配置清单": "提前取票票夹（15:00前提前取票赠送，防拥挤）",
+  "发售日期": "2024 HEREH首尔场（非售卖）",
+  "资料来源": "https://iuedelweiss.tistory.com/412 ；https://ktown4u.stibee.com/p/1989；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；现站 photos 实拍图 batch8/hereh-seoul-ticket-holder.webp 本地看图转录；粉丝后记 https://iuedelweiss.tistory.com/412 记为 조기수령자 선물인 티켓 홀더，无材质标注",
+  "官方价格": "非售卖（赠送/特典，无官方售价）",
+  "销售渠道": "非售卖：现场入场/提前取票/UAENA ZONE领取（以本条配置清单所注领取条件为准）",
+  "规格": "构成：提前取票票夹（15:00前提前取票赠送）；尺寸未核实",
+  "材质": "印刷纸品类（提前取票票夹，粉丝实拍确认形制）；官方未标注纸张克重/具体材质",
+  "商品名口径": "现场赠品，官方无单一商品名（batch105核查官方公告/报道，仅有构成与通用词）"
+ }
+}

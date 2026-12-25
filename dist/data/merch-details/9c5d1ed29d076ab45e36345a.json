@@ -1,12 +1,12 @@
 {
  "id": "hereh-photocards",
- "title": "《HEREH》 · 世巡小卡套装",
+ "title": "HEREH · 世巡小卡套装",
  "year": "2024",
- "summary": "2024 年 《HEREH》 世巡官方小卡套装（小卡套装）。",
+ "summary": "2024 年 HEREH 世巡官方小卡套装（PHOTO CARD SET）。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/hereh-photocards-detail-1000002015-1.jpg",
-   "caption": "EDAM官方配置与规格图：[2024 IU 《H.E.R.》] 小卡套装（1）",
+   "caption": "EDAM官方配置与规格图：[2024 IU H.E.R.] PHOTO CARD SET（1）",
    "type": "官方概念与详情",
    "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002015",
    "preview": "assets/previews/merch-archive/batch6/hereh-photocards-detail-1000002015-1.webp"
@@ -34,14 +34,15 @@
  "details": {
   "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
   "发售日期": "2024-03-12",
-  "制造商": "EDAM 公司",
-  "产地": "韩国",
+  "制造商": "EDAM ent.",
+  "产地": "KOREA",
   "重量": "75g",
-  "销售渠道": "made EDAM 官方商店",
-  "配置清单": "[2024 IU 《H.E.R.》] 小卡套装",
-  "规格": "制造商EDAM 公司，产地韩国，重量75g",
+  "销售渠道": "made EDAM 공식 스토어 (madeedam.com)",
+  "配置清单": "[2024 IU H.E.R.] PHOTO CARD SET",
+  "规格": "制造商EDAM ent.，产地KOREA，重量75g",
   "材质": "paper, tin（纸、马口铁）",
-  "资料来源": "观看开箱 https://www.bilibili.com/video/BV1TYEfz6ELB?spm_id_from=333.1387.collection.video_card.click"
+  "资料来源": "观看开箱 https://www.bilibili.com/video/BV1TYEfz6ELB?spm_id_from=333.1387.collection.video_card.click",
+  "官方商品名": "PHOTO CARD SET"
  },
  "cardImage": "assets/merch-archive/batch5/hereh-photocards-edam-1000002015-1.jpg",
  "series": "《HEREH》 世界巡演"

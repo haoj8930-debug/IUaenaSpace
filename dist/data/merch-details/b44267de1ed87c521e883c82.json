@@ -48,6 +48,12 @@
    "caption": "实物开箱封面",
    "type": "实物开箱",
    "source": "https://www.bilibili.com/video/BV1wqJbzJEB8?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-250.jpg",
+   "caption": "花书签2 专辑构成实拍",
+   "type": "实拍",
+   "source": "https://globalbunjang.com/product/378228033"
   }
  ],
  "links": [
@@ -58,12 +64,11 @@
  ],
  "cardImage": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
  "details": {
-  "发售日期": "2017-09-22（MusicKorea 唱片店标2017-10-16，疑为再上架日）",
+  "发售日期": "2017-09-22（MusicKorea标2017-10-16，疑为再上架日）",
   "发行厂牌": "Fave Entertainment",
-  "配置清单": "CD+海报1种（MusicKorea 唱片店）；条码8804775084348",
-  "版本": "单一版本",
-  "未找到的资料": "官方配置/规格图未找到（查MusicKorea 唱片店、图片搜索）；以商品图+实拍替代",
-  "官方价格": "零售价8.69美元（MusicKorea 唱片店，原价10.88美元，非官方定价确认）",
+  "配置清单": "CD+海报1种（MusicKorea）；条码8804775084348",
+  "versions": "单一版本",
+  "官方价格": "零售价8.69美元（MusicKorea，原价10.88美元，非官方定价确认）",
   "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/58808/cid/444；第17批：现站merch.json配置清单（MusicKorea pid/58808）；本批检索未找到可信尺寸/页数，Ubuy页80页说法与其11曲错误信息并存，不采用；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea；官方商品名来源 https://ko.wikipedia.org/wiki/꽃갈피_둘",
   "规格": "构成：CD+海报1种；条码8804775084348；尺寸/内页册页数未核实（勿用花书签3的129×129mm/80P规格）",
   "材质": "CD光盘、纸品（海报）",

@@ -30,6 +30,12 @@
    "caption": "实物开箱封面",
    "type": "实物开箱",
    "source": "https://www.bilibili.com/video/BV1hEJbzaEpA?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-249.jpg",
+   "caption": "花书签 CD 版构成实拍",
+   "type": "实拍",
+   "source": ""
   }
  ],
  "links": [
@@ -41,13 +47,13 @@
  "cardImage": "assets/local-albums/album-249-01-花书签.jpg",
  "details": {
   "发售日期": "CD 2014-05-16；限量LP 2014-08-21/22（来源不一）",
-  "发行厂牌": "LOEN Tree / LOEN 公司",
-  "配置清单": "CD品番L100004891、条码8804775055331。LP版：对开封套、180g黑胶、双面照片内页×6、印刷内套×2、LP限定曲《《어허야》 《둥기둥기》》；LP品番L100004909、条码8804775056086（Discogs）",
-  "版本": "CD版 / 限量LP版",
-  "未找到的资料": "CD官方配置图未找到，图片搜索结果多为花书签3/LP混淆图已剔除；仅补1张CD包装实拍",
-  "规格": "CD版品番L100004891、条码8804775055331；限量LP版：对开封套、180g黑胶、双面照片内页×6（LP尺寸未公开照片写真册）、印刷内套×2、LP限定曲《《어허야》 《둥기둥기》》；LP品番L100004909、条码8804775056086",
-  "资料来源": "第17批：现站merch.json配置清单（Discogs）；http://www.allkpop.com/article/2014/06/iu-to-release-a-limited-edition-lp-of-flower-bookmark （180g、德国SST切割、12张LP尺寸未公开照片）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs LP版 https://www.discogs.com/es/release/6008401-%EC%95%84%EC%9D%B4%EC%9C%A0-%EA%BD%83%EA%B0%88%ED%94%BC；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+  "发行厂牌": "LOEN Tree / LOEN Entertainment",
+  "配置清单": "CD品番L100004891、条码8804775055331。LP版：对开封套、180g黑胶、双面照片内页×6、印刷内套×2、LP限定曲《어허야 둥기둥기》；LP品番L100004909、条码8804775056086（Discogs）",
+  "versions": "CD版 / 限量LP版",
+  "规格": "CD版品番L100004891、条码8804775055331；限量LP版：对开封套、180g黑胶、双面照片内页×6（LP尺寸未公开照片写真册）、印刷内套×2、LP限定曲《어허야 둥기둥기》；LP品番L100004909、条码8804775056086",
+  "资料来源": "第17批：现站merch.json配置清单（Discogs）；http://www.allkpop.com/article/2014/06/iu-to-release-a-limited-edition-lp-of-flower-bookmark （180g、德国SST切割、12张LP尺寸未公开照片）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs LP版 https://www.discogs.com/es/release/6008401-%EC%95%84%EC%9D%B4%EC%9C%A0-%EA%BD%83%EA%B0%88%ED%94%BC；整夜2026-12-18核查：https://www.aladin.co.kr/shop/common/wseriesitem.aspx?srid=1260264&srsltid=afmboopxkg_-bs_mrj4njtzttawwcdsj_rsb0pegr0uhpitjotaolhmg；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
   "材质": "CD版：CD光盘；限量LP版：180g黑胶、纸品（对开封套、双面照片内页×6、印刷内套×2）",
+  "官方价格": "CD版定价12,500韩元，Aladin折扣价10,400韩元（thebdm消费者价格记13,000韩元）；限量LP版定价40,900韩元，Aladin折扣价34,300韩元（韩国零售存档，非官方定价确认）（CD版定价约 ¥63、限量LP版定价约 ¥205，按2026-12-20汇率）",
   "官方商品名": "꽃갈피"
  }
 }

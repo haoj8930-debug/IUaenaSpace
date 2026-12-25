@@ -1416,7 +1416,7 @@
     "name": "CNP Laboratory",
     "year": "2017–2022",
     "kind": "品牌合作",
-    "description": "专属模特。2017 年 12 月 22 日，LG 生活健康宣布 IU 为药妆品牌 CNP Laboratory（CNP 차앤박화장품）专属模特，口号「바를수록 건강하게（越涂越健康）」，主打皮肤专家参与研发的护肤产品，代表单品包括蜂胶能量安瓶（프로폴리스 에너지 앰플）；活动持续至 2022 年。台湾 @cosme「IU代言」时间线中 IU 的 CNP 帖止于 2022-03-11，下一条为 2024-02-27 BABYMONSTER 接任 CNP 全球代言人；2022 结束年有旁证、无品牌/韩媒结束确认，维持存疑。",
+    "description": "专属模特。2017 年 12 月 22 日，LG 生活健康宣布 IU 为药妆品牌 CNP Laboratory（CNP 차앤박화장품）专属模特，口号「바를수록 건강하게（越涂越健康）」，主打皮肤专家参与研发的护肤产品，代表单品包括蜂胶能量安瓶（프로폴리스 에너지 앰플）；活动持续至 2022 年。台湾 @cosme「IU代言」时间线中 IU 的 CNP 帖止于 2022-03-11，下一条为 2024-02-27 BABYMONSTER 接任 CNP 全球代言人；2022 结束年有旁证、无品牌/韩媒结束确认，维持存疑。 2024-02 CNP 推出 BABYMONSTER 为全球大使，IU 结束年仍无品牌确认。",
     "source": "https://www.mt.co.kr/entertainment/2017/12/22/2017122209385716467",
     "sourceLabel": "品牌供图报道",
     "imageSource": "https://www.mt.co.kr/entertainment/2017/12/22/2017122209385716467",
@@ -1656,7 +1656,7 @@
     "name": "Evezary",
     "year": "2021–至今",
     "kind": "品牌合作",
-    "description": "专属模特。2021 年 2 月起担任韩国寝具品牌 Evezary（이브자리）专属模特，与旗下睡眠护理品牌 SLEEP&SLEEP 同期活动，拍摄春夏、秋冬等季节寝具画报，主推被褥等寝具产品。",
+    "description": "专属模特。2021 年 2 月起担任韩国寝具品牌 Evezary（이브자리）专属模特，与旗下睡眠护理品牌 SLEEP&SLEEP 同期活动，拍摄春夏、秋冬等季节寝具画报，主推被褥等寝具产品。 注：Evezary 本线与 SLEEP&SLEEP 分开，2025/2026 未找到本线模特证据，至今待核。",
     "source": "https://m.sportsseoul.com/news/read/1011460",
     "sourceLabel": "品牌供图报道",
     "imageSource": "https://www.hankyung.com/article/202102093449i",
@@ -1715,7 +1715,7 @@
     "name": "Evezary – SLEEP&SLEEP",
     "year": "2021–至今",
     "kind": "品牌合作",
-    "description": "专属模特。2021 年 2 月起担任 Evezary 旗下睡眠护理品牌 SLEEP&SLEEP（슬립앤슬립）专属模特，主推「깊은잠 베개（深睡枕头）」、床垫等睡眠用品，与 Evezary 本线同期活动；图内可见 SLEEP&SLEEP 品牌标识。",
+    "description": "专属模特。2021 年 2 月起担任 Evezary 旗下睡眠护理品牌 SLEEP&SLEEP（슬립앤슬립）专属模特，主推「깊은잠 베개（深睡枕头）」、床垫等睡眠用品，与 Evezary 本线同期活动；图内可见 SLEEP&SLEEP 品牌标识。 2026-12-10 电子新闻仍称其为 SLEEP&SLEEP 模特（运营主体 HBS Life 供图），至今成立至少至 2026-12。",
     "source": "https://www.sportschosun.com/life/2021-02-15/202102150100100980006661",
     "sourceLabel": "品牌供图报道",
     "imageSource": "https://www.xportsnews.com/article_nview/1387533",
@@ -1763,6 +1763,12 @@
         "caption": "SLEEP&SLEEP 床垫画报（图内品牌标识，粉丝站转载）",
         "source": "https://static.asiachan.com/IU.full.289626.jpg",
         "preview": "assets/previews/endorsements/campaign-12-sleepsleep-asiachan-999x999.webp"
+      },
+      {
+        "date": "2026",
+        "image": "assets/endorsements/batch105-sleep-2026.jpg",
+        "caption": "SLEEP&SLEEP 2026 年末企划（运营方供图）",
+        "source": "https://m.etnews.com/20261210000436"
       }
     ],
     "filterYears": [
@@ -1908,6 +1914,24 @@
         "caption": "New Balance 2022 防风外套画报（图内 NB 标识，转载，派生缩放）",
         "source": "https://kpopping.com/documents/41/4/IU-for-New-Balance-2022-Windbreakers-documents-1.jpeg?v=65955",
         "preview": "assets/previews/endorsements/campaign-13-nb-kpopping-windbreaker-928x1400.webp"
+      },
+      {
+        "date": "2024",
+        "image": "assets/endorsements/batch105-nb-2024.jpg",
+        "caption": "New Balance 2024 Flying Warm-up Jacket 画报（品牌供图）",
+        "source": "https://biz.newdaily.co.kr/site/data/html/2024/03/11/2024031100020.html"
+      },
+      {
+        "date": "2025",
+        "image": "assets/endorsements/batch105-nb-2025a.webp",
+        "caption": "New Balance 2025 NB BOY 画报（品牌供图）",
+        "source": "https://www.bella.tw/articles/shops/51164/newbalance-nbboy-popup-store-2025"
+      },
+      {
+        "date": "2025",
+        "image": "assets/endorsements/batch105-nb-2025b.webp",
+        "caption": "New Balance 2025 NB BOY 画报（品牌供图）",
+        "source": "https://www.bella.tw/articles/shops/51164/newbalance-nbboy-popup-store-2025"
       }
     ],
     "filterYears": [
@@ -1983,6 +2007,12 @@
         "caption": "Kakao Webtoon 预告画面（闭眼特写，媒体转载）",
         "source": "https://www.allkpop.com/article/2021/07/iu-mesmerizes-netizens-with-her-stunning-gaze-in-new-kakao-webtoon-teaser-clip",
         "preview": "assets/previews/endorsements/campaign-21-kakaowebtoon-allkpop-teaser-1001x563.webp"
+      },
+      {
+        "date": "2021",
+        "image": "assets/endorsements/batch105-kakao-2021.jpg",
+        "caption": "Kakao Webtoon 全球品牌大使官宣主视觉",
+        "source": "https://www.korseries.com/iu-confirmed-as-first-brand-ambassador-for-kakao-webtoon/"
       }
     ],
     "filterYears": [
@@ -2450,6 +2480,12 @@
         "image": "assets/endorsements/campaign-26-anipang4-phone-closeup-youtube-wWwUwfwolzA-1280x720.jpg",
         "caption": "《애니팡4》广告帧：IU 手持手机特写",
         "source": "YouTube Anipang 4 广告帧 wWwUwfwolzA（maxres 缩略图）"
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/batch105-anipang-2020.jpg",
+        "caption": "Anipang 4 选模主视觉（SundayToz 供图）",
+        "source": "https://www.asiatime.co.kr/article/20200615395691"
       }
     ],
     "filterYears": [
@@ -2864,6 +2900,18 @@
         "caption": "模范纳税人表彰活动发言画面（SBS 新闻转载）",
         "source": "https://ent.sbsdlab.co.kr/news/search.do?query=%EB%AA%A8%EB%B2%94%EB%82%A9%EC%84%B8%EC%9E%90&plink=ARTICLEKEYWORD&cooper=SBSENTERNEWSEND",
         "preview": "assets/previews/endorsements/nts-nts-sbs-1280x720.webp"
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/batch105-nts-2020a.jpg",
+        "caption": "国税厅宣传大使委任式（国税厅供图）",
+        "source": "https://www.edaily.co.kr/News/Read?newsId=02899526625805000&mediaCodeNo=257"
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/batch105-nts-2020b.jpg",
+        "caption": "国税厅宣传大使委任式（国税厅供图）",
+        "source": "https://www.edaily.co.kr/News/Read?newsId=02899526625805000&mediaCodeNo=257"
       }
     ],
     "filterYears": [
@@ -3062,6 +3110,12 @@
         "caption": "J.ESTINA Magic Hour 画报（夕阳皮衣，品牌供图经新闻转载）",
         "source": "https://www.kstarfashion.com/ko-kr/articles/240036",
         "preview": "assets/previews/endorsements/campaign-15-jestina-kstar-960x1476.webp"
+      },
+      {
+        "date": "2025",
+        "image": "assets/endorsements/batch105-jestina-2025.jpg",
+        "caption": "J.ESTINA 2025 ALL MY LOVE 画报（品牌供图）",
+        "source": "https://m.wikitree.co.kr/articles/1045961"
       }
     ],
     "filterYears": [
@@ -3154,7 +3208,7 @@
     "name": "乐天 · Ghana 巧克力",
     "year": "2018–2019",
     "kind": "品牌合作",
-    "description": "专属广告模特。2018 年 11 月，乐天制果（现乐天 Wellfood）Ghana 巧克力选 IU 为专属广告模特，接续该品牌历代人气模特的广告线，主打刺激 10–20 代感性的宣传，产品涵盖 Ghana 牛奶巧克力、Premium 与「가나 초코바（Ghana 巧克力棒）」等，并曾推出印有 IU 脸的巧克力产品；线下海报以她手持巧克力块的特写为主视觉。站内时期记 2018–2019。广告图以「내 마음에 부드러운 한 조각（心中柔软的一片）」为文案，IU 托腮手持 Ghana Mild Chocolate 盒装呈现。",
+    "description": "专属广告模特。2018 年 11 月，乐天制果（现乐天 Wellfood）Ghana 巧克力选 IU 为专属广告模特，接续该品牌历代人气模特的广告线，主打刺激 10–20 代感性的宣传，产品涵盖 Ghana 牛奶巧克力、Premium 与「가나 초코바（Ghana 巧克力棒）」等，并曾推出印有 IU 脸的巧克力产品；线下海报以她手持巧克力块的特写为主视觉。站内时期记 2018–2019。广告图以「내 마음에 부드러운 한 조각（心中柔软的一片）」为文案，IU 托腮手持 Ghana Mild Chocolate 盒装呈现。 2019-03-02 仍有巧克力品牌粉丝见面会，活动延续至 2019-03；2021 起全智贤新广告，结束年未定版。",
     "source": "https://www.iutopia.tw/brandendorsement",
     "sourceLabel": "资料出处",
     "imageSource": "https://www.fnnews.com/news/201811160923263444",

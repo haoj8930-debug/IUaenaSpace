@@ -23,19 +23,24 @@
    "type": "专辑封面",
    "source": "",
    "preview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-178.jpg",
+   "caption": "I□U（CD+DVD 期间限定）封面实拍",
+   "type": "实拍",
+   "source": "https://www.cdjapan.co.jp/product/TOCT-22322"
   }
  ],
  "links": [],
  "cardImage": "assets/local-albums/album-178-i-u-日本出道前精选迷你专辑.png",
  "details": {
   "发售日期": "2011-12-14",
-  "发行厂牌": "EMI Music 日本",
-  "配置清单": "CD+DVD期间限定生产。CD：韩语原版6曲（含Good Day、《잔소리》唠叨、《Rain Drop》等）；DVD：纪录片ALL 约 IU（开场/《Lost Child》/Boo & Hey/《Marshmallow》与《唠叨》/Good Day/《只有我不知道的事》/特别）；首批附应募卡（日本国内有效）",
+  "发行厂牌": "EMI Music Japan",
+  "配置清单": "CD+DVD期间限定生产。CD：韩语原版6曲（含Good Day、잔소리、Rain Drop等）；DVD：纪录片ALL ABOUT IU（Opening/Lost Child/Boo & Hey/Marshmallow & Nagging/Good Day/Only I Didn't Know/Special）；首批附应募卡（日本国内有效）",
   "官方价格": "2,619日元（含税，Oricon/HMV页面；另有发售报道记2,500日元，引用分来源）",
   "销售渠道": "日本各大唱片零售",
-  "版本": "CD+DVD单一版本 TOCT-22322，JAN 4988006229129",
-  "未找到的资料": "EMI 日本官方站未检索到商品页；封面为CD日本所载厂牌供图",
-  "规格": "CD+DVD期间限定生产TOCT-22322，JAN 4988006229129；CD：韩语原版6曲；DVD：纪录片ALL 约 IU；首批附应募卡（日本国内有效）",
+  "versions": "CD+DVD单一版本 TOCT-22322，JAN 4988006229129",
+  "规格": "CD+DVD期间限定生产TOCT-22322，JAN 4988006229129；CD：韩语原版6曲；DVD：纪录片ALL ABOUT IU；首批附应募卡（日本国内有效）",
   "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；官方商品名来源 https://www.cdjapan.co.jp/product/TOCT-22322",
   "材质": "CD、DVD光盘、纸品（首批应募卡）",
   "官方商品名": "I□U"

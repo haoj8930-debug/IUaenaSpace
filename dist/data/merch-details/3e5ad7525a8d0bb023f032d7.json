@@ -1,1 +1,76 @@
-{"id": "the-winning-gift", "title": "《THE WINNING》 首尔安可 · 入场礼", "year": "2024", "summary": "9 月上岩安可场观众礼，包括红色坐垫与望远镜。", "photos": [{"image": "assets/merch-archive/september-5.webp", "caption": "观众礼与早取票折扇合照", "type": "现场实物", "source": "https://iuedelweiss.tistory.com/566", "preview": "assets/previews/merch-archive/september-5.webp"}, {"image": "assets/merch-archive/batch6/winning-cushion-fan.webp", "caption": "《THE WINNING》黄绿圆坐垫（入场礼）+透明折扇（提前取票礼）同框（卖家实拍）", "type": "现场实物", "source": "https://media.bunjang.co.kr/product/297836171_1_1730472258_w1200.jpg"}, {"image": "assets/merch-archive/batch8/winning-red-cushion.webp", "caption": "《THE WINNING》周日红色圆坐垫单品实拍，印《THE WINNING》（卖家实拍，非售卖）", "type": "现场实物", "source": "https://media.bunjang.co.kr/product/312316203_1_1737191344_w840.jpg"}, {"image": "assets/merch-archive/batch8/winning-telescope.webp", "caption": "《THE WINNING》望远镜配件实拍：黄绿望远镜、收纳包与包装盒（卖家实拍，非售卖）", "type": "现场实物", "source": "https://www.daangn.com/kr/buy-sell/2024-%EC%95%84%EC%9D%B4%EC%9C%A0-%EC%BD%98%EC%84%9C%ED%8A%B8-%EB%A7%9D%EC%9B%90%EA%B2%BD-10%EB%B0%B0%EC%9C%A8-65scz6tcbs3m/"}], "links": [{"title": "查看现场记录", "url": "https://iuedelweiss.tistory.com/566"}], "cardImage": "assets/merch-archive/september-5.webp", "details": {"配置清单": "全场观众坐垫+望远镜（两天约10万观众）；坐垫为IU母亲准备、可带回家；坐垫颜色周六黄绿/周日红圆垫；同框透明折扇为提前取票礼（见the-winning-fan条目）", "发售日期": "2024-09-21至09-22 首尔世界杯体育场入场赠送（非售卖）", "资料来源": "https://iuedelweiss.tistory.com/566；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断", "官方价格": "非售卖（赠送/特典，无官方售价）", "销售渠道": "非售卖：现场入场/提前取票/UAENA 专区领取（以本条配置清单所注领取条件为准）", "规格": "构成：全场观众坐垫+望远镜；坐垫周六黄绿/周日红圆垫；尺寸未核实"}}
+{
+ "id": "the-winning-gift",
+ "title": "THE WINNING 首尔安可 · 入场礼",
+ "year": "2024",
+ "summary": "9 月上岩安可场观众礼，包括红色坐垫与望远镜。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/september-5.webp",
+   "caption": "观众礼与早取票折扇合照",
+   "type": "现场实物",
+   "source": "https://iuedelweiss.tistory.com/566",
+   "preview": "assets/previews/merch-archive/september-5.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/winning-cushion-fan.webp",
+   "caption": "THE WINNING黄绿圆坐垫（入场礼）+透明折扇（提前取票礼）同框（卖家实拍）",
+   "type": "现场实物",
+   "source": "https://media.bunjang.co.kr/product/297836171_1_1730472258_w1200.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch8/winning-red-cushion.webp",
+   "caption": "THE WINNING周日红色圆坐垫单品实拍，印THE WINNING（卖家实拍，非售卖）",
+   "type": "现场实物",
+   "source": "https://media.bunjang.co.kr/product/312316203_1_1737191344_w840.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch8/winning-telescope.webp",
+   "caption": "THE WINNING望远镜配件实拍：黄绿望远镜、收纳包与包装盒（卖家实拍，非售卖）",
+   "type": "现场实物",
+   "source": "https://www.daangn.com/kr/buy-sell/2024-%EC%95%84%EC%9D%B4%EC%9C%A0-%EC%BD%98%EC%84%9C%ED%8A%B8-%EB%A7%9D%EC%9B%90%EA%B2%BD-10%EB%B0%B0%EC%9C%A8-65scz6tcbs3m/"
+  },
+  {
+   "image": "assets/merch-archive/batch39/the-winning-gift-cushion-tag-neon-fril.jpg",
+   "caption": "THE WINNING荧光绿坐垫织唛特写：2024 IU HEREH 비매품（二手实拍，织唛无成分标注）",
+   "type": "实物图",
+   "source": "https://item.fril.jp/0bacbda77cdc65f6d99befd8aed98f43",
+   "preview": "assets/previews/merch-archive/batch39/the-winning-gift-cushion-tag-neon-fril.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch39/the-winning-gift-cushion-tag-red-mercari.jpg",
+   "caption": "THE WINNING红坐垫织唛特写：2024 IU HEREH 비매품（二手实拍，织唛无成分标注）",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m32159829291_3.jpg",
+   "preview": "assets/previews/merch-archive/batch39/the-winning-gift-cushion-tag-red-mercari.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch40/the-winning-telescope-box-back-bunjang.webp",
+   "caption": "THE WINNING望远镜盒背实拍：10배율·대물렌즈 지름25mm·주식회사 티아라·비매품（二手实拍，盒背无材质标注）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/290630446_3_1727027525_w1200.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch41/the-winning-gift-red-cushion-bunjang.webp",
+   "caption": "THE WINNING周日红色圆坐垫单品实拍：印THE WINNING·2024 IU HEREH WORLD TOUR CONCERT ENCORE（二手实拍，无成分标注）",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/320083877_1_1740711928_w1200.jpg"
+  }
+ ],
+ "links": [
+  {
+   "title": "查看现场记录",
+   "url": "https://iuedelweiss.tistory.com/566"
+  }
+ ],
+ "cardImage": "assets/merch-archive/september-5.webp",
+ "details": {
+  "配置清单": "全场观众坐垫+望远镜（两天约10万观众）；坐垫为IU母亲准备、可带回家；坐垫颜色周六黄绿/周日红圆垫；同框透明折扇为提前取票礼（见the-winning-fan条目）",
+  "发售日期": "2024-09-21至09-22 首尔世界杯体育场入场赠送（非售卖）",
+  "资料来源": "https://iuedelweiss.tistory.com/566；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+  "官方价格": "非售卖（赠送/特典，无官方售价）",
+  "销售渠道": "非售卖：现场入场/提前取票/UAENA ZONE领取（以本条配置清单所注领取条件为准）",
+  "规格": "构成：全场观众坐垫+望远镜；坐垫周六黄绿/周日红圆垫；尺寸未核实",
+  "规格(望远镜)": "望远镜：10倍，物镜口径25mm；制造进口商 주식회사 티아라，Made in China（盒背标注）",
+  "商品名口径": "现场赠品，官方无单一商品名（batch105核查官方公告/报道，仅有构成与通用词）"
+ }
+}

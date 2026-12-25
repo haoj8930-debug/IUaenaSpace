@@ -4214,7 +4214,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-239-live-short-ver-kg-f322a90e.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（原曲2020-11-06发行，IU版在此之后）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-239-live-short-ver-kg-f322a90e.webp"
   },
@@ -8521,9 +8521,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "2:06",
     "cover": "assets/local-albums/album-056-相爱的话不行吗-401250083.jpg",
     "neteaseId": "401250083",
-    "publishTime": 0,
+    "publishTime": 1297695600000,
     "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp",
-    "dateNote": "日期未考（候选：2011-02-14 / 2011-02-15《드림하이》第13集播出剧中合唱版，IU 与金秀贤；OST 正式版为 2AM 李昶旻、郑珍云 2011-02-07 发行，与本版不同；第13集播出日各维基冲突）",
+    "dateNote": "2011-02-15 KBS2《드림하이》第13集播出日，剧中合唱版（金秀贤&IU）；OST正式版为2AM版2011-02-07，与本版不同",
     "datePrecision": "candidate-range"
   },
   {
@@ -8943,7 +8943,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36871379",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：2015-09-19、2015-09-20，倾向09-19）；Melody Forest Camp 2015现场翻唱Wonder Girls《I Feel You》，与IF YOU同场",
     "datePrecision": "unknown"
   },
   {
@@ -8963,7 +8963,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847269",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考（候选：2010-07-01/2010-07-07）；电台翻唱太阳I Need A Girl女生版；Ten Ten Club固定出演2010-04-07至07-07，Soompi 2010-07-07报道称近日在Ten Ten Club演唱",
+    "dateNote": "日期未考（单候选：2010-07-07 SBS《텐텐클럽》末次固定出演，推论链强无节目单直证）",
     "datePrecision": "candidate-range"
   },
   {
@@ -8983,7 +8983,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847234",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：2015-09-19、2015-09-20，倾向09-19）；Melody Forest Camp 2015现场翻唱BIGBANG《IF YOU》，与I Feel You同场",
     "datePrecision": "unknown"
   },
   {
@@ -9563,7 +9563,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "443277087",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-069-443277087.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（弱单候选：2013-01-20崔白虎演唱会嘉宾舞台，曲目未获独立确认）",
     "datePrecision": "unknown"
   },
   {
@@ -9681,9 +9681,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "4:20",
     "cover": "assets/local-albums/album-075-guitar-ver-419115171-膝蓋.jpg",
     "neteaseId": "419115171",
-    "publishTime": 0,
+    "publishTime": 1417618800000,
     "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp",
-    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；网络公开吉他版；Korea JoongAng Daily 2014-12-05发表称IU于周四上午上传Twitter/官方YouTube（2014-12-04为周四），倾向12-04；Namu记12-03冲突，另有2014-11-29两分钟spoiler非全曲",
+    "dateNote": "2014-12-04 IU经Twitter/官方YouTube公开吉他版（Korea JoongAng Daily 2014-12-05报道星期推算）",
     "datePrecision": "candidate-range"
   },
   {

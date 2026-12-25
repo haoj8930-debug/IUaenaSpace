@@ -2,7 +2,7 @@
  "id": "album-254",
  "title": "REAL",
  "year": "2010",
- "summary": "2010 年迷你专辑《REAL》，分普通版与 特别 Present 限定版。",
+ "summary": "2010 年迷你专辑《REAL》，分普通版与 Special Present 限定版。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/album-254-physical-contents.webp",
@@ -19,7 +19,7 @@
   },
   {
    "image": "assets/merch-archive/batch6/album-254-physical-special-present.webp",
-   "caption": "特别 Present版内容实拍",
+   "caption": "Special Present版内容实拍",
    "type": "实物图",
    "source": "https://i.ebayimg.com/images/g/iWkAAOSw~P5lZJRS/s-l1200.jpg"
   },
@@ -42,6 +42,12 @@
    "caption": "实物开箱封面",
    "type": "实物开箱",
    "source": "https://www.bilibili.com/video/BV1nh4y1R72p?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-254.jpg",
+   "caption": "REAL 构成实拍",
+   "type": "实拍",
+   "source": ""
   }
  ],
  "links": [
@@ -53,13 +59,13 @@
  "cardImage": "assets/local-albums/album-254-03-real.jpg",
  "details": {
   "发售日期": "2010-12-09",
-  "发行厂牌": "LOEN 公司",
-  "配置清单": "品番L100004209、条码8804775038266；另有特别 Present限定版（盒装套装，实拍可见）；内含物规格未核实",
-  "版本": "普通版 / 特别 Present版",
-  "未找到的资料": "官方配置图未找到；以实拍替代",
-  "材质": "CD光盘（特别 Present限定版另含DVD光盘，盒装材质未明示）",
-  "规格": "普通版：CD 7曲，品番L100004209、条码8804775038266；特别 Present限定版：CD+DVD盒装套装（内含细节/尺寸未核实）",
-  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；特别版CD+DVD据 https://en.wikipedia.org/wiki/Real_(IU_EP) 发行史表（Special Limited Edition CD+DVD）；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+  "发行厂牌": "LOEN Entertainment",
+  "配置清单": "品番L100004209、条码8804775038266；另有Special Present限定版（盒装套装，实拍可见）；内含物规格未核实",
+  "versions": "普通版 / Special Present版",
+  "材质": "CD光盘（Special Present限定版另含DVD光盘，盒装材质未明示）",
+  "规格": "普通版：CD 7曲，品番L100004209、条码8804775038266；Special Present限定版：CD+DVD盒装套装（内含细节/尺寸未核实）",
+  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；特别版CD+DVD据 https://en.wikipedia.org/wiki/Real_(IU_EP) 发行史表（Special Limited Edition CD+DVD）；整夜2026-12-18核查：https://applemusic.co.kr/shop/shopdetail.html?branduid=19360&search=&xcode=009&mcode=001&scode=001&GfDT=bm18W1w%3D；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+  "官方价格": "普通版消费者价格11,000韩元、销售价8,900韩元；Special Present版消费者价格28,000韩元、销售价25,000韩元（韩国零售存档，非官方定价确认）（普通版消费者价格约 ¥55、Special Present版约 ¥140，按2026-12-20汇率）",
   "官方商品名": "REAL"
  }
 }

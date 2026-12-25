@@ -1,8 +1,8 @@
 {
  "id": "album-174",
- "title": "《Can You Hear Me?》",
+ "title": "Can You Hear Me?",
  "year": "2013",
- "summary": "2013 年日本单曲《《Can You Hear Me?》》，分初回限定盘（CD+DVD）与通常盘。",
+ "summary": "2013 年日本单曲《Can You Hear Me?》，分初回限定盘（CD+DVD）与通常盘。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/album-174-physical-contents.webp",
@@ -35,19 +35,24 @@
    "caption": "发行封面",
    "type": "专辑封面",
    "source": ""
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-174.jpg",
+   "caption": "Can You Hear Me? 初回限定盘（CD+DVD）构成实拍",
+   "type": "实拍",
+   "source": "https://www.oricon.co.jp/prof/532521/products/1010888/1/"
   }
  ],
  "links": [],
  "cardImage": "assets/local-albums/album-174-01-can-you-hear-me-日本迷你专辑.jpg",
  "details": {
   "发售日期": "2013-03-20",
-  "发行厂牌": "EMI Music 日本",
-  "配置清单": "初回限定盘：CD+DVD（2012-2013纪录片），CD含限定特典曲《The Age Of The Cathedrals》；通常盘：CD，首批附贴纸",
+  "发行厂牌": "EMI Music Japan",
+  "配置清单": "初回限定盘：CD+DVD（2012-2013纪录片），CD含限定Bonus曲《The Age Of The Cathedrals》；通常盘：CD，首批附贴纸",
   "官方价格": "限定盘3,457日元（含税）；通常盘2,096日元（含税）",
-  "销售渠道": "日本各大唱片零售（Oricon/CD日本）",
-  "版本": "初回限定盘 TOCT-29128 / 通常盘 TOCT-29129",
-  "未找到的资料": "EMI 日本官方站未检索到商品页；封面为CD日本所载厂牌供图",
-  "规格": "初回限定盘TOCT-29128：CD+DVD（2012-2013纪录片），CD含限定特典曲《The Age Of The Cathedrals》；通常盘TOCT-29129：CD，首批附贴纸",
+  "销售渠道": "日本各大唱片零售（Oricon/CDJapan）",
+  "versions": "初回限定盘 TOCT-29128 / 通常盘 TOCT-29129",
+  "规格": "初回限定盘TOCT-29128：CD+DVD（2012-2013纪录片），CD含限定Bonus曲《The Age Of The Cathedrals》；通常盘TOCT-29129：CD，首批附贴纸",
   "资料来源": "第17批：现站merch.json配置清单/versions（Oricon/CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（Oricon/CDJapan）；官方商品名来源 https://www.oricon.co.jp/prof/532521/products/1010889/1/",
   "材质": "CD光盘（初回限定盘另含DVD光盘）、纸品（通常盘首批贴纸）",
   "官方商品名": "Can You Hear Me?"

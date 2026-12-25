@@ -2,7 +2,7 @@
  "id": "album-259",
  "title": "Pieces · 碎片集",
  "year": "2021",
- "summary": "IU 纪录片《碎片集》套装，含 DVD、蓝光、Pieces CD、160 页写真集与小卡等。专辑本身 2021-12-29 数字发行，实体 CD 只收录在此套装。",
+ "summary": "IU 纪录片《조각집》套装，含 DVD、Blu-ray、Pieces CD、160 页写真集与小卡等。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/album-259-detail-synnara-long.jpg",
@@ -19,7 +19,7 @@
   },
   {
    "image": "assets/merch-archive/batch6/album-259-physical-bluray-disc.webp",
-   "caption": "蓝光 碟面实拍",
+   "caption": "Blu-ray 碟面实拍",
    "type": "实物图",
    "source": "https://static.mercdn.net/item/detail/orig/photos/m23920661355_3.jpg"
   },
@@ -70,20 +70,21 @@
   }
  ],
  "details": {
-  "配置清单": "DVD+蓝光+Pieces CD（歌词册 12p）+写真集 160p+迷你册 20p+专辑封面小卡套装+秘密信+手风琴海报+小卡 3 种",
+  "配置清单": "DVD+Blu-ray+Pieces CD(가사북 12p)+포토북 160p+미니북 20p+앨범커버 포토카드 세트+시크릿레터+아코디언 포스터+포토카드 3종",
   "资料来源": "YesAsia 상품 설명(EDAM 발매) + made EDAM；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；YesAsia/made EDAM",
-  "官方商品名": "Pieces · 碎片集",
-  "官方价格": "₩69,800（约 ¥349，纪录片套装价）",
+  "官方商品名": "IU 다큐멘터리 [조각집 : 스물아홉 살의 겨울]",
+  "官方价格": "69,800韩元（约 ¥349，按2026-12-20汇率）",
   "发售日期": "2022-03-23",
-  "制造商": "EDAM 公司",
-  "产地": "韩国",
+  "制造商": "EDAM ent.",
+  "产地": "KOREA",
   "重量": "1,700g",
-  "销售渠道": "made EDAM 官方商店",
-  "发行厂牌": "EDAM 公司",
-  "版本": "纪录片套装单一版本",
-  "未找到的资料": "官方购买方式图未找到；本批补Synnara详情长图与实拍",
-  "规格": "Package W220×H260×T60mm；DVD 1光盘、蓝光 1光盘；Pieces CD信封W180×H250mm、歌词册W148×H210mm/12p；照片 册 W180×H250mm/160p；迷你 册 W150×H150mm/20p；Album 保护套 小卡 套装卡套W180×H250mm、小卡W55×H85mm等。",
-  "材质": "DVD、蓝光、CD光盘、纸品（160P写真集、迷你书、歌词册、专辑封面小卡套装、秘密信、手风琴海报、小卡）"
+  "销售渠道": "made EDAM 공식 스토어 (madeedam.com)",
+  "发行厂牌": "EDAM Entertainment",
+  "versions": "纪录片套装单一版本",
+  "not_found": "官方购买方式图未找到；本批补Synnara详情长图与实拍",
+  "规格": "Package W220×H260×T60mm；DVD 1DISC、Blu-ray 1DISC；Pieces CD信封W180×H250mm、歌词册W148×H210mm/12p；Photo Book W180×H250mm/160p；Mini Book W150×H150mm/20p；Album Cover Photo Card Set卡套W180×H250mm、小卡W55×H85mm；Secret Letter W180×H250mm/1EA；Accordion Poster W690×H250mm/1EA；Photo Card W55×H85mm/3EA",
+  "材质": "DVD、Blu-ray、CD光盘、纸品（160P写真集、迷你书、歌词册、专辑封面小卡套装、秘密信、手风琴海报、小卡）",
+  "实体说明": "数字专辑，无独立实体构成图；实体CD仅随2022纪录片盒装附带（batch105核查）"
  },
  "cardImage": "assets/local-albums/album-259-特别ep-pieces.jpg"
 }

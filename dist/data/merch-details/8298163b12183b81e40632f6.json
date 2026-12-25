@@ -2,17 +2,17 @@
  "id": "album-176",
  "title": "You & I",
  "year": "2012",
- "summary": "2012 年日本单曲《You & I》，分 款 A、款 B 与通常盘，限定盘附 DVD。",
+ "summary": "2012 年日本单曲《You & I》，分 Type A、Type B 与通常盘，限定盘附 DVD。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/album-176-physical-open.webp",
-   "caption": "款 A打开实拍",
+   "caption": "Type A打开实拍",
    "type": "实物图",
    "source": "https://static.mercdn.net/item/detail/orig/photos/m44350587781_4.jpg"
   },
   {
    "image": "assets/merch-archive/batch6/album-176-physical-typeA.webp",
-   "caption": "款 A包装实拍",
+   "caption": "Type A包装实拍",
    "type": "实物图",
    "source": "https://static.mercdn.net/item/detail/orig/photos/m18079134749_1.jpg",
    "preview": "assets/previews/merch-archive/batch6/album-176-physical-typeA.webp"
@@ -25,13 +25,13 @@
   },
   {
    "image": "assets/merch-archive/batch6/album-176-product-typeA-TOCT-40412.jpg",
-   "caption": "初回限定盘款 A封面 TOCT-40412",
+   "caption": "初回限定盘Type A封面 TOCT-40412",
    "type": "官方概念与详情",
    "source": "https://st.cdjapan.co.jp/pictures/l/16/28/TOCT-40412.jpg?v=1"
   },
   {
    "image": "assets/merch-archive/batch6/album-176-product-typeB-TOCT-40413.jpg",
-   "caption": "初回限定盘款 B封面 TOCT-40413",
+   "caption": "初回限定盘Type B封面 TOCT-40413",
    "type": "官方概念与详情",
    "source": "https://st.cdjapan.co.jp/pictures/l/16/29/TOCT-40413.jpg?v=1"
   },
@@ -40,21 +40,26 @@
    "caption": "发行封面",
    "type": "专辑封面",
    "source": ""
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-176.jpg",
+   "caption": "You & I (Japanese Version) Type B 构成实拍",
+   "type": "实拍",
+   "source": ""
   }
  ],
  "links": [],
  "cardImage": "assets/local-albums/album-176-02-you-i-日本单曲.jpg",
  "details": {
   "发售日期": "2012-07-18",
-  "发行厂牌": "EMI Music 日本",
-  "配置清单": "款 A：CD+DVD，CD含FPM TECHNORCHESTRA MIX（款 A限定），DVD收录IU Friendship Showcase～Spring 2012～纪录片与MV幕后；款 B：CD+DVD（You & I日版MV+Every End Of The Day MV日文字幕版）；通常盘：CD（含伴奏，通常盘限定）",
-  "官方价格": "款 A 2,409日元；款 B 1,885日元；通常盘1,153日元（均含税）",
+  "发行厂牌": "EMI Music Japan",
+  "配置清单": "Type A：CD+DVD，CD含FPM TECHNORCHESTRA MIX（Type A限定），DVD收录IU Friendship Showcase～Spring 2012～纪录片与MV幕后；Type B：CD+DVD（You & I日版MV+Every End Of The Day MV日文字幕版）；通常盘：CD（含伴奏，通常盘限定）",
+  "官方价格": "Type A 2,409日元；Type B 1,885日元；通常盘1,153日元（均含税）",
   "销售渠道": "日本各大唱片零售",
-  "版本": "款 A TOCT-40412 / 款 B TOCT-40413 / 通常盘 TOCT-40414",
-  "未找到的资料": "EMI 日本官方站未检索到商品页；封面为CD日本所载厂牌供图",
-  "规格": "款 A TOCT-40412：CD+DVD，CD含FPM TECHNORCHESTRA MIX（款 A限定），DVD收录IU Friendship Showcase～Spring 2012～纪录片与MV幕后；款 B TOCT-40413：CD+DVD（You & I日版MV+Every End Of The Day MV日文字幕版）等。",
+  "versions": "Type A TOCT-40412 / Type B TOCT-40413 / 通常盘 TOCT-40414",
+  "规格": "Type A TOCT-40412：CD+DVD，CD含FPM TECHNORCHESTRA MIX（Type A限定），DVD收录IU Friendship Showcase～Spring 2012～纪录片与MV幕后；Type B TOCT-40413：CD+DVD（You & I日版MV+Every End Of The Day MV日文字幕版）；通常盘TOCT-40414：CD（含伴奏，通常盘限定）",
   "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；官方商品名来源 https://www.cdjapan.co.jp/product/TOCT-40414",
-  "材质": "CD光盘（款 A/B另含DVD光盘）",
+  "材质": "CD光盘（Type A/B另含DVD光盘）",
   "官方商品名": "You & I (Japanese Version)"
  }
 }

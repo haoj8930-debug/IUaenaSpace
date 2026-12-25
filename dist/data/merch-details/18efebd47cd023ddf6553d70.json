@@ -1,8 +1,8 @@
 {
  "id": "album-182",
- "title": "《Modern Times》后记版",
+ "title": "Modern Times - Epilogue",
  "year": "2013",
- "summary": "2013 年《《Modern Times》后记版》限量再版，新增 2 首曲并附双 DVD 与特别内页册。",
+ "summary": "2013 年《Modern Times - Epilogue》限量再版，新增 2 首曲并附双 DVD 与特别内页册。",
  "photos": [
   {
    "image": "assets/merch-archive/batch6/album-182-physical-contents.webp",
@@ -26,7 +26,7 @@
   },
   {
    "image": "assets/merch-archive/batch6/album-182-product-musickorea-epilogue.jpg",
-   "caption": "Epilogue版商品图（MusicKorea 唱片店图库与《Modern Times》共用，已核对为Epilogue封面）",
+   "caption": "Epilogue版商品图（MusicKorea图库与Modern Times共用，已核对为Epilogue封面）",
    "type": "官方概念与详情",
    "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2015/35/O/product.2625.144048856524969.jpeg"
   },
@@ -49,6 +49,12 @@
    "caption": "实物开箱封面",
    "type": "实物开箱",
    "source": "https://www.bilibili.com/video/BV1XX4y1b7vX?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch105-album-182.jpg",
+   "caption": "Modern Times Epilogue 限定再版构成实拍",
+   "type": "实拍",
+   "source": ""
   }
  ],
  "links": [
@@ -61,12 +67,11 @@
  "details": {
   "发售日期": "2013-12-20",
   "发行厂牌": "LOEN Tree",
-  "配置清单": "CD（原13曲+新曲2首）+DVD1（2013个人演唱会《Modern Times》现场片段）+DVD2（幕后/MV未公开片段）+特别内页册；限量10,000张（MusicKorea 唱片店）；条码8804775053191",
-  "版本": "限量再版单一版本",
-  "未找到的资料": "官方配置图未找到；以商品图+实拍替代",
-  "官方价格": "零售价23.72美元（MusicKorea 唱片店，原价29.64美元，非官方定价确认）",
+  "配置清单": "CD（原13曲+新曲2首）+DVD1（2013个人演唱会Modern Times现场片段）+DVD2（幕后/MV未公开片段）+特别内页册；限量10,000张（MusicKorea）；条码8804775053191",
+  "versions": "限量再版单一版本",
+  "官方价格": "零售价23.72美元（MusicKorea，原价29.64美元，非官方定价确认）",
   "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10498/cid/444；第17批：现站merch.json配置清单（MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10498/cid/444 ）；https://www.soompi.com/article/560335wpp/iu-to-release-modern-times-epilogue-repackaged-album （限量10,000、DVD含演唱会现场+special booklet）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea/Soompi；CDJapan进口页另记48P写真内页册+印刷照片5枚 https://www.cdjapan.co.jp/product/NEOIMP-8165",
-  "规格": "构成：CD（原13曲+新曲2首）+DVD1（2013个人演唱会《Modern Times》现场片段）+DVD2（幕后/MV未公开片段）+特别内页册；限量10,000张；条码8804775053191；尺寸/内页册页数未核实",
+  "规格": "构成：CD（原13曲+新曲2首）+DVD1（2013个人演唱会Modern Times现场片段）+DVD2（幕后/MV未公开片段）+特别内页册；限量10,000张；条码8804775053191；尺寸/内页册页数未核实",
   "材质": "CD、DVD×2光盘、纸品（特别内页册）",
   "官方商品名": "Modern Times - Epilogue"
  }

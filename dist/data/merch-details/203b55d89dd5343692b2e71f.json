@@ -2,21 +2,61 @@
  "id": "golden-early",
  "title": "The Golden Hour 首尔 · 提前取票特典",
  "year": "2022",
- "summary": "两场提前取票特典的卡面扫描。",
+ "summary": "2022年The Golden Hour首尔场提前取票特典（小卡等），2022-09-17至09-18两场发放，非售卖。",
  "photos": [
   {
-   "image": "assets/photocards/scans-web/ac74e7c54e784c63a7857788.jpg",
-   "caption": "The Golden Hour 提前领票特典",
-   "type": "同款附卡扫描",
-   "source": "https://dlfmadltkd.tistory.com/248"
+   "image": "assets/merch-archive/batch6/golden-early-physical-1.webp",
+   "caption": "The Golden Hour提前取票特典实物（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://dlfmadltkd.tistory.com/248",
+   "preview": "assets/previews/merch-archive/batch6/golden-early-physical-1.webp"
   },
   {
-   "image": "assets/photocards/scans-web/89acfa811e058e71db436986.jpg",
+   "image": "assets/merch-archive/batch6/golden-early-physical-2.webp",
+   "caption": "The Golden Hour提前取票特典实物（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://dlfmadltkd.tistory.com/248",
+   "preview": "assets/previews/merch-archive/batch6/golden-early-physical-2.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/golden-early-physical-3.webp",
+   "caption": "The Golden Hour提前取票特典实物（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://dlfmadltkd.tistory.com/248",
+   "preview": "assets/previews/merch-archive/batch6/golden-early-physical-3.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/golden-early-physical-4.webp",
+   "caption": "The Golden Hour提前取票特典实物（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://dlfmadltkd.tistory.com/248",
+   "preview": "assets/previews/merch-archive/batch6/golden-early-physical-4.webp"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/ac74e7c54e784c63a7857788.webp",
    "caption": "The Golden Hour 提前领票特典",
    "type": "同款附卡扫描",
-   "source": "https://dlfmadltkd.tistory.com/248"
+   "source": "https://dlfmadltkd.tistory.com/248",
+   "preview": "assets/previews/merch-archive/cardscans/ac74e7c54e784c63a7857788.webp"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/89acfa811e058e71db436986.webp",
+   "caption": "The Golden Hour 提前领票特典",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/248",
+   "preview": "assets/previews/merch-archive/cardscans/89acfa811e058e71db436986.webp"
   }
  ],
  "links": [],
- "cardImage": "assets/photocards/scans-web/ac74e7c54e784c63a7857788.jpg"
+ "cardImage": "assets/photocards/scans-web/ac74e7c54e784c63a7857788.jpg",
+ "details": {
+  "配置清单": "提前取票特典（小卡等，见实物图）",
+  "发售日期": "2022-09-17至09-18（非售卖）",
+  "资料来源": "https://dlfmadltkd.tistory.com/248；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+  "官方价格": "非售卖（赠送/特典，无官方售价）",
+  "销售渠道": "非售卖：现场入场/提前取票/UAENA ZONE领取（以本条配置清单所注领取条件为准）",
+  "材质": "印刷品（小卡等，构成以现站配置清单为准）",
+  "规格": "构成：提前取票特典（小卡等）；尺寸未核实",
+  "商品名口径": "现场赠品，官方无单一商品名（batch105核查官方公告/报道，仅有构成与通用词）"
+ }
 }
