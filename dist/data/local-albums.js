@@ -458,7 +458,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱谢安琪《囍帖街》、港媒次日报导实锤，后两场为既有setlist候选，另2016年一场日期未查明）；与album-044对应哪场未分辨",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱谢安琪《囍帖街》、港媒次日报导实锤，后两场为既有setlist候选，另2016年一场日期未查明）；与album-044对应哪场未分辨；batch127再查：2015-10-21香港I&U、2016-12-16香港24 STEPS均有中文来源实锤，2017-11-25 Palette香港站仅setlist.fm一源、现场报道记嘉宾方大同与粤语版《长夜》未提《喜帖街》，该候选存疑不排除",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
@@ -1352,7 +1352,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考（候选：2016-01-10 台北、2018-12-15 新加坡、2018-12-24 台北、2018-12-25 台北；live 翻唱莫文蔚《爱情》，setlist.fm 共 4 次，场次未分辨）",
+    "dateNote": "日期未考（候选：2016-01-10 台北、2018-12-15 新加坡、2018-12-24 台北、2018-12-25 台北；live 翻唱莫文蔚《爱情》，setlist.fm 共 4 次，场次未分辨）；batch127补强：2018-12-15新加坡站翻唱莫文蔚《爱情》有Bandwagon+HelloKpop双源现场报道，2016-01-10台北首唱闽南语版，场次仍未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -1508,7 +1508,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱、港媒次日报导实锤，后两场为既有setlist候选）；与album-232对应哪场未分辨",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱、港媒次日报导实锤，后两场为既有setlist候选）；与album-232对应哪场未分辨；batch127再查：2017-11-25候选仅setlist.fm一源、现场报道未提《喜帖街》，存疑不排除",
     "datePrecision": "candidate-range"
   },
   {
@@ -1586,7 +1586,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp",
-    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）；batch121：候选2015-11-08上海（上海大舞台可证）／2016中国巡演各场（07-09至08-27），不晚于2016-11-10（中文版歌词页更新日）；无逐场歌单证该曲唱于哪场",
+    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）；batch121：候选2015-11-08上海（上海大舞台可证）／2016中国巡演各场（07-09至08-27），不晚于2016-11-10（中文版歌词页更新日）；无逐场歌单证该曲唱于哪场；batch127再查：2015上海场中文歌为《样》非此曲，上海2015-11-08候选弱化，倾向2016中国巡演期间，未证不定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -1794,7 +1794,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp",
-    "dateNote": "日期未考（候选：2015-09-19 Melody Forest Camp 2015翻唱Wonder Girls《I Feel You》，节庆为9月19–20日，报道指向周六9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版",
+    "dateNote": "日期未考（候选：2015-09-19 Melody Forest Camp 2015翻唱Wonder Girls《I Feel You》，节庆为9月19–20日，报道指向周六9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版；batch127再查：2015-09-20首尔梨花女大Samsung Hall七周年见面会《2015 IU Award》与节庆第二天撞期，IU演出日倾向9月19日强化，仍无分日timetable/逐曲实锤，未定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -1820,7 +1820,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版",
+    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版；batch127再查：2015-09-20首尔七周年见面会与节庆第二天撞期，倾向9月19日强化，未定版",
     "datePrecision": "candidate-range"
   },
   {

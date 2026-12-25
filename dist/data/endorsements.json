@@ -338,6 +338,12 @@
         "caption": "그날엔 宣传图（公交车内浅蓝上衣，图内「그날엔」标识，粉丝站转载）",
         "source": "https://kpop.asiachan.com/203899",
         "preview": "assets/previews/endorsements/campaign-34-gnaln-asiachan203899-740x500.webp"
+      },
+      {
+        "date": "2018",
+        "image": "assets/endorsements/official/batch127-gnaln-yakup-2538.jpg",
+        "caption": "庆东制药 그날엔 宣传图（米色毛衣双手持药盒，品牌供图经약업신문续约报道，2538宽）",
+        "source": "https://www.yakup.com/data/editor/news/201802/jYlrBiJGA.jpg"
       }
     ],
     "filterYears": [
@@ -897,10 +903,21 @@
       },
       {
         "date": "2020",
-        "image": "assets/endorsements/campaign-23-samdasoo-jpdc-webzine-1400x910.jpg",
-        "caption": "济州三多水宣传图（户外持瓶，济州开发公社官方刊物图，派生缩放）",
-        "source": "https://webzine.jpdc.co.kr/html/vol39/sub03_03.php",
-        "preview": "assets/previews/endorsements/campaign-23-samdasoo-jpdc-webzine-1400x910.webp"
+        "image": "assets/endorsements/official/batch127-samdasoo-jpdc-1600.jpg",
+        "caption": "济州三多水宣传图（林间白衣持瓶，济州开发公社官方刊物原图1600宽）",
+        "source": "https://webzine.jpdc.co.kr/img/vol39/sub/sub03_03_img3.jpg"
+      },
+      {
+        "date": "2023",
+        "image": "assets/endorsements/official/batch127-samdasoo-kobaco-forest-1920.jpg",
+        "caption": "济州三多水 TV 广告帧（林间持瓶，图内「아이유」字幕，KOBACO 广告档案1920宽）",
+        "source": "https://aisac.kobaco.co.kr/site/main/adimg/image/uu/841039H01_1_23-TH-05-186/3_0"
+      },
+      {
+        "date": "2023",
+        "image": "assets/endorsements/official/batch127-samdasoo-kobaco-drop-1920.jpg",
+        "caption": "济州三多水 TV 广告帧（水滴角色特写，KOBACO 广告档案1920宽）",
+        "source": "https://aisac.kobaco.co.kr/site/main/adimg/image/uu/838532H01_1_23-TX-03-057/4_0"
       }
     ],
     "filterYears": [
@@ -2047,10 +2064,9 @@
       },
       {
         "date": "2020–2021",
-        "image": "assets/endorsements/batch9/campaign-24-batch9-1.webp",
-        "caption": "韩都衣舍 H-style 2020秋冬品牌宣传图（带品牌标识，中国时尚网转载）",
-        "source": "https://www.mshishang.net/a/20200821/306948.html",
-        "preview": "assets/previews/endorsements/batch9/campaign-24-batch9-1.webp"
+        "image": "assets/endorsements/official/batch127-hstyle-mshishang-4646.jpg",
+        "caption": "韩都衣舍 H-style 2020秋冬品牌画报（黑格纹套装，图内韩都衣舍标识，品牌画报原图4646宽）",
+        "source": "https://img.mshishang.net/pics/2020/0821/306948-5.jpeg"
       },
       {
         "date": "2020–2021",
