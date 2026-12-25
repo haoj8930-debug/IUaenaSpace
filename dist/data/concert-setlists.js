@@ -11476,7 +11476,7 @@ window.UAENA_CONCERT_SETLISTS = [
       "https://sbsstar.net/article/N1004937917/iu-successfully-wraps-up-her-fan-meeting-celebrating-her-10th-anniversary",
       "https://www.soompi.com/article/1231727wpp/undefined"
     ],
-    "notes": "残缺记录：下午场（青少年粉丝场）；报道以 songs like 列举，非完整歌单，顺序与全曲目未核实，缺完整曲目与顺序。封面为十周年巡演 dlwlrma 海报（同年共用，未找到见面会官方海报）。",
+    "notes": "残缺记录：下午场（青少年粉丝场）；报道以 songs like 列举，非完整歌单，顺序与全曲目未核实，缺完整曲目与顺序。batch126韩文源再查无完整曲目表。封面为十周年巡演 dlwlrma 海报（同年共用，未找到见面会官方海报）。",
     "songs": [
       [
         "꿈꾸는 소녀",
@@ -11509,7 +11509,7 @@ window.UAENA_CONCERT_SETLISTS = [
       "https://sbsstar.net/article/N1004937917/iu-successfully-wraps-up-her-fan-meeting-celebrating-her-10th-anniversary",
       "https://www.soompi.com/article/1231727wpp/undefined"
     ],
-    "notes": "残缺记录：晚场（20代以上粉丝场），特别 MC 유재환；报道列举非完整歌单，顺序与全曲目未核实，缺完整曲目与顺序。封面为十周年巡演 dlwlrma 海报（同年共用）。",
+    "notes": "残缺记录：晚场（20代以上粉丝场），特别 MC 유재환；报道列举非完整歌单，顺序与全曲目未核实，缺完整曲目与顺序。batch126韩文源再查无完整曲目表（Soompi列4首与现站一致）。封面为十周年巡演 dlwlrma 海报（同年共用）。",
     "songs": [
       [
         "가을 아침",
@@ -11550,7 +11550,7 @@ window.UAENA_CONCERT_SETLISTS = [
       "https://en.wikipedia.org/wiki/Through_the_Night_(IU_song)",
       "https://www.soompi.com/article/1106045wpp/iu-wins-grand-prize-day-1-32nd-golden-disc-awards"
     ],
-    "notes": "残缺记录：三首均有来源，舞台内顺序未完全核实，缺确切顺序；获大赏后 encore 再唱 밤편지（Soompi）。사랑이 잘 原唱合作者 오혁 是否同台未核实，不标注。封面为当场衣橱图。",
+    "notes": "残缺记录：三首均有来源，舞台内顺序未完全核实，缺确切顺序；获大赏后 encore 再唱 밤편지（Soompi）。batch126再查：사랑이 잘 原唱合作者 오혁 同日以혁오身份获奖并演出，但同台合唱查不到证据，不标注 with 오혁。封面为当场衣橱图。",
     "songs": [
       [
         "가을 아침",
@@ -11590,7 +11590,7 @@ window.UAENA_CONCERT_SETLISTS = [
       "https://www.soompi.com/article/1097753wpp/2017-sbs-gayo-daejun-mcs-yoo-hee-yeol-iu-also-preparing-special-duet-performance",
       "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
     ],
-    "notes": "残缺记录：IU 任 MC；两首均有报道/视频列表证实，先后顺序未核实，缺确切顺序。내 사랑 내 곁에 与 유희열 合唱。封面为当晚 MC 装衣橱图（非特别舞台装）。",
+    "notes": "残缺记录：IU 任 MC；两首均有报道/视频列表证实，缺完整确认。batch126据中央日报36支视频列表排列推定顺序为 이 지금 → 내 사랑 내 곁에 (with 유희열)（该文未明言按播出顺序，属推定）。封面为当晚 MC 装衣橱图（非特别舞台装）。",
     "songs": [
       [
         "이 지금",
@@ -16785,7 +16785,7 @@ window.UAENA_CONCERT_SETLISTS = [
     "date": "2013-10-07",
     "cover": "assets/wardrobe/2013-10-07-modern-times-showcase-black.jpg",
     "source": "https://en.wikipedia.org/wiki/Modern_Times_(IU_album)",
-    "notes": "残缺记录：来源用词为 including，已确认三首、可能不止三首，顺序未核实，缺完整曲目与顺序。封面为当场衣橱图。",
+    "notes": "残缺记录：来源用词为 including，已确认三首、可能不止三首，顺序未核实，缺完整曲目与顺序。batch126再查韩媒뉴스핌证实2013-10-07 16:00 K-Art Hall media showcase（日期无误），完整曲目仍查不到。封面为当场衣橱图。",
     "songs": [
       [
         "Modern Times",
