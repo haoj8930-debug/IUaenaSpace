@@ -119,7 +119,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
             <div class="collectionsGrid" aria-label="内容分类">
 <button type="button" class="collectionTile" data-home-view="photocards"><img src="./assets/photocards/previews/cmlciprcf0011if04ddzaer3v-front.webp" alt="小卡" loading="lazy" style="object-position:center 10%"><span class="tileShade"></span><b>小卡</b><span class="tileCount">973 张</span></button>
 <a class="collectionTile" href="./merch-archive.html"><img src="./assets/merch-archive/batch6/uaena-9-physical-02-contents.webp" alt="周边" loading="lazy"><span class="tileShade"></span><b>周边</b><span class="tileCount">289 条</span></a>
-<a class="collectionTile" href="./wardrobe.html"><img src="./assets/wardrobe/2025-09-13-bye-summer-grey-top-fan-2048x1366.jpg" alt="衣橱" loading="lazy" style="object-position:26% center"><span class="tileShade"></span><b>衣橱</b><span class="tileCount">305 图</span></a>
+<a class="collectionTile" href="./wardrobe.html"><img src="./assets/wardrobe/2025-09-13-bye-summer-grey-top-fan-2048x1366.jpg" alt="衣橱" loading="lazy" style="object-position:26% center"><span class="tileShade"></span><b>衣橱</b><span class="tileCount">316 图</span></a>
 <a class="collectionTile" href="./endorsements.html"><img src="./assets/previews/endorsements/official/campaign-4-official.webp" onerror="this.onerror=null;this.src='./assets/endorsements/official/campaign-4-official.jpg'" alt="代言" loading="lazy" style="object-position:center 22%"><span class="tileShade"></span><b>代言</b><span class="tileCount">78 条</span></a>
 <a class="collectionTile" href="https://uaena.net/" target="_blank" rel="noopener noreferrer"><img src="./assets/home-previews/uaena-net.webp" alt="官方链接和粉丝链接集合" loading="lazy" style="object-position:72% center"><span class="tileShade"></span><b style="font-size:21px;line-height:1.25;right:14px">官方链接和粉丝链接集合</b><span class="tileCount">uaena.net</span></a>
 <a class="collectionTile" href="https://www.iu-archive.com" target="_blank" rel="noopener noreferrer"><img src="./assets/home-previews/iu-archive.webp" alt="写真馆" loading="lazy" style="object-position:center"><span class="tileShade"></span><b>写真馆</b><span class="tileCount">iu-archive.com</span></a>
@@ -187,7 +187,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 <script>
 (()=>{const form=document.getElementById('homeSearchForm'),input=document.getElementById('homeSearchInput'),box=document.getElementById('homeSearchResults');if(!form)return;
 let index=null,shown=3,current=[];
-/* search index 20261225-batch121 */
+/* search index 20261225-batch122 */
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const norm=s=>String(s||'').toLowerCase().replace(/[\s\-_·・.,，。:：;；/\\()（）[\]{}'"’‘“”<>《》#]+/g,'');
 const FAN=['shopper','holssi','i stan u','lilac','blueming','bbibbi','palette','dlwlrma','twenty-three','the red shoes','every end of the day','you&i','good day','marshmallow','love attack','boo','you know'];
@@ -219,18 +219,18 @@ function alias(c,t){
 function push(t,c,href,extra=''){index.push({t,c,href,h:norm(t+' '+extra+' '+c+alias(c,t+' '+extra))})}
 async function load(){if(index)return index;index=[];
  const jobs=[
-  fetch('./data/photocards.json?v=20261225-batch121').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
-  fetch('./data/merch-archive.json?v=20261225-batch121').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
-  fetch('./data/endorsements.json?v=20261225-batch121').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
-  fetch('./data/wardrobe-photos.json?v=20261225-batch121').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
-  fetch('./data/local-albums.js?v=20261225-batch121').then(r=>r.text()).then(s=>{
+  fetch('./data/photocards.json?v=20261225-batch122').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
+  fetch('./data/merch-archive.json?v=20261225-batch122').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
+  fetch('./data/endorsements.json?v=20261225-batch122').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
+  fetch('./data/wardrobe-photos.json?v=20261225-batch122').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
+  fetch('./data/local-albums.js?v=20261225-batch122').then(r=>r.text()).then(s=>{
     const a=s.indexOf('IU_LOCAL_ALBUMS');const albums=JSON.parse(s.slice(s.indexOf('[',a),s.indexOf('];',a)+1));
     albums.forEach(x=>push(x.title+' '+(x.category||''),'专辑','./?view=music&album='+encodeURIComponent(x.id)));
     const b=s.indexOf('IU_LOCAL_TRACKS');const tracks=JSON.parse(s.slice(s.indexOf('[',b),s.lastIndexOf(']')+1));
     tracks.forEach(x=>push(x.title||'','歌曲','./?view=music&track='+encodeURIComponent(x.id),(x.originalTitle||'')+' '+(x.zh||'')+' '+(x.release||'')+' '+(x.year||'')+' '+(x.category||'')));
   }),
-  fetch('./data/screen-archive.js?v=20261225-batch121').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
-  fetch('./data/concert-setlists.js?v=20261225-batch121').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
+  fetch('./data/screen-archive.js?v=20261225-batch122').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
+  fetch('./data/concert-setlists.js?v=20261225-batch122').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
   fetch('./data/live-videos.js').then(r=>r.text()).then(s=>{try{const d=JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));d.forEach(x=>push((x.title||'')+' '+(x.year||''),'影视','./?view=screen'))}catch(e){}})
  ];await Promise.allSettled(jobs);return index}
 function parts(q){
@@ -272,7 +272,7 @@ document.querySelectorAll('.hotWords button').forEach(b=>b.addEventListener('cli
 <h3>收藏</h3><p>收藏与开箱，按分类浏览，点条目看详情，「显示更多」加载后面的内容。</p>
 <h3>小卡</h3><p>973 张小卡目录，点卡片看正反面和大图。</p>
 <h3>周边</h3><p>289 条、7 个栏目（年历与台历、会员礼、伴手礼、现场官方周边、专辑、演唱会蓝光与写真、官方周边），栏目内可以筛选，点条目看官方图、配置和详情。黑胶在专辑栏目里。</p>
-<h3>衣橱</h3><p>305 图，按演唱会场次看每场穿的造型，一场可以有多套。</p>
+<h3>衣橱</h3><p>316 图，按演唱会场次看每场穿的造型，一场可以有多套。</p>
 <h3>代言</h3><p>78 条代言、637 图，点条目看品牌、时期和产品图。</p>
 </div></dialog>
 <script>(()=>{const d=document.getElementById('helpDialog');if(!d)return;document.querySelectorAll('[data-home-music-action="help"]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','')},true));document.getElementById('helpClose').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})})();</script>
