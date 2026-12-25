@@ -484,7 +484,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选范围：2017原曲发行之后、2019-08-25之前；2019-08-25韩文博客已称IU唱过，早于2020 mishmash；具体出处未定位）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-210-best-part-iu-cover-59秒片段.webp"
   },
@@ -638,7 +638,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（强候选：2011-03-19 KBS《슈퍼주니어의 키스 더 라디오》，单源粉丝博客标注+视频o5Im62oBOEI，batch119/120两轮找第二来源无互证；听辨与该视频一致可定版）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-222-kiss-me-iu-cover.webp"
   },
@@ -1456,7 +1456,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-051-某些梦想-401250081.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（候选：若为IU《Someday》OST录音室版2011-01-03／剧中合唱2011-01-24播出／特别演唱会2011-02-24；站内时长3:38与Someday OST版一致，身份须听辨）",
     "datePrecision": "unknown"
   },
   {
