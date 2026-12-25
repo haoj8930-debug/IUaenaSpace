@@ -651,7 +651,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）；batch117：新增候选2011-03-10 Corinne Bailey Rae首尔演唱会开场翻唱（Korea Times预告+事后确认），候选集变宽不定版",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -1688,10 +1688,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-009-better-in-time-39443964.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1285372800000,
     "coverPreview": "assets/previews/local-albums/album-009-better-in-time-39443964.webp",
-    "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live翻唱Leona Lewis；太阳SOLAR CONCERT 2010两场（庆熙大学和平殿堂）IU为嘉宾，歌单含IU独唱Better in Time",
-    "datePrecision": "candidate-range"
+    "dateNote": "batch117定版：2010-09-25太阳SOLAR CONCERT庆熙大学和平殿堂IU独唱翻唱Leona Lewis，09-26为18岁以上场、IU当时17岁嘉宾只在09-25全年龄场（歌单+韩文IU演唱会列表+KBS World）",
+    "datePrecision": "day"
   },
   {
     "id": "album-010-butterfly-live-401250070",
@@ -1974,10 +1974,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-031-slow-jam-live-401249075.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1285372800000,
     "coverPreview": "assets/previews/local-albums/album-031-slow-jam-live-401249075.webp",
-    "dateNote": "日期未考（候选：2010-09-25、2010-09-26）；live合作翻唱，与太阳合唱Slow Jam；同上SOLAR CONCERT 2010两场，歌单记Slow Jam (duet with IU)，场次未分辨",
-    "datePrecision": "candidate-range"
+    "dateNote": "batch117定版：2010-09-25太阳SOLAR CONCERT与太阳合唱，同场嘉宾段（依据同Better in Time）",
+    "datePrecision": "day"
   },
   {
     "id": "album-032-slow-motion-live-401382444",

@@ -126,7 +126,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 <a class="collectionTile" href="https://www.iu101.org/" target="_blank" rel="noopener noreferrer"><img src="./assets/home-previews/iu101.webp" alt="入门教程" loading="lazy"><span class="tileShade"></span><b>入门教程</b><span class="tileCount">iu101.org</span></a>
 </div>
 <div class="homeTwoCol"><section class="homeSoon"><small>即将</small><h2>《Unknown Person》2027-01-04</h2><p>预售已开启 · Main / White / Black 三版<br>单主打 Good girl recipe · 数字专辑 1.04 18:00 KST<br>《拜托了冰箱》1.03/1.10 播出 · 《A Known Person》曼谷 1.16–17 首场</p></section>
-<section class="homeRecent"><h2>最近更新</h2><ul><li>周边 13 条换官方高清配置图/卡图，小卡 LILAC 标题修正，音乐候选注记</li><li>歌单 105 场封面与来源链接核查，音乐日期继续考证定版</li><li>台版精选《Smash Hits 2》周边条目新建，外币价格补人民币换算</li><li>歌单早期巡演逐场嘉宾与特别曲补齐标注</li><li>影视链接逐条核查，失效链接标注处理</li><li>周边官方商品名与配置图继续补齐，代言图补预览提速</li><li>衣橱 305 图全量目视核对完成，音乐曲序/日期大修</li><li>周边 289 条官方标价+人民币换算，首页计数与实数对齐</li><li>《Unknown Person》预售开启，三版配置与官方价格已补齐</li><li>综艺补《拜托了冰箱》2027-01-03/10、《Salon Drip》</li></ul></section></div></section>
+<section class="homeRecent"><h2>最近更新</h2><ul><li>周边 36 条补 made EDAM 官方高清配置长图，小卡三系列逐卡对照无缺卡，音乐 2 首定版 2010-09-25</li><li>周边 13 条换官方高清配置图/卡图，小卡 LILAC 标题修正，音乐候选注记</li><li>歌单 105 场封面与来源链接核查，音乐日期继续考证定版</li><li>台版精选《Smash Hits 2》周边条目新建，外币价格补人民币换算</li><li>歌单早期巡演逐场嘉宾与特别曲补齐标注</li><li>影视链接逐条核查，失效链接标注处理</li><li>周边官方商品名与配置图继续补齐，代言图补预览提速</li><li>衣橱 305 图全量目视核对完成，音乐曲序/日期大修</li><li>周边 289 条官方标价+人民币换算，首页计数与实数对齐</li><li>《Unknown Person》预售开启，三版配置与官方价格已补齐</li><li>综艺补《拜托了冰箱》2027-01-03/10、《Salon Drip》</li></ul></section></div></section>
         </div>
       </section>
 
@@ -187,7 +187,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 <script>
 (()=>{const form=document.getElementById('homeSearchForm'),input=document.getElementById('homeSearchInput'),box=document.getElementById('homeSearchResults');if(!form)return;
 let index=null,shown=3,current=[];
-/* search index 20261225-batch116 */
+/* search index 20261225-batch117 */
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const norm=s=>String(s||'').toLowerCase().replace(/[\s\-_·・.,，。:：;；/\\()（）[\]{}'"’‘“”<>《》#]+/g,'');
 const FAN=['shopper','holssi','i stan u','lilac','blueming','bbibbi','palette','dlwlrma','twenty-three','the red shoes','every end of the day','you&i','good day','marshmallow','love attack','boo','you know'];
@@ -219,18 +219,18 @@ function alias(c,t){
 function push(t,c,href,extra=''){index.push({t,c,href,h:norm(t+' '+extra+' '+c+alias(c,t+' '+extra))})}
 async function load(){if(index)return index;index=[];
  const jobs=[
-  fetch('./data/photocards.json?v=20261225-batch116').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
-  fetch('./data/merch-archive.json?v=20261225-batch116').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
-  fetch('./data/endorsements.json?v=20261225-batch116').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
-  fetch('./data/wardrobe-photos.json?v=20261225-batch116').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
-  fetch('./data/local-albums.js?v=20261225-batch116').then(r=>r.text()).then(s=>{
+  fetch('./data/photocards.json?v=20261225-batch117').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
+  fetch('./data/merch-archive.json?v=20261225-batch117').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
+  fetch('./data/endorsements.json?v=20261225-batch117').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
+  fetch('./data/wardrobe-photos.json?v=20261225-batch117').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
+  fetch('./data/local-albums.js?v=20261225-batch117').then(r=>r.text()).then(s=>{
     const a=s.indexOf('IU_LOCAL_ALBUMS');const albums=JSON.parse(s.slice(s.indexOf('[',a),s.indexOf('];',a)+1));
     albums.forEach(x=>push(x.title+' '+(x.category||''),'专辑','./?view=music&album='+encodeURIComponent(x.id)));
     const b=s.indexOf('IU_LOCAL_TRACKS');const tracks=JSON.parse(s.slice(s.indexOf('[',b),s.lastIndexOf(']')+1));
     tracks.forEach(x=>push(x.title||'','歌曲','./?view=music&track='+encodeURIComponent(x.id),(x.originalTitle||'')+' '+(x.zh||'')+' '+(x.release||'')+' '+(x.year||'')+' '+(x.category||'')));
   }),
-  fetch('./data/screen-archive.js?v=20261225-batch116').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
-  fetch('./data/concert-setlists.js?v=20261225-batch116').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
+  fetch('./data/screen-archive.js?v=20261225-batch117').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
+  fetch('./data/concert-setlists.js?v=20261225-batch117').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
   fetch('./data/live-videos.js').then(r=>r.text()).then(s=>{try{const d=JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));d.forEach(x=>push((x.title||'')+' '+(x.year||''),'影视','./?view=screen'))}catch(e){}})
  ];await Promise.allSettled(jobs);return index}
 function parts(q){

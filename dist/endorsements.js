@@ -137,7 +137,7 @@
   }
 
   status.textContent = '正在加载代言档案…';
-  fetch('./data/endorsements.json?v=20261225-batch116').then(response => {
+  fetch('./data/endorsements.json?v=20261225-batch117').then(response => {
     if (!response.ok) throw new Error('Could not load campaign data');
     return response.json();
   }).then(rows => {
