@@ -4718,7 +4718,7 @@
         "id": "edam-1000002048",
         "title": "PHOTO CARD SET",
         "year": "2024",
-        "summary": "2024 年 官方周边·小卡套装，EDAM 官方商店发售。",
+        "summary": "2024 年 官方周边·小卡套装，EDAM 官方商店发售。 疑似同商品待合并确认（HEREH小卡套装三条：edam-1000002015/edam-1000002048/hereh-photocards，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000002048-main.jpg",
@@ -4794,7 +4794,7 @@
         "id": "edam-1000002047",
         "title": "OVERFIT CHECK SHIRT",
         "year": "2024",
-        "summary": "2024 年 官方周边·宽松格纹衬衫，EDAM 官方商店发售。",
+        "summary": "2024 年 官方周边·宽松格纹衬衫，EDAM 官方商店发售。 疑似同商品待合并确认（THE WINNING衬衫两条：edam-1000002047/the-winning-shirt，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000002047-main.jpg",
@@ -5957,7 +5957,7 @@
         "id": "hereh-photocards",
         "title": "HEREH · 世巡小卡套装",
         "year": "2024",
-        "summary": "2024 年 HEREH 世巡官方小卡套装（PHOTO CARD SET）。",
+        "summary": "2024 年 HEREH 世巡官方小卡套装（PHOTO CARD SET）。 疑似同商品待合并确认（HEREH小卡套装三条：edam-1000002015/edam-1000002048/hereh-photocards，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/hereh-photocards-detail-1000002015-1.jpg",
@@ -7087,7 +7087,7 @@
         "id": "edam-1000002015",
         "title": "[2024 IU H.E.R.] PHOTO CARD SET",
         "year": "2024",
-        "summary": "2024 年 HEREH 世巡系列 官方周边·小卡套装，EDAM 官方商店发售。",
+        "summary": "2024 年 HEREH 世巡系列 官方周边·小卡套装，EDAM 官方商店发售。 疑似同商品待合并确认（HEREH小卡套装三条：edam-1000002015/edam-1000002048/hereh-photocards，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000002015-main.jpg",
@@ -7466,7 +7466,7 @@
         "id": "the-winning-shirt",
         "title": "THE WINNING · 官方衬衫",
         "year": "2024",
-        "summary": "2024 年 THE WINNING 安可官方 MD 宽松格纹衬衫（OVERFIT CHECK SHIRT）。",
+        "summary": "2024 年 THE WINNING 安可官方 MD 宽松格纹衬衫（OVERFIT CHECK SHIRT）。 疑似同商品待合并确认（THE WINNING衬衫两条：edam-1000002047/the-winning-shirt，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/the-winning-shirt-detail-1000002047-1.jpg",
@@ -7721,7 +7721,7 @@
         "id": "edam-1000001840",
         "title": "[I-KE] IU OFFICIAL LIGHT STICK VER.3 I-KE",
         "year": "2022",
-        "summary": "2022 年 I-KE 应援棒 官方周边·官方应援棒，EDAM 官方商店发售。",
+        "summary": "2022 年 I-KE 应援棒 官方周边·官方应援棒，EDAM 官方商店发售。 疑似同商品待合并确认（I-KE两条：edam-1000001840/i-ke，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000001840-main.jpg",
@@ -11605,7 +11605,7 @@
         "id": "album-259",
         "title": "Pieces · 碎片集",
         "year": "2021",
-        "summary": "IU 纪录片《조각집》套装，含 DVD、Blu-ray、Pieces CD、160 页写真集与小卡等。",
+        "summary": "IU 纪录片《조각집》套装，含 DVD、Blu-ray、Pieces CD、160 页写真集与小卡等。 疑似同商品待合并确认（Pieces两条：album-259/edam-1000001839，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/album-259-detail-synnara-long.jpg",
@@ -12800,7 +12800,7 @@
         "id": "album-178",
         "title": "I □ U",
         "year": "2011",
-        "summary": "2011 年日本精选迷你专辑《I□U》，CD+DVD 期间限定生产，收录韩语原版 6 首。",
+        "summary": "2011 年日本精选迷你专辑《I□U》，CD+DVD 期间限定生产，收录韩语原版 6 首。 疑似同商品待合并确认（jp-iu与I□U主图同哈希：album-178/jp-iu，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/album-178-physical-sealed.webp",
@@ -13205,7 +13205,7 @@
         "id": "jp-iu",
         "title": "日本发行《IU》",
         "year": "",
-        "summary": "日本发行《IU》开箱记录，未发现独立于《I□U》的日本专辑，疑似重复条目待确认后合并。",
+        "summary": "日本发行《IU》开箱记录，未发现独立于《I□U》的日本专辑，疑似重复条目待确认后合并。 疑似同商品待合并确认（jp-iu与I□U主图同哈希：album-178/jp-iu，batch113只互注不合并）",
         "photos": [
           {
             "image": "./assets/merch/BV1483izZEAj.jpg",
@@ -13258,7 +13258,7 @@
         "id": "edam-1000002071",
         "title": "[BLU-RAY+DVD SET] 2024 IU [HEREH] WORLD TOUR CONCERT BLU-RAY+DVD SET",
         "year": "2025",
-        "summary": "2024 年 HEREH 世巡演唱会 Blu-ray+DVD 套装，收录 HEREH 与 THE WINNING 两场，套装另赠小卡 2 张。",
+        "summary": "2024 年 HEREH 世巡演唱会 Blu-ray+DVD 套装，收录 HEREH 与 THE WINNING 两场，套装另赠小卡 2 张。 疑似同商品待合并确认（HEREH蓝光开箱组：bv1yyh3zeeon/edam-1000002070/edam-1000002071，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000002071-main.jpg",
@@ -13381,7 +13381,7 @@
         "id": "edam-1000002070",
         "title": "[BLU-RAY] 2024 IU [HEREH] WORLD TOUR CONCERT BLU-RAY",
         "year": "2025",
-        "summary": "2024 年 HEREH 世巡演唱会 Blu-ray 版，4 碟收录 HEREH 与 THE WINNING 两场，附 296 页写真集等。",
+        "summary": "2024 年 HEREH 世巡演唱会 Blu-ray 版，4 碟收录 HEREH 与 THE WINNING 两场，附 296 页写真集等。 疑似同商品待合并确认（HEREH蓝光开箱组：bv1yyh3zeeon/edam-1000002070/edam-1000002071，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000002070-main.jpg",
@@ -13448,7 +13448,7 @@
         "id": "bv1yyh3zeeon",
         "title": "IU 2024世巡演唱会蓝光&DVD开箱",
         "year": "2024",
-        "summary": "2024 年 HEREH 世巡演唱会 Blu-ray 与 Blu-ray+DVD 套装，收录 HEREH 与 THE WINNING 两场。",
+        "summary": "2024 年 HEREH 世巡演唱会 Blu-ray 与 Blu-ray+DVD 套装，收录 HEREH 与 THE WINNING 两场。 疑似同商品待合并确认（HEREH蓝光开箱组：bv1yyh3zeeon/edam-1000002070/edam-1000002071，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/bv1yyh3zeeon-detail-bluray-01.jpg",
@@ -13530,7 +13530,7 @@
         "id": "edam-1000001944",
         "title": "[Blu-ray] 2022 IU Concert [The Golden Hour : Under The Orange Sun] Blu-ray",
         "year": "2023",
-        "summary": "2022 年 The Golden Hour 演唱会 Blu-ray 版，3 碟约 230 分钟，附 152 页写真集与折叠海报等。",
+        "summary": "2022 年 The Golden Hour 演唱会 Blu-ray 版，3 碟约 230 分钟，附 152 页写真集与折叠海报等。 疑似同商品待合并确认（Golden Hour蓝光开箱组：bv15k4y1w7zw/edam-1000001944/edam-1000001945，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000001944-main.jpg",
@@ -13595,7 +13595,7 @@
         "id": "edam-1000001945",
         "title": "[DVD] 2022 IU Concert [The Golden Hour : Under The Orange Sun] DVD",
         "year": "2023",
-        "summary": "2022 年 The Golden Hour 演唱会 DVD 版，3 碟约 230 分钟，附 152 页写真集与折叠海报等。",
+        "summary": "2022 年 The Golden Hour 演唱会 DVD 版，3 碟约 230 分钟，附 152 页写真集与折叠海报等。 疑似同商品待合并确认（Golden Hour蓝光开箱组：bv15k4y1w7zw/edam-1000001944/edam-1000001945，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000001945-main.jpg",
@@ -13661,7 +13661,7 @@
         "id": "bv15k4y1w7zw",
         "title": "IU2022演唱会the golden hour蓝光/DVD开箱，这盒子也太容易裂开了吧",
         "year": "2022",
-        "summary": "2022 年 The Golden Hour 演唱会 Blu-ray 与 DVD，EDAM 官方商店发售。",
+        "summary": "2022 年 The Golden Hour 演唱会 Blu-ray 与 DVD，EDAM 官方商店发售。 疑似同商品待合并确认（Golden Hour蓝光开箱组：bv15k4y1w7zw/edam-1000001944/edam-1000001945，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/bv15k4y1w7zw-detail-bluray-01.jpg",
@@ -13751,7 +13751,7 @@
         "id": "edam-1000001839",
         "title": "IU Documentary [조각집 : 스물아홉 살의 겨울]",
         "year": "2022",
-        "summary": "IU 纪录片《조각집 : 스물아홉 살의 겨울》影像套装，约 90 分钟，含韩英日中字幕。",
+        "summary": "IU 纪录片《조각집 : 스물아홉 살의 겨울》影像套装，约 90 分钟，含韩英日中字幕。 疑似同商品待合并确认（Pieces两条：album-259/edam-1000001839，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch5/edam-1000001839-product-01.jpg",
@@ -13827,7 +13827,7 @@
         "id": "edam-1000000028",
         "title": "[Blu-ray] 2019 IU Tour Concert [Love, poem] in Seoul Blu-ray",
         "year": "2020",
-        "summary": "2019 年 Love, poem 首尔演唱会 Blu-ray 版，2 碟约 172 分钟，附 100 页写真集与迷你海报等。",
+        "summary": "2019 年 Love, poem 首尔演唱会 Blu-ray 版，2 碟约 172 分钟，附 100 页写真集与迷你海报等。 疑似同商品待合并确认（Love Poem蓝光开箱组：bv1nl411q72u/edam-1000000028/edam-1000000029，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000000028-main.jpg",
@@ -13894,7 +13894,7 @@
         "id": "edam-1000000029",
         "title": "[DVD] 2019 IU Tour Concert [Love, poem] in Seoul DVD",
         "year": "2020",
-        "summary": "2019 年 Love, poem 首尔演唱会 DVD 版，2 碟约 172 分钟，附 100 页写真集与手风琴明信片等。",
+        "summary": "2019 年 Love, poem 首尔演唱会 DVD 版，2 碟约 172 分钟，附 100 页写真集与手风琴明信片等。 疑似同商品待合并确认（Love Poem蓝光开箱组：bv1nl411q72u/edam-1000000028/edam-1000000029，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000000029-main.jpg",
@@ -13961,7 +13961,7 @@
         "id": "bv1nl411q72u",
         "title": "IU2019年Love Poem演唱会蓝光&DVD内容展示",
         "year": "2019",
-        "summary": "2019 年 Love, poem 首尔演唱会 Blu-ray 与 DVD，EDAM 官方商店发售。",
+        "summary": "2019 年 Love, poem 首尔演唱会 Blu-ray 与 DVD，EDAM 官方商店发售。 疑似同商品待合并确认（Love Poem蓝光开箱组：bv1nl411q72u/edam-1000000028/edam-1000000029，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/bv1nl411q72u-detail-bluray-01.jpg",
@@ -14137,7 +14137,7 @@
         "id": "bv1nm411d7hp",
         "title": "我的全新未拆IU 2015年演唱会pb，真的不舍得拆封😭😭😭",
         "year": "2015",
-        "summary": "2015 年 CHAT-SHIRE 演唱会官方写真集，Melon 限定销售，附外盒。",
+        "summary": "2015 年 CHAT-SHIRE 演唱会官方写真集，Melon 限定销售，附外盒。 销售线索（batch113）：2015-12-31 LOEN宣布Melon限量销售，价格未核，维持未公布。",
         "photos": [
           {
             "image": "./assets/merch/BV1Nm411d7HP.jpg",
@@ -14190,7 +14190,7 @@
         "id": "bv19x4y1m7qm",
         "title": "【绝版】IU2013演唱会pb！超级超级超级难收！",
         "year": "2013",
-        "summary": "2013 年 Modern Times 巡演官方写真集，首尔与釜山场现场售卖，附外盒与购物袋。",
+        "summary": "2013 年 Modern Times 巡演官方写真集，首尔与釜山场现场售卖，附外盒与购物袋。 销售线索（batch113）：疑与Modern Times MD写真集重复，不套₩20,000，维持未公布。",
         "photos": [
           {
             "image": "./assets/merch/BV19x4y1m7qM.jpg",
@@ -18749,7 +18749,7 @@
         "id": "soundwave-ring",
         "title": "官方音波戒指",
         "year": "2023",
-        "summary": "2023 年 IUAENA 官方音波戒指，925 银材质，共 8 个尺码。",
+        "summary": "2023 年 IUAENA 官方音波戒指，925 银材质，共 8 个尺码。 疑似同商品待合并确认（音波戒指两条：edam-1000001939/soundwave-ring，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/soundwave-ring-detail-01.jpg",
@@ -19889,7 +19889,7 @@
         "id": "edam-1000001939",
         "title": "[IUAENA] OFFICIAL SONIC RING (Silver 925)",
         "year": "2023",
-        "summary": "2023 年 IUAENA 系列 官方周边·官方音波戒指，EDAM 官方商店发售。",
+        "summary": "2023 年 IUAENA 系列 官方周边·官方音波戒指，EDAM 官方商店发售。 疑似同商品待合并确认（音波戒指两条：edam-1000001939/soundwave-ring，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/edam-1000001939-main.jpg",
@@ -20822,7 +20822,7 @@
         "id": "i-ke",
         "title": "I-KE 官方应援棒",
         "year": "2022",
-        "summary": "IU 官方应援棒 I-KE 第三代（VER.3），EDAM 官方商店发售。",
+        "summary": "IU 官方应援棒 I-KE 第三代（VER.3），EDAM 官方商店发售。 疑似同商品待合并确认（I-KE两条：edam-1000001840/i-ke，batch113只互注不合并）",
         "photos": [
           {
             "image": "assets/merch-archive/batch6/i-ke-detail-01.jpg",

@@ -1476,7 +1476,7 @@ window.IU_SONG_TITLES = {
     "source": "https://music.163.com/song?id=5346674"
   },
   "track-236-02-last-fantasy-最終幻想-5346670-iu-尹尚-5346670-flac": {
-    "title": "잠자는 숲 속의 남자",
+    "title": "잠자는 숲 속의 왕자",
     "zh": "沉睡森林里的王子",
     "status": "platform",
     "source": "https://music.163.com/song?id=5346670"

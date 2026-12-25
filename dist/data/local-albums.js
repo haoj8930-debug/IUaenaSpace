@@ -118,7 +118,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 1246492800000,
-    "dateNote": "判定为原版Suga Luv（Bizniz feat. IU，2009-07-02）而非2011-02-14 Valentine Mix：本地year=2009、标题无Valentine Mix；catalog原版时长3:23、Valentine Mix 3:27，本地MP3 3,275,630字节@128kbps≈204.7秒（含标签）与原版203秒吻合、与207秒不符。建议同时改名Suga Love→Suga Luv；上线前听开头一句即可终判（Valentine Mix开场自报 valentine mix）",
+    "dateNote": "判定为原版Suga Luv（Bizniz feat. IU，2009-07-02）而非2011-02-14 Valentine Mix：本地year=2009、标题无Valentine Mix；catalog原版时长3:23、Valentine Mix 3:27，本地MP3 3,275,630字节@128kbps≈204.7秒（含标签）与原版203秒吻合、与207秒不符。建议同时改名Suga Love→Suga Luv；上线前听开头一句即可终判（Valentine Mix开场自报 valentine mix）；batch113：误标待听辨，只加注记不改名（听开头一句终判前维持Suga Love）",
     "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-139-suga-love-kg-e26b9aae.webp"
   },
@@ -611,9 +611,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-220-i-believe-2010-kbs-82秒片段.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 1262304000000,
-    "dateNote": "2010年（确切日期未考；疑为与俞承豪对唱《사랑을 믿어요》，2010-07-24 KBS特辑先公开、数字单曲2010-08-02，片段身份待听辨）",
-    "datePrecision": "year",
+    "publishTime": 1293667200000,
+    "dateNote": "2010-12-30 KBS歌谣大祝祭申升勋&IU合唱《I Believe》（batch113考证定版；勿混与俞承豪对唱的《사랑을 믿어요》）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-220-i-believe-2010-kbs-82秒片段.webp"
   },
   {
@@ -1299,7 +1299,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）",
+    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）；batch113：误标待听辨，只加注记不改名、不删",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-128-卡特拉姆之歌-kg-2d205569.webp"
   },
@@ -1612,7 +1612,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 1293840000000,
     "coverPreview": "assets/previews/local-albums/album-003-alicia-401250080.webp",
-    "dateNote": "2011年2月（游戏《말과 나의 이야기, 앨리샤》OST经官网公开，开放测试2011-02-24；精确公开日未考）",
+    "dateNote": "2011年2月（游戏《말과 나의 이야기, 앨리샤》OST经官网公开，开放测试2011-02-24；精确公开日未考）；batch113维持2011年2月候选，精确公开日未考",
     "datePrecision": "year"
   },
   {
@@ -1703,7 +1703,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考（候选：2025-03-27《IU Palette》Ep.32公开翻唱G-Dragon《Butterfly》；若为Loveholics版则不适用，身份待听辨）",
+    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）",
     "datePrecision": "unknown"
   },
   {
@@ -1714,10 +1714,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-011-drama-live-35848265.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1400716800000,
     "coverPreview": "assets/previews/local-albums/album-011-drama-live-35848265.webp",
-    "dateNote": "日期未考（候选：2014-05-22小剧场演唱会首唱，Namu记公开日，未见韩媒/官方歌单原文）",
-    "datePrecision": "unknown"
+    "dateNote": "首次公开2014-05-22（小剧场演唱会首演《드라마》）；正式发行2021-12-29（batch113考证；publishTime按首次公开口径，具体录制场次未分辨）",
+    "datePrecision": "day"
   },
   {
     "id": "album-012-dreaming-live-38673496",
@@ -2054,7 +2054,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 1325376000000,
     "coverPreview": "assets/previews/local-albums/album-037-uaena-song-36586584.webp",
-    "dateNote": "2012年（确切日期未考）",
+    "dateNote": "2012年（确切日期未考）；batch113维持2012年候选，未定版不写死日期",
     "datePrecision": "year"
   },
   {
@@ -2405,7 +2405,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日",
+    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日；batch113补强：2014-08-15/2014-08-21两候选并存，LP实际发行日未定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -2901,7 +2901,7 @@ window.IU_LOCAL_ALBUMS = [
     "coverPreview": "assets/previews/local-albums/album-188-palette-feat-g-dragon-1996898131.webp"
   }
 ];
-window.IU_LOCAL_TRACKS = [[
+window.IU_LOCAL_TRACKS = [
   {
     "id": "track-130-celebrity-1815389717-celebrity-iu-1815389717-flac",
     "releaseId": "album-129-celebrity-1815389717",
@@ -3098,7 +3098,7 @@ window.IU_LOCAL_TRACKS = [[
     "cover": "assets/local-albums/album-139-suga-love-kg-e26b9aae.jpg",
     "neteaseId": "",
     "publishTime": 1246492800000,
-    "dateNote": "判定为原版Suga Luv（Bizniz feat. IU，2009-07-02）而非2011-02-14 Valentine Mix：本地year=2009、标题无Valentine Mix；catalog原版时长3:23、Valentine Mix 3:27，本地MP3 3,275,630字节@128kbps≈204.7秒（含标签）与原版203秒吻合、与207秒不符。建议同时改名Suga Love→Suga Luv；上线前听开头一句即可终判（Valentine Mix开场自报 valentine mix）",
+    "dateNote": "判定为原版Suga Luv（Bizniz feat. IU，2009-07-02）而非2011-02-14 Valentine Mix：本地year=2009、标题无Valentine Mix；catalog原版时长3:23、Valentine Mix 3:27，本地MP3 3,275,630字节@128kbps≈204.7秒（含标签）与原版203秒吻合、与207秒不符。建议同时改名Suga Love→Suga Luv；上线前听开头一句即可终判（Valentine Mix开场自报 valentine mix）；batch113：误标待听辨，只加注记不改名（听开头一句终判前维持Suga Love）",
     "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-139-suga-love-kg-e26b9aae.webp"
   },
@@ -3977,9 +3977,9 @@ window.IU_LOCAL_TRACKS = [[
     "length": "1:22",
     "cover": "assets/local-albums/album-220-i-believe-2010-kbs-82秒片段.jpg",
     "neteaseId": "",
-    "publishTime": 1262304000000,
-    "dateNote": "2010年（确切日期未考）",
-    "datePrecision": "year",
+    "publishTime": 1293667200000,
+    "dateNote": "2010-12-30 KBS歌谣大祝祭申升勋&IU合唱《I Believe》（batch113考证定版；勿混与俞承豪对唱的《사랑을 믿어요》）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-220-i-believe-2010-kbs-82秒片段.webp"
   },
   {
@@ -7362,8 +7362,8 @@ window.IU_LOCAL_TRACKS = [[
     "category": "正规专辑",
     "release": "Last Fantasy（最終幻想）",
     "trackNo": 2,
-    "title": "잠자는 숲 속의 남자 - IU, 尹尚",
-    "originalTitle": "잠자는 숲 속의 남자 - IU, 尹尚",
+    "title": "잠자는 숲 속의 왕자 - IU, 尹尚",
+    "originalTitle": "잠자는 숲 속의 왕자 - IU, 尹尚",
     "zh": "",
     "year": 2011,
     "type": "正规专辑",
@@ -7371,8 +7371,10 @@ window.IU_LOCAL_TRACKS = [[
     "length": "3:34",
     "cover": "assets/local-albums/track-236-02-last-fantasy-最終幻想-5346670-iu-尹尚-5346670-flac.jpg",
     "neteaseId": "5346670",
-    "publishTime": 1322496000000,
-    "coverPreview": "assets/previews/local-albums/album-180-02-last-fantasy-最終幻想.webp"
+    "publishTime": 1322524800000,
+    "coverPreview": "assets/previews/local-albums/album-180-02-last-fantasy-最終幻想.webp",
+    "dateNote": "《Last Fantasy》第2首，2011-11-29发行（batch113更正曲名：왕자非남자）",
+    "datePrecision": "day"
   },
   {
     "id": "track-250-03-modern-times-epilogue-再版-bonus-track-voice-mail-kor",
@@ -8184,7 +8186,7 @@ window.IU_LOCAL_TRACKS = [[
     "cover": "assets/local-albums/album-128-卡特拉姆之歌-kg-2d205569.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）",
+    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）；batch113：误标待听辨，只加注记不改名、不删",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-128-卡特拉姆之歌-kg-2d205569.webp"
   },
@@ -8665,7 +8667,7 @@ window.IU_LOCAL_TRACKS = [[
     "neteaseId": "401250080",
     "publishTime": 1293840000000,
     "coverPreview": "assets/previews/local-albums/album-003-alicia-401250080.webp",
-    "dateNote": "2011年2月（游戏《말과 나의 이야기, 앨리샤》OST MV公开，精确日未考；非商业数字发行）",
+    "dateNote": "2011年2月（游戏《말과 나의 이야기, 앨리샤》OST MV公开，精确日未考；非商业数字发行）；batch113维持2011年2月候选，精确公开日未考",
     "datePrecision": "year"
   },
   {
@@ -8805,7 +8807,7 @@ window.IU_LOCAL_TRACKS = [[
     "neteaseId": "401250070",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考（合作者为朴基英/花耀飞，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱；早期合作舞台出处未定位，batch109考证）",
+    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）",
     "datePrecision": "unknown"
   },
   {
@@ -8823,10 +8825,10 @@ window.IU_LOCAL_TRACKS = [[
     "length": "1:55",
     "cover": "assets/local-albums/album-011-drama-live-35848265.jpg",
     "neteaseId": "35848265",
-    "publishTime": 0,
+    "publishTime": 1400716800000,
     "coverPreview": "assets/previews/local-albums/album-011-drama-live-35848265.webp",
-    "dateNote": "日期未考（候选：2014小剧场演唱会档期2014-05-22–25、05-29–06-01，西江大学Mary Hall；《드라마》2014-05-22首演公开，具体录制场次未分辨，batch109考证）",
-    "datePrecision": "unknown"
+    "dateNote": "首次公开2014-05-22（小剧场演唱会首演《드라마》）；正式发行2021-12-29（batch113考证；publishTime按首次公开口径，具体录制场次未分辨）",
+    "datePrecision": "day"
   },
   {
     "id": "track-012-dreaming-live-38673496-dreaming-live-iu-38673496-mp3",
@@ -9345,7 +9347,7 @@ window.IU_LOCAL_TRACKS = [[
     "neteaseId": "36586584",
     "publishTime": 1325376000000,
     "coverPreview": "assets/previews/local-albums/album-037-uaena-song-36586584.webp",
-    "dateNote": "2012年9月前后（出道4周年逆应援CD首次公开，确切日期未考）",
+    "dateNote": "2012年9月前后（出道4周年逆应援CD首次公开，确切日期未考）；batch113维持2012年候选，未定版不写死日期",
     "datePrecision": "year"
   },
   {
@@ -9885,7 +9887,7 @@ window.IU_LOCAL_TRACKS = [[
     "neteaseId": "35847284",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日",
+    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日；batch113补强：2014-08-15/2014-08-21两候选并存，LP实际发行日未定版",
     "datePrecision": "candidate-range"
   },
   {

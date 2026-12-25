@@ -1391,13 +1391,6 @@
       },
       {
         "date": "2021",
-        "image": "assets/endorsements/campaign-20-banolim-pinimg-675x1200.jpg",
-        "caption": "Banolim Pizza 宣传图（披萨盒堆旁，图内 I♥U 标识，转载）",
-        "source": "https://www.artofit.org/image-gallery/27232772739336470/iu/",
-        "preview": "assets/previews/endorsements/campaign-20-banolim-pinimg-675x1200.webp"
-      },
-      {
-        "date": "2021",
         "image": "assets/endorsements/campaign-20-banolim-twimg-poster-890x1200.jpg",
         "caption": "Banolim Pizza 宣传海报（蓝底 BANOLIM PIZZA，转载）",
         "source": "https://picmasa.com/post/F8FE48F5AFAE89E26D9559E183F6657D606D95C1/Tlk-Font",
@@ -1656,7 +1649,7 @@
     "name": "Evezary",
     "year": "2021–至今",
     "kind": "品牌合作",
-    "description": "专属模特。2021 年 2 月起担任韩国寝具品牌 Evezary（이브자리）专属模特，与旗下睡眠护理品牌 SLEEP&SLEEP 同期活动，拍摄春夏、秋冬等季节寝具画报，主推被褥等寝具产品。 注：Evezary 本线与 SLEEP&SLEEP 分开，2025/2026 未找到本线模特证据，至今待核。",
+    "description": "专属模特。2021 年 2 月起担任韩国寝具品牌 Evezary（이브자리）专属模特，与旗下睡眠护理品牌 SLEEP&SLEEP 同期活动，拍摄春夏、秋冬等季节寝具画报，主推被褥等寝具产品。 注：Evezary 本线与 SLEEP&SLEEP 分开，2025/2026 未找到本线模特证据，至今待核。（注：与campaign-12疑似同品牌拆分条目待合并确认，batch113只记录不合并）",
     "source": "https://m.sportsseoul.com/news/read/1011460",
     "sourceLabel": "品牌供图报道",
     "imageSource": "https://www.hankyung.com/article/202102093449i",
@@ -1715,7 +1708,7 @@
     "name": "Evezary – SLEEP&SLEEP",
     "year": "2021–至今",
     "kind": "品牌合作",
-    "description": "专属模特。2021 年 2 月起担任 Evezary 旗下睡眠护理品牌 SLEEP&SLEEP（슬립앤슬립）专属模特，主推「깊은잠 베개（深睡枕头）」、床垫等睡眠用品，与 Evezary 本线同期活动；图内可见 SLEEP&SLEEP 品牌标识。 2026-12-10 电子新闻仍称其为 SLEEP&SLEEP 模特（运营主体 HBS Life 供图），至今成立至少至 2026-12。",
+    "description": "专属模特。2021 年 2 月起担任 Evezary 旗下睡眠护理品牌 SLEEP&SLEEP（슬립앤슬립）专属模特，主推「깊은잠 베개（深睡枕头）」、床垫等睡眠用品，与 Evezary 本线同期活动；图内可见 SLEEP&SLEEP 品牌标识。 2026-12-10 电子新闻仍称其为 SLEEP&SLEEP 模特（运营主体 HBS Life 供图），至今成立至少至 2026-12。（注：与campaign-11疑似同品牌拆分条目待合并确认，batch113只记录不合并）",
     "source": "https://www.sportschosun.com/life/2021-02-15/202102150100100980006661",
     "sourceLabel": "品牌供图报道",
     "imageSource": "https://www.xportsnews.com/article_nview/1387533",
@@ -2454,13 +2447,6 @@
       },
       {
         "date": "2020",
-        "image": "assets/endorsements/batch8/campaign-26-1.jpg",
-        "caption": "WeMade Play – Anipang 4 宣传图",
-        "source": "https://www.asiatime.co.kr/article/20200615395691",
-        "preview": "assets/previews/endorsements/batch8/campaign-26-1.webp"
-      },
-      {
-        "date": "2020",
         "image": "assets/endorsements/batch8/campaign-26-2.jpg",
         "caption": "WeMade Play – Anipang 4 宣传图",
         "source": "https://www.edaily.co.kr/News/Read?newsId=02063126638859400&mediaCodeNo=257",
@@ -2738,13 +2724,6 @@
         "image": "assets/endorsements/campaign-30-suddenattack-insight-700x400.jpg",
         "caption": "Sudden Attack IU 角色宣传图（真人持枪与游戏角色，新闻转载）",
         "source": "https://www.insight.co.kr/section/game?page=93"
-      },
-      {
-        "date": "2013",
-        "image": "assets/endorsements/campaign-30-suddenattack-asiachan37654-1333x750.jpg",
-        "caption": "Sudden Attack「아이유 구출 작전」活动横幅（白裙祈祷造型，粉丝站转载）",
-        "source": "https://kpop.asiachan.com/37654",
-        "preview": "assets/previews/endorsements/campaign-30-suddenattack-asiachan37654-1333x750.webp"
       }
     ],
     "filterYears": [
@@ -3038,7 +3017,7 @@
       {
         "date": "2025",
         "image": "assets/endorsements/campaign-15-share.webp",
-        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）",
+        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）；官方出处未核（batch113多轮检索无官方活动页/SNS/供图报道，source继续空）",
         "source": ""
       },
       {
@@ -3049,31 +3028,31 @@
       },
       {
         "date": "2025",
-        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）",
+        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）；官方出处未核（batch113多轮检索无官方活动页/SNS/供图报道，source继续空）",
         "image": "assets/endorsements/gallery/campaign-15-7bafe8921b3bcb.webp",
         "source": ""
       },
       {
         "date": "2025",
-        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）",
+        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）；官方出处未核（batch113多轮检索无官方活动页/SNS/供图报道，source继续空）",
         "image": "assets/endorsements/gallery/campaign-15-0c6e50baaf0b7a.webp",
         "source": ""
       },
       {
         "date": "2025",
-        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）",
+        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）；官方出处未核（batch113多轮检索无官方活动页/SNS/供图报道，source继续空）",
         "image": "assets/endorsements/gallery/campaign-15-59d02852a8b302.webp",
         "source": ""
       },
       {
         "date": "2025",
-        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）",
+        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）；官方出处未核（batch113多轮检索无官方活动页/SNS/供图报道，source继续空）",
         "image": "assets/endorsements/gallery/campaign-15-4866d5352567be.webp",
         "source": ""
       },
       {
         "date": "2025",
-        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）",
+        "caption": "J.ESTINA 2025 HERBOW系列宣传照（黑帽造型，图内25 NEW COLLECTION字样；官方活动页未找到，batch112核查）；官方出处未核（batch113多轮检索无官方活动页/SNS/供图报道，source继续空）",
         "image": "assets/endorsements/gallery/campaign-15-9b84883d56ab7a.webp",
         "source": ""
       },
