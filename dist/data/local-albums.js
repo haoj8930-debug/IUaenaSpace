@@ -170,7 +170,7 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-144-莱昂-kg-870898e9.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 1440201600000
   },
   {
     "id": "album-145-32102396",
@@ -309,7 +309,7 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-157-kg-217f9487.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0
+    "publishTime": 1247702400000
   },
   {
     "id": "album-158-3431697106",

@@ -1566,7 +1566,7 @@ function renderSectionTabs() {
 }
 
 const viewData = {
-  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch98'],
+  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch99'],
   merch: ['./data/merch.js?v=20260928-4'],
 };
 const viewDownloads = new Map();
