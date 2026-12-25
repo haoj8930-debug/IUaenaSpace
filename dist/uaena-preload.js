@@ -23,8 +23,8 @@
   const DATA = [
     './data/photocards.json?v=20261218-batch36-merge',
     './data/merch-archive.json?v=20261220-batch60',
-    './data/endorsements.json?v=20261220-batch60',
-    './data/wardrobe-photos.json',
+    './data/endorsements.json?v=20261225-batch100',
+    './data/wardrobe-photos.json?v=20261225-batch100',
     './data/screen-archive.js?v=20261219-batch56',
     './data/live-videos.js?v=20261005-live',
     './data/screen-covers.js?v=20261225-batch99',
