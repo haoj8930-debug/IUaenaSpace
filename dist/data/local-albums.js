@@ -1313,7 +1313,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "日期未考（候选：2016-07-30/2016-08-03）；CF主题曲，Kakao游戏《놀러와 마이홈 for Kakao》MV于2016-08-04预开服前数日公开；博客（发于2016-07-29与08-07之间）称今天公开MV、几天后8月4日预开服",
+    "dateNote": "日期未考（候选：2016-07-30/2016-08-03）；CF主题曲，Kakao游戏《놀러와 마이홈 for Kakao》MV于2016-08-04预开服前数日公开；博客（发于2016-07-29与08-07之间）称今天公开MV、几天后8月4日预开服；batch114再查维持2016-07-30/08-03双候选，略倾向07-30不足定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -1677,7 +1677,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-008-beautiful-world-live-401249085.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -1703,7 +1703,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）",
+    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -1794,7 +1794,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp",
-    "dateNote": "日期未考（候选：2015-09-19 Melody Forest Camp 2015翻唱Wonder Girls《I Feel You》，节庆为9月19–20日，报道指向周六9月19日，未逐曲锁定）",
+    "dateNote": "日期未考（候选：2015-09-19 Melody Forest Camp 2015翻唱Wonder Girls《I Feel You》，节庆为9月19–20日，报道指向周六9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -1820,7 +1820,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向9月19日，未逐曲锁定）",
+    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -1833,7 +1833,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-020-kissing-you-live-401386381.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -1989,7 +1989,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-032-slow-motion-live-401382444.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -2221,10 +2221,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-071-live-401250086.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1262908800000,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "日期未考（候选：2010-01-08 KBS《뮤직뱅크》第541期表演，翻唱 MC Mong《너에게 쓰는 편지》，KEY 说唱；多个简介源称 2009 年末录制，韩文节目单/KBS 官方视频未找到互证）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2010-01-08 KBS《뮤직뱅크》第541期与KEY合唱（batch114考证定版：同期报道与期数列表互证，缺KBS官方存档页）",
+    "datePrecision": "day"
   },
   {
     "id": "album-072-411921582",
@@ -2288,7 +2288,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp",
-    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）",
+    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）；batch114：2008-10-17김범수演唱会嘉宾日可证，曲目与DIVA Concert名号未证，维持存疑",
     "datePrecision": "candidate-range"
   },
   {
@@ -2327,7 +2327,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨",
+    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨；batch114：2010-01-09音乐中心第195会有直接名单记载作首选，2009-12-11保留次选，12-12剔除；音频场次未分辨不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -2455,10 +2455,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-089-live-409031083.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1307145600000,
     "coverPreview": "assets/previews/local-albums/album-089-live-409031083.webp",
-    "dateNote": "日期未考（候选：2010-01-01 KBS《유희열의 스케치북》新年特辑串烧片段，或 2011-06-04《불후의 명곡》1 次竞演完整版，翻唱토이；待听时长/串烧衔接分辨）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2011-06-04 MBC《불후의 명곡》第1期심수봉篇演唱토이《좋은 사람》（batch114考证定版；2010-01-01写生簿出演无此曲歌单记载）",
+    "datePrecision": "day"
   },
   {
     "id": "album-090-399340427",
@@ -2468,10 +2468,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-090-399340427.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1290124800000,
     "coverPreview": "assets/previews/local-albums/album-090-399340427.webp",
-    "dateNote": "日期未考（候选：2010-11-06、11-13、11-20、11-27、12-04 五期之一，KBS《유희열의 스케치북》“루시드폴의 사연을 만지다”固定环节，翻唱성시경；具体期数未明）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2010-11-19 KBS《유희열의 스케치북》第75期“루시드폴의 사연을 만지다”环节翻唱성시경《좋을 텐데》（batch114考证定版，深夜播出口径按播出日；原五期注记更正为四期固定）",
+    "datePrecision": "day"
   },
   {
     "id": "album-091-431096228",
@@ -2856,10 +2856,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-120-live-1475664830.png",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
+    "publishTime": 1593129600000,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "日期未考（候选：2020-06-26 mishmash第二期《Letter》或2020-09-01 Palette Ep.1 Jukjae期，待听人声分辨）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2020-06-26 EDAM YouTube《아이유의 집콕시그널》엉망라이브翻唱적재《Letter》（batch114考证定版，Soompi同期报道；站内郑宰沅伴奏标注待复核更正）",
+    "datePrecision": "day"
   },
   {
     "id": "album-121-live-1487502478",
@@ -8207,7 +8207,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "423407723",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "Kakao Games《놀러와 마이홈》MV主题曲，公开日候选2016-07-30/08-03（倾向07-30），未定版",
+    "dateNote": "Kakao Games《놀러와 마이홈》MV主题曲，公开日候选2016-07-30/08-03（倾向07-30），未定版；batch114再查维持2016-07-30/08-03双候选，略倾向07-30不足定版",
     "datePrecision": "candidate-range"
   },
   {
@@ -8767,7 +8767,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401249085",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-008-beautiful-world-live-401249085.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -8807,7 +8807,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250070",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）",
+    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -8947,7 +8947,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36871379",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp",
-    "dateNote": "2015 Melody Forest Camp现场翻唱，出演日候选2015-09-19/09-20（倾向09-19，IU 09-20下午在首尔有粉丝见面会），未定版",
+    "dateNote": "2015 Melody Forest Camp现场翻唱，出演日候选2015-09-19/09-20（倾向09-19，IU 09-20下午在首尔有粉丝见面会），未定版；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版",
     "datePrecision": "unknown"
   },
   {
@@ -8987,7 +8987,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847234",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "2015 Melody Forest Camp现场翻唱，出演日候选2015-09-19/09-20（倾向09-19，IU 09-20下午在首尔有粉丝见面会），未定版",
+    "dateNote": "2015 Melody Forest Camp现场翻唱，出演日候选2015-09-19/09-20（倾向09-19，IU 09-20下午在首尔有粉丝见面会），未定版；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版",
     "datePrecision": "unknown"
   },
   {
@@ -9007,7 +9007,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401386381",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-020-kissing-you-live-401386381.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -9247,7 +9247,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401382444",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-032-slow-motion-live-401382444.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -9605,10 +9605,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:19",
     "cover": "assets/local-albums/album-071-live-401250086.jpg",
     "neteaseId": "401250086",
-    "publishTime": 0,
+    "publishTime": 1262908800000,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "候选2010-01-08 KBS《Music Bank》与Key合唱舞台（当日阵容含IU、SHINee），同期帖+Music Bank第541期互证，缺KBS官方存档；与2009年末录音室版区分",
-    "datePrecision": "candidate-range"
+    "dateNote": "2010-01-08 KBS《뮤직뱅크》第541期与KEY合唱（batch114考证定版：同期报道与期数列表互证，缺KBS官方存档页）",
+    "datePrecision": "day"
   },
   {
     "id": "track-072-411921582-iu-金昌万-411921582-mp3",
@@ -9707,7 +9707,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "409060889",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp",
-    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）",
+    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）；batch114：2008-10-17김범수演唱会嘉宾日可证，曲目与DIVA Concert名号未证，维持存疑",
     "datePrecision": "candidate-range"
   },
   {
@@ -9767,7 +9767,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250085",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "与H-유진合唱舞台，候选2009-12-11（Music Bank）/12-12（Music Core）/2010-01-09（Music Core第195회），本地音频场次未分辨",
+    "dateNote": "与H-유진合唱舞台，候选2009-12-11（Music Bank）/12-12（Music Core）/2010-01-09（Music Core第195회），本地音频场次未分辨；batch114：2010-01-09音乐中心第195会有直接名单记载作首选，2009-12-11保留次选，12-12剔除；音频场次未分辨不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -9965,10 +9965,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "4:05",
     "cover": "assets/local-albums/album-089-live-409031083.jpg",
     "neteaseId": "409031083",
-    "publishTime": 0,
+    "publishTime": 1307145600000,
     "coverPreview": "assets/previews/local-albums/album-089-live-409031083.webp",
-    "dateNote": "日期未考（候选：2010-01-01 KBS《유희열의 스케치북》新年特辑串烧片段，或 2011-06-04《불후의 명곡》1 次竞演完整版，翻唱토이；待听时长/串烧衔接分辨）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2011-06-04 MBC《불후의 명곡》第1期심수봉篇演唱토이《좋은 사람》（batch114考证定版；2010-01-01写生簿出演无此曲歌单记载）",
+    "datePrecision": "day"
   },
   {
     "id": "track-090-399340427-iu-399340427-mp3",
@@ -9985,10 +9985,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "2:02",
     "cover": "assets/local-albums/album-090-399340427.jpg",
     "neteaseId": "399340427",
-    "publishTime": 0,
+    "publishTime": 1290124800000,
     "coverPreview": "assets/previews/local-albums/album-090-399340427.webp",
-    "dateNote": "日期未考（候选：2010-11-06、11-13、11-20、11-27、12-04 五期之一，KBS《유희열의 스케치북》“루시드폴의 사연을 만지다”固定环节，翻唱성시경；具体期数未明）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2010-11-19 KBS《유희열의 스케치북》第75期“루시드폴의 사연을 만지다”环节翻唱성시경《좋을 텐데》（batch114考证定版，深夜播出口径按播出日；原五期注记更正为四期固定）",
+    "datePrecision": "day"
   },
   {
     "id": "track-091-431096228-iu-431096228-flac",
@@ -10583,10 +10583,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:48",
     "cover": "assets/local-albums/album-120-live-1475664830.png",
     "neteaseId": "1475664830",
-    "publishTime": 0,
+    "publishTime": 1593129600000,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "日期未考（候选：2020-06-26 EDAM YouTube “mishmash”第二期公开，翻唱적재《Letter》；身份存疑：站内标注含郑宰沅本人，与该视频伴奏不完全吻合，待核对人声/伴奏）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2020-06-26 EDAM YouTube《아이유의 집콕시그널》엉망라이브翻唱적재《Letter》（batch114考证定版，Soompi同期报道；站内郑宰沅伴奏标注待复核更正）",
+    "datePrecision": "day"
   },
   {
     "id": "track-121-live-1487502478-live-loco-iu-1487502478-mp3",

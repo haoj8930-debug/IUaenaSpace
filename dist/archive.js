@@ -170,7 +170,7 @@
   }
   async function loadPhotoCatalog() {
     try {
-      const response = await fetch('./data/photocards.json?v=20261225-batch113');
+      const response = await fetch('./data/photocards.json?v=20261225-batch114');
       if (!response.ok) throw new Error(String(response.status));
       const data = await response.json();
       if (Array.isArray(data.catalog) && Array.isArray(data.scans)) photoCatalog = data;
