@@ -1,1 +1,91 @@
-{"id": "edam-1000001830", "title": "[《strawberry moon》] 布艺海报", "year": "2021", "summary": "2021 年 《strawberry moon》 系列 官方周边·布艺海报，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000001830-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830", "preview": "assets/previews/merch-archive/edam-1000001830-main.webp"}, {"image": "assets/merch-archive/edam-1000001830-3fcba088b.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"}, {"image": "assets/merch-archive/edam-1000001830-2c24f89e9.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"}, {"image": "assets/merch-archive/batch7/edam-1000001830-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830", "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001830-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830", "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001830-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830", "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001830-product-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830", "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-03.webp"}, {"image": "assets/merch-archive/batch12/edam-1000001830-physical-01.webp", "caption": "卖家实拍：布海报未拆包装（闪电市场（二手平台）二手商品页，非官方图）", "type": "实物图", "source": "https://globalbunjang.com/product/289702180", "preview": "assets/previews/merch-archive/batch12/edam-1000001830-physical-01.webp"}, {"image": "assets/merch-archive/batch12/edam-1000001830-physical-02.webp", "caption": "卖家实拍：布海报未拆包装（另一卖家）（闪电市场（二手平台）二手商品页，非官方图）", "type": "实物图", "source": "https://www.carousell.com.hk/p/iu-strawberry-moon-fabric-poster-1459393137/", "preview": "assets/previews/merch-archive/batch12/edam-1000001830-physical-02.webp"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"}], "series": "《strawberry moon》", "officialGoodsNo": "1000001830", "details": {"官方商品名": "[《strawberry moon》] 布艺海报", "官方价格": "15,000韩元", "发售日期": "2021-12-22", "制造商": "EDAM 公司", "产地": "韩国", "重量": "100g", "销售渠道": "EDAM官方商店 made EDAM", "配置清单": "布海报单张", "材质": "织物（布艺海报，长图未标具体纤维成分）", "规格": "600×600mm"}, "cardImage": "assets/merch-archive/edam-1000001830-cover.webp"}
+{
+ "id": "edam-1000001830",
+ "title": "[《strawberry moon》] 布艺海报",
+ "year": "2021",
+ "summary": "2021 年 《strawberry moon》 系列 官方周边·布艺海报，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001830-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830",
+   "preview": "assets/previews/merch-archive/edam-1000001830-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001830-3fcba088b.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001830-2c24f89e9.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001830-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001830-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001830-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001830-product-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001830",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001830-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch12/edam-1000001830-physical-01.webp",
+   "caption": "卖家实拍：布海报未拆包装（闪电市场（二手平台）二手商品页，非官方图）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/289702180",
+   "preview": "assets/previews/merch-archive/batch12/edam-1000001830-physical-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch12/edam-1000001830-physical-02.webp",
+   "caption": "卖家实拍：布海报未拆包装（另一卖家）（闪电市场（二手平台）二手商品页，非官方图）",
+   "type": "实物图",
+   "source": "https://www.carousell.com.hk/p/iu-strawberry-moon-fabric-poster-1459393137/",
+   "preview": "assets/previews/merch-archive/batch12/edam-1000001830-physical-02.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"
+  }
+ ],
+ "series": "《strawberry moon》",
+ "officialGoodsNo": "1000001830",
+ "details": {
+  "官方商品名": "[《strawberry moon》] 布艺海报",
+  "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
+  "发售日期": "2021-12-22",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "100g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "配置清单": "布海报单张",
+  "材质": "织物（布艺海报，长图未标具体纤维成分）",
+  "规格": "600×600mm",
+  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001830-cover.webp"
+}

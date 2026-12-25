@@ -1,1 +1,60 @@
-{"id": "album-252", "title": "《Lost and Found》", "year": "2008", "summary": "2008 年出道迷你专辑《《Lost and Found》》。", "photos": [{"image": "assets/merch-archive/batch6/album-252-physical-back.webp", "caption": "背面实拍", "type": "实物图", "source": "https://static.mercdn.net/item/detail/orig/photos/m35116868295_2.jpg", "preview": "assets/previews/merch-archive/batch6/album-252-physical-back.webp"}, {"image": "assets/merch-archive/batch6/album-252-physical-back2.webp", "caption": "背面实拍2", "type": "实物图", "source": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/users/40975822dae1251679a88cad122a58386a01da42/i-img1200x1200-1766249711273hs8r3f.jpg", "preview": "assets/previews/merch-archive/batch6/album-252-physical-back2.webp"}, {"image": "assets/merch-archive/batch5/album-252-cover-apple.jpg", "caption": "专辑封面（唱片公司供图）", "type": "专辑封面", "source": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/b1/16/24b116d4-c17a-f290-94a6-e69b5ad76d86/cover_cover_Cover-.jpg/3000x3000bb.jpg", "preview": "assets/previews/merch-archive/batch5/album-252-cover-apple.webp"}, {"image": "assets/local-albums/album-252-01-lost-and-found.jpg", "caption": "发行封面", "type": "专辑封面", "source": "", "preview": "assets/previews/local-albums/album-252-01-lost-and-found.webp"}, {"image": "./assets/merch/BV1zshVzaEeX.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV1zshVzaEeX?spm_id_from=333.1387.collection.video_card.click"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV1zshVzaEeX?spm_id_from=333.1387.collection.video_card.click"}], "cardImage": "assets/local-albums/album-252-01-lost-and-found.jpg", "details": {"发售日期": "2008-09-23", "发行厂牌": "LOEN 公司", "配置清单": "条码8804775030918（MusicBrainz）；内含物未核实", "版本": "单一版本", "未找到的资料": "官方配置图未找到；仅补背面实拍", "材质": "CD光盘（内含物未核实，不另写纸品）", "规格": "构成：CD 6曲；条码8804775030918；包装尺寸/内含物未核实", "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Lost and Found CD 6曲、条码8804775030918）"}}
+{
+ "id": "album-252",
+ "title": "《Lost and Found》",
+ "year": "2008",
+ "summary": "2008 年出道迷你专辑《《Lost and Found》》。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-252-physical-back.webp",
+   "caption": "背面实拍",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m35116868295_2.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-252-physical-back.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-252-physical-back2.webp",
+   "caption": "背面实拍2",
+   "type": "实物图",
+   "source": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/users/40975822dae1251679a88cad122a58386a01da42/i-img1200x1200-1766249711273hs8r3f.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-252-physical-back2.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/album-252-cover-apple.jpg",
+   "caption": "专辑封面（唱片公司供图）",
+   "type": "专辑封面",
+   "source": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/b1/16/24b116d4-c17a-f290-94a6-e69b5ad76d86/cover_cover_Cover-.jpg/3000x3000bb.jpg",
+   "preview": "assets/previews/merch-archive/batch5/album-252-cover-apple.webp"
+  },
+  {
+   "image": "assets/local-albums/album-252-01-lost-and-found.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": "",
+   "preview": "assets/previews/local-albums/album-252-01-lost-and-found.webp"
+  },
+  {
+   "image": "./assets/merch/BV1zshVzaEeX.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1zshVzaEeX?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1zshVzaEeX?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/local-albums/album-252-01-lost-and-found.jpg",
+ "details": {
+  "发售日期": "2008-09-23",
+  "发行厂牌": "LOEN 公司",
+  "配置清单": "条码8804775030918（MusicBrainz）；内含物未核实",
+  "版本": "单一版本",
+  "未找到的资料": "官方配置图未找到；仅补背面实拍",
+  "材质": "CD光盘（内含物未核实，不另写纸品）",
+  "规格": "构成：CD 6曲；条码8804775030918；包装尺寸/内含物未核实",
+  "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Lost and Found CD 6曲、条码8804775030918）；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+  "官方商品名": "Lost and Found"
+ }
+}

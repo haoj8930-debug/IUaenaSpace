@@ -1,1 +1,103 @@
-{"id": "edam-1000002018", "title": "[2024 IU 《H.E.R.》] [I-KE 应援棒配件] 配件套装", "year": "2024", "summary": "2024 年 《HEREH》 世巡系列 官方周边·配件套装，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000002018-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018", "preview": "assets/previews/merch-archive/edam-1000002018-main.webp"}, {"image": "assets/merch-archive/edam-1000002018-9f323e949.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"}, {"image": "assets/merch-archive/edam-1000002018-07ef836d4.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"}, {"image": "assets/merch-archive/edam-1000002018-ff3e1723c.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"}, {"image": "assets/merch-archive/batch7/edam-1000002018-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018", "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002018-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018", "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002018-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018", "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002018-product-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018", "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-03.webp"}, {"image": "assets/merch-archive/batch9/hereh-md-list-3.webp", "caption": "EDAM官方公告：2024 IU 《H.E.R.》首尔官方 MD事前预约销售（2024-02-15至02-27）周边 清单图", "type": "购买方式图", "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=99", "preview": "assets/previews/merch-archive/batch9/hereh-md-list-3.webp"}, {"image": "assets/merch-archive/batch16/edam-1000002018-real1.webp", "caption": "卖家实拍 · 来源Mercari（非官方图）", "type": "实物图", "source": "https://jp.mercari.com/item/m90702163636"}, {"image": "assets/merch-archive/batch16/edam-1000002018-real2.webp", "caption": "卖家实拍 · 来源Mercari（非官方图）", "type": "实物图", "source": "https://jp.mercari.com/item/m90702163636"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"}], "series": "《HEREH》 世界巡演", "officialGoodsNo": "1000002018", "details": {"官方商品名": "[2024 IU 《H.E.R.》] [I-KE 应援棒配件] 配件套装", "官方价格": "10,000韩元", "发售日期": "2024-03-12", "制造商": "EDAM 公司", "产地": "韩国", "重量": "30g", "销售渠道": "EDAM官方商店 made EDAM", "购买方式": "2024-02-15 14:00至02-27 23:59 韩国时间 made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）", "材质": "ABS", "规格": "APPLE 44.5×44.5×46.5mm；Winning 64.5×44.5×33mm", "配置清单": "APPLE、WINNING两个附加配件（共2个，应援棒另购）"}, "cardImage": "assets/merch-archive/edam-1000002018-cover.webp"}
+{
+ "id": "edam-1000002018",
+ "title": "[2024 IU 《H.E.R.》] [I-KE 应援棒配件] 配件套装",
+ "year": "2024",
+ "summary": "2024 年 《HEREH》 世巡系列 官方周边·配件套装，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000002018-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018",
+   "preview": "assets/previews/merch-archive/edam-1000002018-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002018-9f323e949.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002018-07ef836d4.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002018-ff3e1723c.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002018-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002018-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002018-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002018-product-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002018",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002018-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/hereh-md-list-3.webp",
+   "caption": "EDAM官方公告：2024 IU 《H.E.R.》首尔官方 MD事前预约销售（2024-02-15至02-27）周边 清单图",
+   "type": "购买方式图",
+   "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=99",
+   "preview": "assets/previews/merch-archive/batch9/hereh-md-list-3.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch16/edam-1000002018-real1.webp",
+   "caption": "卖家实拍 · 来源Mercari（非官方图）",
+   "type": "实物图",
+   "source": "https://jp.mercari.com/item/m90702163636"
+  },
+  {
+   "image": "assets/merch-archive/batch16/edam-1000002018-real2.webp",
+   "caption": "卖家实拍 · 来源Mercari（非官方图）",
+   "type": "实物图",
+   "source": "https://jp.mercari.com/item/m90702163636"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"
+  }
+ ],
+ "series": "《HEREH》 世界巡演",
+ "officialGoodsNo": "1000002018",
+ "details": {
+  "官方商品名": "[2024 IU 《H.E.R.》] [I-KE 应援棒配件] 配件套装",
+  "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
+  "发售日期": "2024-03-12",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "30g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "购买方式": "2024-02-15 14:00至02-27 23:59 韩国时间 made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
+  "材质": "ABS",
+  "规格": "APPLE 44.5×44.5×46.5mm；Winning 64.5×44.5×33mm",
+  "配置清单": "APPLE、WINNING两个附加配件（共2个，应援棒另购）",
+  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"
+ },
+ "cardImage": "assets/merch-archive/edam-1000002018-cover.webp"
+}

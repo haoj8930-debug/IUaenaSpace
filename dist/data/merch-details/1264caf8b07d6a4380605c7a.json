@@ -1,1 +1,83 @@
-{"id": "edam-1000002044", "title": "Holssi 蒲公英种子 氛围灯", "year": "2024", "summary": "2024 年 官方周边·Holssi 氛围灯，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000002044-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044", "preview": "assets/previews/merch-archive/edam-1000002044-main.webp"}, {"image": "assets/merch-archive/edam-1000002044-cd20bacd7.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"}, {"image": "assets/merch-archive/edam-1000002044-669a01fa3.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"}, {"image": "assets/merch-archive/batch7/edam-1000002044-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002044", "preview": "assets/previews/merch-archive/batch7/edam-1000002044-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002044-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002044", "preview": "assets/previews/merch-archive/batch7/edam-1000002044-product-02.webp"}, {"image": "assets/merch-archive/batch9/edam-1000002044-physical-01.webp", "caption": "[《THE WINNING》]Holssi氛围灯点亮实拍与包装盒（卖家实拍）", "type": "实物图", "source": "https://globalbunjang.com/product/346129874"}, {"image": "assets/merch-archive/batch9/edam-1000002044-physical-02.webp", "caption": "[《THE WINNING》]Holssi氛围灯底座与灯光实拍（卖家实拍）", "type": "实物图", "source": "https://globalbunjang.com/product/393573254"}, {"image": "assets/merch-archive/batch9/the-winning-md-list-3.webp", "caption": "EDAM官方公告：2024 《HEREH》安可《THE WINNING》 官方 MD事前预约销售（2024-08-16至09-01）周边 清单图", "type": "购买方式图", "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=105", "preview": "assets/previews/merch-archive/batch9/the-winning-md-list-3.webp"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"}], "series": "《THE WINNING》 · 首尔安可", "officialGoodsNo": "1000002044", "details": {"官方商品名": "Holssi 蒲公英种子 氛围灯", "官方价格": "17,000韩元", "发售日期": "2024-09-24", "制造商": "EDAM 公司", "产地": "中国", "重量": "1,000g", "销售渠道": "EDAM官方商店 made EDAM", "购买方式": "2024-08-16 10:00至09-01 23:59 韩国时间 made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）", "配置清单": "单件", "材质": "GLASS, SOLID 木质（玻璃、实木）", "规格": "70×90mm，USB 款-C开关"}, "cardImage": "assets/merch-archive/edam-1000002044-cover.webp"}
+{
+ "id": "edam-1000002044",
+ "title": "Holssi 蒲公英种子 氛围灯",
+ "year": "2024",
+ "summary": "2024 年 官方周边·Holssi 氛围灯，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000002044-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044",
+   "preview": "assets/previews/merch-archive/edam-1000002044-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002044-cd20bacd7.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002044-669a01fa3.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002044-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002044",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002044-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002044-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002044",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002044-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/edam-1000002044-physical-01.webp",
+   "caption": "[《THE WINNING》]Holssi氛围灯点亮实拍与包装盒（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/346129874"
+  },
+  {
+   "image": "assets/merch-archive/batch9/edam-1000002044-physical-02.webp",
+   "caption": "[《THE WINNING》]Holssi氛围灯底座与灯光实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/393573254"
+  },
+  {
+   "image": "assets/merch-archive/batch9/the-winning-md-list-3.webp",
+   "caption": "EDAM官方公告：2024 《HEREH》安可《THE WINNING》 官方 MD事前预约销售（2024-08-16至09-01）周边 清单图",
+   "type": "购买方式图",
+   "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=105",
+   "preview": "assets/previews/merch-archive/batch9/the-winning-md-list-3.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"
+  }
+ ],
+ "series": "《THE WINNING》 · 首尔安可",
+ "officialGoodsNo": "1000002044",
+ "details": {
+  "官方商品名": "Holssi 蒲公英种子 氛围灯",
+  "官方价格": "17,000韩元（约 ¥85，按2026-12-20汇率）",
+  "发售日期": "2024-09-24",
+  "制造商": "EDAM 公司",
+  "产地": "中国",
+  "重量": "1,000g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "购买方式": "2024-08-16 10:00至09-01 23:59 韩国时间 made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
+  "配置清单": "单件",
+  "材质": "GLASS, SOLID 木质（玻璃、实木）",
+  "规格": "70×90mm，USB 款-C开关",
+  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"
+ },
+ "cardImage": "assets/merch-archive/edam-1000002044-cover.webp"
+}

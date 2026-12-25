@@ -1,1 +1,90 @@
-{"id": "edam-1000000026", "title": "[《eight》] T恤 (D - 款)", "year": "2020", "summary": "2020 年 《eight》 系列 官方周边·T 恤（D 款），1) 均码 尺寸。", "photos": [{"image": "assets/merch-archive/batch5/edam-1000000026-product-01.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-detail-01.jpg", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-detail-02.jpg", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026", "preview": "assets/previews/merch-archive/batch5/edam-1000000026-detail-02.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000026-detail-03.jpg", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-large-01.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-large-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch5/edam-1000000026-large-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"}, {"image": "assets/merch-archive/batch15/edam-1000000026-real1.webp", "caption": "IU本人上身图 · 来源IU本人Instagram上身图，StarNews转载（图注/照片=IU Instagram）；自5格拼图裁出对应型号单格", "type": "实物图", "source": "https://www.starnewskorea.com/music/2020/06/11/2020061105482502273"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000026"}], "series": "《eight》", "officialGoodsNo": "1000000026", "details": {"官方商品名": "[《eight》] T恤 (D - 款)", "配置清单": "1) 均码 尺寸", "材质": "棉 100%", "官方价格": "35,000韩元", "制造商": "EDAM 公司", "产地": "韩国", "销售渠道": "EDAM官方商店 made EDAM", "规格": "FREE SIZE：总长74cm、肩宽50cm、胸宽58cm、袖长26cm（测量误差1–3cm）", "发售日期": "2020-06（《eight》 Limited 版限量预购，2020-06-17截止；2020年6月末至7月初顺序发货）", "资料来源": "made EDAM官方商品页详情文字（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026 ，原文EIGHT Limited Edition 예약 주문이 6/17(수)로 종료되었습니다. 제품은 6월 말~7월 초부터 순차 발송 예정（英文版明示June 17, 2020）；商品页无출시일栏、未明示预购起始日，不以详情图上传路径日期推断上架日"}, "cardImage": "assets/merch-archive/edam-1000000026-cover.webp"}
+{
+ "id": "edam-1000000026",
+ "title": "[《eight》] T恤 (D - 款)",
+ "year": "2020",
+ "summary": "2020 年 《eight》 系列 官方周边·T 恤（D 款），1) 均码 尺寸。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-product-01.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-detail-01.jpg",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-detail-02.jpg",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000026-detail-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-detail-03.jpg",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-large-01.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-large-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000026-large-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026"
+  },
+  {
+   "image": "assets/merch-archive/batch15/edam-1000000026-real1.webp",
+   "caption": "IU本人上身图 · 来源IU本人Instagram上身图，StarNews转载（图注/照片=IU Instagram）；自5格拼图裁出对应型号单格",
+   "type": "实物图",
+   "source": "https://www.starnewskorea.com/music/2020/06/11/2020061105482502273"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000026"
+  }
+ ],
+ "series": "《eight》",
+ "officialGoodsNo": "1000000026",
+ "details": {
+  "官方商品名": "[《eight》] T恤 (D - 款)",
+  "配置清单": "1) 均码 尺寸",
+  "材质": "棉 100%",
+  "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "规格": "FREE SIZE：总长74cm、肩宽50cm、胸宽58cm、袖长26cm（测量误差1–3cm）",
+  "发售日期": "2020-06（《eight》 Limited 版限量预购，2020-06-17截止；2020年6月末至7月初顺序发货）",
+  "资料来源": "made EDAM官方商品页详情文字（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000026 ，原文EIGHT Limited Edition 예약 주문이 6/17(수)로 종료되었습니다. 제품은 6월 말~7월 초부터 순차 발송 예정（英文版明示June 17, 2020）；商品页无출시일栏、未明示预购起始日，不以详情图上传路径日期推断上架日"
+ },
+ "cardImage": "assets/merch-archive/edam-1000000026-cover.webp"
+}

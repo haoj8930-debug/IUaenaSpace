@@ -79,7 +79,7 @@
     "cardImage": "assets/merch-archive/edam-1000002256-cover.webp",
     "details": {
      "官方商品名": "IU 2027 SEASONS GREETINGS",
-     "官方价格": "45,000韩元",
+     "官方价格": "45,000韩元（约 ¥225，按2026-12-20汇率）",
      "发售日期": "2026-12-29",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -206,7 +206,7 @@
     "officialGoodsNo": "1000002182",
     "details": {
      "官方商品名": "IU 2026 SEASONS GREETINGS",
-     "官方价格": "45,000韩元",
+     "官方价格": "45,000韩元（约 ¥225，按2026-12-20汇率）",
      "发售日期": "2025-12-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -618,7 +618,7 @@
     "officialGoodsNo": "1000001864",
     "details": {
      "官方商品名": "IU Season’s Greetings",
-     "官方价格": "40,000韩元",
+     "官方价格": "40,000韩元（约 ¥200，按2026-12-20汇率）",
      "发售日期": "2022-12-20",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -814,7 +814,7 @@
     "officialGoodsNo": "1000001719",
     "details": {
      "官方商品名": "IU 2021 SEASON'S GREETINGS",
-     "官方价格": "37,000韩元",
+     "官方价格": "37,000韩元（约 ¥185，按2026-12-20汇率）",
      "发售日期": "2020-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -897,11 +897,12 @@
      "发售日期": "예약 2019-12-13, 발매 예정 2020-01-13",
      "配置清单": "패키지박스 190x250mm, 데스크 캘린더 170x220mm/P14, 포토카드 캘린더 100x150mm/12ea, 웰컴카드 150x100mm 등",
      "销售渠道": "핫트랙스/신나라/교보문고/알라딘/예스24 (Kakao M)",
-     "资料来源": "Xportsnews(카카오엠 발표 전재)；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=341716540&start=clickmp&srsltid=afmboorew92tvrrd33r4qwtbnhur1ffammpjivp7axoofidznmaf0ws5",
+     "资料来源": "Xportsnews(카카오엠 발표 전재)；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=341716540&start=clickmp&srsltid=afmboorew92tvrrd33r4qwtbnhur1ffammpjivp7axoofidznmaf0ws5；官方商品名来源 https://wellpod.com/ja/products/iu-2020-season-s-greetings-calendar-card-frame-diary-sticker-ring-magnet-gift-tracking-code",
      "备注": "本批补官方配置展示图、内容物实拍、立体贺卡配件图",
      "规格": "外盒190x250mm、桌历170x220mm/P14、明信片台历100x150mm/12ea、纸相框145x195mm、日记140x190mm/P176、贴纸140x190mm/2ea、欢迎卡150x100mm、钥匙扣60x100mm、磁贴20x30mm/3ea",
      "材质": "印刷品（桌历/明信片台历/纸相框/日记/贴纸/欢迎卡）、磁贴；钥匙扣材质未标注",
-     "官方价格": "定价44,600韩元，Aladin折扣价37,100韩元（韩国零售存档，非官方定价确认）；当代粉丝文记定价约45,000韩元，与Aladin存档略有出入"
+     "官方价格": "定价44,600韩元，Aladin折扣价37,100韩元（韩国零售存档，非官方定价确认）；当代粉丝文记定价约45,000韩元，与Aladin存档略有出入（定价约 ¥223，按2026-12-20汇率）",
+     "官方商品名": "IU – 2020 Season's Greetings"
     },
     "cardImage": "assets/merch-archive/batch5/sg-2020-cover-bunjang2.webp"
    },
@@ -984,7 +985,7 @@
      "发售日期": "2018-12-28",
      "来源": "kpopalbums商品页（海外零售价USD 33.54非官方价，不采用）",
      "备注": "Soundwave零售存档₩37,200为零售价、官方定价未确认；发售日2018-12-27/28两记",
-     "官方价格": "零售价37,200韩元（Soundwave零售存档，非官方定价确认）",
+     "官方价格": "零售价37,200韩元（Soundwave零售存档，非官方定价确认）（约 ¥186，按2026-12-20汇率）",
      "资料来源": "第17批：现站merch.json备注已记Soundwave零售存档₩37,200、官方定价未确认；本批复查未找到Kakao M官方定价；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
      "材质": "印刷品（桌历/照片卡/日记/海报日历/明信片/纸质吊饰/证件照）"
     }
@@ -1068,10 +1069,11 @@
      "备注": "尺寸未核实留空；海外零售$45.99勿当官方价（韩版价见官方价格栏零售存档）；补官方配置图、宣传拼图大图、内容物实拍",
      "配置清单": "外盒/桌历/海报台历/日记写真册/贴纸/明信片小卡/相框卡（官方配置图目视）；卖家构成小卡4张、明信片5张等交叉",
      "规格": "构成：外盒、桌历、海报台历、日记写真册、贴纸、明信片小卡、相框卡（小卡4张、明信片5张为卖家构成交叉）；各件尺寸未核实",
-     "资料来源": "第17批：现站merch.json配置清单（官方配置图目视+卖家构成交叉）；本批韩文检索未找到尺寸，搜索结果多为2025/2027台历，未混用；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=348508108&srsltid=AfmBOoq_CUuaY2tVOQNjBsC2ULk1W4wzhiH57LH4Ajb89ht2YnqF79yo；整夜2026-12-18核查：https://blog.aladin.co.kr/melonbooks/category/25788658?communitytype=OrderList",
+     "资料来源": "第17批：现站merch.json配置清单（官方配置图目视+卖家构成交叉）；本批韩文检索未找到尺寸，搜索结果多为2025/2027台历，未混用；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=348508108&srsltid=AfmBOoq_CUuaY2tVOQNjBsC2ULk1W4wzhiH57LH4Ajb89ht2YnqF79yo；整夜2026-12-18核查：https://blog.aladin.co.kr/melonbooks/category/25788658?communitytype=OrderList；官方商品名来源 https://globalbunjang.com/product/343612484（二手标题佐证）",
      "材质": "印刷品（桌历/海报台历/日记写真册/贴纸/明信片小卡/相框卡）",
-     "官方价格": "定价42,800韩元，Aladin折扣价35,600韩元（韩国零售存档，非官方定价确认）",
-     "发售日期": "2017年12月（Aladin零售存档月份；确切发售日未核实，2017-12-28已有售罄讨论）"
+     "官方价格": "定价42,800韩元，Aladin折扣价35,600韩元（韩国零售存档，非官方定价确认）（定价约 ¥214，按2026-12-20汇率）",
+     "发售日期": "2017年12月（Aladin零售存档月份；确切发售日未核实，2017-12-28已有售罄讨论）",
+     "官方商品名": "IU 2018 Season's Greetings"
     }
    },
    {
@@ -1137,12 +1139,13 @@
      "配置清单": "桌历24P+日记+卡型迷你日历4EA+Bonus照片卡4EA",
      "规格": "桌历21×27cm/24P；日记16.5×19.5cm/176P（含照片24P）；卡型迷你日历15.5×18.5cm×4",
      "发售日期": "2016-12-27",
-     "官方价格": "消费者价格43,000韩元（Apple Music售价34,900韩元）",
+     "官方价格": "消费者价格43,000韩元（Apple Music售价34,900韩元）（消费者价格约 ¥215，按2026-12-20汇率）",
      "销售渠道": "Apple Music等零售",
      "条码": "8804775076374",
      "产品代码": "L100005283",
      "材质": "印刷品（桌历/日记/卡型迷你日历/照片卡）",
-     "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断"
+     "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://globalbunjang.com/product/290981189（二手标题佐证）",
+     "官方商品名": "IU 2017 Season's Greetings"
     },
     "cardPreview": "assets/previews/merch-archive/batch5/sg-2017-cover-applemusic.webp"
    },
@@ -1222,9 +1225,10 @@
      "销售渠道": "阿拉丁等零售",
      "产品代码": "L100005125",
      "材质": "印刷品（桌历/日记/照片明信片）",
-     "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=310207186；batch103复核阿拉丁页：2015-12-22、定价32,100韩元/新品价26,700韩元，构成含外盒",
+     "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=310207186；batch103复核阿拉丁页：2015-12-22、定价32,100韩元/新品价26,700韩元，构成含外盒；官方商品名来源 https://globalbunjang.com/product/416395971（二手标题佐证）",
      "发售日期": "2015-12-22（阿拉丁商品页标注，Kakao Entertainment发行）",
-     "发行厂牌": "Kakao Entertainment"
+     "发行厂牌": "Kakao Entertainment",
+     "官方商品名": "IU 2016 Season's Greetings"
     },
     "cardPreview": "assets/previews/merch-archive/batch5/sg-2016-cover-ebay.webp"
    },
@@ -1277,13 +1281,14 @@
     "details": {
      "配置清单": "相框型日历+IU纪念明信片6种",
      "发售日期": "2014-12-24",
-     "官方价格": "26,700韩元（Apple Music）",
+     "官方价格": "26,700韩元（Apple Music）（约 ¥134，按2026-12-20汇率）",
      "销售渠道": "Apple Music等零售",
      "条码": "8804775058110",
      "产品代码": "L100004957",
      "规格": "构成：相框型日历+IU纪念明信片6种；条码8804775058110，产品代码L100004957；尺寸未核实",
-     "资料来源": "第17批：现站merch.json配置清单/条码/产品代码；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
-     "材质": "印刷品（相框型日历/纪念明信片）；相框材质未标注"
+     "资料来源": "第17批：现站merch.json配置清单/条码/产品代码；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://www.yesasia.ru/article/193416（零售存档）",
+     "材质": "印刷品（相框型日历/纪念明信片）；相框材质未标注",
+     "官方商品名": "IU 2015 SEASON'S GREETINGS"
     }
    },
    {
@@ -1337,7 +1342,7 @@
     "details": {
      "配置清单": "IU♥ 2013 CALENDAR：桌历23×29cm、海报型60×42cm、含DVD（Tower进口页确认韩版2012-12-10 LOEN）",
      "备注": "补开盒/封面/3月内页实拍",
-     "官方价格": "26,700韩元（Interpark售价，韩国新闻记含桌上型/海报型/making film）",
+     "官方价格": "26,700韩元（Interpark售价，韩国新闻记含桌上型/海报型/making film）（约 ¥134，按2026-12-20汇率）",
      "发售日期": "2012-12-10（LOEN，韩版）",
      "资料来源": "第17批：现站merch.json配置清单已记Tower进口页确认韩版2012-12-10 LOEN；第17批：现站merch.json配置清单（Tower进口页确认韩版2012-12-10 LOEN）；韩国新闻记含桌上型/海报型/making film；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
      "规格": "桌历23×29cm；海报型台历60×42cm；含DVD（making film）",
@@ -1414,7 +1419,7 @@
      "规格": "桌历23×29cm/14P；日记12×18cm/112P；盒34×24×3cm（宽×长×高）",
      "材质": "印刷品（桌历/精装日记/照片贴纸/照片明信片/折叠海报）、瓦楞纸盒、塑料包装袋",
      "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=14187366&srsltid=AfmBOopx5L4ED9ZupXJTFF7yTrN8HDdX5Xc5L6zZP7OQ_Ma6a0Xi1q6u",
-     "官方价格": "29,800韩元（Aladin新品价，0%折扣）（韩国零售存档，非官方定价确认）"
+     "官方价格": "29,800韩元（Aladin新品价，0%折扣）（韩国零售存档，非官方定价确认）（约 ¥149，按2026-12-20汇率）"
     }
    },
    {
@@ -1540,9 +1545,10 @@
      "配置清单": "OUT BOX、PHOTO BOOK、MEMBERSHIP CARD、CARD HOLDER、MINI POSTER SET（4EA）、PHOTO CARD SET（8EA）、VOICE DEVICE MOOD LAMP、FABRIC POSTER、ACRYLIC KEYRING",
      "规格": "OUT BOX 200×270×110mm；PHOTO BOOK 177×230mm；MEMBERSHIP CARD 86×54mm；CARD HOLDER 100×80mm；MINI POSTER SET 250×176mm；PHOTO CARD SET 55×85mm；VOICE DEVICE MOOD LAMP 94×86×82mm；FABRIC POSTER 420×600mm；ACRYLIC KEYRING 80×55mm",
      "发售日期": "가입/招募 2026-09-01 12:00~2026-09-14 23:59 KST, 活动期 2026-09-15~2027-09-14",
-     "资料来源": "第17批：现站merch.json招募/活动期字段；made EDAM公告 https://www.madeedam.com/us/board/view.php?bdId=usnotice&sno=142；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；价格：现站价格/销售渠道字段标准化（Berriz粉丝俱乐部商品销售页口径）",
+     "资料来源": "第17批：现站merch.json招募/活动期字段；made EDAM公告 https://www.madeedam.com/us/board/view.php?bdId=usnotice&sno=142；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；价格：现站价格/销售渠道字段标准化（Berriz粉丝俱乐部商品销售页口径）；官方商品名来源 https://bbs.ruliweb.com/etcs/board/700101/read/33444",
      "材质": "印刷品（写真集/迷你海报/小卡）、布艺（FABRIC POSTER）、亚克力（ACRYLIC KEYRING）、电子装置（VOICE DEVICE MOOD LAMP语音氛围灯）；会员卡/卡套材质未标注",
-     "官方价格": "粉丝俱乐部25,000韩元、Fan Kit 15,000韩元（运费另计；8期认证会员5,000韩元优惠券）"
+     "官方价格": "粉丝俱乐部25,000韩元、Fan Kit 15,000韩元（运费另计；8期认证会员5,000韩元优惠券）（粉丝俱乐部约 ¥125、Fan Kit约 ¥75，按2026-12-20汇率）",
+     "官方商品名": "〈유애나〉 9기 OFFICIAL FANCLUB KIT"
     },
     "cardPreview": "assets/previews/merch-archive/onlyiu-uaena-9-0.webp"
    },
@@ -1659,14 +1665,15 @@
      "销售渠道": "Melon Ticket (ticket.melon.com)",
      "发售日期": "가입 2025-04-28~2025-05-11, 활동 2025-05-12~2026-05-11",
      "配置清单": "语音装置 + 识别卡 24 张 VOICE DEVICE + RECOGNITION CARDS、亚克力钥匙扣 ACRYLIC KEYRING、会员卡与卡套 MEMBERSHIP CARD WITH HOLDER、应援毛巾 SLOGAN TOWEL、外盒 OUTBOX、8LIEN 会员卡 8LIEN MEMBERSHIP CARD、写真集 PHOTOBOOK、照片卡 8 种 PHOTOCARDS (8 TYPES)、迷你海报 4 种 MINI POSTERS (4 TYPES)、8LIEN 毛绒钥匙扣 + 收纳包 8LIEN KEYRING + POUCH",
-     "资料来源": "站内现有官方配置图文字；https://live.ruliweb.com/700101?id=28603&view_cert=1；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+     "资料来源": "站内现有官方配置图文字；https://live.ruliweb.com/700101?id=28603&view_cert=1；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://m.cafe.daum.net/IU/NDuY/628",
      "招募时间": "2025-04-28 12:00 至 2025-05-11 23:59 KST",
      "活动期": "2025-05-12 至 2026-05-11",
      "会费": "会员 25000 / 会员+会员礼 35000韩元",
      "备注": "2025-08-18 起陆续发货；站内已有官方配置图 1300×1755，本次不重复暂存",
      "所属时期": "EDAM",
      "规格": "VOICE DEVICE+RECOGNITION CARDS（24 SHEETS）105×115mm/60×100mm；ACRYLIC KEYRING 80×55mm；MEMBERSHIP CARD WITH HOLDER 100×80mm；SLOGAN TOWEL 1000×600mm；OUTBOX 300×200mm；8LIEN MEMBERSHIP CARD 86×54mm；PHOTOBOOK 170×230mm；PHOTOCARDS（8 TYPES）55×88mm；MINI POSTERS（4 TYPES）176×250mm；8LIEN KEYRING 80×70mm×2、POUCH 100×220mm",
-     "材质": "印刷品（写真集/小卡/迷你海报/识别卡）、亚克力（ACRYLIC KEYRING）、布艺（SLOGAN TOWEL应援毛巾）、毛绒（8LIEN KEYRING，配置清单记毛绒钥匙扣）、电子装置（VOICE DEVICE）；会员卡/卡套/收纳包材质未标注"
+     "材质": "印刷品（写真集/小卡/迷你海报/识别卡）、亚克力（ACRYLIC KEYRING）、布艺（SLOGAN TOWEL应援毛巾）、毛绒（8LIEN KEYRING，配置清单记毛绒钥匙扣）、电子装置（VOICE DEVICE）；会员卡/卡套/收纳包材质未标注",
+     "官方商品名": "아이유 공식 팬클럽 〈유애나〉 8기 모집"
     },
     "cardImage": "assets/merch-archive/batch5/uaena-8-recruit-poster.jpg",
     "cardPreview": "assets/previews/merch-archive/batch5/uaena-8-recruit-poster.webp"
@@ -1821,7 +1828,7 @@
      "规格": "PACKAGE BOX 355×305×90mm；MEMBERSHIP CARD 54×86mm、CARD HOLDER 70×110mm；PHOTO BOOK 185×285×6mm；GAME BOOK 148×210mm；PHOTOCARD SET 55×85mm/8PCS；MINI POSTER SET 250×176mm/4PCS；BALANCE CARD GAME 60×90×15mm/31PCS；STICKER BOOK 140×175mm/12P；LUC77Y KEYRING 90×120mm、POUCH 140×140×50mm；LUC77Y DICE KEYRING 40×40×40mm/2EA、POUCH 130×90×55mm；LUC77Y RUG 440×510mm",
      "发售日期": "가입/招募 2024-04-22 12:00~2024-05-05 23:59 KST, 活动期 2024-05-06~2025-05-05",
      "材质": "印刷品（写真集/GAME BOOK/小卡/迷你海报/平衡卡牌/贴纸书）、毛绒（럭끼毛绒钥匙扣）、地毯（럭끼 RUG）；骰子钥匙扣/收纳包/会员卡套材质未标注",
-     "官方价格": "35,000韩元（会费，含会员礼）"
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率；会费，含会员礼）"
     },
     "cardImage": "assets/merch-archive/batch5/uaena-7-recruit-poster.jpg",
     "cardPreview": "assets/previews/merch-archive/batch5/uaena-7-recruit-poster.webp"
@@ -1940,7 +1947,7 @@
      "活动期": "2023-03-01 至 2024-02-29",
      "备注": "配置 2023-05-25 公开，6 月发货；吉祥物 다육이 由投票选出；会费35,000韩元（Melon Ticket官方招募页，运费/海外汇款手续费另计，含Membership Kit 1次）",
      "所属时期": "EDAM",
-     "官方价格": "35,000韩元（运费/海外汇款手续费另计，含Membership Kit 1次）",
+     "官方价格": "35,000韩元（运费/海外汇款手续费另计，含Membership Kit 1次）（约 ¥175，按2026-12-20汇率）",
      "发售日期": "가입/招募 2023-02-13 12:00~2023-02-26 23:59 KST, 活动期 2023-03-01~2024-02-29",
      "材质": "印刷品（写真集/迷你海报/小卡）、亚克力（ACRYLIC KEY RING）、电子装置（다육이 HUMIDIFIER加湿器）；会员卡/挂绳卡套材质未标注",
      "规格": "构成：包装盒、会员卡、写真集、다육이加湿器（含装饰贴纸）、亚克力钥匙扣、迷你海报套装、照片卡套装、挂绳与卡套；各件尺寸未核实"
@@ -2080,7 +2087,7 @@
      "发售日期": "가입/招募 2022-01-24~2022-02-06, 活动期 2022-03-01~2023-02-28",
      "材质": "印刷品（写真集/迷你海报/小卡）、光栅卡（LENTICULAR PHOTO CARD）、磁贴（MAGNET SET）、模拟闹钟（ANALOG ALARM CLOCK）；行李牌/会员卡材质未标注",
      "规格": "构成：包装盒、会员卡、写真集（约70页）、오소리模拟闹钟、行李牌、磁贴套装、迷你海报套装4张、光栅照片卡2张、照片卡2张；各件尺寸未核实",
-     "官方价格": "30,000韩元（会费，含会员礼）"
+     "官方价格": "30,000韩元（约 ¥150，按2026-12-20汇率；会费，含会员礼）"
     },
     "cardImage": "assets/merch-archive/batch5/uaena-5-recruit-poster.jpg",
     "cardPreview": "assets/previews/merch-archive/batch5/uaena-5-recruit-poster.webp"
@@ -2225,7 +2232,7 @@
     "details": {
      "配置清单": "包装盒、会员卡、MAGAJIEUN 杂志、洁面皂 CLEANSING BAR (SOAP)、托特包 TOTE BAG、多功能挂绳 MULTI STRAP、布贴 WAPPEN、照片套装 PHOTO SET 5 张",
      "资料来源": "官方配置图文字；https://lagomgogogo.tistory.com/1853；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2021-10-28",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -2822,7 +2829,7 @@
      "发售日期": "가입/招募 2019-07-15 12:00~2019-07-28 23:59 KST, 活动期 2019.08~2020.09",
      "材质": "印刷品（写真集/JIEUN BOOK/照片明信片/迷你照片卷轴）、PVC卡（照片明信片相框含PVC卡2张）；迷你应援棒钥匙扣/书形水瓶/会员卡材质未标注",
      "规格": "构成：外盒、会员卡、写真集、JIEUN BOOK、照片明信片相框（照片5张+PVC卡2张）、迷你照片卷轴、迷你应援棒钥匙扣、书形水瓶；各件尺寸未核实",
-     "官方价格": "25,000韩元（会费，含会员礼）"
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率；会费，含会员礼）"
     },
     "cardImage": "assets/merch-archive/batch5/uaena-3-recruit-poster.jpg"
    },
@@ -2925,7 +2932,7 @@
     ],
     "details": {
      "配置清单": "包装盒 15.5×21×6cm、会员卡 8.5×5.4cm、亚克力氛围灯（亚克力板 2 种各 1，11×16cm；底座 8.5×3.2cm；USB 线）、概念书 15×20.5cm / 108 页（10 问 10 答、日记、《Palette》照片随笔、孤独的 IU 房、留言、涂色书等）、纸胶带 1.5×600cm、手写贴纸 10.5×18.5cm",
-     "资料来源": "官方配置图文字（Kakao M）；https://escape826.tistory.com/3；第17批：现站merch.json招募时间/活动期字段（FAVE/Kakao M）；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；价格：现站会费字段标准化（FAVE/Kakao M时期）；招募2018-07-16至08-19",
+     "资料来源": "官方配置图文字（Kakao M）；https://escape826.tistory.com/3；第17批：现站merch.json招募时间/活动期字段（FAVE/Kakao M）；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；价格：现站会费字段标准化（FAVE/Kakao M时期）；招募2018-07-16至08-19；官方商品名来源 https://ticket.melon.com/performance/index.htm?prodId=202049",
      "招募时间": "2018-07-16 至 2018-08-19",
      "活动期": "2018.08–2019.08",
      "会费": "22000韩元",
@@ -2934,7 +2941,8 @@
      "规格": "PACKAGE 15.5×21×6cm；MEMBERSHIP CARD 8.5×5.4cm；ACRYLIC MOOD LIGHT亚克力板11×16cm、底座8.5×3.2cm；CONCEPT BOOK 15×20.5cm/108p；MASKING TAPE 1.5×600cm；HANDWRITING STICKER 10.5×18.5cm",
      "发售日期": "가입/招募 2018-07-16~2018-08-19, 活动期 2018.08~2019.08",
      "材质": "印刷品（概念书/手写贴纸）、亚克力（亚克力氛围灯板）、纸胶带；会员卡/灯底座材质未标注",
-     "官方价格": "22,000韩元（会费，含会员礼）"
+     "官方价格": "22,000韩元（约 ¥110，按2026-12-20汇率；会费，含会员礼）",
+     "官方商品名": "아이유 공식 팬클럽 〈유애나〉 2기 모집"
     },
     "cardImage": "assets/merch-archive/batch5/uaena-2-recruit-poster.jpg"
    },
@@ -3080,14 +3088,15 @@
     ],
     "details": {
      "配置清单": "包装盒、会员卡、挂绳卡包、半透明照片卡 2 张、徽章 2 个、收纳包、明信片 10 张、木相框/照片挂绳套装（来源说法不一，待核实）、Plus 限定：银色 I-KE（1 期专用色）（构成据粉丝整理表交叉，粉丝表另记照片10张+相框；木相框/照片挂绳说法不一致勿写死）",
-     "资料来源": "https://live.ruliweb.com/700101?id=23337；https://namu.wiki/w/%EC%9C%A0%EC%95%A0%EB%82%98；https://lagomgogogo.tistory.com/220；https://m.cafe.daum.net/IU/NDuY/296（Daum官方粉丝咖啡公告）；第17批：现站merch.json备注：官方公告会费；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站merch.json招募时间字段；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+     "资料来源": "https://live.ruliweb.com/700101?id=23337；https://namu.wiki/w/%EC%9C%A0%EC%95%A0%EB%82%98；https://lagomgogogo.tistory.com/220；https://m.cafe.daum.net/IU/NDuY/296（Daum官方粉丝咖啡公告）；第17批：现站merch.json备注：官方公告会费；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站merch.json招募时间字段；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://ticket.melon.com/performance/index.htm?prodId=200802",
      "招募时间": "2017-07-17至08-06（海外07-25起；活动期2017.08–2018.08）",
      "备注": "会费一般20,000韩元、Plus 50,000韩元（官方公告，运费/海外汇款手续费另计）；应援棒Silver为UAENA Plus 1期专属赠送色、White为后售款，规格RGBW 4W/220×67mm/AAA 3节（不含）；官方会员礼配置长图未找到，以卖家平铺实拍补",
      "所属时期": "FAVE / LOEN 时期",
      "规格": "Plus限定银色I-KE：220×67mm、RGBW 4W、Keep/Slow/Quick/Flash/Dimming、2.4GHz无线控制、AAA干电池3节（不含）",
-     "官方价格": "一般20,000韩元 / Plus 50,000韩元（运费/海外汇款手续费另计）",
+     "官方价格": "一般20,000韩元 / Plus 50,000韩元（运费/海外汇款手续费另计）（一般约 ¥100 / Plus约 ¥250，按2026-12-20汇率）",
      "发售日期": "가입/招募 2017-07-17~2017-08-06（海外07-25起）, 活动期 2017.08~2018.08",
-     "材质": "印刷品（半透明照片卡/明信片）、徽章；挂绳卡包/收纳包/木相框或照片挂绳（说法不一）材质未核实，Plus限定银色I-KE为电子应援棒（规格见现站）"
+     "材质": "印刷品（半透明照片卡/明信片）、徽章；挂绳卡包/收纳包/木相框或照片挂绳（说法不一）材质未核实，Plus限定银色I-KE为电子应援棒（规格见现站）",
+     "官方商品名": "아이유 공식 팬클럽 〈유애나〉 1기 모집"
     },
     "cardImage": "assets/merch-archive/batch6/uaena1-recruit-official.jpg",
     "cardPreview": "assets/previews/merch-archive/batch6/uaena1-recruit-official.webp"
@@ -4229,7 +4238,7 @@
      "销售渠道": "made EDAM预购（goodsNo 1000002041-1000002053）",
      "资料来源": "EDAM官方公告；made EDAM各商品页。注意现站details有损坏文字价格，集成时以各商品页为准；第17批：NamuWiki HEREH页official MD整理表 https://en.namu.wiki/w/HEREH （预购期与EDAM官方公告sno=105一致；非EDAM公告原文，集成时可与made EDAM各商品页复核）；现站 live.json 配置清单11件对应单品条目 edam-1000002041~2046、2048、2050~2053 的规格/材质逐件汇总（made EDAM 各商品页长图转录，见各单品条目）；聚合条目无单一规格/材质",
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
-     "官方价格": "REUSABLE BAG 10,000 / ACCESSORY PARTS SET 12,000 / BALL CAP 25,000 / HOLSSI MOOD LAMP 17,000 / UMBRELLA 26,000 / CARD HOLDER SET 15,000 / PHOTO CARD SET 12,000 / COLLECT BOOK 20,000 / LIGHT STICK CAPE 12,000 / I-KE POUCH 30,000 / MINI LIGHT STICK VER.3 20,000韩元",
+     "官方价格": "REUSABLE BAG 10,000 / ACCESSORY PARTS SET 12,000 / BALL CAP 25,000 / HOLSSI MOOD LAMP 17,000 / UMBRELLA 26,000 / CARD HOLDER SET 15,000 / PHOTO CARD SET 12,000 / COLLECT BOOK 20,000 / LIGHT STICK CAPE 12,000 / I-KE POUCH 30,000 / MINI LIGHT STICK VER.3 20,000韩元（单品约 ¥50–150，按2026-12-20汇率）",
      "规格": "TWEETY x IU REUSABLE BAG：54×39×14cm；TWEETY x IU ACCESSORY PARTS SET：34×45mm / 35×45mm；BALL CAP：帽檐17×8cm、深度12.5cm、头围58cm；HOLSSI MOOD LAMP：70×90mm，USB Type-C开关；THE WINNING UMBRELLA：雨伞55cm×7K、环保袋20×26cm、UV阻隔90%以上；CARD HOLDER SET：ID卡套82×77mm、小卡卡套125×95mm；PHOTO CARD SET：小卡55×85mm / 铁盒70×180mm；COLLECT BOOK：14×17×3.5cm；LIGHT STICK CAPE：12×14cm；OFFICIAL LIGHTSTICK I-KE POUCH：280×180mm；IU OFFICIAL MINI LIGHT STICK VER.3：110mm，7种颜色模式",
      "材质": "TWEETY x IU REUSABLE BAG：R-PET；TWEETY x IU ACCESSORY PARTS SET：PC；BALL CAP：Cotton（棉）；HOLSSI MOOD LAMP：GLASS, SOLID WOOD（玻璃、实木）；THE WINNING UMBRELLA：100데니아, Plastic（100D面料、塑料）；CARD HOLDER SET：Acrylic, PVC, Paper（亚克力、PVC、纸）；PHOTO CARD SET：Paper, Tin（纸、马口铁）；COLLECT BOOK：PVC, Acryl（PVC、亚克力）；LIGHT STICK CAPE：POLYESTER（聚酯纤维）；OFFICIAL LIGHTSTICK I-KE POUCH：PC；IU OFFICIAL MINI LIGHT STICK VER.3：ABS, PC, Steel（ABS、PC、钢）"
     },
@@ -4296,7 +4305,7 @@
     "officialGoodsNo": "1000002053",
     "details": {
      "官方商品名": "IU OFFICIAL MINI LIGHT STICK VER.3",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -4305,7 +4314,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "包装盒、迷你应援棒、LR41纽扣电池6颗",
      "材质": "ABS, PC, Steel（ABS、PC、钢）",
-     "规格": "110mm，7种颜色模式"
+     "规格": "110mm，7种颜色模式",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002053"
     },
     "cardImage": "assets/merch-archive/edam-1000002053-cover.webp"
    },
@@ -4386,7 +4396,7 @@
     "officialGoodsNo": "1000002052",
     "details": {
      "官方商品名": "OFFICIAL LIGHTSTICK I-KE POUCH",
-     "官方价格": "30,000韩元",
+     "官方价格": "30,000韩元（约 ¥150，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -4395,7 +4405,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "单件",
      "材质": "PC",
-     "规格": "280×180mm"
+     "规格": "280×180mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002052"
     },
     "cardImage": "assets/merch-archive/edam-1000002052-cover.webp"
    },
@@ -4482,7 +4493,7 @@
     "officialGoodsNo": "1000002051",
     "details": {
      "官方商品名": "LIGHT STICK CAPE",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -4491,7 +4502,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "单件",
      "材质": "POLYESTER（聚酯纤维）",
-     "规格": "12×14cm"
+     "规格": "12×14cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002051"
     },
     "cardImage": "assets/merch-archive/edam-1000002051-cover.webp"
    },
@@ -4579,7 +4591,7 @@
     "officialGoodsNo": "1000002050",
     "details": {
      "官方商品名": "COLLECT BOOK",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA, CHINA",
@@ -4588,7 +4600,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "VER.1（小卡内页20张）/ VER.2（票根&四格照片内页20张）两款",
      "材质": "PVC, Acryl（PVC、亚克力）",
-     "规格": "14×17×3.5cm"
+     "规格": "14×17×3.5cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002050"
     },
     "cardImage": "assets/merch-archive/edam-1000002050-cover.webp"
    },
@@ -4639,7 +4652,7 @@
     "officialGoodsNo": "1000002049",
     "details": {
      "官方商品名": "POSTER SET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -4648,7 +4661,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "材质": "Paper（纸）",
      "规格": "426×600mm",
-     "配置清单": "海报4张（长图目视计数）"
+     "配置清单": "海报4张（长图目视计数）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002049"
     },
     "cardImage": "assets/merch-archive/edam-1000002049-cover.webp"
    },
@@ -4714,7 +4728,7 @@
     "officialGoodsNo": "1000002048",
     "details": {
      "官方商品名": "PHOTO CARD SET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA, CHINA",
@@ -4723,7 +4737,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "小卡10张+铁盒（长图目视：10张正面图+背面图示）",
      "材质": "Paper, Tin（纸、马口铁）",
-     "规格": "小卡55×85mm / 铁盒70×180mm"
+     "规格": "小卡55×85mm / 铁盒70×180mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002048"
     },
     "cardImage": "assets/merch-archive/edam-1000002048-cover.webp"
    },
@@ -4819,7 +4834,7 @@
     "officialGoodsNo": "1000002047",
     "details": {
      "官方商品名": "OVERFIT CHECK SHIRT",
-     "官方价格": "60,000韩元",
+     "官方价格": "60,000韩元（约 ¥300，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -4828,7 +4843,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "材质": "Cotton 100%（棉100%）",
      "配置清单": "连帽格纹衬衫单件",
-     "规格": "L：总长79、肩宽65、胸宽55.5、袖长60、袖口宽11.5cm；XL：80/67/57/62/12cm"
+     "规格": "L：总长79、肩宽65、胸宽55.5、袖长60、袖口宽11.5cm；XL：80/67/57/62/12cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002047"
     },
     "cardImage": "assets/merch-archive/edam-1000002047-cover.webp"
    },
@@ -4927,7 +4943,7 @@
     "officialGoodsNo": "1000002046",
     "details": {
      "官方商品名": "CARD HOLDER SET",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA, CHINA",
@@ -4936,7 +4952,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "ID卡套+小卡卡套+小卡1张+证件照1张",
      "材质": "Acrylic, PVC, Paper（亚克力、PVC、纸）",
-     "规格": "ID卡套82×77mm、小卡卡套125×95mm"
+     "规格": "ID卡套82×77mm、小卡卡套125×95mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"
     },
     "cardImage": "assets/merch-archive/edam-1000002046-cover.webp"
    },
@@ -5009,7 +5026,7 @@
     "officialGoodsNo": "1000002044",
     "details": {
      "官方商品名": "HOLSSI MOOD LAMP",
-     "官方价格": "17,000韩元",
+     "官方价格": "17,000韩元（约 ¥85，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5018,7 +5035,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "单件",
      "材质": "GLASS, SOLID WOOD（玻璃、实木）",
-     "规格": "70×90mm，USB Type-C开关"
+     "规格": "70×90mm，USB Type-C开关",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002044"
     },
     "cardImage": "assets/merch-archive/edam-1000002044-cover.webp"
    },
@@ -5077,7 +5095,7 @@
     "officialGoodsNo": "1000002043",
     "details": {
      "官方商品名": "BALL CAP",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5086,7 +5104,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "材质": "Cotton（棉）",
      "规格": "帽檐17×8cm、深度12.5cm、头围58cm",
-     "配置清单": "单件"
+     "配置清单": "单件",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002043"
     },
     "cardImage": "assets/merch-archive/edam-1000002043-cover.webp"
    },
@@ -5154,7 +5173,7 @@
     "officialGoodsNo": "1000002042",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5163,7 +5182,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "应援棒附加配件2个（应援棒另购）",
      "材质": "PC",
-     "规格": "34×45mm / 35×45mm"
+     "规格": "34×45mm / 35×45mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002042"
     },
     "cardImage": "assets/merch-archive/edam-1000002042-cover.webp"
    },
@@ -5230,7 +5250,7 @@
     "officialGoodsNo": "1000002041",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5239,7 +5259,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "单件",
      "材质": "R-PET",
-     "规格": "54×39×14cm"
+     "规格": "54×39×14cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002041"
     },
     "cardImage": "assets/merch-archive/edam-1000002041-cover.webp"
    },
@@ -5335,7 +5356,7 @@
     "officialGoodsNo": "1000002039",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5344,7 +5365,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "护照套+行李牌（长图目视构成）",
      "材质": "PU, PVC",
-     "规格": "11×14cm / 7.4×12cm"
+     "规格": "11×14cm / 7.4×12cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002039"
     },
     "cardImage": "assets/merch-archive/edam-1000002039-cover.webp"
    },
@@ -5418,7 +5440,7 @@
     "officialGoodsNo": "1000002038",
     "details": {
      "官方商品名": "TWEETY x IU THE WINNING KEYRING",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5427,7 +5449,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "单件",
      "材质": "Acrylic（亚克力）",
-     "规格": "71×66mm / 52×17mm"
+     "规格": "71×66mm / 52×17mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002038"
     },
     "cardImage": "assets/merch-archive/edam-1000002038-cover.webp"
    },
@@ -5494,7 +5517,7 @@
     "officialGoodsNo": "1000002036",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5503,7 +5526,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "材质": "Acrylic（亚克力）",
      "规格": "71×44mm",
-     "配置清单": "单件"
+     "配置清单": "单件",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002036"
     },
     "cardImage": "assets/merch-archive/edam-1000002036-cover.webp"
    },
@@ -5568,7 +5592,7 @@
     "officialGoodsNo": "1000002045",
     "details": {
      "官方商品名": "THE WINNING UMBRELLA",
-     "官方价格": "26,000韩元",
+     "官方价格": "26,000韩元（约 ¥130，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -5577,7 +5601,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "雨伞+环保袋",
      "材质": "100데니아, Plastic（100D面料、塑料）",
-     "规格": "雨伞55cm×7K、环保袋20×26cm、UV阻隔90%以上"
+     "规格": "雨伞55cm×7K、环保袋20×26cm、UV阻隔90%以上",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002045"
     },
     "cardImage": "assets/merch-archive/edam-1000002045-cover.webp"
    },
@@ -5656,13 +5681,14 @@
      "官方商品名": "[THE WINNING] TWEETY x IU DOCKING TYPE POWER BANK (해외 구매 불가)",
      "配置清单": "34 x 30 mm / 78 x 32 mm",
      "材质": "ABS, PC, 금속재질",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
-     "规格": "34×30mm / 78×32mm，5000mAh，Type-C转接头+8针线"
+     "规格": "34×30mm / 78×32mm，5000mAh，Type-C转接头+8针线",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002040"
     },
     "cardImage": "assets/merch-archive/edam-1000002040-extra-0.webp"
    },
@@ -5870,7 +5896,7 @@
      "销售渠道": "made EDAM预购（goodsNo 1000002004-1000002020）；Tweety x IU为made EDAM独家预购",
      "资料来源": "EDAM官方公告 https://edam-ent.com/eng/sub02/sub02_0201.php?bbsCode=b_notice02_eng&idx=51&page=1&vType=view ；made EDAM各商品页；第17批：NamuWiki HEREH页official MD整理表 https://en.namu.wiki/w/HEREH （预购期与EDAM官方公告sno=99一致；非EDAM公告原文，集成时可与made EDAM各商品页复核）；现站merch.json购买方式（EDAM官方公告sno=99）；EDAM公告 https://edam-ent.com/eng/sub02/sub02_0201.php?bbsCode=b_notice02_eng&idx=51&page=1&vType=view；现站 live.json 配置清单15件对应单品条目 edam-1000002004、2005、2007~2018、2020 的规格/材质逐件汇总（made EDAM 各商品页长图转录，见各单品条目）；聚合条目无单一规格/材质",
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
-     "官方价格": "PAJAMAS SET Ver.1/Ver.2各65,000 / COLLAR SWEAT SHIRT 65,000 / BALL CAP 25,000 / BALL CAP KEYRING 18,000 / PHONE CARD WALLET 11,000 / HEART TINCASE STICKER SET 11,000 / ACRYLIC MAGNET 12,000 / ACRYLIC TOK 12,000 / KEYRING 12,000 / PHOTO CARD SET 12,000 / POSTCARD BOOK 13,000 / PHOTOCARD BINDER INDEX SET 20,000 / ACCESSORY PARTS SET 10,000 / BUCKET HAT KEYRING 18,000韩元",
+     "官方价格": "PAJAMAS SET Ver.1/Ver.2各65,000 / COLLAR SWEAT SHIRT 65,000 / BALL CAP 25,000 / BALL CAP KEYRING 18,000 / PHONE CARD WALLET 11,000 / HEART TINCASE STICKER SET 11,000 / ACRYLIC MAGNET 12,000 / ACRYLIC TOK 12,000 / KEYRING 12,000 / PHOTO CARD SET 12,000 / POSTCARD BOOK 13,000 / PHOTOCARD BINDER INDEX SET 20,000 / ACCESSORY PARTS SET 10,000 / BUCKET HAT KEYRING 18,000韩元（单品约 ¥50–325，按2026-12-20汇率）",
      "发售日期": "官方MD预购2024-02-15 14:00至02-27 23:59 KST；2024-03-12起顺序配送",
      "规格": "[2024 IU H.E.R.] TWEETY x IU PAJAMAS SET - Ver. 2 (BLUE)：上衣M：总长67、肩宽43、胸宽55、袖长52.5cm，L：68.5/46/58/53.5cm；裤子M：总长96、臀围54、大腿围34、裤脚宽24cm，L：97.5/56.5/35.25/24.25cm；[2024 IU H.E.R.] TWEETY x IU PAJAMAS SET - Ver. 1 (PINK)：上衣M：总长67、肩宽43、胸宽55、袖长52.5cm，L：68.5/46/58/53.5cm；裤子M：总长96、臀围54、大腿围34、裤脚宽24cm，L：97.5/56.5/35.25/24.25cm；[2024 IU H.E.R.] COLLAR SWEAT SHIRT：M：总长67、肩宽56、袖长66、下摆64.5cm；L：70/57/70/65.5cm；[2024 IU H.E.R.] BALL CAP：头围58cm；[2024 IU H.E.R.] BALL CAP KEYRING：帽檐长3.2cm、全长12cm；[2024 IU H.E.R.] PHONE CARD WALLET (Magnetic)：64×94mm；[2024 IU H.E.R.] HEART TINCASE STICKER SET：铁盒84×76mm、贴纸尺寸不一（Sticker Mix）；[2024 IU H.E.R.] TWEETY x IU ACRYLIC MAGNET：70mm；[2024 IU H.E.R.] TWEETY x IU ACRYLIC TOK：55mm / 70mm；[2024 IU H.E.R.] TWEETY x IU KEYRING：60×43mm / 75mm（长图原文）；[2024 IU H.E.R.] PHOTO CARD SET：小卡55×85mm、铁盒70×108mm；[2024 IU H.E.R.] POSTCARD BOOK：106×156mm；[2024 IU H.E.R.] PHOTOCARD BINDER INDEX SET：412×245mm / 150×210mm（长图原文两尺寸）；[2024 IU H.E.R.] [I-KE] ACCESSORY PARTS SET：APPLE 44.5×44.5×46.5mm；Winning 64.5×44.5×33mm；[2024 IU H.E.R.] BUCKET HAT KEYRING：帽檐长2cm、全长12cm",
      "材质": "[2024 IU H.E.R.] TWEETY x IU PAJAMAS SET - Ver. 2 (BLUE)：COTTON（棉）；[2024 IU H.E.R.] TWEETY x IU PAJAMAS SET - Ver. 1 (PINK)：COTTON（棉）；[2024 IU H.E.R.] COLLAR SWEAT SHIRT：COTTON（棉）；[2024 IU H.E.R.] BALL CAP：COTTON（棉）；[2024 IU H.E.R.] BALL CAP KEYRING：现站单品未标；[2024 IU H.E.R.] PHONE CARD WALLET (Magnetic)：synthetic leather（合成皮革）；[2024 IU H.E.R.] HEART TINCASE STICKER SET：Paper（纸，长图仅标Paper）；[2024 IU H.E.R.] TWEETY x IU ACRYLIC MAGNET：Acrylic（亚克力）；[2024 IU H.E.R.] TWEETY x IU ACRYLIC TOK：Acrylic（亚克力）；[2024 IU H.E.R.] TWEETY x IU KEYRING：Acrylic（亚克力）；[2024 IU H.E.R.] PHOTO CARD SET：paper, tin（纸、马口铁）；[2024 IU H.E.R.] POSTCARD BOOK：Paper（纸）；[2024 IU H.E.R.] PHOTOCARD BINDER INDEX SET：Paper, PP（纸、PP）；[2024 IU H.E.R.] [I-KE] ACCESSORY PARTS SET：ABS；[2024 IU H.E.R.] BUCKET HAT KEYRING：现站单品未标（BALL CAP KEYRING、BUCKET HAT KEYRING 现站单品未标材质，待 made EDAM 页复核）"
@@ -5912,7 +5938,7 @@
      }
     ],
     "details": {
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -5920,7 +5946,8 @@
      "销售渠道": "made EDAM 공식 스토어 (madeedam.com)",
      "配置清单": "[2024 IU H.E.R.] PHOTO CARD SET",
      "规格": "制造商EDAM ent.，产地KOREA，重量75g",
-     "材质": "paper, tin（纸、马口铁）"
+     "材质": "paper, tin（纸、马口铁）",
+     "资料来源": "观看开箱 https://www.bilibili.com/video/BV1TYEfz6ELB?spm_id_from=333.1387.collection.video_card.click"
     },
     "cardImage": "assets/merch-archive/batch5/hereh-photocards-edam-1000002015-1.jpg",
     "series": "HEREH 世界巡演 · 世巡通用",
@@ -5979,7 +6006,7 @@
     "officialGoodsNo": "1000002019",
     "details": {
      "官方商品名": "[I-KE] AAA BATTERY (1set : 3ea)",
-     "官方价格": "2,000韩元",
+     "官方价格": "2,000韩元（约 ¥10，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -5988,7 +6015,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "AAA电池1组3颗（每组OPP包装）",
      "材质": "Alkaline（碱性）",
-     "规格": "9×42mm"
+     "规格": "9×42mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002019"
     },
     "cardImage": "assets/merch-archive/edam-1000002019-cover.webp"
    },
@@ -6083,7 +6111,7 @@
     "officialGoodsNo": "1000002020",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] BUCKET HAT KEYRING",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6153,7 +6181,7 @@
     "officialGoodsNo": "1000002004",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] TWEETY x IU PAJAMAS SET - Ver. 2 (BLUE)",
-     "官方价格": "65,000韩元",
+     "官方价格": "65,000韩元（约 ¥325，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6162,7 +6190,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "上衣+裤子，M/L两码（VER.2 BLUE）",
      "材质": "COTTON（棉）",
-     "规格": "上衣M：总长67、肩宽43、胸宽55、袖长52.5cm，L：68.5/46/58/53.5cm；裤子M：总长96、臀围54、大腿围34、裤脚宽24cm，L：97.5/56.5/35.25/24.25cm"
+     "规格": "上衣M：总长67、肩宽43、胸宽55、袖长52.5cm，L：68.5/46/58/53.5cm；裤子M：总长96、臀围54、大腿围34、裤脚宽24cm，L：97.5/56.5/35.25/24.25cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002004"
     },
     "cardImage": "assets/merch-archive/edam-1000002004-cover.webp"
    },
@@ -6223,7 +6252,7 @@
     "officialGoodsNo": "1000002005",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] TWEETY x IU PAJAMAS SET - Ver. 1 (PINK)",
-     "官方价格": "65,000韩元",
+     "官方价格": "65,000韩元（约 ¥325，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6232,7 +6261,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "上衣+裤子，M/L两码（VER.1 PINK）",
      "材质": "COTTON（棉）",
-     "规格": "上衣M：总长67、肩宽43、胸宽55、袖长52.5cm，L：68.5/46/58/53.5cm；裤子M：总长96、臀围54、大腿围34、裤脚宽24cm，L：97.5/56.5/35.25/24.25cm"
+     "规格": "上衣M：总长67、肩宽43、胸宽55、袖长52.5cm，L：68.5/46/58/53.5cm；裤子M：总长96、臀围54、大腿围34、裤脚宽24cm，L：97.5/56.5/35.25/24.25cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002005"
     },
     "cardImage": "assets/merch-archive/edam-1000002005-cover.webp"
    },
@@ -6307,7 +6337,7 @@
     "officialGoodsNo": "1000002006",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] REUSABLE BAG",
-     "官方价格": "8,000韩元",
+     "官方价格": "8,000韩元（约 ¥40，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6316,7 +6346,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "单件",
      "材质": "R-PET",
-     "规格": "50×45cm"
+     "规格": "50×45cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002006"
     },
     "cardImage": "assets/merch-archive/edam-1000002006-cover.webp"
    },
@@ -6368,7 +6399,7 @@
     "officialGoodsNo": "1000002007",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] COLLAR SWEAT SHIRT",
-     "官方价格": "65,000韩元",
+     "官方价格": "65,000韩元（约 ¥325，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6377,7 +6408,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "M/L两码单件",
      "材质": "COTTON（棉）",
-     "规格": "M：总长67、肩宽56、袖长66、下摆64.5cm；L：70/57/70/65.5cm"
+     "规格": "M：总长67、肩宽56、袖长66、下摆64.5cm；L：70/57/70/65.5cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
     },
     "cardImage": "assets/merch-archive/edam-1000002007-cover.webp"
    },
@@ -6472,7 +6504,7 @@
     "officialGoodsNo": "1000002008",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] BALL CAP",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6481,7 +6513,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "单件",
      "材质": "COTTON（棉）",
-     "规格": "头围58cm"
+     "规格": "头围58cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002008"
     },
     "cardImage": "assets/merch-archive/edam-1000002008-cover.webp"
    },
@@ -6594,7 +6627,7 @@
     "officialGoodsNo": "1000002009",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] BALL CAP KEYRING",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6657,7 +6690,7 @@
     "officialGoodsNo": "1000002010",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] PHONE CARD WALLET (Magnetic)",
-     "官方价格": "11,000韩元",
+     "官方价格": "11,000韩元（约 ¥55，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6666,7 +6699,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "单件",
      "材质": "synthetic leather（合成皮革）",
-     "规格": "64×94mm"
+     "规格": "64×94mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002010"
     },
     "cardImage": "assets/merch-archive/edam-1000002010-cover.webp"
    },
@@ -6718,7 +6752,7 @@
     "officialGoodsNo": "1000002011",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] HEART TINCASE STICKER SET",
-     "官方价格": "11,000韩元",
+     "官方价格": "11,000韩元（约 ¥55，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA / CHINA",
@@ -6727,7 +6761,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "铁盒+贴纸15张+纹身贴纸10张",
      "材质": "Paper（纸，长图仅标Paper）",
-     "规格": "铁盒84×76mm、贴纸尺寸不一（Sticker Mix）"
+     "规格": "铁盒84×76mm、贴纸尺寸不一（Sticker Mix）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002011"
     },
     "cardImage": "assets/merch-archive/edam-1000002011-cover.webp"
    },
@@ -6781,7 +6816,7 @@
     "officialGoodsNo": "1000002012",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] TWEETY x IU ACRYLIC MAGNET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6790,7 +6825,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "材质": "Acrylic（亚克力）",
      "规格": "70mm",
-     "配置清单": "单件"
+     "配置清单": "单件",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002012"
     },
     "cardImage": "assets/merch-archive/edam-1000002012-cover.webp"
    },
@@ -6871,7 +6907,7 @@
     "officialGoodsNo": "1000002013",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] TWEETY x IU ACRYLIC TOK",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6880,7 +6916,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "材质": "Acrylic（亚克力）",
      "规格": "55mm / 70mm",
-     "配置清单": "VER1、VER2两款（单件）"
+     "配置清单": "VER1、VER2两款（单件）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002013"
     },
     "cardImage": "assets/merch-archive/edam-1000002013-cover.webp"
    },
@@ -6962,7 +6999,7 @@
     "officialGoodsNo": "1000002014",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] TWEETY x IU KEYRING",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -6971,7 +7008,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "VER.1 / VER.2两款单件",
      "材质": "Acrylic（亚克力）",
-     "规格": "60×43mm / 75mm（长图原文）"
+     "规格": "60×43mm / 75mm（长图原文）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002014"
     },
     "cardImage": "assets/merch-archive/edam-1000002014-cover.webp"
    },
@@ -7032,7 +7070,7 @@
     "officialGoodsNo": "1000002015",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] PHOTO CARD SET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7041,7 +7079,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "小卡11张+铁盒（长图目视计数）",
      "材质": "paper, tin（纸、马口铁）",
-     "规格": "小卡55×85mm、铁盒70×108mm"
+     "规格": "小卡55×85mm、铁盒70×108mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002015"
     },
     "cardImage": "assets/merch-archive/edam-1000002015-cover.webp"
    },
@@ -7094,7 +7133,7 @@
     "officialGoodsNo": "1000002016",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] POSTCARD BOOK",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7103,7 +7142,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "单件",
      "材质": "Paper（纸）",
-     "规格": "106×156mm"
+     "规格": "106×156mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002016"
     },
     "cardImage": "assets/merch-archive/edam-1000002016-cover.webp"
    },
@@ -7185,7 +7225,7 @@
     "officialGoodsNo": "1000002017",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] PHOTOCARD BINDER INDEX SET",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7194,7 +7234,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "配置清单": "VER.1 / VER.2两款，内页30P",
      "材质": "Paper, PP（纸、PP）",
-     "规格": "412×245mm / 150×210mm（长图原文两尺寸）"
+     "规格": "412×245mm / 150×210mm（长图原文两尺寸）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002017"
     },
     "cardImage": "assets/merch-archive/edam-1000002017-cover.webp"
    },
@@ -7287,7 +7328,7 @@
     "officialGoodsNo": "1000002018",
     "details": {
      "官方商品名": "[2024 IU H.E.R.] [I-KE] ACCESSORY PARTS SET",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2024-03-12",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7296,7 +7337,8 @@
      "购买方式": "2024-02-15 14:00至02-27 23:59 KST made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
      "材质": "ABS",
      "规格": "APPLE 44.5×44.5×46.5mm；Winning 64.5×44.5×33mm",
-     "配置清单": "APPLE、WINNING两个附加配件（共2个，应援棒另购）"
+     "配置清单": "APPLE、WINNING两个附加配件（共2个，应援棒另购）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002018"
     },
     "cardImage": "assets/merch-archive/edam-1000002018-cover.webp"
    },
@@ -7400,7 +7442,7 @@
      }
     ],
     "details": {
-     "官方价格": "60,000韩元",
+     "官方价格": "60,000韩元（约 ¥300，按2026-12-20汇率）",
      "发售日期": "2024-09-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -7408,7 +7450,8 @@
      "销售渠道": "made EDAM 공식 스토어 (madeedam.com)",
      "配置清单": "[THE WINNING] OVERFIT CHECK SHIRT",
      "规格": "制造商EDAM ent.，产地CHINA，重量550g",
-     "材质": "Cotton 100%（棉100%）"
+     "材质": "Cotton 100%（棉100%）",
+     "资料来源": "观看开箱 https://www.bilibili.com/video/BV1srfbYyEWe?spm_id_from=333.1387.collection.video_card.click"
     },
     "cardImage": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.jpg",
     "cardPreview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.webp",
@@ -7648,7 +7691,7 @@
     "officialGoodsNo": "1000001840",
     "details": {
      "官方商品名": "[I-KE] IU OFFICIAL LIGHT STICK VER.3 I-KE",
-     "官方价格": "42,000韩元",
+     "官方价格": "42,000韩元（约 ¥210，按2026-12-20汇率）",
      "发售日期": "2022-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7657,7 +7700,8 @@
      "购买方式": "2024-08-16 10:00至09-01 23:59 KST made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
      "配置清单": "包装盒、应援棒、挂绳、说明书（包装2种随机1种）；需碱性AAA电池3节",
      "材质": "ABS, PC, Steel（ABS、PC、钢）",
-     "规格": "83×83×229mm，约167g，工作时间约4小时"
+     "规格": "83×83×229mm，约167g，工作时间约4小时",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001840"
     },
     "cardImage": "assets/merch-archive/edam-1000001840-cover.webp"
    },
@@ -7750,7 +7794,7 @@
     "officialGoodsNo": "1000001859",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7874,7 +7918,7 @@
     "officialGoodsNo": "1000001850",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -7972,7 +8016,7 @@
     "officialGoodsNo": "1000001851",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8069,7 +8113,7 @@
     "officialGoodsNo": "1000001854",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8181,7 +8225,7 @@
     "officialGoodsNo": "1000001853",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "69,000韩元",
+     "官方价格": "69,000韩元（约 ¥345，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -8263,7 +8307,7 @@
     "officialGoodsNo": "1000001847",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8339,7 +8383,7 @@
     "officialGoodsNo": "1000001844",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "500韩元",
+     "官方价格": "500韩元（约 ¥3，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8347,7 +8391,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "单件",
      "材质": "100% 생분해성 수지（100%可生物降解树脂）",
-     "规格": "430×600×180（宽）mm"
+     "规格": "430×600×180（宽）mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001844"
     },
     "cardImage": "assets/merch-archive/edam-1000001844-cover.webp"
    },
@@ -8447,7 +8492,7 @@
     "officialGoodsNo": "1000001855",
     "details": {
      "官方商品名": "[2022 The Golden Hour] CLEAR FRAME",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8530,7 +8575,7 @@
     "officialGoodsNo": "1000001861",
     "details": {
      "官方商品名": "[2022 The Golden Hour] LIGHT STICK STRAP",
-     "官方价格": "6,000韩元",
+     "官方价格": "6,000韩元（约 ¥30，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8648,7 +8693,7 @@
     "officialGoodsNo": "1000001849",
     "details": {
      "官方商品名": "[2022 The Golden Hour] PHOTO CARD&POLAROID SET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8745,7 +8790,7 @@
     "officialGoodsNo": "1000001857",
     "details": {
      "官方商品名": "[2022 The Golden Hour] METAL SPINNING BADGE",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8835,7 +8880,7 @@
     "officialGoodsNo": "1000001858",
     "details": {
      "官方商品名": "[2022 The Golden Hour] METAL MAGNET ver. 1",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -8897,7 +8942,7 @@
     "officialGoodsNo": "1000001862",
     "details": {
      "官方商品名": "[2022 The Golden Hour] METAL MAGNET ver. 2",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -9006,7 +9051,7 @@
     "officialGoodsNo": "1000001860",
     "details": {
      "官方商品名": "[2022 The Golden Hour] OFFICIAL LIGHT STICK I-KE POUCH",
-     "官方价格": "30,000韩元",
+     "官方价格": "30,000韩元（约 ¥150，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -9088,7 +9133,7 @@
     "officialGoodsNo": "1000001856",
     "details": {
      "官方商品名": "[2022 The Golden Hour] COLOR ACRYLIC KEYRING",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -9096,7 +9141,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "钥匙扣1个（IU/沙漏/Logo亚克力吊坠3个）",
      "材质": "Acrylic（亚克力）",
-     "规格": "全长104mm；IU吊坠32×65mm、沙漏吊坠32×50mm、Logo吊坠32×56mm"
+     "规格": "全长104mm；IU吊坠32×65mm、沙漏吊坠32×50mm、Logo吊坠32×56mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001856"
     },
     "cardImage": "assets/merch-archive/edam-1000001856-cover.webp"
    },
@@ -9204,7 +9250,7 @@
     "officialGoodsNo": "1000001852",
     "details": {
      "官方商品名": "[2022 The Golden Hour] BALL CAP",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -9315,7 +9361,7 @@
     "officialGoodsNo": "1000001846",
     "details": {
      "官方商品名": "[2022 The Golden Hour] GLITTER COASTER&MUDDLER SET",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2022-11-08",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -9415,7 +9461,7 @@
      "官方商品名": "[2019 Love, poem] MINI FLAG",
      "配置清单": "Mini Flag : Fabric 75 x 160 mm",
      "材质": "Photo Fabric, Plastic",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "产地": "KOREA/CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "规格": "旗面75×160mm、全高210mm、底座90mm",
@@ -9525,7 +9571,7 @@
     "details": {
      "官方商品名": "[2019 Love, poem] ACRYLIC STAND",
      "材质": "Acryl",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -9620,7 +9666,7 @@
      "官方商品名": "[2019 Love, poem] POP-UP BOOK",
      "配置清单": "220 x 310 mm",
      "材质": "Paper",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -9691,7 +9737,7 @@
     "officialGoodsNo": "1000000009",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "3,000韩元",
+     "官方价格": "3,000韩元（约 ¥15，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "重量": "68g",
@@ -9782,7 +9828,7 @@
     "officialGoodsNo": "1000000008",
     "details": {
      "官方商品名": "[2019 Love, poem] BOOKMARK",
-     "官方价格": "8,000韩元",
+     "官方价格": "8,000韩元（约 ¥40，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "重量": "12g",
@@ -9861,7 +9907,7 @@
     "officialGoodsNo": "1000000007",
     "details": {
      "官方商品名": "[2019 Love, poem] KNEE BLANKET",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "重量": "275g",
@@ -9955,7 +10001,7 @@
      "官方商品名": "[2019 Love, poem] MAGIC CUSHION",
      "配置清单": "380 x 380 x 200 mm",
      "材质": "Front : Polyester",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -10031,7 +10077,7 @@
      "官方商品名": "[2019 Love, poem] ZIP-UP HOODY (A - Gray)",
      "配置清单": "1) M : Total length 69cm, shoulder width 52cm, chest width 56cm, hems 53cm, arm length 64cm",
      "材质": "Cotton 100%",
-     "官方价格": "55,000韩元",
+     "官方价格": "55,000韩元（约 ¥275，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -10130,7 +10176,7 @@
     "officialGoodsNo": "1000000002",
     "details": {
      "官方商品名": "[2019 Love, poem] POSTCARD SET",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "重量": "42g",
@@ -10228,7 +10274,7 @@
      "官方商品名": "[2019 Love, poem] ECO BAG",
      "配置清单": "350 x 400 x 5 mm (Strap 500 mm)",
      "材质": "Cotton 100%",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -10327,7 +10373,7 @@
      "官方商品名": "[2019 Love, poem] PHONE STRAP",
      "配置清单": "Strap : 13 x 300 mm (Case : 75 x 145 mm)",
      "材质": "Polyester",
-     "官方价格": "5,000韩元",
+     "官方价格": "5,000韩元（约 ¥25，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -10452,7 +10498,7 @@
      "销售渠道": "Melon Ticket预购、仅所选场次现场MD领取处凭预订/身份证领取，每场每人限10个；不可现场退款",
      "制造商": "（주）카카오M（Kakao M），产地韩国",
      "资料来源": "Melon Ticket prodId 202485-202493；现站配置清单（Melon Ticket prodId 202485-202493）；应援棒 ver.2 底座说明见 NamuWiki 유애나 页 https://namu.wiki/w/%EC%9C%A0%EC%95%A0%EB%82%98 ；材质未找到官方标注，留空；现站 photos Melon Ticket 官方详情图 batch6/dlwlrma-2018-product-202485~202493.jpg 本地逐张看图转录（Kakao M OFFICIAL GOODS INFORMATION，含产品尺寸/包装栏）；9 张详情图均无本体材质栏",
-     "官方价格": "9种合计246,000韩元",
+     "官方价格": "9种合计246,000韩元（约 ¥1,232，按2026-12-20汇率）",
      "规格": "9种：官方应援棒 ver.2（68×68×221mm，附充电底座 89×39mm，RGB LED，2,000mAh 锂电池，充电约2.5小时/使用约10小时）、连帽拉链卫衣（L 95/XL 105）、透明相框套装（Black/White，大 210×297mm+小 60×60mm×3，包装盒 326×230×21mm）、冲印照片套装 4种（4×6，101.6×152.4mm，纸信封 160×113mm）、海报套装 3种（420×594mm，纸筒 50×500mm）、10周年钥匙扣 5吊坠（110×50mm，拉链袋 80×120mm）、10周年徽章套装 10种（单枚 30×20mm，包装盒 168×100.5×27mm）、dlwlrma 环保袋（400×430mm，提手长 300mm）、dlwlrma 刻字手链（女款 350mm/男款 400mm，拉链袋 110×110mm）",
      "材质": "各件本体材质官方详情图均未标注，不推断；仅包装明示：连帽拉链卫衣/环保袋为手提透明乙烯袋（손잡이형 투명비닐）、透明相框套装为盒装（상자）、冲印照片套装为纸信封（종이봉투）、海报套装为纸筒（지관통）、10周年钥匙扣/刻字手链为拉链袋（지퍼백）、10周年徽章套装为硬纸盒（싸바리 상자，10种一并包装）"
     },
@@ -10552,7 +10598,7 @@
      "销售渠道": "Melon Ticket预购、仅所选场次现场MD处领取，每场每人限10个",
      "制造商": "（주）로엔엔터테인먼트（LOEN）",
      "资料来源": "https://ticket.melon.com/performance/index.htm?prodId=201050；现站配置清单（LOEN/FAVE 官方全图转录；Melon Ticket 应援棒页 https://ticket.melon.com/performance/index.htm?prodId=201050 ）；材质未找到官方标注，留空；现站 photos Melon Ticket 官方详情图 batch6/palette-2017-detail-201050.jpg（prodId 201050）本地看图转录：ABS, PC, 스텐레스 / 크기 220 X 67 mm；官方 MD 全图 palette-2017-1.webp 仅品名/价格，无其他材质尺寸",
-     "官方价格": "8类合计（每类1件）187,000韩元",
+     "官方价格": "8类合计（每类1件）187,000韩元（约 ¥936，按2026-12-20汇率）",
      "购买方式": "现场官方MD摊位购买；应援棒另有Melon Ticket预购、所选场次现场领取（每场每人限10个）",
      "规格": "8类：官方应援棒 Ver.1（220×67mm，RGBW 4W、2.4GHz 无线控制、AAA 电池 3EA 另购）、挂绳钥匙扣4种、手工花书签、半透明相框2种、方块便利贴2种、移动电源、连帽衫、棒球帽（其余各件尺寸/容量未在官方全图及 Melon 详情图中找到）",
      "材质": "官方应援棒：ABS、PC、不锈钢（스텐레스，Melon Ticket 官方详情图明示）；印刷品（方块便利贴）；挂绳钥匙扣、手工花书签（HANDMADE FLOWER BOOK-MARK）、半透明相框、移动电源、连帽衫、棒球帽材质未标注，不推断"
@@ -10638,7 +10684,7 @@
      "发售日期": "首尔2016-12-03至04奥林匹克公园SK手球竞技场；香港12-16；台湾2017-01-07",
      "销售渠道": "现场官方MD摊位（现站官方MD全图）",
      "配置清单": "金属蜡烛CANDLE 38,000韩元（随机小卡1/2种、每日限200个、每人限2个）；暖手宝HANDWARMER 33,000韩元（同限量条件）；2017台历CALENDAR 22,000韩元（现场限定版，零售版照片/包装不同）；荧光棒LIGHT STICK 16,000韩元；笔记本4种NOTE Set 12,000韩元；应援臂章ARM BAND 10,000韩元（官方MD全图转录）",
-     "官方价格": "6种合计131,000韩元",
+     "官方价格": "6种合计131,000韩元（约 ¥656，按2026-12-20汇率）",
      "购买方式": "现场官方MD摊位购买；蜡烛/暖手宝限量",
      "资料来源": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7；现站配置清单（官方 MD 全图转录，NamuWiki https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%95%20%EC%85%8B%20%EB%84%B7 ）；材质未找到官方标注，留空；现站 photos 官方 MD 全图 24steps-2016-1.webp 本地看图转录（금속 캔들 CANDLE 38,000韩元、손난로 HANDWARMER 33,000韩元、CALENDAR 22,000韩元、야광봉 LIGHT STICK 16,000韩元、NOTE Set 12,000韩元、ARM BAND 10,000韩元），全图无其他材质/尺寸文字",
      "规格": "6种：金属蜡烛（随机小卡1/2种、每日限200个、每人限2个）、暖手宝（同限量）、2017台历（现场限定版）、荧光棒、笔记本4种套装、应援臂章（各件尺寸未在官方 MD 全图转录中找到）",
@@ -10707,7 +10753,7 @@
     ],
     "details": {
      "配置清单": "应援臂章（ARM BAND，9,000韩元）；应援棒（荧光棒）（LIGHT STICK，15,000韩元）；马克杯（MUG CUP，10,000韩元）；围巾（MUFFLER，20,000韩元）；环保袋（ECO-BAG，15,000韩元）；书签夹（BOOK CLIP，10,000韩元）；另有演唱会Photo Book（见备注）",
-     "官方价格": "6 种合计 79,000韩元",
+     "官方价格": "6 种合计 79,000韩元（约 ¥395，按2026-12-20汇率）",
      "发售日期": "首尔场 2015-11-21（周六）至 2015-11-22（周日）",
      "销售渠道": "奥林匹克公园奥林匹克大厅（올림픽공원 올림픽홀）Official MD 摊位，14:00 起；线上预约 MelOn 쇼핑 굿즈 기획전，限量 100 套；预约期 2015-11-16 12:00 至 2015-11-20 17:00；领取 2015-11-21 至 11-22 14:00–17:00",
      "购买方式": "非产品不良的单纯变心不予退款/换货；不提供购后商品保管场所；当日限量发售，可能提前售罄；现场可选商品后付款取货；支持刷卡与现金，现金仅限韩元（KRW）；公告称釜山/大邱/光州销售开放时间另行通知（本公告未给出具体时间）",
@@ -10774,7 +10820,7 @@
      "发售日期": "首尔2013-11-23至24庆熙大学和平殿堂；釜山11-30至12-01 KBS大厅",
      "销售渠道": "现场官方MD摊位（现站官方MD公告图）",
      "配置清单": "官方MD公告图：应援棒15,000韩元、Photo Book 20,000韩元（44P）、snapback帽25,000韩元（附小卡）；summary另记按钮套装、小卡、photo note、L holder、毛巾、手机耳机塞（公告图下半未核、价格留空）；勿与Modern Times特别版、Epilogue再版写真集混淆",
-     "官方价格": "应援棒15,000韩元；Photo Book 20,000韩元；snapback帽25,000韩元（其余未核）",
+     "官方价格": "应援棒15,000韩元；Photo Book 20,000韩元；snapback帽25,000韩元（其余未核）（应援棒约 ¥75、Photo Book约 ¥100、snapback帽约 ¥125，按2026-12-20汇率）",
      "购买方式": "现场官方MD摊位购买",
      "规格": "Photo Book 44P；snapback帽附小卡；其余应援棒/按钮套装/小卡/photo note/L holder/毛巾/手机耳机塞尺寸未在现站公告图转录中找到",
      "资料来源": "现站配置清单（官方 MD 公告图转录）；材质未找到官方标注，留空；现站 photos 官方 MD 公告图 modern-times-2013-1.webp 本地看图转录：公告文字仅记 야광봉 15,000韩元、포토북 44P 20,000韩元、스냅백 모자 25,000韩元，无材质尺寸；韩文检索无新增标注",
@@ -10929,7 +10975,8 @@
      "中国站子团购": "2026-12-21 onIyU 与恩骑两站联合团购（价格为原文数字、未标币种）：星河 Main 82、Black/White 88，邮费25+5，一键毕业258，截止2027-01-03 22:00；艾肯音乐 83/89/89，邮费26+6，一键毕业259，截止12-30 08:00；Yetimall 84/89/89，邮费原文26+6（评论区有人说实际38起、站子未更正，下单以链接实际邮费为准），一键毕业260；Pink 84/89/89，邮费26+6，一键毕业260，截止2027-01-02 19:00；熊宝 84/90/90，邮费25+3，一键毕业264。五家预售礼相同：Main 自拍小卡4中2随机内置，Black/White 3中1随机内置。Berriz 满赠各平台还在联系，有消息再通知。购买链接见站子帖评论区。",
      "配置清单": "三版：Main版（Slide外盒、感温变色写真书96p、CD、信封、Fitting贴纸、Film Mount卡2种、Lenticular磁铁、Film书签、海报、普通小卡5种整套、预售小卡4种随机2）；White/Black版（塑料外盒+活页夹、照片51P+Diary 87P、PVC内页、CD、人像明信片2种整套、贴纸12种、纸胶带、普通小卡3种整套、预售小卡3种随机1；White另含透明书签3种）",
      "规格": "Main版写真书96p；White/Black版照片51P+Diary 87P；CD ONLY隐藏曲13. stranger (Demo ver.)；各件尺寸以Berriz官方配置图为准（见图）",
-     "资料来源": "batch103按站内三版配置汇总为配置清单/规格，来源Berriz公告3024及官方配置图"
+     "资料来源": "batch103按站内三版配置汇总为配置清单/规格，来源Berriz公告3024及官方配置图；官方商品名来源 https://ent.sbs.co.kr/news/article.do?article_id=E10010326219",
+     "官方商品名": "Unknown Person（정규 6집）"
     }
    },
    {
@@ -11080,13 +11127,14 @@
      "发售日期": "2025-05-27",
      "发行厂牌": "EDAM Entertainment",
      "配置清单": "普通版：外盒129×129mm、写真册122×129mm/80P、CD-R 125×125mm、照片信封75×125mm、证件照30×40mm×3、杜鹃花钥匙扣+证件照40×60mm、横版贴纸照片50×40mm×2、竖版贴纸照片25×120mm、小卡55×85mm×3、明信片125×125mm。CDP版：外盒159×227×45mm、CD播放器154.8×141.7×26.3mm（型号IMP-IU）、AA电池×2、电源线、有线耳机、CD-R（含12首伴奏/合唱版）、手风琴歌词页125×145mm/12P、花书签贴纸100×150mm×2、小卡55×85mm×3、横版贴纸照片50×40mm×2、竖版贴纸照片25×135mm",
-     "官方价格": "普通版零售价17,800韩元（KSTARMUSIC，非官方定价确认）；CDP版Aladin标价106,900韩元/售价89,100韩元",
+     "官方价格": "普通版零售价17,800韩元（KSTARMUSIC，非官方定价确认）；CDP版Aladin标价106,900韩元/售价89,100韩元（普通版约 ¥89、CDP版标价约 ¥535，按2026-12-20汇率）",
      "销售渠道": "CDP版预售2025-06-10 15:00 KST至07-15，2025-07-15正式发售，在线唱片销售站（EDAM官方公告）",
      "versions": "普通版 / CDP版（CD播放器版）",
-     "not_found": "购买方式图未找到独立图；站内已有CDP配置图，本批补普通版配置图与实拍",
+     "not_found": "购买方式图未找到独立图；站内已有CDP配置图，本批补普通版配置图与实拍；2026-12-25复查EDAM官网预售公告配置图已核实，站内已有同类配置图，购买方式独立图仍未找到；2026-12-25复查EDAM官网预售公告配置图已核实，站内已有同类配置图，购买方式独立图仍未找到",
      "规格": "普通版：外盒129×129mm、写真册122×129mm/80P、CD-R 125×125mm、照片信封75×125mm、证件照30×40mm×3、杜鹃花钥匙扣+证件照40×60mm、横版贴纸照片50×40mm×2、竖版贴纸照片25×120mm、小卡55×85mm×3、明信片125×125mm；CDP版：外盒159×227×45mm、CD播放器154.8×141.7×26.3mm、CD-R 125×125mm、手风琴歌词页125×145mm/12P、花书签贴纸100×150mm×2、小卡55×85mm×3、横版贴纸照片50×40mm×2、竖版贴纸照片25×135mm",
      "材质": "CD-R光盘、纸品（写真册、照片信封、证件照、贴纸照片、小卡、明信片、手风琴歌词页）、杜鹃花钥匙扣（材质未明示）；CDP版另含CD播放器、AA电池、电源线、有线耳机（材质未明示）",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；官方商品名来源 https://m.cafe.daum.net/IU/NDuY/637",
+     "官方商品名": "꽃갈피 셋"
     },
     "cardPreview": "assets/previews/local-albums/album-251-03-花书签3.webp"
    },
@@ -11234,13 +11282,14 @@
      "发售日期": "2024-02-20",
      "发行厂牌": "EDAM Entertainment",
      "配置清单": "I WIN/U WIN版：外套176.5×242×19.5mm、写真册172×242×17mm/148P、CD-R 120×120mm、手风琴小卡99×107mm（展开528×107mm，版本图）、证件照式小卡100×148mm、填字游戏明信片120×120mm、Logo贴纸×3、隐藏留言卡128×182mm、小卡55×85mm×3、预售限定小卡2种随机1（以上均版本别）。Special版：外套143×126×18mm、Jewel盒143×126mm、CD-R、歌词册120×120mm/16P、写真册142×125mm/48P（幕后照）、磁贴142×125mm、小卡55×85mm×2",
-     "官方价格": "Special版零售价16,300韩元（KSTARMUSIC，非官方定价确认）",
+     "官方价格": "Special版零售价16,300韩元（KSTARMUSIC，非官方定价确认）（约 ¥82，按2026-12-20汇率）",
      "销售渠道": "普通版2024-01-31起预售；Special版2024-02-06前后公开预售信息",
      "versions": "I WIN版 / U WIN版 / Special版（Tweety联名）",
-     "not_found": "购买方式图未找到",
+     "not_found": "购买方式图未找到；2026-12-25复查EDAM官网预售公告配置图已核实，站内已有同类配置图，购买方式独立图仍未找到；2026-12-25复查EDAM官网预售公告配置图已核实，站内已有同类配置图，购买方式独立图仍未找到",
      "规格": "I WIN/U WIN版：外套176.5×242×19.5mm、写真册172×242×17mm/148p、CD-R 120×120mm、手风琴小卡99×107mm（展开528×107mm）、证件照式小卡100×148mm、填字游戏明信片120×120mm、隐藏留言卡128×182mm、小卡55×85mm×3、预售限定小卡55×85mm（2种随机1）；Special版：外套/Jewel盒143×126×18mm、CD-R 120×120mm、歌词册120×120mm/16p、写真册142×125×5mm/48p、磁贴142×125mm、小卡55×85mm×2",
      "材质": "CD-R光盘、纸品（写真册、歌词册、手风琴小卡、证件照式小卡、明信片、贴纸、留言卡、小卡）；Special版Jewel盒、磁贴（材质未明示）",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；官方商品名来源 https://edam-ent.com/eng/sub02/sub02_0201.php?bbsCode=b_notice02_eng&vType=view&idx=50",
+     "官方商品名": "IU 6th Mini Album [The Winning]"
     },
     "cardPreview": "assets/previews/local-albums/album-257-06-the-winning.webp"
    },
@@ -11331,7 +11380,7 @@
     "cardImage": "assets/merch-archive/edam-1000001955-cover.webp",
     "details": {
      "官方商品名": "[LP] IU - REMAKE ALBUM 꽃갈피 LP",
-     "官方价格": "60,000韩元",
+     "官方价格": "60,000韩元（约 ¥300，按2026-12-20汇率）",
      "发售日期": "2023-07-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA / JAPAN",
@@ -11410,7 +11459,7 @@
      "规格": "2LP限定版，180g黑胶，31曲（全剧声乐曲+配乐）；附4P歌词册、海报、明信片套装；品番CMDE11790，条码8809704425094，Made in Germany",
      "资料来源": "第17批：现站merch.json配置清单（YesAsia构成、Discogs品番/条码）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs https://www.discogs.com/release/22750271-Various-My-Mister-Original-Soundtrack （Format: Vinyl, LP）/YesAsia构成；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=365961335&start=clickmp&srsltid=afmboopdv3j8yzfjpsocaut7jmz8gkfyoxlwwq96v9qgfyh7dfsjfixc；整夜2026-12-18核查：https://en.musicndrama.com/vinyl_ost/?idx=4774",
      "材质": "黑胶2LP、纸品（4P歌词册、海报、明信片套装）",
-     "官方价格": "Aladin定价88,900韩元、折扣价74,100韩元；KREAM发售价记91,400韩元，两源不一致并列（韩国零售存档，非官方定价确认）"
+     "官方价格": "Aladin定价88,900韩元、折扣价74,100韩元；KREAM发售价记91,400韩元，两源不一致并列（韩国零售存档，非官方定价确认）（Aladin定价约 ¥445，按2026-12-20汇率）"
     },
     "cardPreview": "assets/previews/merch-archive/batch5/bv1pt411b7me-cover-apple.webp"
    },
@@ -11453,7 +11502,7 @@
      "not_found": "本批2张图为CD Special Edition，已在caption明确标注，勿当黑胶图；黑胶版官方配置长图未找到",
      "材质": "180g彩胶、Poly Paper内套",
      "资料来源": "现站条目为B站黑胶开箱标题；CD Special Edition构成见KBS World https://world.kbs.co.kr/service/news_graphic_view.htm?lang=j&menu_cate=enternews&board_seq=186885；整夜2026-12-18核查：http://www9.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=루시드+폴+(Lucid+Fall)@129441&BranchType=2；整夜2026-12-18核查：https://www.ccr.com.tw/m/goods/415372；整夜2026-12-18核查：https://www.yesasia.com/global/the-producers-ost-kbs-tv-drama-lp-180g-color-version/1113676967-0-0-0-en/info.html",
-     "官方价格": "定价57,900韩元，Aladin折扣价46,000韩元（韩国零售存档，非官方定价确认）",
+     "官方价格": "定价57,900韩元，Aladin折扣价46,000韩元（韩国零售存档，非官方定价确认）（定价约 ¥290，按2026-12-20汇率）",
      "规格": "180g彩胶1LP、Poly Paper内套；条码8809868449066、产品编号D13396C；常规OST 10曲（A/B各5），不含IU《마음》（该曲为Special Edition CD Bonus）"
     }
    },
@@ -11532,7 +11581,7 @@
      "配置清单": "DVD+Blu-ray+Pieces CD(가사북 12p)+포토북 160p+미니북 20p+앨범커버 포토카드 세트+시크릿레터+아코디언 포스터+포토카드 3종",
      "资料来源": "YesAsia 상품 설명(EDAM 발매) + made EDAM；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；YesAsia/made EDAM",
      "官方商品名": "IU 다큐멘터리 [조각집 : 스물아홉 살의 겨울]",
-     "官方价格": "69,800韩元",
+     "官方价格": "69,800韩元（约 ¥349，按2026-12-20汇率）",
      "发售日期": "2022-03-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -11558,6 +11607,12 @@
       "caption": "HILAC/BYLAC 双版官方宣传图",
       "type": "官方概念与详情",
       "source": "https://0.soompi.io/wp-content/uploads/2021/02/05051745/iu1.jpg"
+     },
+     {
+      "image": "assets/merch-archive/batch104/album-184-detail-kstar.webp",
+      "caption": "官方配置详情长图（零售详情图）",
+      "type": "官方概念与详情",
+      "source": "https://www.kstarmusic.com/shop/9909?lang=en"
      },
      {
       "image": "assets/merch-archive/batch6/album-184-physical-bylac-open.webp",
@@ -11656,12 +11711,12 @@
      "配置清单": "每版：封面（版本别）、写真册72P（版本别）、CD（版本别）、歌词本16P、AR小卡120×120mm（版本别）、小卡54×86mm（每版3种随机1）、证件照套装65×90mm（版本别）、Artwork贴纸55×170mm（版本别）、预售限定海报2种随机1。HILAC版尺寸：封面189×222×26mm、写真册187×210×7mm、歌词本188×140×8mm；品番L100005749H",
      "销售渠道": "预售2021-03-05至03-25（Hottracks/Synnara/Aladin/YES24/Interpark等）；线下2021-03-26起",
      "versions": "HILAC版（紫）/ BYLAC版（黑），IU首张双版本专辑",
-     "not_found": "官方配置长图未找到原图（Kpop Wiki有preview文件未取到直链）；以EDAM供图宣传图+实拍替代",
      "官方价格": "官方标价₩23,200/版（约 ¥116，HILAC/BYLAC两版同价）；零售价19,300韩元（KSTARMUSIC）",
-     "资料来源": "第17批：KSTARMUSIC商品页 https://www.kstarmusic.com/shop/9909?lang=en；第17批：现站merch.json配置清单；构成页数外部交叉：https://lightyr.tistory.com/entry/%EC%95%84%EC%9C%A0%EB%9D%BC%EC%9D%BC%EB%9D%BD%EC%98%88%EC%95%BD%ED%8C%90%EB%A7%A4-HILAC-BYLAC-%EC%95%A8%EB%B2%94-%EA%B5%AC%EC%84%B1 （2021预售构成：포토북72p/가사북16P等）；https://oppastore.com/fr/products/iu-lilac-5th-album-random-version；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质",
+     "资料来源": "第17批：KSTARMUSIC商品页 https://www.kstarmusic.com/shop/9909?lang=en；第17批：现站merch.json配置清单；构成页数外部交叉：https://lightyr.tistory.com/entry/%EC%95%84%EC%9C%A0%EB%9D%BC%EC%9D%BC%EB%9D%BD%EC%98%88%EC%95%BD%ED%8C%90%EB%A7%A4-HILAC-BYLAC-%EC%95%A8%EB%B2%94-%EA%B5%AC%EC%84%B1 （2021预售构成：포토북72p/가사북16P等）；https://oppastore.com/fr/products/iu-lilac-5th-album-random-version；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；官方商品名来源 https://ko.wikipedia.org/wiki/LILAC_(아이유의_음반)",
      "规格": "每版（HILAC/BYLAC）：写真册72P、CD、歌词本16P、AR小卡120×120mm、小卡54×86mm（每版3种随机1）、证件照套装65×90mm、Artwork贴纸55×170mm、预售限定海报2种随机1；HILAC版封面189×222×26mm、写真册187×210×7mm、歌词本188×140×8mm",
      "材质": "CD光盘、纸品（72P写真册、16P歌词本、AR小卡、小卡、证件照套装、Artwork贴纸、预售海报）",
-     "曲目": "共10首：라일락、Flu、Coin、봄 안녕 봄、Celebrity、돌림노래、빈 컵、아이와 나의 바다、어푸、에필로그"
+     "曲目": "共10首：라일락、Flu、Coin、봄 안녕 봄、Celebrity、돌림노래、빈 컵、아이와 나의 바다、어푸、에필로그",
+     "官方商品名": "LILAC（라일락）"
     },
     "cardPreview": "assets/previews/local-albums/album-184-05-iu-5th-album-lilac.webp"
    },
@@ -11760,8 +11815,9 @@
      "not_found": "购买方式图未找到",
      "规格": "Photo book 112p/W140×H190×T12mm；Photo card W55×H85mm（2types随机1）；Bookmark W40×H150mm（2types随机1）；Poster W420×H594mm（预售限定）",
      "材质": "CD光盘、纸品（112P写真册、小卡、书签、首批海报）",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；batch103复核MusicKorea页：实体2019-11-21、尺寸140×190×12mm、写真册+CD+小卡2种随机1+书签2种随机1+首批海报，与站内一致",
-     "曲目": "共6首：unlucky、그 사람、Blueming、시간의 바깥、자장가、Love poem（全曲IU作词）"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；batch103复核MusicKorea页：实体2019-11-21、尺寸140×190×12mm、写真册+CD+小卡2种随机1+书签2种随机1+首批海报，与站内一致；官方商品名来源 https://ko.wikipedia.org/wiki/Love_poem_(EP)",
+     "曲目": "共6首：unlucky、그 사람、Blueming、시간의 바깥、자장가、Love poem（全曲IU作词）",
+     "官方商品名": "Love poem"
     },
     "cardPreview": "assets/previews/local-albums/album-256-05-love-poem-83487317.webp"
    },
@@ -11831,9 +11887,10 @@
      "versions": "单一版本",
      "not_found": "官方配置/规格图未找到（查MusicKorea、图片搜索）；以商品图+实拍替代",
      "官方价格": "零售价8.69美元（MusicKorea，原价10.88美元，非官方定价确认）",
-     "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/58808/cid/444；第17批：现站merch.json配置清单（MusicKorea pid/58808）；本批检索未找到可信尺寸/页数，Ubuy页80页说法与其11曲错误信息并存，不采用；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea",
+     "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/58808/cid/444；第17批：现站merch.json配置清单（MusicKorea pid/58808）；本批检索未找到可信尺寸/页数，Ubuy页80页说法与其11曲错误信息并存，不采用；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea；官方商品名来源 https://ko.wikipedia.org/wiki/꽃갈피_둘",
      "规格": "构成：CD+海报1种；条码8804775084348；尺寸/内页册页数未核实（勿用花书签3的129×129mm/80P规格）",
-     "材质": "CD光盘、纸品（海报）"
+     "材质": "CD光盘、纸品（海报）",
+     "官方商品名": "꽃갈피 둘"
     },
     "cardPreview": "assets/previews/local-albums/album-250-02-花书签2-花書籤2.webp"
    },
@@ -11924,10 +11981,11 @@
      "versions": "单一版本",
      "not_found": "官方预售配置图未找到原图；Aladin详情图为2021年上架图，集成时注意",
      "规格": "构成：CD、内页册34P、小卡套装3张；部分批次含折叠海报（是否标准配置未确认）；EAN 8804775080043；产品尺寸未核实（零售包装28.3×15.1×1.8cm不作产品规格）",
-     "资料来源": "第17批：现站merch.json配置清单；外部交叉 https://www.ubuy.pe/en/product/CCVVI60-iu-palette-4th-album-cd-photobook-with-g-dragon-oh-hyuk-sealed-k-pop （CD+34-page booklet+3 photo cards）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=107645131",
+     "资料来源": "第17批：现站merch.json配置清单；外部交叉 https://www.ubuy.pe/en/product/CCVVI60-iu-palette-4th-album-cd-photobook-with-g-dragon-oh-hyuk-sealed-k-pop （CD+34-page booklet+3 photo cards）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=107645131；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
      "材质": "CD光盘、纸品（34P内页册、小卡套装3张；部分批次折叠海报）",
      "官方价格": "定价19,600韩元，Aladin折扣价16,300韩元（韩国零售存档，非官方定价确认）（约 ¥98，按2026-12-20汇率）",
-     "曲目": "共10首：이 지금、팔레트、이런 엔딩、사랑이 잘、잼잼、Black Out、마침표、밤편지、그렇게 사랑은、이름에게"
+     "曲目": "共10首：이 지금、팔레트、이런 엔딩、사랑이 잘、잼잼、Black Out、마침표、밤편지、그렇게 사랑은、이름에게",
+     "官方商品名": "Palette"
     },
     "cardPreview": "assets/previews/local-albums/album-183-04-palette.webp"
    },
@@ -11975,10 +12033,11 @@
      "versions": "单一版本",
      "not_found": "官方配置/规格图未找到（查图片搜索、零售站）；以实拍替代",
      "规格": "构成：CD 9曲（含CD限定Bonus曲《마음》《Twenty three》，数字版7曲）；EAN 8804775066146；包装内含物/尺寸未核实",
-     "资料来源": "第17批：现站merch.json配置清单；https://en.namu.wiki/w/CHAT-SHIRE （7 songs digital / 9 songs CD，CD Only两曲）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；NamuWiki CHAT-SHIRE页；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403973230",
+     "资料来源": "第17批：现站merch.json配置清单；https://en.namu.wiki/w/CHAT-SHIRE （7 songs digital / 9 songs CD，CD Only两曲）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；NamuWiki CHAT-SHIRE页；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403973230；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
      "材质": "CD光盘（包装内含物未核实，不另写纸品）",
      "官方价格": "定价16,000韩元，Aladin折扣价13,400韩元；KPOPTOGETHER消费者价格记16,500韩元（韩国零售存档，非官方定价确认）（约 ¥80，按2026-12-20汇率）",
-     "曲目": "数字版7首；CD版9首（另含CD限定Bonus曲《마음》《Twenty three》）"
+     "曲目": "数字版7首；CD版9首（另含CD限定Bonus曲《마음》《Twenty three》）",
+     "官方商品名": "CHAT-SHIRE"
     },
     "cardPreview": "assets/previews/local-albums/album-255-04-chat-shire.webp"
    },
@@ -12030,9 +12089,10 @@
      "versions": "CD版 / 限量LP版",
      "not_found": "CD官方配置图未找到，图片搜索结果多为花书签3/LP混淆图已剔除；仅补1张CD包装实拍",
      "规格": "CD版品番L100004891、条码8804775055331；限量LP版：对开封套、180g黑胶、双面照片内页×6（LP尺寸未公开照片写真册）、印刷内套×2、LP限定曲《어허야 둥기둥기》；LP品番L100004909、条码8804775056086",
-     "资料来源": "第17批：现站merch.json配置清单（Discogs）；http://www.allkpop.com/article/2014/06/iu-to-release-a-limited-edition-lp-of-flower-bookmark （180g、德国SST切割、12张LP尺寸未公开照片）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs LP版 https://www.discogs.com/es/release/6008401-%EC%95%84%EC%9D%B4%EC%9C%A0-%EA%BD%83%EA%B0%88%ED%94%BC；整夜2026-12-18核查：https://www.aladin.co.kr/shop/common/wseriesitem.aspx?srid=1260264&srsltid=afmboopxkg_-bs_mrj4njtzttawwcdsj_rsb0pegr0uhpitjotaolhmg",
+     "资料来源": "第17批：现站merch.json配置清单（Discogs）；http://www.allkpop.com/article/2014/06/iu-to-release-a-limited-edition-lp-of-flower-bookmark （180g、德国SST切割、12张LP尺寸未公开照片）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs LP版 https://www.discogs.com/es/release/6008401-%EC%95%84%EC%9D%B4%EC%9C%A0-%EA%BD%83%EA%B0%88%ED%94%BC；整夜2026-12-18核查：https://www.aladin.co.kr/shop/common/wseriesitem.aspx?srid=1260264&srsltid=afmboopxkg_-bs_mrj4njtzttawwcdsj_rsb0pegr0uhpitjotaolhmg；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
      "材质": "CD版：CD光盘；限量LP版：180g黑胶、纸品（对开封套、双面照片内页×6、印刷内套×2）",
-     "官方价格": "CD版定价12,500韩元，Aladin折扣价10,400韩元（thebdm消费者价格记13,000韩元）；限量LP版定价40,900韩元，Aladin折扣价34,300韩元（韩国零售存档，非官方定价确认）"
+     "官方价格": "CD版定价12,500韩元，Aladin折扣价10,400韩元（thebdm消费者价格记13,000韩元）；限量LP版定价40,900韩元，Aladin折扣价34,300韩元（韩国零售存档，非官方定价确认）（CD版定价约 ¥63、限量LP版定价约 ¥205，按2026-12-20汇率）",
+     "官方商品名": "꽃갈피"
     },
     "cardPreview": "assets/previews/local-albums/album-249-01-花书签.webp"
    },
@@ -12086,8 +12146,9 @@
      "versions": "初回限定盘 TOCT-29128 / 通常盘 TOCT-29129",
      "not_found": "EMI Japan官方站未检索到商品页；封面为CDJapan所载厂牌供图",
      "规格": "初回限定盘TOCT-29128：CD+DVD（2012-2013纪录片），CD含限定Bonus曲《The Age Of The Cathedrals》；通常盘TOCT-29129：CD，首批附贴纸",
-     "资料来源": "第17批：现站merch.json配置清单/versions（Oricon/CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（Oricon/CDJapan）",
-     "材质": "CD光盘（初回限定盘另含DVD光盘）、纸品（通常盘首批贴纸）"
+     "资料来源": "第17批：现站merch.json配置清单/versions（Oricon/CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（Oricon/CDJapan）；官方商品名来源 https://www.oricon.co.jp/prof/532521/products/1010889/1/",
+     "材质": "CD光盘（初回限定盘另含DVD光盘）、纸品（通常盘首批贴纸）",
+     "官方商品名": "Can You Hear Me?"
     }
    },
    {
@@ -12150,9 +12211,10 @@
      "versions": "Type A TOCT-40430 / Type B TOCT-40431 / 通常盘 TOCT-40432",
      "not_found": "EMI Japan官方站未检索到商品页；封面为CDJapan所载厂牌供图",
      "规格": "Type A TOCT-40430：CD+DVD（现场/纪录片影像）+17P全彩内页册；Type B TOCT-40431：CD+DVD（MV+幕后）+12P全彩内页册；通常盘TOCT-40432：CD（含2首伴奏），首批附贴纸与应募卡",
-     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；Type A团扇附赠为二手信息、未经官方确认，未写入；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；batch103复核Oricon：Type A品番TOCT-40430、2013-09-11、EMI Records Japan、含税2,409日元，与站内一致",
+     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；Type A团扇附赠为二手信息、未经官方确认，未写入；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；batch103复核Oricon：Type A品番TOCT-40430、2013-09-11、EMI Records Japan、含税2,409日元，与站内一致；官方商品名来源 https://www.oricon.co.jp/prof/532521/products/1035858/1/",
      "材质": "CD光盘（Type A/B另含DVD光盘）、纸品（17P/12P全彩内页册、通常盘首批贴纸与应募卡）",
-     "曲目": "Monday Afternoon、Follow The Moon（通常盘另含两首伴奏版）"
+     "曲目": "Monday Afternoon、Follow The Moon（通常盘另含两首伴奏版）",
+     "官方商品名": "Monday Afternoon"
     }
    },
    {
@@ -12232,9 +12294,10 @@
      "versions": "普通版 / 特别版（CD+DVD）",
      "not_found": "官方配置图未找到；MusicKorea图库与Epilogue共用，已逐张核对归属",
      "官方价格": "普通版零售价9.27美元（MusicKorea，原价11.53美元）；特别版零售价25.69美元（MusicKorea，原价32.12美元）（非官方定价确认）",
-     "资料来源": "第17批：MusicKorea普通版 https://www.musickorea.com/Mobile/Product/Detail/view/pid/10526/cid/444 ；特别版 https://www.musickorea.com/Mobile/Product/Detail/view/pid/10530/cid/444；第17批：现站merch.json配置清单；CDJapan特别版页（NEOIMP-7928，韩版进口）本批核对记录；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea/CDJapan",
+     "资料来源": "第17批：MusicKorea普通版 https://www.musickorea.com/Mobile/Product/Detail/view/pid/10526/cid/444 ；特别版 https://www.musickorea.com/Mobile/Product/Detail/view/pid/10530/cid/444；第17批：现站merch.json配置清单；CDJapan特别版页（NEOIMP-7928，韩版进口）本批核对记录；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea/CDJapan；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
      "规格": "普通版：CD+海报1张；特别版：CD+DVD（The Making Of Modern Times）+海报1张，条码8804775051531；CDJapan进口页另记特别版128P内页册+照片套装（与现站配置清单口径不一，集成时复核）；DVD区码现站记ALL、CDJapan记区码3，两源冲突",
-     "材质": "CD光盘（特别版另含DVD光盘）、纸品（海报；特别版内页册/照片套装为CDJapan进口页说法，与现站配置口径不一）"
+     "材质": "CD光盘（特别版另含DVD光盘）、纸品（海报；特别版内页册/照片套装为CDJapan进口页说法，与现站配置口径不一）",
+     "官方商品名": "Modern Times"
     },
     "cardPreview": "assets/previews/local-albums/album-181-03-modern-times.webp"
    },
@@ -12307,7 +12370,8 @@
      "官方价格": "零售价23.72美元（MusicKorea，原价29.64美元，非官方定价确认）",
      "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10498/cid/444；第17批：现站merch.json配置清单（MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10498/cid/444 ）；https://www.soompi.com/article/560335wpp/iu-to-release-modern-times-epilogue-repackaged-album （限量10,000、DVD含演唱会现场+special booklet）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea/Soompi；CDJapan进口页另记48P写真内页册+印刷照片5枚 https://www.cdjapan.co.jp/product/NEOIMP-8165",
      "规格": "构成：CD（原13曲+新曲2首）+DVD1（2013个人演唱会Modern Times现场片段）+DVD2（幕后/MV未公开片段）+特别内页册；限量10,000张；条码8804775053191；尺寸/内页册页数未核实",
-     "材质": "CD、DVD×2光盘、纸品（特别内页册）"
+     "材质": "CD、DVD×2光盘、纸品（特别内页册）",
+     "官方商品名": "Modern Times - Epilogue"
     },
     "cardPreview": "assets/previews/local-albums/album-182-03-modern-times-epilogue-再版.webp"
    },
@@ -12367,8 +12431,9 @@
      "versions": "Type A TOCT-40391 / Type B TOCT-40392 / 通常盘 TOCT-40393",
      "not_found": "EMI Japan官方站未检索到商品页；封面为CDJapan所载厂牌供图",
      "规格": "Type A TOCT-40391：CD+DVD+写真内页册，DVD收录2012-01-24 Premium Live（5曲）与日本出道纪录片；Type B TOCT-40392：CD+DVD（Good Day MV及幕后）；通常盘TOCT-40393：CD（含2首伴奏），首批附贴纸与应募卡",
-     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）",
-     "材质": "CD光盘（Type A/B另含DVD光盘）、纸品（Type A写真内页册、通常盘首批贴纸与应募卡）"
+     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；官方商品名来源 https://www.oricon.co.jp/prof/532521/products/956263/1/",
+     "材质": "CD光盘（Type A/B另含DVD光盘）、纸品（Type A写真内页册、通常盘首批贴纸与应募卡）",
+     "官方商品名": "Good Day (Japanese Version)"
     }
    },
    {
@@ -12426,8 +12491,9 @@
      "versions": "Type A TOCT-40412 / Type B TOCT-40413 / 通常盘 TOCT-40414",
      "not_found": "EMI Japan官方站未检索到商品页；封面为CDJapan所载厂牌供图",
      "规格": "Type A TOCT-40412：CD+DVD，CD含FPM TECHNORCHESTRA MIX（Type A限定），DVD收录IU Friendship Showcase～Spring 2012～纪录片与MV幕后；Type B TOCT-40413：CD+DVD（You & I日版MV+Every End Of The Day MV日文字幕版）；通常盘TOCT-40414：CD（含伴奏，通常盘限定）",
-     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）",
-     "材质": "CD光盘（Type A/B另含DVD光盘）"
+     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；官方商品名来源 https://www.cdjapan.co.jp/product/TOCT-40414",
+     "材质": "CD光盘（Type A/B另含DVD光盘）",
+     "官方商品名": "You & I (Japanese Version)"
     }
    },
    {
@@ -12535,10 +12601,11 @@
      "versions": "单一版本",
      "not_found": "官方配置图未找到",
      "官方价格": "官方标价₩9,000（约 ¥45）；MusicKorea零售价5.47美元（原价6.86美元，非官方价）",
-     "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10514/cid/444 （条码8804775038723与现站一致）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea pid/10514",
+     "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10514/cid/444 （条码8804775038723与现站一致）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea pid/10514；官方商品名来源 https://namu.wiki/w/Real%2B",
      "材质": "CD光盘（包装内含物未核实，不另写纸品）",
      "规格": "构成：CD 3曲；品番L100004235、条码8804775038723；包装尺寸/内含物未核实",
-     "曲目": "共3首：나만 몰랐던 이야기、잔소리（With 2AM瑟雍）、Rain Drop"
+     "曲目": "共3首：나만 몰랐던 이야기、잔소리（With 2AM瑟雍）、Rain Drop",
+     "官方商品名": "REAL+"
     },
     "cardPreview": "assets/previews/local-albums/album-258-real.webp"
    },
@@ -12580,8 +12647,9 @@
      "versions": "CD+DVD单一版本 TOCT-22322，JAN 4988006229129",
      "not_found": "EMI Japan官方站未检索到商品页；封面为CDJapan所载厂牌供图",
      "规格": "CD+DVD期间限定生产TOCT-22322，JAN 4988006229129；CD：韩语原版6曲；DVD：纪录片ALL ABOUT IU；首批附应募卡（日本国内有效）",
-     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）",
-     "材质": "CD、DVD光盘、纸品（首批应募卡）"
+     "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；官方商品名来源 https://www.cdjapan.co.jp/product/TOCT-22322",
+     "材质": "CD、DVD光盘、纸品（首批应募卡）",
+     "官方商品名": "I□U"
     },
     "cardPreview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
    },
@@ -12651,10 +12719,11 @@
      "配置清单": "普通版：CD+海报1张，尺寸195×195×9mm（MusicKorea），条码8804775042157。另有Last Fantasy 2特别版（盒装+写真册），内含物规格未核实",
      "versions": "普通版 / Last Fantasy 2特别版",
      "not_found": "官方配置图未找到；MusicKorea两张商品图实为特别版封面与盒装，已在caption标注",
-     "官方价格": "普通版零售价11,200韩元（SSG.COM，即时折扣价10,864韩元，非官方定价确认）",
-     "资料来源": "第17批：SSG.COM https://m.ssg.com/item/itemView.ssg?itemId=0000002794551 （型号L100004399）；第17批：现站merch.json配置清单（MusicKorea尺寸）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea/SSG.COM",
+     "官方价格": "普通版零售价11,200韩元（SSG.COM，即时折扣价10,864韩元，非官方定价确认）（约 ¥56，按2026-12-20汇率）",
+     "资料来源": "第17批：SSG.COM https://m.ssg.com/item/itemView.ssg?itemId=0000002794551 （型号L100004399）；第17批：现站merch.json配置清单（MusicKorea尺寸）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea/SSG.COM；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
      "规格": "普通版：CD+海报1张，195×195×9mm，条码8804775042157；Last Fantasy 2特别版（盒装+写真册）内含物规格未核实",
-     "材质": "CD光盘、纸品（普通版海报；Last Fantasy 2特别版写真册，盒装材质未明示）"
+     "材质": "CD光盘、纸品（普通版海报；Last Fantasy 2特别版写真册，盒装材质未明示）",
+     "官方商品名": "Last Fantasy"
     },
     "cardPreview": "assets/previews/local-albums/album-180-02-last-fantasy-最終幻想.webp"
    },
@@ -12719,8 +12788,9 @@
      "not_found": "官方配置图未找到；以实拍替代",
      "材质": "CD光盘（Special Present限定版另含DVD光盘，盒装材质未明示）",
      "规格": "普通版：CD 7曲，品番L100004209、条码8804775038266；Special Present限定版：CD+DVD盒装套装（内含细节/尺寸未核实）",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；特别版CD+DVD据 https://en.wikipedia.org/wiki/Real_(IU_EP) 发行史表（Special Limited Edition CD+DVD）；整夜2026-12-18核查：https://applemusic.co.kr/shop/shopdetail.html?branduid=19360&search=&xcode=009&mcode=001&scode=001&GfDT=bm18W1w%3D",
-     "官方价格": "普通版消费者价格11,000韩元、销售价8,900韩元；Special Present版消费者价格28,000韩元、销售价25,000韩元（韩国零售存档，非官方定价确认）"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；特别版CD+DVD据 https://en.wikipedia.org/wiki/Real_(IU_EP) 发行史表（Special Limited Edition CD+DVD）；整夜2026-12-18核查：https://applemusic.co.kr/shop/shopdetail.html?branduid=19360&search=&xcode=009&mcode=001&scode=001&GfDT=bm18W1w%3D；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+     "官方价格": "普通版消费者价格11,000韩元、销售价8,900韩元；Special Present版消费者价格28,000韩元、销售价25,000韩元（韩国零售存档，非官方定价确认）（普通版消费者价格约 ¥55、Special Present版约 ¥140，按2026-12-20汇率）",
+     "官方商品名": "REAL"
     },
     "cardPreview": "assets/previews/local-albums/album-254-03-real.webp"
    },
@@ -12777,8 +12847,9 @@
      "not_found": "LOEN官方配置/包装图未找到；已补正面/背面卖家实拍（背面可见7首曲目与LOEN Entertainment、Seoul Media、2009.11、Made in Korea字样）",
      "材质": "CD光盘（内含物未核实，不另写纸品）",
      "规格": "构成：CD 7曲；品番/条码数据库冲突（L100003784、8804775032196等与Growing Up关联不一，勿写死）；包装尺寸/内含物未核实",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表 https://musicbrainz.org/artist/b9545342-1e6d-4dae-84ac-013374ad8d7c/releases?page=1；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408988174",
-     "官方价格": "定价10,000韩元，Aladin折扣价8,200韩元（韩国零售存档，非官方定价确认）"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表 https://musicbrainz.org/artist/b9545342-1e6d-4dae-84ac-013374ad8d7c/releases?page=1；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408988174；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+     "官方价格": "定价10,000韩元，Aladin折扣价8,200韩元（韩国零售存档，非官方定价确认）（定价约 ¥50，按2026-12-20汇率）",
+     "官方商品名": "IU...IM"
     },
     "cardPreview": "assets/previews/local-albums/album-253-02-iu-im.webp"
    },
@@ -12845,8 +12916,9 @@
      "not_found": "官方配置图未找到；以实拍替代",
      "材质": "CD光盘（内含物未核实，不另写纸品）",
      "规格": "构成：CD 16曲；条码8804775032196（MusicBrainz记为Growing Up CD，同条码亦见于IU...IM记录，待实物侧标核对）；包装尺寸/内含物未核实",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Growing Up CD 16曲、条码8804775032196，但同条码亦关联IU...IM，冲突未解）；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=403918835",
-     "官方价格": "定价14,900韩元，Aladin折扣价11,900韩元（韩国零售存档，非官方定价确认）"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Growing Up CD 16曲、条码8804775032196，但同条码亦关联IU...IM，冲突未解）；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=403918835；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+     "官方价格": "定价14,900韩元，Aladin折扣价11,900韩元（韩国零售存档，非官方定价确认）（定价约 ¥75，按2026-12-20汇率）",
+     "官方商品名": "Growing Up"
     },
     "cardPreview": "assets/previews/local-albums/album-179-01-growing-up.webp"
    },
@@ -12906,8 +12978,9 @@
      "not_found": "官方配置图未找到；仅补背面实拍",
      "材质": "CD光盘（内含物未核实，不另写纸品）",
      "规格": "构成：CD 6曲；条码8804775030918；包装尺寸/内含物未核实",
-     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Lost and Found CD 6曲、条码8804775030918）；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408988277",
-     "官方价格": "定价9,500韩元，Aladin折扣价7,400韩元（韩国零售存档，非官方定价确认）"
+     "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicBrainz发行列表（Lost and Found CD 6曲、条码8804775030918）；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408988277；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
+     "官方价格": "定价9,500韩元，Aladin折扣价7,400韩元（韩国零售存档，非官方定价确认）（定价约 ¥48，按2026-12-20汇率）",
+     "官方商品名": "Lost and Found"
     },
     "cardPreview": "assets/previews/local-albums/album-252-01-lost-and-found.webp"
    },
@@ -12952,7 +13025,8 @@
      "官方价格": "含税2,500日元（《I□U》当时发售报道价；Oricon/HMV页面记2,619日元；疑似与已有《I□U》条目重复，待合并）",
      "补充证据": "2026-12-25补：Oricon记预出道专辑《I□U》2011-12-14发售、2012-01-24 Orchard Hall showcase为其购入者活动 https://www.oricon.co.jp/news/2009363/full/ ；独立日本《IU》专辑仍未发现，疑似重复结论不变、待确认合并。",
      "规格": "身份未确认：疑似与《I□U》（TOCT-22322，CD+DVD）重复，规格见该条目，待确认合并",
-     "发售日期": "未确认（疑似《I□U》2011-12-14，独立商品未找到，待确认合并）"
+     "发售日期": "未确认（疑似《I□U》2011-12-14，独立商品未找到，待确认合并）",
+     "资料来源": "观看开箱 https://www.bilibili.com/video/BV1483izZEAj?spm_id_from=333.1387.collection.video_card.click"
     },
     "cardPreview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
    }
@@ -13005,7 +13079,7 @@
     "cardImage": "assets/merch-archive/edam-1000002071-cover.webp",
     "details": {
      "官方商品名": "[BLU-RAY+DVD SET] 2024 IU [HEREH] WORLD TOUR CONCERT BLU-RAY+DVD SET",
-     "官方价格": "267,300韩元",
+     "官方价格": "267,300韩元（约 ¥1,338，按2026-12-20汇率）",
      "发售日期": "2025-07-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13069,7 +13143,7 @@
     "cardImage": "assets/merch-archive/edam-1000002069-cover.webp",
     "details": {
      "官方商品名": "[DVD] 2024 IU [HEREH] WORLD TOUR CONCERT DVD",
-     "官方价格": "103,950韩元",
+     "官方价格": "103,950韩元（约 ¥520，按2026-12-20汇率）",
      "发售日期": "2025-07-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13136,7 +13210,7 @@
     "cardImage": "assets/merch-archive/edam-1000002070-cover.webp",
     "details": {
      "官方商品名": "[BLU-RAY] 2024 IU [HEREH] WORLD TOUR CONCERT BLU-RAY",
-     "官方价格": "163,350韩元",
+     "官方价格": "163,350韩元（约 ¥818，按2026-12-20汇率）",
      "发售日期": "2025-07-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13283,7 +13357,7 @@
     "cardImage": "assets/merch-archive/edam-1000001944-cover.webp",
     "details": {
      "官方商品名": "[Blu-ray] 2022 IU Concert [The Golden Hour : 오렌지 태양 아래] Blu-ray",
-     "官方价格": "89,100韩元",
+     "官方价格": "89,100韩元（约 ¥446，按2026-12-20汇率）",
      "发售日期": "2023-08-11",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13349,7 +13423,7 @@
     "cardImage": "assets/merch-archive/edam-1000001945-cover.webp",
     "details": {
      "官方商品名": "[DVD] 2022 IU Concert [The Golden Hour : 오렌지 태양 아래] DVD",
-     "官方价格": "59,400韩元",
+     "官方价格": "59,400韩元（约 ¥297，按2026-12-20汇率）",
      "发售日期": "2023-08-11",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13440,7 +13514,7 @@
      }
     ],
     "details": {
-     "官方价格": "89,100韩元",
+     "官方价格": "89,100韩元（约 ¥446，按2026-12-20汇率）",
      "发售日期": "2023-08-11",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13520,7 +13594,7 @@
     "details": {
      "官方商品名": "IU 다큐멘터리 [조각집 : 스물아홉 살의 겨울]",
      "配置清单": "Duration about 90 mins; Subtitle Korean/English/Japanese/Chinese (Simplified, Traditional); Region Code ALL",
-     "官方价格": "69,800韩元",
+     "官方价格": "69,800韩元（约 ¥349，按2026-12-20汇率）",
      "发售日期": "2022-03-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13581,7 +13655,7 @@
     "cardImage": "assets/merch-archive/edam-1000000028-cover.webp",
     "details": {
      "官方商品名": "[Blu-ray] 2019 IU Tour Concert [Love, poem] in Seoul Blu-ray",
-     "官方价格": "58,700韩元",
+     "官方价格": "58,700韩元（约 ¥294，按2026-12-20汇率）",
      "发售日期": "2020-10-28",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13649,7 +13723,7 @@
     "cardImage": "assets/merch-archive/edam-1000000029-cover.webp",
     "details": {
      "官方商品名": "[DVD] 2019 IU Tour Concert [Love, poem] in Seoul DVD",
-     "官方价格": "43,800韩元",
+     "官方价格": "43,800韩元（约 ¥219，按2026-12-20汇率）",
      "发售日期": "2020-10-28",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13719,7 +13793,7 @@
      }
     ],
     "details": {
-     "官方价格": "58,700韩元",
+     "官方价格": "58,700韩元（约 ¥294，按2026-12-20汇率）",
      "发售日期": "2020-10-28",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -13995,7 +14069,7 @@
      "材质": "DVD光盘、纸品（84P写真集、30张star cards）",
      "规格": "构成：DVD（安可场7首live+采访等约50分钟）、84P写真集、30张star cards；各件尺寸未核实",
      "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；构成交叉 https://en.wikipedia.org/wiki/List_of_IU_concert_tours （84-page photo book、30 star cards）；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=223304252&srsltid=AfmBOopqZfV1sKvoHHC-JATnrr6gACRql0Z9yPFpF0Dnf-ZUT2aajIBh",
-     "官方价格": "定价35,200韩元，Aladin折扣价29,700韩元（韩国零售存档，非官方定价确认）"
+     "官方价格": "定价35,200韩元，Aladin折扣价29,700韩元（韩国零售存档，非官方定价确认）（定价约 ¥176，按2026-12-20汇率）"
     }
    }
   ]
@@ -14166,7 +14240,7 @@
      "官方商品名": "[IU] 플라워 글로브 그래픽 반팔티 (SEMI OVER FIT)，货号NBNEF3A013",
      "发售日期": "2025（制造年月2025-05）",
      "配置清单": "白(10)/黑(19)两色，XS~XXL；棉80%/聚酯20%（SOFT COOL冷感纱、吸湿速干、UV阻隔）；制造国CHINA，进口商(주)이랜드월드 뉴발란스 사업부；为纪念IU 2025专辑发售的NB专属商品，杜鹃花刺绣图形",
-     "官方价格": "49,900韩元",
+     "官方价格": "49,900韩元（约 ¥250，按2026-12-20汇率）",
      "销售渠道": "New Balance Korea官网",
      "备注": "并非NB BOY系列；现站summary与BreakNews图疑似张冠李戴，集成时请核对现站图与标题是否同款",
      "规格": "SEMI OVER FIT，白(10)/黑(19)两色，XS~XXL",
@@ -14381,7 +14455,7 @@
     "officialGoodsNo": "1000002162",
     "details": {
      "官方商品名": "[Found at Eight] Wash Headband",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14390,7 +14464,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER, WIRE（聚酯纤维、金属丝）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
-     "规格": "总长700mm、宽90mm"
+     "规格": "总长700mm、宽90mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002162"
     },
     "cardImage": "assets/merch-archive/edam-1000002162-cover.webp"
    },
@@ -14456,7 +14531,7 @@
     "officialGoodsNo": "1000002154",
     "details": {
      "官方商品名": "[Found at Eight] Wappen Set",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14465,7 +14540,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件，每款3枚）",
      "材质": "POLYESTER, FABRIC GLUE（聚酯纤维、织物胶）",
-     "规格": "AIL ver.：60×57mm、50×50mm、50×34mm；IEN ver.：60×55mm、50×50mm、50×30mm"
+     "规格": "AIL ver.：60×57mm、50×50mm、50×34mm；IEN ver.：60×55mm、50×50mm、50×30mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002154"
     },
     "cardImage": "assets/merch-archive/edam-1000002154-cover.webp"
    },
@@ -14560,7 +14636,7 @@
     "officialGoodsNo": "1000002160",
     "details": {
      "官方商品名": "[Found at Eight] Stationery Set (8LIEN ver.)",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14569,7 +14645,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "8LIEN ver.：PEN 2支、STICKY NOTE 2款、NOTE PAD 1个、STICKER 1张、MASKING TAPE 2卷",
      "材质": "ACRYLIC, PAPER, ABS（亚克力、纸、ABS）",
-     "规格": "PEN长146mm；STICKY NOTE 90×120mm；NOTE PAD 90×90mm；STICKER 90×160mm；MASKING TAPE标注40mm、宽15mm"
+     "规格": "PEN长146mm；STICKY NOTE 90×120mm；NOTE PAD 90×90mm；STICKER 90×160mm；MASKING TAPE标注40mm、宽15mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002160"
     },
     "cardImage": "assets/merch-archive/edam-1000002160-cover.webp"
    },
@@ -14670,7 +14747,7 @@
     "officialGoodsNo": "1000002153",
     "details": {
      "官方商品名": "[Found at Eight] Umbrella (8LIEN ver.)",
-     "官方价格": "28,000韩元",
+     "官方价格": "28,000韩元（约 ¥140，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14679,7 +14756,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER, ALUMINUM, ABS（聚酯纤维、铝、ABS）",
      "规格": "54×8K，330g，UV阻隔率99%以上",
-     "配置清单": "8LIEN ver. 单件"
+     "配置清单": "8LIEN ver. 单件",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002153"
     },
     "cardImage": "assets/merch-archive/edam-1000002153-cover.webp"
    },
@@ -14751,7 +14829,7 @@
     "officialGoodsNo": "1000002161",
     "details": {
      "官方商品名": "[Found at Eight] Mirror Keyring",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14760,7 +14838,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "PU, METAL, GLASS MIRROR（PU、金属、玻璃镜）",
      "规格": "70×80×10mm",
-     "配置清单": "AIL ver.、IEN ver. 两款（单件）"
+     "配置清单": "AIL ver.、IEN ver. 两款（单件）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002161"
     },
     "cardImage": "assets/merch-archive/edam-1000002161-cover.webp"
    },
@@ -14845,7 +14924,7 @@
     "officialGoodsNo": "1000002142",
     "details": {
      "官方商品名": "[Found at Eight] String Bag",
-     "官方价格": "29,000韩元",
+     "官方价格": "29,000韩元（约 ¥145，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14854,7 +14933,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER, METAL（聚酯纤维、金属）",
      "规格": "400×400mm",
-     "配置清单": "单件"
+     "配置清单": "单件",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002142"
     },
     "cardImage": "assets/merch-archive/edam-1000002142-cover.webp"
    },
@@ -14947,7 +15027,7 @@
     "officialGoodsNo": "1000002158",
     "details": {
      "官方商品名": "[Found at Eight] Desk Pad",
-     "官方价格": "19,000韩元",
+     "官方价格": "19,000韩元（约 ¥95，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -14956,7 +15036,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER, RUBBER（聚酯纤维、橡胶）",
      "规格": "800×300mm",
-     "配置清单": "UA8NA ver.、8LIEN ver. 两款（单件）"
+     "配置清单": "UA8NA ver.、8LIEN ver. 两款（单件）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002158"
     },
     "cardImage": "assets/merch-archive/edam-1000002158-cover.webp"
    },
@@ -15043,7 +15124,7 @@
     "officialGoodsNo": "1000002167",
     "details": {
      "官方商品名": "[Found at Eight] Plush Photo Holder",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15052,7 +15133,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER, METAL（聚酯纤维、金属）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
-     "规格": "90×160mm"
+     "规格": "90×160mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002167"
     },
     "cardImage": "assets/merch-archive/edam-1000002167-cover.webp"
    },
@@ -15140,7 +15222,7 @@
     "officialGoodsNo": "1000002157",
     "details": {
      "官方商品名": "[Found at Eight] Cap Keyring",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15149,7 +15231,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER, COTTON, METAL（聚酯纤维、棉、金属）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
-     "规格": "80×120×60mm"
+     "规格": "80×120×60mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002157"
     },
     "cardImage": "assets/merch-archive/edam-1000002157-cover.webp"
    },
@@ -15221,7 +15304,7 @@
     "officialGoodsNo": "1000002141",
     "details": {
      "官方商品名": "[Found at Eight] Ball Cap",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15230,7 +15313,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "COTTON, METAL（棉、金属）",
      "配置清单": "BLACK ver.、BEIGE ver. 两款（单件，FREE码）",
-     "规格": "SIZE：FREE"
+     "规格": "SIZE：FREE",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002141"
     },
     "cardImage": "assets/merch-archive/edam-1000002141-cover.webp"
    },
@@ -15305,7 +15389,7 @@
     "officialGoodsNo": "1000002139",
     "details": {
      "官方商品名": "[Found at Eight] T-shirt (White)",
-     "官方价格": "35,000韩元",
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15314,7 +15398,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "COTTON 100%（棉100%）",
      "规格": "M：总长67、肩宽46、袖长22.5、胸宽52.5、袖口20.5cm；L：69/48/23.5/55/21.5cm；XL：73/52/25.5/60/23.5cm",
-     "配置清单": "WHITE ver.，M/L/XL三码"
+     "配置清单": "WHITE ver.，M/L/XL三码",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002139"
     },
     "cardImage": "assets/merch-archive/edam-1000002139-cover.webp"
    },
@@ -15389,7 +15474,7 @@
     "officialGoodsNo": "1000002140",
     "details": {
      "官方商品名": "[Found at Eight] T-shirt (Black)",
-     "官方价格": "35,000韩元",
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15398,7 +15483,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "COTTON 100%（棉100%）",
      "规格": "M：总长67、肩宽46、袖长22.5、胸宽52.5、袖口20.5cm；L：69/48/23.5/55/21.5cm；XL：73/52/25.5/60/23.5cm",
-     "配置清单": "BLACK ver.，M/L/XL三码"
+     "配置清单": "BLACK ver.，M/L/XL三码",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002140"
     },
     "cardImage": "assets/merch-archive/edam-1000002140-cover.webp"
    },
@@ -15463,7 +15549,7 @@
     "officialGoodsNo": "1000002156",
     "details": {
      "官方商品名": "[Found at Eight] Reusable Bag (8LIEN ver.)",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15472,7 +15558,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "R-PET（再生塑料）",
      "配置清单": "8LIEN ver. 单件",
-     "规格": "560×385mm"
+     "规格": "560×385mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002156"
     },
     "cardImage": "assets/merch-archive/edam-1000002156-cover.webp"
    },
@@ -15537,7 +15624,7 @@
     "officialGoodsNo": "1000002155",
     "details": {
      "官方商品名": "[Found at Eight] Reusable Bag (Bye, Summer ver.)",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15546,7 +15633,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "R-PET（再生塑料）",
      "配置清单": "BYE SUMMER ver. 单件",
-     "规格": "560×385mm"
+     "规格": "560×385mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002155"
     },
     "cardImage": "assets/merch-archive/edam-1000002155-cover.webp"
    },
@@ -15633,7 +15721,7 @@
     "officialGoodsNo": "1000002163",
     "details": {
      "官方商品名": "[Found at Eight] I-KE Parts Set (8LIEN ver.)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15642,7 +15730,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "8LIEN ver.套装：AIL ver.、IEN ver. I-KE配件各1件",
      "材质": "PC（聚碳酸酯）",
-     "规格": "AIL ver. 50×42mm；IEN ver. 51×41mm"
+     "规格": "AIL ver. 50×42mm；IEN ver. 51×41mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002163"
     },
     "cardImage": "assets/merch-archive/edam-1000002163-cover.webp"
    },
@@ -15716,7 +15805,7 @@
     "officialGoodsNo": "1000002165",
     "details": {
      "官方商品名": "[Found at Eight] Sitting Doll",
-     "官方价格": "33,000韩元",
+     "官方价格": "33,000韩元（约 ¥165，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15725,7 +15814,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
      "材质": "POLYESTER（聚酯纤维）",
-     "规格": "250×300mm"
+     "规格": "250×300mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002165"
     },
     "cardImage": "assets/merch-archive/edam-1000002165-cover.webp"
    },
@@ -15832,7 +15922,7 @@
     "officialGoodsNo": "1000002169",
     "details": {
      "官方商品名": "[Found at Eight] 10cm Doll Keyring",
-     "官方价格": "16,000韩元",
+     "官方价格": "16,000韩元（约 ¥80，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15841,7 +15931,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER（聚酯纤维）",
      "规格": "约60×110mm",
-     "配置清单": "AIL ver.、IEN ver. 两款（单件）"
+     "配置清单": "AIL ver.、IEN ver. 两款（单件）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002169"
     },
     "cardImage": "assets/merch-archive/edam-1000002169-cover.webp"
    },
@@ -15921,7 +16012,7 @@
     "officialGoodsNo": "1000002166",
     "details": {
      "官方商品名": "[Found at Eight] Square Stress Ball",
-     "官方价格": "14,000韩元",
+     "官方价格": "14,000韩元（约 ¥70，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -15930,7 +16021,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER（聚酯纤维）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
-     "规格": "80×80mm"
+     "规格": "80×80mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002166"
     },
     "cardImage": "assets/merch-archive/edam-1000002166-cover.webp"
    },
@@ -16002,7 +16094,7 @@
     "officialGoodsNo": "1000002164",
     "details": {
      "官方商品名": "[Found at Eight] Face Cushion",
-     "官方价格": "39,000韩元",
+     "官方价格": "39,000韩元（约 ¥195，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16011,7 +16103,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER（聚酯纤维）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
-     "规格": "高360mm"
+     "规格": "高360mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002164"
     },
     "cardImage": "assets/merch-archive/edam-1000002164-cover.webp"
    },
@@ -16091,7 +16184,7 @@
     "officialGoodsNo": "1000002150",
     "details": {
      "官方商品名": "[Found at Eight] Acrylic Smart TOK (8LIEN ver.)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16100,7 +16193,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "8LIEN ver. 单件",
      "材质": "ACRYLIC（亚克力）",
-     "规格": "91×90mm"
+     "规格": "91×90mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002150"
     },
     "cardImage": "assets/merch-archive/edam-1000002150-cover.webp"
    },
@@ -16196,7 +16290,7 @@
     "officialGoodsNo": "1000002149",
     "details": {
      "官方商品名": "[Found at Eight] Resin Smart TOK (8LIEN ver.)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16205,7 +16299,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "ACRYLIC, RESIN（亚克力、树脂）",
      "规格": "38×38×20mm",
-     "配置清单": "8LIEN ver. 单件"
+     "配置清单": "8LIEN ver. 单件",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002149"
     },
     "cardImage": "assets/merch-archive/edam-1000002149-cover.webp"
    },
@@ -16292,7 +16387,7 @@
     "officialGoodsNo": "1000002152",
     "details": {
      "官方商品名": "[Found at Eight] Pixel Carabiner",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16301,7 +16396,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "ACRYLIC, METAL（亚克力、金属）",
      "规格": "60×50mm",
-     "配置清单": "AIL ver.、IEN ver. 两款（单件）"
+     "配置清单": "AIL ver.、IEN ver. 两款（单件）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002152"
     },
     "cardImage": "assets/merch-archive/edam-1000002152-cover.webp"
    },
@@ -16395,7 +16491,7 @@
     "officialGoodsNo": "1000002151",
     "details": {
      "官方商品名": "4종 랜덤",
-     "官方价格": "5,000韩元",
+     "官方价格": "5,000韩元（约 ¥25，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16404,7 +16500,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "ACRYLIC, METAL（亚克力、金属）",
      "规格": "约43–48×54mm",
-     "配置清单": "SITTING AIL/IEN ver.、I-KE AIL/IEN ver. 共4款随机1个"
+     "配置清单": "SITTING AIL/IEN ver.、I-KE AIL/IEN ver. 共4款随机1个",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002151"
     },
     "cardImage": "assets/merch-archive/edam-1000002151-cover.webp"
    },
@@ -16462,7 +16559,7 @@
     "officialGoodsNo": "1000002147",
     "details": {
      "官方商品名": "[Found at Eight] Poster Set",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -16471,7 +16568,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "BLUE ver.、PINK ver. 两款（单件，每款3张）",
      "材质": "PAPER（纸）",
-     "规格": "420×594mm"
+     "规格": "420×594mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002147"
     },
     "cardImage": "assets/merch-archive/edam-1000002147-cover.webp"
    },
@@ -16523,7 +16621,7 @@
     "officialGoodsNo": "1000002143",
     "details": {
      "官方商品名": "[Found at Eight] L-Holder Set",
-     "官方价格": "7,000韩元",
+     "官方价格": "7,000韩元（约 ¥35，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16532,7 +16630,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "PP（聚丙烯）",
      "配置清单": "BLUE ver.、PINK ver. 两版（每版2张）",
-     "规格": "220×310mm"
+     "规格": "220×310mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002143"
     },
     "cardImage": "assets/merch-archive/edam-1000002143-cover.webp"
    },
@@ -16584,7 +16683,7 @@
     "officialGoodsNo": "1000002146",
     "details": {
      "官方商品名": "[Found at Eight] Postcard Set",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -16593,7 +16692,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "配置清单": "BLUE ver.、PINK ver. 两款（单件，每款5张）",
      "材质": "PAPER（纸）",
-     "规格": "102×152mm"
+     "规格": "102×152mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002146"
     },
     "cardImage": "assets/merch-archive/edam-1000002146-cover.webp"
    },
@@ -16662,7 +16762,7 @@
     "officialGoodsNo": "1000002144",
     "details": {
      "官方商品名": "[Found at Eight] Acrylic Stand",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16671,7 +16771,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "ACRYLIC（亚克力）",
      "规格": "底座宽50mm",
-     "配置清单": "亚克力立牌+底座"
+     "配置清单": "亚克力立牌+底座",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002144"
     },
     "cardImage": "assets/merch-archive/edam-1000002144-cover.webp"
    },
@@ -16756,7 +16857,7 @@
     "officialGoodsNo": "1000002148",
     "details": {
      "官方商品名": "[Found at Eight] Open Type Keyring",
-     "官方价格": "17,000韩元",
+     "官方价格": "17,000韩元（约 ¥85，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16765,7 +16866,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "ACRYLIC, METAL, MAGNET（亚克力、金属、磁铁）",
      "配置清单": "单件",
-     "规格": "80×73mm"
+     "规格": "80×73mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"
     },
     "cardImage": "assets/merch-archive/edam-1000002148-cover.webp"
    },
@@ -16843,7 +16945,7 @@
     "officialGoodsNo": "1000002145",
     "details": {
      "官方商品名": "[Found at Eight] Metal Pendant Keyring",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16852,7 +16954,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "METAL, MAGNET, PAPER（金属、磁铁、纸）",
      "配置清单": "单件",
-     "规格": "吊坠32×35mm"
+     "规格": "吊坠32×35mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002145"
     },
     "cardImage": "assets/merch-archive/edam-1000002145-cover.webp"
    },
@@ -16938,7 +17041,7 @@
     "officialGoodsNo": "1000002168",
     "details": {
      "官方商品名": "[Found at Eight] I-KE Cover (8LIEN ver.)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2025-10-13",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -16947,7 +17050,8 @@
      "购买方式": "2025-09-10至09-21首尔The Hyundai Seoul 5F Epic Seoul快闪现场（部分于Bye, Summer现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
      "材质": "POLYESTER（聚酯纤维）",
      "配置清单": "AIL ver.、IEN ver. 两款（单件）",
-     "规格": "120×120mm"
+     "规格": "120×120mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002168"
     },
     "cardImage": "assets/merch-archive/edam-1000002168-cover.webp"
    },
@@ -17088,13 +17192,14 @@
      "官方商品名": "[Memory of] Bye summer Miniatures Guitar SET",
      "配置清单": "- Guitar : W 52 x L 155 mm",
      "材质": "- Guitar : Birch Tree, Cubic Zirconia",
-     "官方价格": "104,000韩元",
+     "官方价格": "104,000韩元（约 ¥521，按2026-12-20汇率）",
      "发售日期": "2025-10-30",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "Memory of THE WINNING Official MD，EDAM官方预售/一般销售公告见购买方式图；销售处 made EDAM",
-     "规格": "迷你吉他52×155mm；吉他支架70×65×150mm（宽×长×高）；吉他背带10×158mm"
+     "规格": "迷你吉他52×155mm；吉他支架70×65×150mm（宽×长×高）；吉他背带10×158mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002120"
     },
     "cardImage": "assets/merch-archive/edam-1000002120-cover.webp"
    },
@@ -17194,13 +17299,14 @@
      "官方商品名": "[Memory of] Bye summer Guitar Keyring",
      "配置清单": "- Guitar : W 31 x L 100 mm",
      "材质": "Alloy, Cubic Zirconia",
-     "官方价格": "33,000韩元",
+     "官方价格": "33,000韩元（约 ¥165，按2026-12-20汇率）",
      "发售日期": "2025-09-11",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "Memory of THE WINNING Official MD，EDAM官方预售/一般销售公告见购买方式图；销售处 made EDAM",
-     "规格": "吉他吊坠31×100mm；钥匙扣全长31×140mm"
+     "规格": "吉他吊坠31×100mm；钥匙扣全长31×140mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002119"
     },
     "cardImage": "assets/merch-archive/edam-1000002119-cover.webp"
    },
@@ -17352,13 +17458,14 @@
      "官方商品名": "[Memory of] THE WINNING Beam BT speaker",
      "配置清单": "- Projector Lamp Base : D 131 x H 100 mm",
      "材质": "ABS + PP",
-     "官方价格": "43,000韩元",
+     "官方价格": "43,000韩元（约 ¥215，按2026-12-20汇率）",
      "发售日期": "2025-09-11",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "Memory of THE WINNING Official MD，EDAM官方预售/一般销售公告见购买方式图；销售处 made EDAM",
-     "规格": "整机131×131×158mm；投影底座直径131×高100mm；投影罩直径131×高78mm；IU HEART配件直径31×高34mm；LUC77Y配件直径25×高37mm；输入5V、电池1200mAh、蓝牙Ver5.3、USB C-TYPE 5V"
+     "规格": "整机131×131×158mm；投影底座直径131×高100mm；投影罩直径131×高78mm；IU HEART配件直径31×高34mm；LUC77Y配件直径25×高37mm；输入5V、电池1200mAh、蓝牙Ver5.3、USB C-TYPE 5V",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002121"
     },
     "cardImage": "assets/merch-archive/edam-1000002121-cover.webp"
    },
@@ -17472,14 +17579,15 @@
      "官方商品名": "[꽃갈피 셋] Color-Changing Glass Cup Set",
      "配置清单": "Glass Cup : 13 cm (395 ml), Glass Cup 2ea (1 Set), 395 ml/ea",
      "材质": "Glass",
-     "官方价格": "24,000韩元",
+     "官方价格": "24,000韩元（约 ¥120，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "重量/容量": "500g / 395㎖",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "玻璃杯高13cm，容量395ml/个，2个套装"
+     "规格": "玻璃杯高13cm，容量395ml/个，2个套装",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002084"
     },
     "cardImage": "assets/merch-archive/edam-1000002084-cover.webp"
    },
@@ -17603,13 +17711,14 @@
      "官方商品名": "[꽃갈피 셋] Glitter Coaster &amp; Muddler Set",
      "配置清单": "Coaster : 11 cm / Muddler : 23 cm",
      "材质": "Coaster : Acrylic + Silicon, Muddler : Alloy + Stainless",
-     "官方价格": "19,000韩元",
+     "官方价格": "19,000韩元（约 ¥95，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "杯垫11cm；搅拌棒21cm"
+     "规格": "杯垫11cm；搅拌棒21cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002083"
     },
     "cardImage": "assets/merch-archive/edam-1000002083-cover.webp"
    },
@@ -17722,13 +17831,14 @@
      "官方商品名": "[꽃갈피 셋] CDP Mini Keyring",
      "配置清单": "CDP Miniature : 6 cm",
      "材质": "CDP Miniature : ABS + Alloy & Iron",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "6cm"
+     "规格": "6cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002082"
     },
     "cardImage": "assets/merch-archive/edam-1000002082-cover.webp"
    },
@@ -17846,13 +17956,14 @@
      "官方商品名": "[꽃갈피 셋] Glass Paperweight",
      "配置清单": "8 cm",
      "材质": "Glass + Silk Fabric",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "8cm"
+     "规格": "8cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002080"
     },
     "cardImage": "assets/merch-archive/edam-1000002080-cover.webp"
    },
@@ -17947,13 +18058,14 @@
      "官方商品名": "[꽃갈피 셋] Fountain Pen",
      "配置清单": "14.5 cm",
      "材质": "ABS + AS",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "长14.5cm"
+     "规格": "长14.5cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002078"
     },
     "cardImage": "assets/merch-archive/edam-1000002078-cover.webp"
    },
@@ -18063,13 +18175,14 @@
      "官方商品名": "[꽃갈피 셋] Lyrics Transcription Book &amp; Pencil Set",
      "配置清单": "Lyrics Transcription Book : 30 x 21 cm / Pencil : 17 cm",
      "材质": "Lyrics Transcription Book : Recycled Paper / Pencil : Cedar Wood + Graphite",
-     "官方价格": "28,000韩元",
+     "官方价格": "28,000韩元（约 ¥140，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "抄写本30×21cm，80页；铅笔长17cm，12支（2B，含卷笔刀）"
+     "规格": "抄写本30×21cm，80页；铅笔长17cm，12支（2B，含卷笔刀）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002079"
     },
     "cardImage": "assets/merch-archive/edam-1000002079-cover.webp"
    },
@@ -18179,13 +18292,14 @@
      "官方商品名": "[꽃갈피 셋] Lyrics Transcription Book (단품)",
      "配置清单": "Lyrics Transcription Book : 30 x 21 cm",
      "材质": "Lyrics Transcription Book : Recycled Paper",
-     "官方价格": "24,000韩元",
+     "官方价格": "24,000韩元（约 ¥120，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "30×21cm，80页"
+     "规格": "30×21cm，80页",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002094"
     },
     "cardImage": "assets/merch-archive/edam-1000002094-cover.webp"
    },
@@ -18285,13 +18399,14 @@
      "官方商品名": "[꽃갈피 셋] Pencil Set (단품)",
      "配置清单": "Pencil : 17 cm",
      "材质": "Pencil : Cedar Wood + Graphite",
-     "官方价格": "8,000韩元",
+     "官方价格": "8,000韩元（约 ¥40，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "铅笔长17cm，12支（2B，含卷笔刀）"
+     "规格": "铅笔长17cm，12支（2B，含卷笔刀）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002093"
     },
     "cardImage": "assets/merch-archive/edam-1000002093-cover.webp"
    },
@@ -18392,13 +18507,14 @@
      "官方商品名": "[꽃갈피 셋] Bookmark",
      "配置清单": "15 cm",
      "材质": "Iron + Alloy + Polyester",
-     "官方价格": "8,000韩元",
+     "官方价格": "8,000韩元（约 ¥40，按2026-12-20汇率）",
      "发售日期": "2025-08-25",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "购买方式": "预售 2025-06-23 17:00–2025-07-06 23:59 KST，2025-08-25起顺序发货；一般销售 2025-10-01 17:00 KST起售完为止，2025-10-13起发货；销售处 made EDAM",
-     "规格": "长15cm"
+     "规格": "长15cm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002081"
     },
     "cardImage": "assets/merch-archive/edam-1000002081-cover.webp"
    },
@@ -18464,7 +18580,7 @@
      }
     ],
     "details": {
-     "官方价格": "45,000韩元",
+     "官方价格": "45,000韩元（约 ¥225，按2026-12-20汇率）",
      "发售日期": "2023-05-15",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -18473,7 +18589,8 @@
      "官方商品名": "[IUAENA] OFFICIAL SONIC RING (Silver 925)",
      "配置清单": "材质SILVER 925/PAPER/POLYESTER，120g；尺码7호(50mm)~21호(64mm)共8档",
      "材质": "SILVER 925（925银，戒指内侧刻SV925）",
-     "规格": "戒号/内径：7号15.10mm、9号15.60mm、11号16.30mm、13号17.00mm、15号17.70mm、17号18.30mm、19号18.90mm、21号19.70mm；赠迷你明信片1种、小卡5张"
+     "规格": "戒号/内径：7号15.10mm、9号15.60mm、11号16.30mm、13号17.00mm、15号17.70mm、17号18.30mm、19号18.90mm、21号19.70mm；赠迷你明信片1种、小卡5张",
+     "资料来源": "观看开箱 https://www.bilibili.com/video/BV1xh4y1x7Zy?spm_id_from=333.1387.collection.video_card.click"
     },
     "cardImage": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-1.jpg",
     "cardPreview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-1.webp"
@@ -18526,7 +18643,7 @@
      }
     ],
     "details": {
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -18592,7 +18709,7 @@
     "officialGoodsNo": "1000001969",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -18673,7 +18790,7 @@
     "officialGoodsNo": "1000001968",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -18777,7 +18894,7 @@
     "officialGoodsNo": "1000001967",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -18860,7 +18977,7 @@
     "officialGoodsNo": "1000001966",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "25,000韩元",
+     "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -18939,7 +19056,7 @@
     "officialGoodsNo": "1000001965",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19029,7 +19146,7 @@
     "officialGoodsNo": "1000001964",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "3,000韩元",
+     "官方价格": "3,000韩元（约 ¥15，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19112,7 +19229,7 @@
     "officialGoodsNo": "1000001963",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -19182,7 +19299,7 @@
     "officialGoodsNo": "1000001962",
     "details": {
      "官方商品名": "30% Off Sale",
-     "官方价格": "30,000韩元",
+     "官方价格": "30,000韩元（约 ¥150，按2026-12-20汇率）",
      "发售日期": "2023-10-26",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19266,7 +19383,7 @@
     "officialGoodsNo": "1000001926",
     "details": {
      "官方商品名": "[2023 New Year] IU - BUNNY KEYRING",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2023-02-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19349,7 +19466,7 @@
     "officialGoodsNo": "1000001928",
     "details": {
      "官方商品名": "[2023 New Year] IU - SMART TOK",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2023-02-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19441,7 +19558,7 @@
     "officialGoodsNo": "1000001929",
     "details": {
      "官方商品名": "[2023 New Year] IU - MUG",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2023-02-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19523,7 +19640,7 @@
     "officialGoodsNo": "1000001927",
     "details": {
      "官方商品名": "[2023 New Year] IU - MINI POUCH",
-     "官方价格": "23,000韩元",
+     "官方价格": "23,000韩元（约 ¥115，按2026-12-20汇率）",
      "发售日期": "2023-02-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19620,7 +19737,7 @@
     "officialGoodsNo": "1000001939",
     "details": {
      "官方商品名": "[IUAENA] OFFICIAL SONIC RING (Silver 925)",
-     "官方价格": "45,000韩元",
+     "官方价格": "45,000韩元（约 ¥225，按2026-12-20汇率）",
      "发售日期": "2023-05-15",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -19628,7 +19745,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "戒指单件，赠迷你明信片1种、小卡5张",
      "材质": "Silver 925（925银，官方商品名标注）",
-     "规格": "戒号/内径：7号15.10mm、9号15.60mm、11号16.30mm、13号17.00mm、15号17.70mm、17号18.30mm、19号18.90mm、21号19.70mm"
+     "规格": "戒号/内径：7号15.10mm、9号15.60mm、11号16.30mm、13号17.00mm、15号17.70mm、17号18.30mm、19号18.90mm、21号19.70mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001939"
     },
     "cardImage": "assets/merch-archive/edam-1000001939-cover.webp"
    },
@@ -20506,7 +20624,7 @@
      }
     ],
     "details": {
-     "官方价格": "42,000韩元",
+     "官方价格": "42,000韩元（约 ¥210，按2026-12-20汇率）",
      "发售日期": "2022-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -20515,7 +20633,8 @@
      "官方商品名": "[I-KE] IU OFFICIAL LIGHT STICK VER.3 I-KE",
      "配置清单": "300g，EDAM ent.",
      "材质": "ABS, PC, Steel（ABS、聚碳酸酯、钢）",
-     "规格": "83×83×229mm；约167g；碱性AAA电池3节，工作时间约4小时；构成：包装盒、应援棒、挂绳、说明书"
+     "规格": "83×83×229mm；约167g；碱性AAA电池3节，工作时间约4小时；构成：包装盒、应援棒、挂绳、说明书",
+     "资料来源": "观看开箱 https://www.bilibili.com/video/BV19BAzecEu7?spm_id_from=333.1387.collection.video_card.click"
     },
     "cardImage": "assets/merch-archive/batch5/i-ke-edam-1000001840-1.jpg"
    },
@@ -20853,7 +20972,7 @@
     "officialGoodsNo": "1000001830",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -20861,7 +20980,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "布海报单张",
      "材质": "织物（FABRIC POSTER，长图未标具体纤维成分）",
-     "规格": "600×600mm"
+     "规格": "600×600mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001830"
     },
     "cardImage": "assets/merch-archive/edam-1000001830-cover.webp"
    },
@@ -20942,7 +21062,7 @@
     "officialGoodsNo": "1000001828",
     "details": {
      "官方商品名": "[strawberry moon] STRAWBERRY MOON NECKLACE",
-     "官方价格": "35,000韩元",
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21038,7 +21158,7 @@
     "officialGoodsNo": "1000001827",
     "details": {
      "官方商品名": "[strawberry moon] PHOTO CARD SET",
-     "官方价格": "11,000韩元",
+     "官方价格": "11,000韩元（约 ¥55，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21046,7 +21166,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "小卡10张+铁盒1个",
      "材质": "铁盒（TIN CASE）；小卡材质长图未标",
-     "规格": "铁盒72×110mm；小卡54×86mm"
+     "规格": "铁盒72×110mm；小卡54×86mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001827"
     },
     "cardImage": "assets/merch-archive/edam-1000001827-cover.webp"
    },
@@ -21131,7 +21252,7 @@
     "officialGoodsNo": "1000001824",
     "details": {
      "官方商品名": "[strawberry moon] NAIL STICKER",
-     "官方价格": "9,000韩元",
+     "官方价格": "9,000韩元（约 ¥45，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21139,7 +21260,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "美甲贴1张（仅贴纸，不含美甲）",
      "材质": "PVC",
-     "规格": "美甲贴55×70mm；包装70×120mm"
+     "规格": "美甲贴55×70mm；包装70×120mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001824"
     },
     "cardImage": "assets/merch-archive/edam-1000001824-cover.webp"
    },
@@ -21228,7 +21350,7 @@
     "officialGoodsNo": "1000001829",
     "details": {
      "官方商品名": "[strawberry moon] ACRYLIC MOOD LIGHT",
-     "官方价格": "29,000韩元",
+     "官方价格": "29,000韩元（约 ¥145，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -21236,7 +21358,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "亚克力月亮灯板+底座+USB-A线控（粉色单色光，5档亮度调节）",
      "材质": "ACRYLIC（亚克力；底座材质长图未标）",
-     "规格": "150×175mm"
+     "规格": "150×175mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001829"
     },
     "cardImage": "assets/merch-archive/edam-1000001829-cover.webp"
    },
@@ -21324,7 +21447,7 @@
     "officialGoodsNo": "1000001823",
     "details": {
      "官方商品名": "[strawberry moon] ACRYLIC KIT",
-     "官方价格": "28,000韩元",
+     "官方价格": "28,000韩元（约 ¥140，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21332,7 +21455,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "亚克力拼装套装（人物立牌、背景板与星球配件，撕去保护膜后组装）",
      "材质": "ACRYLIC（亚克力）",
-     "规格": "套装230×215mm；包装235×225mm"
+     "规格": "套装230×215mm；包装235×225mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001823"
     },
     "cardImage": "assets/merch-archive/edam-1000001823-cover.webp"
    },
@@ -21420,7 +21544,7 @@
     "officialGoodsNo": "1000001825",
     "details": {
      "官方商品名": "[strawberry moon] PHOTO ALBUM",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21515,7 +21639,7 @@
     "officialGoodsNo": "1000001826",
     "details": {
      "官方商品名": "[strawberry moon] POLAROID STICKER SET",
-     "官方价格": "14,000韩元",
+     "官方价格": "14,000韩元（约 ¥70，按2026-12-20汇率）",
      "发售日期": "2021-12-22",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21633,7 +21757,7 @@
     "officialGoodsNo": "1000001796",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -21731,7 +21855,7 @@
     "officialGoodsNo": "1000001791",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -21829,7 +21953,7 @@
     "officialGoodsNo": "1000001792",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "5,000韩元",
+     "官方价格": "5,000韩元（约 ¥25，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -21925,7 +22049,7 @@
     "officialGoodsNo": "1000001800",
     "details": {
      "官方商品名": "[LILAC] ROLL MEMO STICKY",
-     "官方价格": "9,000韩元",
+     "官方价格": "9,000韩元（约 ¥45，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -22022,7 +22146,7 @@
     "officialGoodsNo": "1000001798",
     "details": {
      "官方商品名": "[LILAC] CLEANSING BAR",
-     "官方价格": "8,000韩元",
+     "官方价格": "8,000韩元（约 ¥40，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -22141,7 +22265,7 @@
     "officialGoodsNo": "1000001802",
     "details": {
      "官方商品名": "[LILAC] PHOTO CARD SET",
-     "官方价格": "11,000韩元",
+     "官方价格": "11,000韩元（约 ¥55，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -22244,7 +22368,7 @@
     "officialGoodsNo": "1000001793",
     "details": {
      "官方商品名": "[LILAC] COIN MAGNET SET",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -22348,7 +22472,7 @@
     "officialGoodsNo": "1000001801",
     "details": {
      "官方商品名": "[LILAC] DIARY",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -22457,7 +22581,7 @@
     "officialGoodsNo": "1000001795",
     "details": {
      "官方商品名": "[LILAC] GLITTER SMART TOK",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -22465,7 +22589,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "单件",
      "材质": "透明亚克力（투명 아크릴，长图注意事项）",
-     "规格": "55×48mm"
+     "规格": "55×48mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001795"
     },
     "cardImage": "assets/merch-archive/edam-1000001795-cover.webp"
    },
@@ -22573,7 +22698,7 @@
     "officialGoodsNo": "1000001797",
     "details": {
      "官方商品名": "[LILAC] AURORA GLASS",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -22581,7 +22706,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "单件",
      "材质": "玻璃（유리재질，长图注意事项）",
-     "规格": "80×121mm，530ml"
+     "规格": "80×121mm，530ml",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001797"
     },
     "cardImage": "assets/merch-archive/edam-1000001797-cover.webp"
    },
@@ -22719,7 +22845,7 @@
     "officialGoodsNo": "1000001794",
     "details": {
      "官方商品名": "[LILAC] COMMEMORATIVE COIN",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -22802,7 +22928,7 @@
     "officialGoodsNo": "1000001799",
     "details": {
      "官方商品名": "[LILAC] PHOTO BINDER ALBUM",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2021-05-24",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -22863,7 +22989,7 @@
     "officialGoodsNo": "1000001755",
     "details": {
      "官方商品名": "LILAC 상품 2종만 함께 예약 가능",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2021-06-21",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -22925,7 +23051,7 @@
     "officialGoodsNo": "1000001756",
     "details": {
      "官方商品名": "LILAC 상품 2종만 함께 예약 가능",
-     "官方价格": "35,000韩元",
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
      "发售日期": "2021-06-21",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -22995,7 +23121,7 @@
     "officialGoodsNo": "1000001735",
     "details": {
      "官方商品名": "[Celebrity] PHOTO CARD SET",
-     "官方价格": "11,000韩元",
+     "官方价格": "11,000韩元（约 ¥55，按2026-12-20汇率）",
      "发售日期": "2021-02-19",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23079,7 +23205,7 @@
     "officialGoodsNo": "1000001733",
     "details": {
      "官方商品名": "[Celebrity] PIN BUTTON SET",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2021-02-19",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23163,7 +23289,7 @@
     "officialGoodsNo": "1000001730",
     "details": {
      "官方商品名": "[Celebrity] SMART TOK",
-     "官方价格": "9,000韩元",
+     "官方价格": "9,000韩元（约 ¥45，按2026-12-20汇率）",
      "发售日期": "2021-02-19",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23262,7 +23388,7 @@
     "officialGoodsNo": "1000001726",
     "details": {
      "官方商品名": "[Celebrity] STRAP POUCH",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2021-02-19",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23359,7 +23485,7 @@
     "officialGoodsNo": "1000001722",
     "details": {
      "官方商品名": "[Celebrity] POSTER SET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2021-02-19",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23436,7 +23562,7 @@
     "officialGoodsNo": "1000000717",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "5,000韩元",
+     "官方价格": "5,000韩元（约 ¥25，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23520,7 +23646,7 @@
     "officialGoodsNo": "1000000837",
     "details": {
      "官方商品名": "50% Off Sale",
-     "官方价格": "29,000韩元",
+     "官方价格": "29,000韩元（约 ¥145，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23589,7 +23715,7 @@
     "officialGoodsNo": "1000001505",
     "details": {
      "官方商品名": "[The Present II] FLEECE JACKET (IVORY)",
-     "官方价格": "67,000韩元",
+     "官方价格": "67,000韩元（约 ¥335，按2026-12-20汇率）",
      "发售日期": "2020-12-14",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23638,7 +23764,7 @@
     "officialGoodsNo": "1000001504",
     "details": {
      "官方商品名": "[The Present II] FLEECE JACKET (NAVY)",
-     "官方价格": "67,000韩元",
+     "官方价格": "67,000韩元（约 ¥335，按2026-12-20汇率）",
      "发售日期": "2020-12-14",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23693,7 +23819,7 @@
     "officialGoodsNo": "1000001503",
     "details": {
      "官方商品名": "[The Present II] SMART TOK (A)",
-     "官方价格": "9,000韩元",
+     "官方价格": "9,000韩元（约 ¥45，按2026-12-20汇率）",
      "发售日期": "2020-12-14",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23776,7 +23902,7 @@
     "officialGoodsNo": "1000001502",
     "details": {
      "官方商品名": "[The Present II] SMART TOK (B/C)",
-     "官方价格": "9,000韩元",
+     "官方价格": "9,000韩元（约 ¥45，按2026-12-20汇率）",
      "发售日期": "2020-12-14",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23825,7 +23951,7 @@
     "officialGoodsNo": "1000001501",
     "details": {
      "官方商品名": "[The Present II] ROOM SHOES",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2020-12-14",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23887,7 +24013,7 @@
     "officialGoodsNo": "1000001500",
     "details": {
      "官方商品名": "[The Present II] POCKET WATCH",
-     "官方价格": "18,000韩元",
+     "官方价格": "18,000韩元（约 ¥90，按2026-12-20汇率）",
      "发售日期": "2020-12-14",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -23970,7 +24096,7 @@
     "officialGoodsNo": "1000001429",
     "details": {
      "官方商品名": "[The Present I] MAGNET SET",
-     "官方价格": "13,000韩元",
+     "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -23978,7 +24104,8 @@
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "1套3个磁贴",
      "材质": "PVC、磁铁（pvc, magnet，包装背面标注）",
-     "规格": "35×50mm（展开72×50mm）"
+     "规格": "35×50mm（展开72×50mm）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"
     },
     "cardImage": "assets/merch-archive/edam-1000001429-cover.webp"
    },
@@ -24031,7 +24158,7 @@
     "officialGoodsNo": "1000001330",
     "details": {
      "官方商品名": "[The Present I] STAMP MASKING TAPE",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -24106,7 +24233,7 @@
     "officialGoodsNo": "1000001227",
     "details": {
      "官方商品名": "[The Present I] POSTER SET",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -24189,7 +24316,7 @@
     "officialGoodsNo": "1000001206",
     "details": {
      "官方商品名": "[The Present I] ROLL POSTER",
-     "官方价格": "28,000韩元",
+     "官方价格": "28,000韩元（约 ¥140，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -24265,7 +24392,7 @@
     "officialGoodsNo": "1000001091",
     "details": {
      "官方商品名": "[The Present I] PHOTO CARD SET",
-     "官方价格": "11,000韩元",
+     "官方价格": "11,000韩元（约 ¥55，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -24335,7 +24462,7 @@
     "officialGoodsNo": "1000000985",
     "details": {
      "官方商品名": "[The Present I] SLEEP MASK & HAIR BAND",
-     "官方价格": "23,000韩元",
+     "官方价格": "23,000韩元（约 ¥115，按2026-12-20汇率）",
      "发售日期": "2020-12-01",
      "制造商": "EDAM ent.",
      "产地": "CHINA",
@@ -24418,12 +24545,13 @@
      "官方商品名": "[April, 2020] METAL BADGE",
      "配置清单": "Badge A : 21 x 24 / 14 x 17 mm",
      "材质": "Metal (Case : Paper + PET Box)",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "Badge A：21×24mm、14×17mm；Badge B：26×24mm、10×30mm；链40–50mm"
+     "规格": "Badge A：21×24mm、14×17mm；Badge B：26×24mm、10×30mm；链40–50mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000019"
     },
     "cardImage": "assets/merch-archive/edam-1000000019-cover.webp"
    },
@@ -24493,12 +24621,13 @@
      "官方商品名": "[April, 2020] STICKY NOTES",
      "配置清单": "Case : 115 x 85 x 15 mm",
      "材质": "Paper (Case : Paper + OPP)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "95×65mm×2、45×65mm×2、15×40mm"
+     "规格": "95×65mm×2、45×65mm×2、15×40mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000018"
     },
     "cardImage": "assets/merch-archive/edam-1000000018-cover.webp"
    },
@@ -24562,13 +24691,14 @@
     "details": {
      "官方商品名": "[April, 2020] POSTCARDS",
      "材质": "Paper (Case : Paper + OPP)",
-     "官方价格": "10,000韩元",
+     "官方价格": "10,000韩元（约 ¥50，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
      "配置清单": "1套8张明信片",
-     "规格": "100×150mm"
+     "规格": "100×150mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000013"
     },
     "cardImage": "assets/merch-archive/edam-1000000013-cover.webp"
    },
@@ -24657,7 +24787,7 @@
     "details": {
      "官方商品名": "[April, 2020] NOTEBOOK SET",
      "配置清单": "210 x 297 x 5 mm ( x 3 Notebooks)",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
@@ -24743,12 +24873,13 @@
      "官方商品名": "[April, 2020] L HOLDER",
      "配置清单": "L Holder : 220 x 310 mm (1 set : 2 L Holders)",
      "材质": "PET (Case : Paper + OPP)",
-     "官方价格": "7,000韩元",
+     "官方价格": "7,000韩元（约 ¥35，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "220×310mm（1套2个）"
+     "规格": "220×310mm（1套2个）",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000015"
     },
     "cardImage": "assets/merch-archive/edam-1000000015-cover.webp"
    },
@@ -24816,12 +24947,13 @@
      "官方商品名": "[April, 2020] POSTER",
      "配置清单": "Poster : 420 x 594 mm (1 set : 3 Posters)",
      "材质": "Paper (Case : PET Box)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "海报420×594mm（1套3张）；包装60×60×450mm"
+     "规格": "海报420×594mm（1套3张）；包装60×60×450mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000012"
     },
     "cardImage": "assets/merch-archive/edam-1000000012-cover.webp"
    },
@@ -24881,12 +25013,13 @@
      "官方商品名": "[April, 2020] ACRYLIC KEYRING",
      "配置清单": "IU (Photo) : 41 x 52 mm, IU (text) : 16 x 18 mm, Mic. : 10 x 29 mm",
      "材质": "Acrylic (Case : Paper + OPP)",
-     "官方价格": "15,000韩元",
+     "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "IU Photo 41×52mm；IU文字16×18mm；麦克风10×29mm"
+     "规格": "IU Photo 41×52mm；IU文字16×18mm；麦克风10×29mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000017"
     },
     "cardImage": "assets/merch-archive/edam-1000000017-cover.webp"
    },
@@ -24951,12 +25084,13 @@
      "官方商品名": "[April, 2020] STICKER SET",
      "配置清单": "Case : 110 x 170 mm",
      "材质": "Paper (Case : Paper + PVC + OPP)",
-     "官方价格": "12,000韩元",
+     "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "共14张：120×27mm×3、55×50mm×2、50×41mm、40×44mm、30×25mm、60×25mm、45×98mm、55×55mm、75×75mm、45×80mm、50×70mm"
+     "规格": "共14张：120×27mm×3、55×50mm×2、50×41mm、40×44mm、30×25mm、60×25mm、45×98mm、55×55mm、75×75mm、45×80mm、50×70mm",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000014"
     },
     "cardImage": "assets/merch-archive/edam-1000000014-cover.webp"
    },
@@ -25040,12 +25174,13 @@
      "官方商品名": "[April, 2020] PHOTO BINDER ALBUM",
      "配置清单": "Binder : 172 x 218 x 30 mm / Photo Card 55 x 85 mm",
      "材质": "PET",
-     "官方价格": "20,000韩元",
+     "官方价格": "20,000韩元（约 ¥100，按2026-12-20汇率）",
      "发售日期": "2020-04-23",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
-     "规格": "活页册172×218×30mm；小卡55×85mm；内页145×200mm；小卡口袋56个（14页）、票夹口袋12个（4页）；附小卡1张"
+     "规格": "活页册172×218×30mm；小卡55×85mm；内页145×200mm；小卡口袋56个（14页）、票夹口袋12个（4页）；附小卡1张",
+     "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000011"
     },
     "cardImage": "assets/merch-archive/edam-1000000011-cover.webp"
    },
@@ -25151,7 +25286,7 @@
      "官方商品名": "[EIGHT] PIN BUTTON SET",
      "配置清单": "Big (1) : 6cm / Small (2) : 3.2cm",
      "材质": "Metal",
-     "官方价格": "8,000韩元",
+     "官方价格": "8,000韩元（约 ¥40，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -25243,7 +25378,7 @@
      "官方商品名": "[EIGHT] T-SHIRT (A - type)",
      "配置清单": "1) Free Size",
      "材质": "Cotton 100%",
-     "官方价格": "35,000韩元",
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -25333,7 +25468,7 @@
      "官方商品名": "[EIGHT] T-SHIRT (B - type)",
      "配置清单": "1) Free Size",
      "材质": "Cotton 100%",
-     "官方价格": "32,000韩元",
+     "官方价格": "32,000韩元（约 ¥160，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -25423,7 +25558,7 @@
      "官方商品名": "[EIGHT] T-SHIRT (C - type)",
      "配置清单": "1) Free Size",
      "材质": "Cotton 100%",
-     "官方价格": "32,000韩元",
+     "官方价格": "32,000韩元（约 ¥160，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",
@@ -25513,7 +25648,7 @@
      "官方商品名": "[EIGHT] T-SHIRT (D - type)",
      "配置清单": "1) Free Size",
      "材质": "Cotton 100%",
-     "官方价格": "35,000韩元",
+     "官方价格": "35,000韩元（约 ¥175，按2026-12-20汇率）",
      "制造商": "EDAM ent.",
      "产地": "KOREA",
      "销售渠道": "EDAM官方商店 made EDAM (madeedam.com)",

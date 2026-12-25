@@ -85,9 +85,10 @@
   "版本": "单一版本",
   "未找到的资料": "官方预售配置图未找到原图；Aladin详情图为2021年上架图，集成时注意",
   "规格": "构成：CD、内页册34P、小卡套装3张；部分批次含折叠海报（是否标准配置未确认）；EAN 8804775080043；产品尺寸未核实（零售包装28.3×15.1×1.8cm不作产品规格）",
-  "资料来源": "第17批：现站merch.json配置清单；外部交叉 https://www.ubuy.pe/en/product/CCVVI60-iu-palette-4th-album-cd-photobook-with-g-dragon-oh-hyuk-sealed-k-pop （CD+34-page booklet+3 photo cards）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质",
+  "资料来源": "第17批：现站merch.json配置清单；外部交叉 https://www.ubuy.pe/en/product/CCVVI60-iu-palette-4th-album-cd-photobook-with-g-dragon-oh-hyuk-sealed-k-pop （CD+34-page booklet+3 photo cards）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
   "材质": "CD光盘、纸品（34P内页册、小卡套装3张；部分批次折叠海报）",
   "官方价格": "定价19,600韩元，Aladin折扣价16,300韩元（韩国零售存档，非官方定价确认）（约 ¥98，按2026-12-20汇率）",
-  "曲目": "共10首：이 지금、팔레트、이런 엔딩、사랑이 잘、잼잼、Black Out、마침표、밤편지、그렇게 사랑은、이름에게"
+  "曲目": "共10首：이 지금、팔레트、이런 엔딩、사랑이 잘、잼잼、Black Out、마침표、밤편지、그렇게 사랑은、이름에게",
+  "官方商品名": "Palette"
  }
 }

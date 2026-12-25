@@ -1,1 +1,76 @@
-{"id": "edam-1000000003", "title": "[2019 《Love, Poem》] 拉链连帽衫 (A - 灰色)", "year": "2019", "summary": "2019 年 《Love, Poem》 巡演系列 官方周边·拉链连帽衫（A 款灰色），材质 棉 100%。", "photos": [{"image": "assets/merch-archive/batch5/edam-1000000003-product-01.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003", "preview": "assets/previews/merch-archive/batch5/edam-1000000003-product-01.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000003-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003", "preview": "assets/previews/merch-archive/batch5/edam-1000000003-product-02.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000003-detail-01.jpg", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003"}, {"image": "assets/merch-archive/batch5/edam-1000000003-detail-02.jpg", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003", "preview": "assets/previews/merch-archive/batch5/edam-1000000003-detail-02.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000003-large-01.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003", "preview": "assets/previews/merch-archive/batch5/edam-1000000003-large-01.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000003-large-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003", "preview": "assets/previews/merch-archive/batch5/edam-1000000003-large-02.webp"}, {"image": "assets/merch-archive/batch14/edam-1000000003-real1.webp", "caption": "卖家实拍：Love,poem 拉链连帽衫 灰色（非官方图）", "type": "实物图", "source": "https://www.ruten.com.tw/search/%E5%91%A8%E9%82%8A/?cateid=00040016"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000003"}], "series": "《Love, Poem》", "officialGoodsNo": "1000000003", "details": {"官方商品名": "[2019 《Love, Poem》] 拉链连帽衫 (A - 灰色)", "配置清单": "1) M : 衣长 69cm, 肩宽 52cm, 胸宽 56cm, 下摆 53cm, 袖长 64cm", "材质": "棉 100%", "官方价格": "55,000韩元", "制造商": "EDAM 公司", "产地": "韩国", "销售渠道": "EDAM官方商店 made EDAM", "发售日期": "2019-11-02起巡演现场发售（首场光州；made EDAM线上上架日未核实）", "资料来源": "第17批：巡演首场2019-11-02光州现场MD发售（NamuWiki演唱会页记首场备货售罄 https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EC%BD%98%EC%84%9C%ED%8A%B8?from=%EB%9AD%90%EA%B0%80%EC%82%B4%EC%AA%84 ；MD价格表见 https://en.namu.wiki/w/Love%2C%20Poem ）；未找到EDAM公告原文确认开售日，此为巡演首场现场发售口径，非公告日期；made EDAM官方商品页规格栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003", "规格": "款 1) A - 灰色 尺寸 1) M : 衣长 69cm, 肩宽 52cm, 胸宽 56cm, 下摆 53cm, 袖长 64cm 2) L : 衣长 72cm, 肩宽 54cm, 胸宽 58cm, 下摆 55cm, 袖长 66cm​ *参考 : 사이즈는 측정 방법/위치에 따라 1~3cm 오차가 발생할 수 있습니다. *Note: Depending on the size measurement method difference, it may cause 1 to 3 cm error. *注意：依照尺寸测量方式/位置不同，而产生1~3公分的误差等。"}, "cardImage": "assets/merch-archive/edam-1000000003-cover.webp"}
+{
+ "id": "edam-1000000003",
+ "title": "[2019 《Love, Poem》] 拉链连帽衫 (A - 灰色)",
+ "year": "2019",
+ "summary": "2019 年 《Love, Poem》 巡演系列 官方周边·拉链连帽衫（A 款灰色），材质 棉 100%。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000003-product-01.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000003-product-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000003-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000003-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000003-detail-01.jpg",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000003-detail-02.jpg",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000003-detail-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000003-large-01.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000003-large-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000003-large-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000003-large-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch14/edam-1000000003-real1.webp",
+   "caption": "卖家实拍：Love,poem 拉链连帽衫 灰色（非官方图）",
+   "type": "实物图",
+   "source": "https://www.ruten.com.tw/search/%E5%91%A8%E9%82%8A/?cateid=00040016"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000003"
+  }
+ ],
+ "series": "《Love, Poem》",
+ "officialGoodsNo": "1000000003",
+ "details": {
+  "官方商品名": "[2019 《Love, Poem》] 拉链连帽衫 (A - 灰色)",
+  "配置清单": "1) M : 衣长 69cm, 肩宽 52cm, 胸宽 56cm, 下摆 53cm, 袖长 64cm",
+  "材质": "棉 100%",
+  "官方价格": "55,000韩元（约 ¥275，按2026-12-20汇率）",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "发售日期": "2019-11-02起巡演现场发售（首场光州；made EDAM线上上架日未核实）",
+  "资料来源": "第17批：巡演首场2019-11-02光州现场MD发售（NamuWiki演唱会页记首场备货售罄 https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EC%BD%98%EC%84%9C%ED%8A%B8?from=%EB%9AD%90%EA%B0%80%EC%82%B4%EC%AA%84 ；MD价格表见 https://en.namu.wiki/w/Love%2C%20Poem ）；未找到EDAM公告原文确认开售日，此为巡演首场现场发售口径，非公告日期；made EDAM官方商品页规格栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
+  "规格": "款 1) A - 灰色 尺寸 1) M : 衣长 69cm, 肩宽 52cm, 胸宽 56cm, 下摆 53cm, 袖长 64cm 2) L : 衣长 72cm, 肩宽 54cm, 胸宽 58cm, 下摆 55cm, 袖长 66cm​ *参考 : 사이즈는 측정 방법/위치에 따라 1~3cm 오차가 발생할 수 있습니다. *Note: Depending on the size measurement method difference, it may cause 1 to 3 cm error. *注意：依照尺寸测量方式/位置不同，而产生1~3公分的误差等。"
+ },
+ "cardImage": "assets/merch-archive/edam-1000000003-cover.webp"
+}

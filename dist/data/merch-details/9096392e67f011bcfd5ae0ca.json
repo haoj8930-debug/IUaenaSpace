@@ -1,1 +1,72 @@
-{"id": "sg-2017", "title": "2017 IU 台历", "year": "2017", "summary": "2017 年官方台历套装，含 24 页桌历、日记、卡型迷你日历与 特典 照片卡。", "photos": [{"image": "assets/merch-archive/batch6/sg-2017-detail-01-official-layout.jpg", "caption": "2017官方配置展示图（Apple Music商品页）", "type": "官方概念与详情", "source": "https://applemusic.img47.makeshop.info/shop/data/editor/6a78a5e260de9366.jpg", "preview": "assets/previews/merch-archive/batch6/sg-2017-detail-01-official-layout.webp"}, {"image": "assets/merch-archive/batch6/sg-2017-physical-01-contents.webp", "caption": "2017台历套装内容物实拍（粉丝实拍）", "type": "实物图", "source": "https://cf.shopee.tw/file/tw-11134207-7qukz-lhmw5117vte86a", "preview": "assets/previews/merch-archive/batch6/sg-2017-physical-01-contents.webp"}, {"image": "assets/merch-archive/batch5/sg-2017-cover-applemusic.jpg", "caption": "官方封面图", "type": "官方配置图", "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31112", "preview": "assets/previews/merch-archive/batch5/sg-2017-cover-applemusic.webp"}, {"image": "./assets/merch/BV1nimDYMEie.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV1nimDYMEie?spm_id_from=333.1387.collection.video_card.click"}, {"image": "assets/photocards/previews/cmtph8lz7004jgm0a0azvrqwi-front.webp", "caption": "2017 年历套装", "type": "同款附卡预览", "source": "https://biasroom.com/photocards/cmtph8lz7004jgm0a0azvrqwi"}, {"image": "assets/photocards/previews/cmtph32cv008hgm0alcje8llw-front.webp", "caption": "2017 年历套装", "type": "同款附卡预览", "source": "https://biasroom.com/photocards/cmtph32cv008hgm0alcje8llw"}, {"image": "assets/photocards/previews/cmtpgzouw010dgm0awxlckhv3-front.webp", "caption": "2017 年历套装", "type": "同款附卡预览", "source": "https://biasroom.com/photocards/cmtpgzouw010dgm0awxlckhv3"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV1nimDYMEie?spm_id_from=333.1387.collection.video_card.click"}], "cardImage": "assets/merch-archive/batch5/sg-2017-cover-applemusic.jpg", "details": {"配置清单": "桌历24P+日记+卡型迷你日历4个+特典照片卡4个", "规格": "桌历21×27cm/24P；日记16.5×19.5cm/176P（含照片24P）；卡型迷你日历15.5×18.5cm×4", "发售日期": "2016-12-27", "官方价格": "消费者价格43,000韩元（Apple Music售价34,900韩元）", "销售渠道": "Apple Music等零售", "条码": "8804775076374", "产品代码": "L100005283", "材质": "印刷品（桌历/日记/卡型迷你日历/照片卡）", "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断"}}
+{
+ "id": "sg-2017",
+ "title": "2017 IU 台历",
+ "year": "2017",
+ "summary": "2017 年官方台历套装，含 24 页桌历、日记、卡型迷你日历与 特典 照片卡。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/sg-2017-detail-01-official-layout.jpg",
+   "caption": "2017官方配置展示图（Apple Music商品页）",
+   "type": "官方概念与详情",
+   "source": "https://applemusic.img47.makeshop.info/shop/data/editor/6a78a5e260de9366.jpg",
+   "preview": "assets/previews/merch-archive/batch6/sg-2017-detail-01-official-layout.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/sg-2017-physical-01-contents.webp",
+   "caption": "2017台历套装内容物实拍（粉丝实拍）",
+   "type": "实物图",
+   "source": "https://cf.shopee.tw/file/tw-11134207-7qukz-lhmw5117vte86a",
+   "preview": "assets/previews/merch-archive/batch6/sg-2017-physical-01-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/sg-2017-cover-applemusic.jpg",
+   "caption": "官方封面图",
+   "type": "官方配置图",
+   "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31112",
+   "preview": "assets/previews/merch-archive/batch5/sg-2017-cover-applemusic.webp"
+  },
+  {
+   "image": "./assets/merch/BV1nimDYMEie.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1nimDYMEie?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/photocards/previews/cmtph8lz7004jgm0a0azvrqwi-front.webp",
+   "caption": "2017 年历套装",
+   "type": "同款附卡预览",
+   "source": "https://biasroom.com/photocards/cmtph8lz7004jgm0a0azvrqwi"
+  },
+  {
+   "image": "assets/photocards/previews/cmtph32cv008hgm0alcje8llw-front.webp",
+   "caption": "2017 年历套装",
+   "type": "同款附卡预览",
+   "source": "https://biasroom.com/photocards/cmtph32cv008hgm0alcje8llw"
+  },
+  {
+   "image": "assets/photocards/previews/cmtpgzouw010dgm0awxlckhv3-front.webp",
+   "caption": "2017 年历套装",
+   "type": "同款附卡预览",
+   "source": "https://biasroom.com/photocards/cmtpgzouw010dgm0awxlckhv3"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1nimDYMEie?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/merch-archive/batch5/sg-2017-cover-applemusic.jpg",
+ "details": {
+  "配置清单": "桌历24P+日记+卡型迷你日历4个+特典照片卡4个",
+  "规格": "桌历21×27cm/24P；日记16.5×19.5cm/176P（含照片24P）；卡型迷你日历15.5×18.5cm×4",
+  "发售日期": "2016-12-27",
+  "官方价格": "消费者价格43,000韩元（Apple Music售价34,900韩元）（消费者价格约 ¥215，按2026-12-20汇率）",
+  "销售渠道": "Apple Music等零售",
+  "条码": "8804775076374",
+  "产品代码": "L100005283",
+  "材质": "印刷品（桌历/日记/卡型迷你日历/照片卡）",
+  "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://globalbunjang.com/product/290981189（二手标题佐证）",
+  "官方商品名": "IU 2017 Season's Greetings"
+ }
+}

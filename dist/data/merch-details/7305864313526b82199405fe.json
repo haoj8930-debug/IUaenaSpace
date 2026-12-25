@@ -1,1 +1,83 @@
-{"id": "edam-1000001429", "title": "[《The Present》 I] 冰箱贴套装", "year": "2020", "summary": "2020 年 《The Present》 I 系列 官方周边·磁贴套装，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000001429-main.png", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429", "preview": "assets/previews/merch-archive/edam-1000001429-main.webp"}, {"image": "assets/merch-archive/edam-1000001429-3d6e4bc5d.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"}, {"image": "assets/merch-archive/edam-1000001429-ddfed6788.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"}, {"image": "assets/merch-archive/batch7/edam-1000001429-product-02.png", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001429", "preview": "assets/previews/merch-archive/batch7/edam-1000001429-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001429-product-02.png", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001429", "preview": "assets/previews/merch-archive/batch7/edam-1000001429-product-02.webp"}, {"image": "assets/merch-archive/batch15/edam-1000001429-real1.webp", "caption": "卖家实拍 · 来源闪电市场（非官方图）", "type": "实物图", "source": "https://globalbunjang.com/product/399835655", "preview": "assets/previews/merch-archive/batch15/edam-1000001429-real1.webp"}, {"image": "assets/merch-archive/batch15/edam-1000001429-real2.webp", "caption": "卖家实拍 · 来源闪电市场（非官方图）", "type": "实物图", "source": "https://globalbunjang.com/product/399835655"}, {"image": "assets/merch-archive/batch15/edam-1000001429-real3.webp", "caption": "卖家实拍 · 来源闪电市场（非官方图）", "type": "实物图", "source": "https://globalbunjang.com/product/438842439", "preview": "assets/previews/merch-archive/batch15/edam-1000001429-real3.webp"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"}], "series": "《The Present》 I / II", "officialGoodsNo": "1000001429", "details": {"官方商品名": "[《The Present》 I] 冰箱贴套装", "官方价格": "13,000韩元", "发售日期": "2020-12-01", "制造商": "EDAM 公司", "产地": "韩国", "重量": "30g", "销售渠道": "EDAM官方商店 made EDAM", "配置清单": "1套3个磁贴", "材质": "PVC、磁铁（pvc, magnet，包装背面标注）", "规格": "35×50mm（展开72×50mm）"}, "cardImage": "assets/merch-archive/edam-1000001429-cover.webp"}
+{
+ "id": "edam-1000001429",
+ "title": "[《The Present》 I] 冰箱贴套装",
+ "year": "2020",
+ "summary": "2020 年 《The Present》 I 系列 官方周边·磁贴套装，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001429-main.png",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429",
+   "preview": "assets/previews/merch-archive/edam-1000001429-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001429-3d6e4bc5d.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001429-ddfed6788.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001429-product-02.png",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001429",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001429-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001429-product-02.png",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001429",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001429-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch15/edam-1000001429-real1.webp",
+   "caption": "卖家实拍 · 来源闪电市场（非官方图）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/399835655",
+   "preview": "assets/previews/merch-archive/batch15/edam-1000001429-real1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch15/edam-1000001429-real2.webp",
+   "caption": "卖家实拍 · 来源闪电市场（非官方图）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/399835655"
+  },
+  {
+   "image": "assets/merch-archive/batch15/edam-1000001429-real3.webp",
+   "caption": "卖家实拍 · 来源闪电市场（非官方图）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/438842439",
+   "preview": "assets/previews/merch-archive/batch15/edam-1000001429-real3.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"
+  }
+ ],
+ "series": "《The Present》 I / II",
+ "officialGoodsNo": "1000001429",
+ "details": {
+  "官方商品名": "[《The Present》 I] 冰箱贴套装",
+  "官方价格": "13,000韩元（约 ¥65，按2026-12-20汇率）",
+  "发售日期": "2020-12-01",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "30g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "配置清单": "1套3个磁贴",
+  "材质": "PVC、磁铁（pvc, magnet，包装背面标注）",
+  "规格": "35×50mm（展开72×50mm）",
+  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001429"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001429-cover.webp"
+}

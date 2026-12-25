@@ -1,1 +1,68 @@
-{"id": "the-winning-shirt", "title": "《THE WINNING》 · 官方衬衫", "year": "2024", "summary": "2024 年 《THE WINNING》 安可官方 周边 宽松格纹衬衫（宽松格纹衬衫）。", "photos": [{"image": "assets/merch-archive/batch6/the-winning-shirt-detail-1000002047-1.jpg", "caption": "EDAM官方配置与规格图：[《THE WINNING》] 宽松格纹衬衫（1）", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047", "preview": "assets/previews/merch-archive/batch6/the-winning-shirt-detail-1000002047-1.webp"}, {"image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047", "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.webp"}, {"image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-2.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047", "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-2.webp"}, {"image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-3.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047", "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-3.webp"}, {"image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-4.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047", "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-4.webp"}, {"image": "./assets/merch/BV1srfbYyEWe.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV1srfbYyEWe?spm_id_from=333.1387.collection.video_card.click"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV1srfbYyEWe?spm_id_from=333.1387.collection.video_card.click"}], "details": {"官方价格": "60,000韩元", "发售日期": "2024-09-24", "制造商": "EDAM 公司", "产地": "中国", "重量": "550g", "销售渠道": "made EDAM 官方商店", "配置清单": "[《THE WINNING》] 宽松格纹衬衫", "规格": "制造商EDAM 公司，产地中国，重量550g", "材质": "棉 100%（棉100%）"}, "cardImage": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.jpg"}
+{
+ "id": "the-winning-shirt",
+ "title": "《THE WINNING》 · 官方衬衫",
+ "year": "2024",
+ "summary": "2024 年 《THE WINNING》 安可官方 周边 宽松格纹衬衫（宽松格纹衬衫）。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/the-winning-shirt-detail-1000002047-1.jpg",
+   "caption": "EDAM官方配置与规格图：[《THE WINNING》] 宽松格纹衬衫（1）",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047",
+   "preview": "assets/previews/merch-archive/batch6/the-winning-shirt-detail-1000002047-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047",
+   "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-2.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047",
+   "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-2.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-3.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047",
+   "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-3.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-4.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002047",
+   "preview": "assets/previews/merch-archive/batch5/the-winning-shirt-edam-1000002047-4.webp"
+  },
+  {
+   "image": "./assets/merch/BV1srfbYyEWe.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1srfbYyEWe?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1srfbYyEWe?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "details": {
+  "官方价格": "60,000韩元（约 ¥300，按2026-12-20汇率）",
+  "发售日期": "2024-09-24",
+  "制造商": "EDAM 公司",
+  "产地": "中国",
+  "重量": "550g",
+  "销售渠道": "made EDAM 官方商店",
+  "配置清单": "[《THE WINNING》] 宽松格纹衬衫",
+  "规格": "制造商EDAM 公司，产地中国，重量550g",
+  "材质": "棉 100%（棉100%）",
+  "资料来源": "观看开箱 https://www.bilibili.com/video/BV1srfbYyEWe?spm_id_from=333.1387.collection.video_card.click"
+ },
+ "cardImage": "assets/merch-archive/batch5/the-winning-shirt-edam-1000002047-1.jpg"
+}

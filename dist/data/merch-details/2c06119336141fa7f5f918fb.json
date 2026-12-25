@@ -68,8 +68,9 @@
   "销售渠道": "阿拉丁等零售",
   "产品代码": "L100005125",
   "材质": "印刷品（桌历/日记/照片明信片）",
-  "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=310207186；batch103复核阿拉丁页：2015-12-22、定价32,100韩元/新品价26,700韩元，构成含外盒",
+  "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=310207186；batch103复核阿拉丁页：2015-12-22、定价32,100韩元/新品价26,700韩元，构成含外盒；官方商品名来源 https://globalbunjang.com/product/416395971（二手标题佐证）",
   "发售日期": "2015-12-22（阿拉丁商品页标注，Kakao Entertainment发行）",
-  "发行厂牌": "Kakao Entertainment"
+  "发行厂牌": "Kakao Entertainment",
+  "官方商品名": "IU 2016 Season's Greetings"
  }
 }

@@ -1,1 +1,76 @@
-{"id": "soundwave-ring", "title": "官方音波戒指", "year": "2023", "summary": "2023 年 IU×UAENA 官方音波戒指，925 银材质，共 8 个尺码。", "photos": [{"image": "assets/merch-archive/batch6/soundwave-ring-detail-01.jpg", "caption": "官方音波戒指（925银）官方配置详情长图", "type": "官方概念与详情", "source": "https://madeedtr4721.cdn-nhncommerce.com/data/editor/goods/230321/410ae9301189d30d9a06944469e62db8_173059.jpg", "preview": "assets/previews/merch-archive/batch6/soundwave-ring-detail-01.webp"}, {"image": "assets/merch-archive/batch6/soundwave-ring-large-01.jpg", "caption": "官方音波戒指官方商品大图", "type": "官方概念与详情", "source": "https://godomall-storage.cdn-nhncommerce.com/d144ec13a3eac80beb4fbaaf96a72018/goods/1000001939/image/magnify/1000001939_magnify_03.jpg", "preview": "assets/previews/merch-archive/batch6/soundwave-ring-large-01.webp"}, {"image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-1.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939", "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-1.webp"}, {"image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-2.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939", "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-2.webp"}, {"image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-3.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939", "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-3.webp"}, {"image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-4.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939", "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-4.webp"}, {"image": "./assets/merch/BV1xh4y1x7Zy.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV1xh4y1x7Zy?spm_id_from=333.1387.collection.video_card.click"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV1xh4y1x7Zy?spm_id_from=333.1387.collection.video_card.click"}], "details": {"官方价格": "45,000韩元", "发售日期": "2023-05-15", "制造商": "EDAM 公司", "产地": "韩国", "重量": "120g", "销售渠道": "made EDAM 官方商店", "官方商品名": "官方音波戒指", "配置清单": "材质SILVER 925/纸/聚酯纤维，120g；尺码7호(50mm)~21호(64mm)共8档", "材质": "SILVER 925（925银，戒指内侧刻SV925）", "规格": "戒号/内径：7号15.10mm、9号15.60mm、11号16.30mm、13号17.00mm、15号17.70mm、17号18.30mm、19号18.90mm、21号19.70mm；赠迷你明信片1种、小卡5张"}, "cardImage": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-1.jpg"}
+{
+ "id": "soundwave-ring",
+ "title": "官方音波戒指",
+ "year": "2023",
+ "summary": "2023 年 IU×UAENA 官方音波戒指，925 银材质，共 8 个尺码。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/soundwave-ring-detail-01.jpg",
+   "caption": "官方音波戒指（925银）官方配置详情长图",
+   "type": "官方概念与详情",
+   "source": "https://madeedtr4721.cdn-nhncommerce.com/data/editor/goods/230321/410ae9301189d30d9a06944469e62db8_173059.jpg",
+   "preview": "assets/previews/merch-archive/batch6/soundwave-ring-detail-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/soundwave-ring-large-01.jpg",
+   "caption": "官方音波戒指官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://godomall-storage.cdn-nhncommerce.com/d144ec13a3eac80beb4fbaaf96a72018/goods/1000001939/image/magnify/1000001939_magnify_03.jpg",
+   "preview": "assets/previews/merch-archive/batch6/soundwave-ring-large-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-1.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939",
+   "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-1.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-2.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939",
+   "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-2.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-3.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939",
+   "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-3.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-4.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001939",
+   "preview": "assets/previews/merch-archive/batch5/soundwave-ring-edam-1000001939-4.webp"
+  },
+  {
+   "image": "./assets/merch/BV1xh4y1x7Zy.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV1xh4y1x7Zy?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV1xh4y1x7Zy?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "details": {
+  "官方价格": "45,000韩元（约 ¥225，按2026-12-20汇率）",
+  "发售日期": "2023-05-15",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "120g",
+  "销售渠道": "made EDAM 官方商店",
+  "官方商品名": "官方音波戒指",
+  "配置清单": "材质SILVER 925/纸/聚酯纤维，120g；尺码7호(50mm)~21호(64mm)共8档",
+  "材质": "SILVER 925（925银，戒指内侧刻SV925）",
+  "规格": "戒号/内径：7号15.10mm、9号15.60mm、11号16.30mm、13号17.00mm、15号17.70mm、17号18.30mm、19号18.90mm、21号19.70mm；赠迷你明信片1种、小卡5张",
+  "资料来源": "观看开箱 https://www.bilibili.com/video/BV1xh4y1x7Zy?spm_id_from=333.1387.collection.video_card.click"
+ },
+ "cardImage": "assets/merch-archive/batch5/soundwave-ring-edam-1000001939-1.jpg"
+}

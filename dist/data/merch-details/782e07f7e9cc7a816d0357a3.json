@@ -1,1 +1,95 @@
-{"id": "edam-1000002148", "title": "开合式钥匙扣", "year": "2025", "summary": "2025 年 《Found at Eight》快闪店 系列 官方周边·开合式钥匙扣，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000002148-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"}, {"image": "assets/merch-archive/edam-1000002148-6e5dfe173.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"}, {"image": "assets/merch-archive/edam-1000002148-ed33861b1.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"}, {"image": "assets/merch-archive/batch7/edam-1000002148-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148", "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002148-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148", "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002148-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148", "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002148-product-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148", "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-03.webp"}, {"image": "assets/merch-archive/batch9/found-at-eight-md-list-3.webp", "caption": "EDAM官方公告：2025 IU 快闪 商店 [《Found at Eight》快闪店] MD线上一般销售（2025-10-01 17:00 KST起）周边 清单图", "type": "购买方式图", "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=128"}, {"image": "assets/merch-archive/batch16/edam-1000002148-real1.webp", "caption": "粉丝现场实拍 · 来源Naver博客（非官方图）", "type": "实物图", "source": "https://m.blog.naver.com/hypoxis826/224015706633"}, {"image": "assets/merch-archive/batch16/edam-1000002148-real2.webp", "caption": "粉丝现场实拍 · 来源Naver博客（非官方图）", "type": "实物图", "source": "https://m.blog.naver.com/tnals5730/224005586816"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"}], "series": "《Found at Eight》快闪店", "officialGoodsNo": "1000002148", "details": {"官方商品名": "开合式钥匙扣", "官方价格": "17,000韩元", "发售日期": "2025-10-13", "制造商": "EDAM 公司", "产地": "中国", "重量": "200g", "销售渠道": "EDAM官方商店 made EDAM", "购买方式": "2025-09-10至09-21首尔The 现代百货 首尔 5F Epic 首尔快闪现场（部分于《Bye, Summer》现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）", "材质": "亚克力, 金属, 冰箱贴（亚克力、金属、磁铁）", "配置清单": "单件", "规格": "80×73mm"}, "cardImage": "assets/merch-archive/edam-1000002148-cover.webp"}
+{
+ "id": "edam-1000002148",
+ "title": "开合式钥匙扣",
+ "year": "2025",
+ "summary": "2025 年 《Found at Eight》快闪店 系列 官方周边·开合式钥匙扣，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000002148-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002148-6e5dfe173.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002148-ed33861b1.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002148-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002148-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002148-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002148-product-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002148",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002148-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/found-at-eight-md-list-3.webp",
+   "caption": "EDAM官方公告：2025 IU 快闪 商店 [《Found at Eight》快闪店] MD线上一般销售（2025-10-01 17:00 KST起）周边 清单图",
+   "type": "购买方式图",
+   "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=128"
+  },
+  {
+   "image": "assets/merch-archive/batch16/edam-1000002148-real1.webp",
+   "caption": "粉丝现场实拍 · 来源Naver博客（非官方图）",
+   "type": "实物图",
+   "source": "https://m.blog.naver.com/hypoxis826/224015706633"
+  },
+  {
+   "image": "assets/merch-archive/batch16/edam-1000002148-real2.webp",
+   "caption": "粉丝现场实拍 · 来源Naver博客（非官方图）",
+   "type": "实物图",
+   "source": "https://m.blog.naver.com/tnals5730/224005586816"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"
+  }
+ ],
+ "series": "《Found at Eight》快闪店",
+ "officialGoodsNo": "1000002148",
+ "details": {
+  "官方商品名": "开合式钥匙扣",
+  "官方价格": "17,000韩元（约 ¥85，按2026-12-20汇率）",
+  "发售日期": "2025-10-13",
+  "制造商": "EDAM 公司",
+  "产地": "中国",
+  "重量": "200g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "购买方式": "2025-09-10至09-21首尔The 现代百货 首尔 5F Epic 首尔快闪现场（部分于《Bye, Summer》现场售）；2025-10-01 17:00 KST起made EDAM线上一般销售，2025-10-13起顺序发货（EDAM官方公告sno=128）",
+  "材质": "亚克力, 金属, 冰箱贴（亚克力、金属、磁铁）",
+  "配置清单": "单件",
+  "规格": "80×73mm",
+  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002148"
+ },
+ "cardImage": "assets/merch-archive/edam-1000002148-cover.webp"
+}

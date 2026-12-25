@@ -1,1 +1,67 @@
-{"id": "edam-1000000028", "title": "[蓝光] 2019 IU 巡回演唱会 [《Love, Poem》] in 首尔 蓝光", "year": "2020", "summary": "2019 年 《Love, Poem》 首尔演唱会 蓝光 版，2 碟约 172 分钟，附 100 页写真集与迷你海报等。", "photos": [{"image": "assets/merch-archive/edam-1000000028-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028", "preview": "assets/previews/merch-archive/edam-1000000028-main.webp"}, {"image": "assets/merch-archive/edam-1000000028-d0ae7b8e9.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028"}, {"image": "assets/merch-archive/edam-1000000028-468f0d7ca.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028"}, {"image": "assets/merch-archive/batch9/edam-1000000028-physical-01.webp", "caption": "2019 《Love, Poem》首尔演唱会蓝光展开实拍（卖家实拍）", "type": "实物图", "source": "http://bingobb.com/pickup/L799303", "preview": "assets/previews/merch-archive/batch9/edam-1000000028-physical-01.webp"}, {"image": "assets/merch-archive/batch9/edam-1000000028-physical-02.webp", "caption": "2019 《Love, Poem》首尔演唱会蓝光外盒实拍（卖家实拍）", "type": "实物图", "source": "https://web.joongna.com/product/129177938"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028"}], "series": "演唱会影像版本", "officialGoodsNo": "1000000028", "cardImage": "assets/merch-archive/edam-1000000028-cover.webp", "details": {"官方商品名": "[蓝光] 2019 IU 巡回演唱会 [《Love, Poem》] in 首尔 蓝光", "官方价格": "58,700韩元", "发售日期": "2020-10-28", "制造商": "EDAM 公司", "产地": "韩国", "重量": "950g", "销售渠道": "made EDAM 官方商店", "配置清单": "外盒 184x260 mm；2光盘 (About 172分钟)；写真集 178x254 mm / P100；迷你 海报 178x254 mm / 3个；纸 相框 + 明信片 145x195mm +100x150mm / 5个；FOLD 海报 356x508 mm", "时长": "about 172 分钟", "字幕": "韩国N, ENGLISH, JAPANESE, CHINESE (Simplified Chinese/Traditional Chinese (Mandarin))", "音频": "DOLBY DIGITAL 5.1 / 2.0", "区码": "ALL", "销售期": "2020-07-29至2020-08-12（预售）", "资料来源": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000028（EDAM官方商店，2026-12-18核对）；made EDAM官方商品页 goodsNo=1000000028（现站2026-12-18核对）", "规格": "外盒 184×260mm；2光盘约172分钟；写真集 178×254mm/P100；迷你 海报 178×254mm/3个；纸 相框 145×195mm+明信片 100×150mm/5个；FOLD 海报 356×508mm", "材质": "蓝光光盘、纸品（100P写真集、迷你海报、纸 相框纸相框与明信片、折叠海报）"}}
+{
+ "id": "edam-1000000028",
+ "title": "[蓝光] 2019 IU 巡回演唱会 [《Love, Poem》] in 首尔 蓝光",
+ "year": "2020",
+ "summary": "2019 年 《Love, Poem》 首尔演唱会 蓝光 版，2 碟约 172 分钟，附 100 页写真集与迷你海报等。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000000028-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028",
+   "preview": "assets/previews/merch-archive/edam-1000000028-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000000028-d0ae7b8e9.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000000028-468f0d7ca.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028"
+  },
+  {
+   "image": "assets/merch-archive/batch9/edam-1000000028-physical-01.webp",
+   "caption": "2019 《Love, Poem》首尔演唱会蓝光展开实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "http://bingobb.com/pickup/L799303",
+   "preview": "assets/previews/merch-archive/batch9/edam-1000000028-physical-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/edam-1000000028-physical-02.webp",
+   "caption": "2019 《Love, Poem》首尔演唱会蓝光外盒实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://web.joongna.com/product/129177938"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000028"
+  }
+ ],
+ "series": "演唱会影像版本",
+ "officialGoodsNo": "1000000028",
+ "cardImage": "assets/merch-archive/edam-1000000028-cover.webp",
+ "details": {
+  "官方商品名": "[蓝光] 2019 IU 巡回演唱会 [《Love, Poem》] in 首尔 蓝光",
+  "官方价格": "58,700韩元（约 ¥294，按2026-12-20汇率）",
+  "发售日期": "2020-10-28",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "950g",
+  "销售渠道": "made EDAM 官方商店",
+  "配置清单": "外盒 184x260 mm；2光盘 (About 172分钟)；写真集 178x254 mm / P100；迷你 海报 178x254 mm / 3个；纸 相框 + 明信片 145x195mm +100x150mm / 5个；FOLD 海报 356x508 mm",
+  "时长": "about 172 分钟",
+  "字幕": "韩国N, ENGLISH, JAPANESE, CHINESE (Simplified Chinese/Traditional Chinese (Mandarin))",
+  "音频": "DOLBY DIGITAL 5.1 / 2.0",
+  "区码": "ALL",
+  "销售期": "2020-07-29至2020-08-12（预售）",
+  "资料来源": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000028（EDAM官方商店，2026-12-18核对）；made EDAM官方商品页 goodsNo=1000000028（现站2026-12-18核对）",
+  "规格": "外盒 184×260mm；2光盘约172分钟；写真集 178×254mm/P100；迷你 海报 178×254mm/3个；纸 相框 145×195mm+明信片 100×150mm/5个；FOLD 海报 356×508mm",
+  "材质": "蓝光光盘、纸品（100P写真集、迷你海报、纸 相框纸相框与明信片、折叠海报）"
+ }
+}

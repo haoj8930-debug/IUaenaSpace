@@ -1,1 +1,109 @@
-{"id": "edam-1000002046", "title": "卡套套装", "year": "2024", "summary": "2024 年 官方周边·卡套套装，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000002046-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046", "preview": "assets/previews/merch-archive/edam-1000002046-main.webp"}, {"image": "assets/merch-archive/edam-1000002046-0b2a0e399.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"}, {"image": "assets/merch-archive/edam-1000002046-cf5baa817.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"}, {"image": "assets/merch-archive/batch7/edam-1000002046-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046"}, {"image": "assets/merch-archive/batch7/edam-1000002046-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046", "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002046-product-04.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046", "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-04.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002046-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046"}, {"image": "assets/merch-archive/batch7/edam-1000002046-product-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046", "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000002046-product-04.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046", "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-04.webp"}, {"image": "assets/merch-archive/batch9/edam-1000002046-physical-01.webp", "caption": "[《THE WINNING》]卡套套装包装实拍（卖家实拍）", "type": "实物图", "source": "https://globalbunjang.com/product/309987731"}, {"image": "assets/merch-archive/batch9/edam-1000002046-physical-02.webp", "caption": "[《THE WINNING》]卡套套装未拆包装实拍（卖家实拍）", "type": "实物图", "source": "https://globalbunjang.com:443/product/331797598"}, {"image": "assets/merch-archive/batch9/the-winning-md-list-3.webp", "caption": "EDAM官方公告：2024 《HEREH》安可《THE WINNING》 官方 MD事前预约销售（2024-08-16至09-01）周边 清单图", "type": "购买方式图", "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=105", "preview": "assets/previews/merch-archive/batch9/the-winning-md-list-3.webp"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"}], "series": "《THE WINNING》 · 首尔安可", "officialGoodsNo": "1000002046", "details": {"官方商品名": "卡套套装", "官方价格": "15,000韩元", "发售日期": "2024-09-24", "制造商": "EDAM 公司", "产地": "韩国, 中国", "重量": "100g", "销售渠道": "EDAM官方商店 made EDAM", "购买方式": "2024-08-16 10:00至09-01 23:59 韩国时间 made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）", "配置清单": "ID卡套+小卡卡套+小卡1张+证件照1张", "材质": "亚克力, PVC, 纸（亚克力、PVC、纸）", "规格": "ID卡套82×77mm、小卡卡套125×95mm"}, "cardImage": "assets/merch-archive/edam-1000002046-cover.webp"}
+{
+ "id": "edam-1000002046",
+ "title": "卡套套装",
+ "year": "2024",
+ "summary": "2024 年 官方周边·卡套套装，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000002046-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046",
+   "preview": "assets/previews/merch-archive/edam-1000002046-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002046-0b2a0e399.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000002046-cf5baa817.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002046-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002046-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002046-product-04.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002046-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002046-product-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000002046-product-04.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000002046",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000002046-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch9/edam-1000002046-physical-01.webp",
+   "caption": "[《THE WINNING》]卡套套装包装实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/309987731"
+  },
+  {
+   "image": "assets/merch-archive/batch9/edam-1000002046-physical-02.webp",
+   "caption": "[《THE WINNING》]卡套套装未拆包装实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com:443/product/331797598"
+  },
+  {
+   "image": "assets/merch-archive/batch9/the-winning-md-list-3.webp",
+   "caption": "EDAM官方公告：2024 《HEREH》安可《THE WINNING》 官方 MD事前预约销售（2024-08-16至09-01）周边 清单图",
+   "type": "购买方式图",
+   "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=105",
+   "preview": "assets/previews/merch-archive/batch9/the-winning-md-list-3.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"
+  }
+ ],
+ "series": "《THE WINNING》 · 首尔安可",
+ "officialGoodsNo": "1000002046",
+ "details": {
+  "官方商品名": "卡套套装",
+  "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
+  "发售日期": "2024-09-24",
+  "制造商": "EDAM 公司",
+  "产地": "韩国, 中国",
+  "重量": "100g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "购买方式": "2024-08-16 10:00至09-01 23:59 韩国时间 made EDAM事前预约销售，2024-09-24起顺序配送；每ID每品累计限5个（EDAM官方公告sno=105）",
+  "配置清单": "ID卡套+小卡卡套+小卡1张+证件照1张",
+  "材质": "亚克力, PVC, 纸（亚克力、PVC、纸）",
+  "规格": "ID卡套82×77mm、小卡卡套125×95mm",
+  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002046"
+ },
+ "cardImage": "assets/merch-archive/edam-1000002046-cover.webp"
+}

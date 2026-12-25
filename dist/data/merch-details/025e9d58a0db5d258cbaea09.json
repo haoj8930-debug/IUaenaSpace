@@ -1,1 +1,96 @@
-{"id": "edam-1000000016", "title": "[2020年4月] 笔记本套装", "year": "2020", "summary": "2020 年 2020年4月 系列 官方周边·笔记本套装，210 x 297 x 5 mm ( x 3 Notebooks)。", "photos": [{"image": "assets/merch-archive/batch5/edam-1000000016-product-01.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-product-01.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000016-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016"}, {"image": "assets/merch-archive/batch5/edam-1000000016-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-product-03.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000016-product-04.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-product-04.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000016-detail-01.jpg", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-detail-01.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000016-large-01.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-large-01.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000016-large-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016"}, {"image": "assets/merch-archive/batch5/edam-1000000016-large-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-large-03.webp"}, {"image": "assets/merch-archive/batch5/edam-1000000016-large-04.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016", "preview": "assets/previews/merch-archive/batch5/edam-1000000016-large-04.webp"}, {"image": "assets/merch-archive/batch12/edam-1000000016-physical-01.webp", "caption": "[2020年4月] 笔记本套装 笔记本封面实拍（米色款）（卖家实拍）", "type": "实物图", "source": "https://globalbunjang.com/product/308270657"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000016"}], "series": "2020年4月", "officialGoodsNo": "1000000016", "details": {"官方商品名": "[2020年4月] 笔记本套装", "配置清单": "210 x 297 x 5 mm ( x 3 Notebooks)", "官方价格": "15,000韩元", "发售日期": "2020-04-23", "制造商": "EDAM 公司", "产地": "韩国", "销售渠道": "EDAM官方商店 made EDAM", "规格": "220×310mm；1套3本（Plain/Graphpaper/Line各84p）", "材质": "纸", "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016"}, "cardImage": "assets/merch-archive/edam-1000000016-cover.webp"}
+{
+ "id": "edam-1000000016",
+ "title": "[2020年4月] 笔记本套装",
+ "year": "2020",
+ "summary": "2020 年 2020年4月 系列 官方周边·笔记本套装，210 x 297 x 5 mm ( x 3 Notebooks)。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-product-01.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-product-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-product-04.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-detail-01.jpg",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-detail-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-large-01.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-large-01.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-large-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-large-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-large-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch5/edam-1000000016-large-04.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016",
+   "preview": "assets/previews/merch-archive/batch5/edam-1000000016-large-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch12/edam-1000000016-physical-01.webp",
+   "caption": "[2020年4月] 笔记本套装 笔记本封面实拍（米色款）（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/308270657"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000000016"
+  }
+ ],
+ "series": "2020年4月",
+ "officialGoodsNo": "1000000016",
+ "details": {
+  "官方商品名": "[2020年4月] 笔记本套装",
+  "配置清单": "210 x 297 x 5 mm ( x 3 Notebooks)",
+  "官方价格": "15,000韩元（约 ¥75，按2026-12-20汇率）",
+  "发售日期": "2020-04-23",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "规格": "220×310mm；1套3本（Plain/Graphpaper/Line各84p）",
+  "材质": "纸",
+  "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000016"
+ },
+ "cardImage": "assets/merch-archive/edam-1000000016-cover.webp"
+}

@@ -1,1 +1,49 @@
-{"id": "edam-1000001504", "title": "[《The Present》 II] 抓绒外套 (藏青色)", "year": "2020", "summary": "2020 年 《The Present》 II 系列 官方周边·摇粒绒外套（海军蓝），EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000001504-main.png", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504", "preview": "assets/previews/merch-archive/edam-1000001504-main.webp"}, {"image": "assets/merch-archive/edam-1000001504-42882d4f9.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504"}, {"image": "assets/merch-archive/edam-1000001504-b965e4afd.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504"}], "series": "《The Present》 I / II", "officialGoodsNo": "1000001504", "details": {"官方商品名": "[《The Present》 II] 抓绒外套 (藏青色)", "官方价格": "67,000韩元", "发售日期": "2020-12-14", "制造商": "EDAM 公司", "产地": "中国", "重量": "800g", "销售渠道": "EDAM官方商店 made EDAM", "配置清单": "藏青色色，M/L两码（单件）", "规格": "M/L（详细尺寸见商品必填信息，长图未标注具体数值）", "材质": "聚酯纤维", "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001504"}, "cardImage": "assets/merch-archive/edam-1000001504-cover.webp"}
+{
+ "id": "edam-1000001504",
+ "title": "[《The Present》 II] 抓绒外套 (藏青色)",
+ "year": "2020",
+ "summary": "2020 年 《The Present》 II 系列 官方周边·摇粒绒外套（海军蓝），EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001504-main.png",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504",
+   "preview": "assets/previews/merch-archive/edam-1000001504-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001504-42882d4f9.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001504-b965e4afd.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001504"
+  }
+ ],
+ "series": "《The Present》 I / II",
+ "officialGoodsNo": "1000001504",
+ "details": {
+  "官方商品名": "[《The Present》 II] 抓绒外套 (藏青色)",
+  "官方价格": "67,000韩元（约 ¥335，按2026-12-20汇率）",
+  "发售日期": "2020-12-14",
+  "制造商": "EDAM 公司",
+  "产地": "中国",
+  "重量": "800g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "配置清单": "藏青色色，M/L两码（单件）",
+  "规格": "M/L（详细尺寸见商品必填信息，长图未标注具体数值）",
+  "材质": "聚酯纤维",
+  "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001504"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001504-cover.webp"
+}

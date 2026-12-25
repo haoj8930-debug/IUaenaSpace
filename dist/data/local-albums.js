@@ -766,8 +766,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（不早于2020-11-06 Jannabi原曲发行；Palette嘉宾无Jannabi，疑直播/短唱片段）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-239-live-short-ver-kg-f322a90e.webp"
   },
   {
@@ -845,8 +845,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（不早于2018年Sondia原曲OST；已排除Love, Poem安可与Palette正式互唱）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-246-iu-cover-85秒片段",
@@ -857,8 +857,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（不早于2019-03-13 Jannabi二辑发行；已排除Love, Poem巡演安可与Palette正式互唱）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-246-iu-cover-85秒片段.webp"
   },
   {
@@ -1794,8 +1794,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-017-i-feel-you-36871379.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015-09-19 Melody Forest Camp 2015翻唱Wonder Girls《I Feel You》，节庆为9月19–20日，报道指向周六9月19日，未逐曲锁定）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-018-i-need-a-boy-35847269",
@@ -1820,8 +1820,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向9月19日，未逐曲锁定）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-020-kissing-you-live-401386381",
@@ -2091,10 +2091,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-061-live-35848235.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1384095600000,
     "coverPreview": "assets/previews/local-albums/album-061-live-35848235.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2013-11-11 MBC《피크닉 라이브 소풍》EP.23播出，翻唱가을방학原曲（Nate节目剪辑与节目播出表互证；播出日）",
+    "datePrecision": "day"
   },
   {
     "id": "album-062-live-401250069",
@@ -2249,8 +2249,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-073-live-401250645.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（身份二选一：IU自曲《두근 두근 데이트》2009-04-23所属专辑，或2011-05-18后翻唱Sunny Hill《두근두근》，待听音频分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-074-399366141",
@@ -2858,7 +2858,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "日期未考（候选：2020-06-26 EDAM YouTube “mishmash”第二期公开，翻唱적재《Letter》；身份存疑：站内标注含郑宰沅本人，与该视频伴奏不完全吻合，待核对人声/伴奏）",
+    "dateNote": "日期未考（候选：2020-06-26 mishmash第二期《Letter》或2020-09-01 Palette Ep.1 Jukjae期，待听人声分辨）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2901,7 +2901,6 @@ window.IU_LOCAL_ALBUMS = [
     "coverPreview": "assets/previews/local-albums/album-188-palette-feat-g-dragon-1996898131.webp"
   }
 ];
-
 window.IU_LOCAL_TRACKS = [
   {
     "id": "track-130-celebrity-1815389717-celebrity-iu-1815389717-flac",

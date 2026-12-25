@@ -1,1 +1,124 @@
-{"id": "edam-1000001850", "title": "[2022 《The Golden Hour》] 海报套装", "year": "2022", "summary": "2022 年 《The Golden Hour》 系列 官方周边·海报套装，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000001850-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/edam-1000001850-main.webp"}, {"image": "assets/merch-archive/edam-1000001850-26569cea8.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850"}, {"image": "assets/merch-archive/edam-1000001850-073195bab.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-04.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-04.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-05.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-05.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-06.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-06.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-04.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-04.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-05.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-05.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001850-product-06.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850", "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-06.webp"}, {"image": "assets/merch-archive/batch16/edam-1000001850-real1.webp", "caption": "开箱视频封面实拍 · 来源YouTube（非官方图）", "type": "实物图", "source": "https://www.youtube.com/watch?v=yOV7Wn4JEH0", "preview": "assets/previews/merch-archive/batch16/edam-1000001850-real1.webp"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850"}], "series": "《The Golden Hour》", "officialGoodsNo": "1000001850", "details": {"官方商品名": "[2022 《The Golden Hour》] 海报套装", "官方价格": "12,000韩元", "发售日期": "2022-11-08", "制造商": "EDAM 公司", "产地": "韩国", "重量": "200g", "销售渠道": "EDAM官方商店 made EDAM", "配置清单": "海报3张（长图目视计数）", "规格": "420×594mm", "材质": "纸", "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850"}, "cardImage": "assets/merch-archive/edam-1000001850-cover.webp"}
+{
+ "id": "edam-1000001850",
+ "title": "[2022 《The Golden Hour》] 海报套装",
+ "year": "2022",
+ "summary": "2022 年 《The Golden Hour》 系列 官方周边·海报套装，EDAM 官方商店发售。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001850-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/edam-1000001850-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001850-26569cea8.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001850-073195bab.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-04.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-05.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-05.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-06.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-06.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-04.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-05.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-05.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001850-product-06.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001850-product-06.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch16/edam-1000001850-real1.webp",
+   "caption": "开箱视频封面实拍 · 来源YouTube（非官方图）",
+   "type": "实物图",
+   "source": "https://www.youtube.com/watch?v=yOV7Wn4JEH0",
+   "preview": "assets/previews/merch-archive/batch16/edam-1000001850-real1.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001850"
+  }
+ ],
+ "series": "《The Golden Hour》",
+ "officialGoodsNo": "1000001850",
+ "details": {
+  "官方商品名": "[2022 《The Golden Hour》] 海报套装",
+  "官方价格": "12,000韩元（约 ¥60，按2026-12-20汇率）",
+  "发售日期": "2022-11-08",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "200g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "配置清单": "海报3张（长图目视计数）",
+  "规格": "420×594mm",
+  "材质": "纸",
+  "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001850"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001850-cover.webp"
+}

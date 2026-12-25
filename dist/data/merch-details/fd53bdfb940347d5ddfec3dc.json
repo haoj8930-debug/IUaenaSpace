@@ -11,6 +11,12 @@
    "source": "https://0.soompi.io/wp-content/uploads/2021/02/05051745/iu1.jpg"
   },
   {
+   "image": "assets/merch-archive/batch104/album-184-detail-kstar.webp",
+   "caption": "官方配置详情长图（零售详情图）",
+   "type": "官方概念与详情",
+   "source": "https://www.kstarmusic.com/shop/9909?lang=en"
+  },
+  {
    "image": "assets/merch-archive/batch6/album-184-physical-bylac-open.webp",
    "caption": "BYLAC 版打开实拍",
    "type": "实物图",
@@ -109,9 +115,10 @@
   "版本": "HILAC版（紫）/ BYLAC版（黑），IU首张双版本专辑",
   "未找到的资料": "官方配置长图未找到原图（Kpop Wiki有preview文件未取到直链）；以EDAM供图宣传图+实拍替代",
   "官方价格": "官方标价₩23,200/版（约 ¥116，HILAC/BYLAC两版同价）；零售价19,300韩元（KSTARMUSIC）",
-  "资料来源": "第17批：KSTARMUSIC商品页 https://www.kstarmusic.com/shop/9909?lang=en；第17批：现站merch.json配置清单；构成页数外部交叉：https://lightyr.tistory.com/entry/%EC%95%84%EC%9C%A0%EB%9D%BC%EC%9D%BC%EB%9D%BD%EC%98%88%EC%95%BD%ED%8C%90%EB%A7%A4-HILAC-BYLAC-%EC%95%A8%EB%B2%94-%EA%B5%AC%EC%84%B1 （2021预售构成：포토북72p/가사북16P等）；https://oppastore.com/fr/products/iu-lilac-5th-album-random-version；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质",
+  "资料来源": "第17批：KSTARMUSIC商品页 https://www.kstarmusic.com/shop/9909?lang=en；第17批：现站merch.json配置清单；构成页数外部交叉：https://lightyr.tistory.com/entry/%EC%95%84%EC%9C%A0%EB%9D%BC%EC%9D%BC%EB%9D%BD%EC%98%88%EC%95%BD%ED%8C%90%EB%A7%A4-HILAC-BYLAC-%EC%95%A8%EB%B2%94-%EA%B5%AC%EC%84%B1 （2021预售构成：포토북72p/가사북16P等）；https://oppastore.com/fr/products/iu-lilac-5th-album-random-version；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；官方商品名来源 https://ko.wikipedia.org/wiki/LILAC_(아이유의_음반)",
   "规格": "每版（HILAC/BYLAC）：写真册72P、CD、歌词本16P、AR小卡120×120mm、小卡54×86mm（每版3种随机1）、证件照套装65×90mm、Artwork贴纸55×170mm、预售限定海报2种随机1；HILAC版封面189×222×26mm、写真册187×210×7mm、歌词本188×140×8mm",
   "材质": "CD光盘、纸品（72P写真册、16P歌词本、AR小卡、小卡、证件照套装、Artwork贴纸、预售海报）",
-  "曲目": "共10首：라일락、Flu、Coin、봄 안녕 봄、Celebrity、돌림노래、빈 컵、아이와 나의 바다、어푸、에필로그"
+  "曲目": "共10首：라일락、Flu、Coin、봄 안녕 봄、Celebrity、돌림노래、빈 컵、아이와 나의 바다、어푸、에필로그",
+  "官方商品名": "LILAC（라일락）"
  }
 }
