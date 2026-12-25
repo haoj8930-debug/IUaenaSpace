@@ -1339,7 +1339,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-002-7-live-38673497.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114再查仍无IU演唱记录维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -1859,7 +1859,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-022-lemon-tree-422094585.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114再查仍无公开记录维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -2197,7 +2197,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-069-443277087.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114：2013-01-20确为崔白虎演唱会《다시 길 위에서》嘉宾，曲目未证，维持弱候选不写死",
     "datePrecision": "unknown"
   },
   {
@@ -2236,7 +2236,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-072-411921582.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114：查无IU与김창완合唱《더, 더, 더》记录（两人有据合作仅《너의 의미》），疑误标待听辨维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -2249,7 +2249,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-073-live-401250645.webp",
-    "dateNote": "日期未考（身份二选一：IU自曲《두근 두근 데이트》2009-04-23所属专辑，或2011-05-18后翻唱Sunny Hill《두근두근》，待听音频分辨）",
+    "dateNote": "日期未考（身份二选一：IU自曲《두근 두근 데이트》2009-04-23所属专辑，或2011-05-18后翻唱Sunny Hill《두근두근》，待听音频分辨）；batch114：原曲써니힐《두근두근》为《최고의 사랑》OST Part3（Jubi独唱），IU唱同剧Part4《내 손을 잡아》，疑同OST混淆，查无IU版记录维持未考",
     "datePrecision": "candidate-range"
   },
   {
@@ -2858,7 +2858,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 1593129600000,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "2020-06-26 EDAM YouTube《아이유의 집콕시그널》엉망라이브翻唱적재《Letter》（batch114考证定版，Soompi同期报道；站内郑宰沅伴奏标注待复核更正）",
+    "dateNote": "2020-06-26 EDAM YouTube《아이유의 집콕시그널》엉망라이브（mishmash第二期）翻唱적재《Letter (잘 지내)》片段，吉他伴奏김제휘（金济辉），적재为原唱未出演（batch114考证定版，Soompi同期报道；原郑宰沅伴奏标注更正）",
     "datePrecision": "day"
   },
   {
@@ -2871,7 +2871,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-121-live-1487502478.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114：原曲Loco feat.헤이즈（2020-10-14），查无IU合唱现场，疑误标维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -8247,7 +8247,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "38673497",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-002-7-live-38673497.webp",
-    "dateNote": "日期未考（batch109再查：未找到IU演唱《7년간의 사랑》的可核记录）",
+    "dateNote": "日期未考（batch109再查：未找到IU演唱《7년간의 사랑》的可核记录）；batch114再查仍无IU演唱记录维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -9047,7 +9047,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "422094585",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-022-lemon-tree-422094585.webp",
-    "dateNote": "日期未考（batch109再查：未找到IU演唱《Lemon Tree》的公开记录）",
+    "dateNote": "日期未考（batch109再查：未找到IU演唱《Lemon Tree》的公开记录）；batch114再查仍无公开记录维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -9567,7 +9567,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "443277087",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-069-443277087.webp",
-    "dateNote": "日期未考。弱候选2013-01-20崔白虎演唱会嘉宾舞台（曲目未获歌单确认）；亦可能为IU自己演唱会独唱",
+    "dateNote": "日期未考。弱候选2013-01-20崔白虎演唱会嘉宾舞台（曲目未获歌单确认）；亦可能为IU自己演唱会独唱；batch114：2013-01-20确为崔白虎演唱会《다시 길 위에서》嘉宾，曲目未证，维持弱候选不写死",
     "datePrecision": "unknown"
   },
   {
@@ -9627,7 +9627,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "411921582",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-072-411921582.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114：查无IU与김창완合唱《더, 더, 더》记录（两人有据合作仅《너의 의미》），疑误标待听辨维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -9647,7 +9647,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250645",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-073-live-401250645.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114：原曲써니힐《두근두근》为《최고의 사랑》OST Part3（Jubi独唱），IU唱同剧Part4《내 손을 잡아》，疑同OST混淆，查无IU版记录维持未考",
     "datePrecision": "unknown"
   },
   {
@@ -10585,7 +10585,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1475664830",
     "publishTime": 1593129600000,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "2020-06-26 EDAM YouTube《아이유의 집콕시그널》엉망라이브翻唱적재《Letter》（batch114考证定版，Soompi同期报道；站内郑宰沅伴奏标注待复核更正）",
+    "dateNote": "2020-06-26 EDAM YouTube《아이유의 집콕시그널》엉망라이브（mishmash第二期）翻唱적재《Letter (잘 지내)》片段，吉他伴奏김제휘（金济辉），적재为原唱未出演（batch114考证定版，Soompi同期报道；原郑宰沅伴奏标注更正）",
     "datePrecision": "day"
   },
   {
@@ -10605,7 +10605,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1487502478",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-121-live-1487502478.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；batch114：原曲Loco feat.헤이즈（2020-10-14），查无IU合唱现场，疑误标维持未考",
     "datePrecision": "unknown"
   },
   {
