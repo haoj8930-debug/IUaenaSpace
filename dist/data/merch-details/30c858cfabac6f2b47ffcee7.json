@@ -13,7 +13,7 @@
   },
   {
    "image": "assets/merch-archive/batch6/screenx-poster.webp",
-   "caption": "CGV SCREENX 스페셜 海报，A3，白裙皇冠造型（卖家页图，含韩文标注）",
+   "caption": "CGV SCREENX 스페셜 포스터，A3，白裙皇冠造型（卖家页图，含韩文标注）",
    "type": "实物图",
    "source": "https://globalbunjang.com/product/309022669"
   },
@@ -29,6 +29,18 @@
    "type": "实物图",
    "source": "https://media.bunjang.co.kr/product/312907862_1_1737883629_w1200.jpg?crop=0",
    "preview": "assets/previews/merch-archive/batch6/cgv-collage.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch124/cgv-winning-poster-4dx.jpg",
+   "caption": "4DX特典海报单张正面（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/316005361"
+  },
+  {
+   "image": "assets/merch-archive/batch124/cgv-winning-poster-2d.jpg",
+   "caption": "2D特典海报单张实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://globalbunjang.com/product/433943977"
   }
  ],
  "links": [

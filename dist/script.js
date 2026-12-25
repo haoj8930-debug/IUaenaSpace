@@ -643,6 +643,7 @@ const screenMeta = {
     roleZh: "美英",
     description: "文艺电影档案，IU 饰演美英，整体气质安静、留白多，适合放在表演转型线里看。",
     palette: ["#20242d", "#b48b6a", "#f7ead2"],
+    image: "./assets/screen-landscape/film-shades-heart-still-at9.jpg",
   },
   Real: {
     zh: "真实",
@@ -711,7 +712,7 @@ const screenMeta = {
     roleZh: "金必淑",
     description: "校园音乐剧集，IU 饰演金必淑，是她早期演员身份被更多观众看见的作品。",
     palette: ["#172033", "#d9a441", "#fff5e3"],
-    image: "https://i0.wp.com/iutsc.com/wp-content/uploads/2024/03/2011-Dream-High-Poster.jpg?resize=952%2C1333&ssl=1",
+    image: "./assets/screen-landscape/tv-dream-high-kbs-banner.png",
   },
   "Dream High 2": {
     zh: "Dream High 2",
@@ -755,6 +756,7 @@ const screenMeta = {
     roleZh: "固定嘉宾",
     description: "KBS2 音乐节目，2010 年 11 至 12 月以「IU 与叔叔们」组合固定出演 4 期；2020 年出道 12 周年另有单独特辑。",
     palette: ["#23202b", "#8a7ca8", "#f8ead6"],
+    image: "./assets/screen-landscape/program-sketchbook-iu-2020.jpg",
   },
   "불후의 명곡 2 (不朽的名曲2)": {
     zh: "不朽的名曲2",
@@ -1569,7 +1571,7 @@ function renderSectionTabs() {
 }
 
 const viewData = {
-  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch123'],
+  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch124'],
   merch: ['./data/merch.js?v=20260928-4'],
 };
 const viewDownloads = new Map();
@@ -1685,7 +1687,7 @@ async function loadPhotocardsForSearch() {
   if (photocardSearchStatus !== "idle") return;
   photocardSearchStatus = "loading";
   try {
-    const response = await fetch("./data/photocards.json?v=20261225-batch123");
+    const response = await fetch("./data/photocards.json?v=20261225-batch124");
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     photocardSearchRows = ["catalog", "scans"].flatMap((collection) =>
