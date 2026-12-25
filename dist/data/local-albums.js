@@ -2901,7 +2901,7 @@ window.IU_LOCAL_ALBUMS = [
     "coverPreview": "assets/previews/local-albums/album-188-palette-feat-g-dragon-1996898131.webp"
   }
 ];
-window.IU_LOCAL_TRACKS = [
+window.IU_LOCAL_TRACKS = [[
   {
     "id": "track-130-celebrity-1815389717-celebrity-iu-1815389717-flac",
     "releaseId": "album-129-celebrity-1815389717",
@@ -8563,9 +8563,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "2:52",
     "cover": "assets/local-albums/album-045-孝利-知恩song-1336866163.jpg",
     "neteaseId": "1336866163",
-    "publishTime": 1483228800000,
+    "publishTime": 1505606400000,
     "coverPreview": "assets/previews/local-albums/album-045-孝利-知恩song-1336866163.webp",
-    "dateNote": "2017年（确切日期未考）",
+    "dateNote": "2017-09-17播出（JTBC《孝利家民宿》第13期，孝利与IU在工作室互写歌曲；SBS报道称该曲为两人拍摄时即兴所作）",
     "datePrecision": "year"
   },
   {
@@ -8603,9 +8603,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "4:22",
     "cover": "assets/local-albums/album-060-长夜-夜信粤语版-1321385626.jpg",
     "neteaseId": "1321385626",
-    "publishTime": 1483228800000,
+    "publishTime": 1511568000000,
     "coverPreview": "assets/previews/local-albums/album-060-长夜-夜信粤语版-1321385626.webp",
-    "dateNote": "2017年（确切日期未考）",
+    "dateNote": "2017-11-25香港Palette演唱会演唱（AsiaWorld-Expo，主办报告记粤语版《长夜》，陈咏谦填词）",
     "datePrecision": "year"
   },
   {
@@ -8665,7 +8665,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250080",
     "publishTime": 1293840000000,
     "coverPreview": "assets/previews/local-albums/album-003-alicia-401250080.webp",
-    "dateNote": "2011年（确切日期未考）",
+    "dateNote": "2011年2月（游戏《말과 나의 이야기, 앨리샤》OST MV公开，精确日未考；非商业数字发行）",
     "datePrecision": "year"
   },
   {
@@ -8903,9 +8903,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "2:35",
     "cover": "assets/local-albums/album-015-happy-ending-1385193274.jpg",
     "neteaseId": "1385193274",
-    "publishTime": 1546300800000,
+    "publishTime": 1566086400000,
     "coverPreview": "assets/previews/local-albums/album-015-happy-ending-1385193274.webp",
-    "dateNote": "2019年（确切日期未考）",
+    "dateNote": "2019-08-18播出（《德鲁纳酒店》第12集片尾曲Our Happy Ending，IU作词、未发行OST）",
     "datePrecision": "year"
   },
   {
@@ -9023,9 +9023,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:39",
     "cover": "assets/local-albums/album-021-lean-on-me-11周年fm-cover-1392784900.jpg",
     "neteaseId": "1392784900",
-    "publishTime": 1546300800000,
+    "publishTime": 1569024000000,
     "coverPreview": "assets/previews/local-albums/album-021-lean-on-me-11周年fm-cover-1392784900.webp",
-    "dateNote": "2019年（确切日期未考）",
+    "dateNote": "2019-09-21十一周年粉丝见面会（庆熙大学和平殿堂；FM日期已核，该曲歌单出处按站内标注）",
     "datePrecision": "year"
   },
   {
@@ -9183,9 +9183,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "5:22",
     "cover": "assets/local-albums/album-029-palette-acoustic-ver-feat-uaena-1329734352.jpg",
     "neteaseId": "1329734352",
-    "publishTime": 1514764800000,
+    "publishTime": 1540684800000,
     "coverPreview": "assets/previews/local-albums/album-029-palette-acoustic-ver-feat-uaena-1329734352.webp",
-    "dateNote": "2018年（确切日期未考）",
+    "dateNote": "2018-10-28 dlwlrma巡演首场釜山演唱（Feat. UAENA版歌单记录）",
     "datePrecision": "year"
   },
   {
@@ -9323,9 +9323,9 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:30",
     "cover": "assets/local-albums/album-036-twenty-three-399342983.jpg",
     "neteaseId": "399342983",
-    "publishTime": 1420070400000,
+    "publishTime": 1445904000000,
     "coverPreview": "assets/previews/local-albums/album-036-twenty-three-399342983.webp",
-    "dateNote": "2015年（确切日期未考）",
+    "dateNote": "2015-10-27《CHAT-SHIRE》实体CD发行（CD ONLY加收曲，源自《制作人》，无独立数字发行日；与主打스물셋区分）",
     "datePrecision": "year"
   },
   {
@@ -9345,7 +9345,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36586584",
     "publishTime": 1325376000000,
     "coverPreview": "assets/previews/local-albums/album-037-uaena-song-36586584.webp",
-    "dateNote": "2012年（确切日期未考）",
+    "dateNote": "2012年9月前后（出道4周年逆应援CD首次公开，确切日期未考）",
     "datePrecision": "year"
   },
   {
