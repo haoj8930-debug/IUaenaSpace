@@ -1519,10 +1519,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-056-相爱的话不行吗-401250083.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1297728000000,
     "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp",
-    "dateNote": "日期未考（候选：2011-02-14 / 2011-02-15《드림하이》第13集播出剧中合唱版，IU 与金秀贤；OST 正式版为 2AM 李昶旻、郑珍云 2011-02-07 发行，与本版不同；第13集播出日各维基冲突）",
-    "datePrecision": "candidate-range"
+    "dateNote": "《드림하이》第13集2011-02-15播出剧中合唱版（IU与金秀贤）；1月25日因亚洲杯直播停播顺延，2月14日为第12集",
+    "datePrecision": "day"
   },
   {
     "id": "album-048-小幸运-live-451981202",
@@ -1922,10 +1922,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-027-marry-you-36841447.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1454371200000,
     "coverPreview": "assets/previews/local-albums/album-027-marry-you-36841447.webp",
-    "dateNote": "日期未考（候选：2016-02-03）；同album-026，两条对应未分辨",
-    "datePrecision": "candidate-range"
+    "dateNote": "2016-02-02 湖南卫视小年夜春晚直播现场，与张杰等合唱《Marry You》（KBS World报道）；部分简介误记2月3日",
+    "datePrecision": "day"
   },
   {
     "id": "album-028-officially-missing-you-live-38679486",
@@ -1961,10 +1961,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-030-say-you-love-me-399341436.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 1576166400000,
+    "publishTime": 1576195200000,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
-    "dateNote": "日期未考（候选：2019-12-13）；live翻唱MYMP版；Love, Poem马尼拉站2019-12-13 Araneta Coliseum为马尼拉专备演唱（Inquirer/BusinessMirror/GMA均记12-13）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2019-12-13 马尼拉 Araneta Coliseum《Love, Poem》演唱会现场，马尼拉专备曲（Inquirer/BusinessMirror报道）；与另一条马尼拉条目是否同录音待比对",
+    "datePrecision": "day"
   },
   {
     "id": "album-031-slow-jam-live-401249075",
@@ -2065,10 +2065,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-038-video-killed-the-radio-star-live-401249073.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1302048000000,
     "coverPreview": "assets/previews/local-albums/album-038-video-killed-the-radio-star-live-401249073.webp",
-    "dateNote": "日期未考（候选：2011-03-23 / 03-30 / 04-06 MBC《라디오 스타》出演 3 周之一，倾向首期 03-23 未确证；翻唱 The Buggles）",
-    "datePrecision": "candidate-range"
+    "dateNote": "MBC《황금어장-라디오스타》2011-04-06播出期现场（韩媒2011-04-07报道）；该轮3月23日、3月30日、4月6日连续出演",
+    "datePrecision": "day"
   },
   {
     "id": "album-039-ruk-1361744843",
@@ -2405,7 +2405,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考（候选：2014-07-29 / 2014-08-15 / 2014-08-21《꽃갈피》限量 LP 发行，LP only bonus track；LP 发行日三说冲突，待官方公告定版）",
+    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日",
     "datePrecision": "candidate-range"
   },
   {
@@ -8523,10 +8523,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "2:06",
     "cover": "assets/local-albums/album-056-相爱的话不行吗-401250083.jpg",
     "neteaseId": "401250083",
-    "publishTime": 1297695600000,
+    "publishTime": 1297728000000,
     "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp",
-    "dateNote": "2011-02-15 KBS2《드림하이》第13集播出日，剧中合唱版（金秀贤&IU）；OST正式版为2AM版2011-02-07，与本版不同",
-    "datePrecision": "candidate-range"
+    "dateNote": "《드림하이》第13集2011-02-15播出剧中合唱版（IU与金秀贤）；1月25日因亚洲杯直播停播顺延，2月14日为第12集",
+    "datePrecision": "day"
   },
   {
     "id": "track-048-小幸运-live-451981202-小幸运-live-iu-451981202-mp3",
@@ -9143,10 +9143,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "3:54",
     "cover": "assets/local-albums/album-027-marry-you-36841447.jpg",
     "neteaseId": "36841447",
-    "publishTime": 0,
+    "publishTime": 1454371200000,
     "coverPreview": "assets/previews/local-albums/album-027-marry-you-36841447.webp",
-    "dateNote": "日期未考（候选：2016-02-03）；同album-026，两条对应未分辨",
-    "datePrecision": "candidate-range"
+    "dateNote": "2016-02-02 湖南卫视小年夜春晚直播现场，与张杰等合唱《Marry You》（KBS World报道）；部分简介误记2月3日",
+    "datePrecision": "day"
   },
   {
     "id": "track-028-officially-missing-you-live-38679486-officially-missin",
@@ -9203,10 +9203,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "1:44",
     "cover": "assets/local-albums/album-030-say-you-love-me-399341436.jpg",
     "neteaseId": "399341436",
-    "publishTime": 1576166400000,
+    "publishTime": 1576195200000,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
-    "dateNote": "2019-12-13 Love, Poem马尼拉站现场（Inquirer/GMA/BusinessMirror三源互证只为该场准备，batch108定版）",
-    "datePrecision": "candidate-range"
+    "dateNote": "2019-12-13 马尼拉 Araneta Coliseum《Love, Poem》演唱会现场，马尼拉专备曲（Inquirer/BusinessMirror报道）；与另一条马尼拉条目是否同录音待比对",
+    "datePrecision": "day"
   },
   {
     "id": "track-031-slow-jam-live-401249075-slow-jam-live-iu-taeyang-40124",
@@ -9363,10 +9363,10 @@ window.IU_LOCAL_TRACKS = [
     "length": "1:18",
     "cover": "assets/local-albums/album-038-video-killed-the-radio-star-live-401249073.jpg",
     "neteaseId": "401249073",
-    "publishTime": 0,
+    "publishTime": 1302048000000,
     "coverPreview": "assets/previews/local-albums/album-038-video-killed-the-radio-star-live-401249073.webp",
-    "dateNote": "日期未考（候选：2011-03-23 / 03-30 / 04-06 MBC《라디오 스타》出演 3 周之一，倾向首期 03-23 未确证；翻唱 The Buggles）",
-    "datePrecision": "candidate-range"
+    "dateNote": "MBC《황금어장-라디오스타》2011-04-06播出期现场（韩媒2011-04-07报道）；该轮3月23日、3月30日、4月6日连续出演",
+    "datePrecision": "day"
   },
   {
     "id": "track-039-ruk-1361744843-ruk-iu-1361744843-flac",
@@ -9885,7 +9885,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847284",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "《꽃갈피》限量LP收录曲（LP only）。LP发行于2014年8月（15日/21日两说冲突无一手源裁决，不写死）",
+    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日",
     "datePrecision": "candidate-range"
   },
   {
