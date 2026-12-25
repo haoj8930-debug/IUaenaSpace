@@ -316,7 +316,7 @@
     const request = new AbortController();
     detailRequest = request;
     try {
-      const response = await fetch('./data/merch-details/' + item.detail + '?v=20261225-batch120', {signal: request.signal});
+      const response = await fetch('./data/merch-details/' + item.detail + '?v=20261225-batch121', {signal: request.signal});
       if (!response.ok) throw new Error('Merchandise detail unavailable');
       const detail = await response.json();
       if (!request.signal.aborted) status.replaceWith(...renderItem(detail));

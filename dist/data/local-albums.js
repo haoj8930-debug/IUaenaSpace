@@ -406,7 +406,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；setlist.fm记Baby共2次，首场2018-12-24、末场2018-12-25，均TWTC Nangang Exhibition Hall台北，候选确认无误，本地2:00属哪场未分辨",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；setlist.fm记Baby共2次，首场2018-12-24、末场2018-12-25，均TWTC Nangang Exhibition Hall台北，候选确认无误，本地2:00属哪场未分辨；batch121：候选2018-12-24／2018-12-25（演出日，台北南港展览馆两场安可均唱张悬《宝贝》、逐场歌单可证）；与album-047两条对应两场未分辨，勿同指派",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-233-宝贝-2018年这一刻亚洲巡演台湾站-kg-8d7c8787.webp"
   },
@@ -445,7 +445,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）；live翻唱告五人《唯一》；setlist.fm记The One and Only共2次，2024-04-06/07 Taipei Arena，候选确认无误，场次未分辨",
+    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）；live翻唱告五人《唯一》；setlist.fm记The One and Only共2次，2024-04-06/07 Taipei Arena，候选确认无误，场次未分辨；batch121：候选2024-04-06／2024-04-07（演出日，台北小巨蛋两场均翻唱告五人《唯一》，翻唱曲目表与台媒报道可证）；场次未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-231-唯一-2024-台北-live.webp"
   },
@@ -458,7 +458,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱谢安琪《囍帖街》、港媒次日报导实锤，后两场为既有setlist候选，另2016年一场日期未查明）；与album-044对应哪场未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
@@ -651,7 +651,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）；batch117：新增候选2011-03-10 Corinne Bailey Rae首尔演唱会开场翻唱（Korea Times预告+事后确认），候选集变宽不定版",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）；batch117：新增候选2011-03-10 Corinne Bailey Rae首尔演唱会开场翻唱（Korea Times预告+事后确认），候选集变宽不定版；batch121：2011-03-10列强候选（演出日，Corinne Bailey Rae首尔演唱会开场翻唱，Korea Times预告明写曲名、事后报道确认开场）；2008-10-24／2012-04-21／2014-03-23／2024-06-21等候选未排除，站内音频属哪场未分辨不写死",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -690,7 +690,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）；batch115：候选2011-05-14否定：该场合唱对象为2AM且郑容和未出演；郑容和为2014小剧场末场2014-06-01嘉宾，疑该场合唱Lucky，未证不定版",
+    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）；batch115：候选2011-05-14否定：该场合唱对象为2AM且郑容和未出演；郑容和为2014小剧场末场2014-06-01嘉宾，疑该场合唱Lucky，未证不定版；batch121：2014-06-01维持弱候选（演出日，小剧场末场郑容和嘉宾日可证，但合唱Lucky无任何来源写明、韩文精确检索零命中）；嘉宾日不等于曲目实锤，2011-05-14旧候选已否定",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-227-lucky-iu-郑容和-live.webp"
   },
@@ -870,7 +870,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；live翻唱NELL；setlist.fm记Four Times Around the Sun共2次，2023-09-23/24 KSPO DOME首尔，候选确认无误，场次未分辨",
+    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；live翻唱NELL；setlist.fm记Four Times Around the Sun共2次，2023-09-23/24 KSPO DOME首尔，候选确认无误，场次未分辨；batch121：候选2023-09-23／2023-09-24（演出日，Fan Concert《I+UN1VER5E》KSPO DOME两场歌单第6首均为此曲、逐场歌单可证）；场次未分辨，只能靠听辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-247-live-kg-e060e0ab.webp"
   },
@@ -1391,7 +1391,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp",
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；同上，两条宝贝（2:36/2:00）对应两场未分辨，勿同assign",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；同上，两条宝贝（2:36/2:00）对应两场未分辨，勿同assign；batch121：候选2018-12-24／2018-12-25（演出日，台北南港展览馆两场安可均唱张悬《宝贝》、逐场歌单可证）；与album-233两条对应两场未分辨，勿同指派",
     "datePrecision": "candidate-range"
   },
   {
@@ -1417,7 +1417,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp",
-    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；live翻唱吴汶芳《孤独的总和》；setlist.fm记Sum of Loneliness共2次，2019-11-30/12-01 NTSU Arena桃园，候选确认无误，场次未分辨",
+    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；live翻唱吴汶芳《孤独的总和》；setlist.fm记Sum of Loneliness共2次，2019-11-30/12-01 NTSU Arena桃园，候选确认无误，场次未分辨；batch121：候选2019-11-30／2019-12-01（演出日，Love, Poem台北NTSU Arena两场cover舞台均唱吴汶芳《孤独的总和》、逐场歌单可证）；场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -1482,7 +1482,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp",
-    "dateNote": "日期未考（候选：2016-07-16 长沙、07-23 南京、07-30 重庆、07-31 武汉、08-20 成都、08-27 深圳六选五 + 2017-01-07 台北；setlist.fm 共 6 次，2016 缺哪一场未明）",
+    "dateNote": "日期未考（候选：2016-07-16 长沙、07-23 南京、07-30 重庆、07-31 武汉、08-20 成都、08-27 深圳六选五 + 2017-01-07 台北；setlist.fm 共 6 次，2016 缺哪一场未明）；batch121：候选2016-07-16长沙／07-23南京／07-30重庆／07-31武汉／08-20成都／08-27深圳六选五＋2017-01-07台北（演出日，2016中国巡演七站日期可证、setlist共6次缺哪场未明）；场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -1508,7 +1508,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱、港媒次日报导实锤，后两场为既有setlist候选）；与album-232对应哪场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -1586,7 +1586,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp",
-    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）",
+    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）；batch121：候选2015-11-08上海（上海大舞台可证）／2016中国巡演各场（07-09至08-27），不晚于2016-11-10（中文版歌词页更新日）；无逐场歌单证该曲唱于哪场",
     "datePrecision": "candidate-range"
   },
   {
@@ -1625,7 +1625,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）",
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-005对应未分辨、另一条出处未明，两条不可同写",
     "datePrecision": "candidate-range"
   },
   {
@@ -1638,7 +1638,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）",
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-004对应未分辨、另一条出处未明，两条不可同写",
     "datePrecision": "candidate-range"
   },
   {
@@ -1885,7 +1885,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-024-like-you-live-401382445.webp",
-    "dateNote": "日期未考（候选：录音室版 2012-01-09 官方单曲《Like You (Feat. 아이유)》发行，或 2012-04-01 Wanted 演唱会嘉宾现场版；站内标 Live，身份待听辨，未分辨）",
+    "dateNote": "日期未考（候选：录音室版 2012-01-09 官方单曲《Like You (Feat. 아이유)》发行，或 2012-04-01 Wanted 演唱会嘉宾现场版；站内标 Live，身份待听辨，未分辨）；batch121：候选2012-01-09录音室版发行日／2012-04-01 Wanted演唱会嘉宾现场演出日；站内标Live，录音室／现场身份待听辨可解锁",
     "datePrecision": "candidate-range"
   },
   {
@@ -1898,7 +1898,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）",
+    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）；batch121：2012-01-24列强候选（演出日，东京Bunkamura Orchard Hall日本Premium Special Live安可吉他弹唱Minnie Riperton《Lovin' You》，Oricon当日报导实锤曲目）；2012年另一场、2016-07-30重庆未排除，站内音频属哪场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2015,7 +2015,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch115：收窄候选2012-09-22/09-23 Real Fantasy Encore首尔两场，场次未分辨",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch115：收窄候选2012-09-22/09-23 Real Fantasy Encore首尔两场，场次未分辨；batch121：候选2012-09-22／2012-09-23（演出日，Real Fantasy安可场首尔战争纪念馆两场歌单第7首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对",
     "datePrecision": "candidate-range"
   },
   {
@@ -2119,7 +2119,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）；batch118：双候选维持，2009-07-03 Sketchbook首演侧证据强化，2012-09-17东京串烧节选未排除，须听辨",
+    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）；batch118：双候选维持，2009-07-03 Sketchbook首演侧证据强化，2012-09-17东京串烧节选未排除，须听辨；batch121：2009-07-03列强候选（播出日，Sketchbook第10期IU首次出演、中央日报记首演日，同期原声版广为流传）；2012-09-17东京串烧节选未排除，须听辨是原声版还是串烧节选",
     "datePrecision": "candidate-range"
   },
   {
@@ -2158,7 +2158,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨；batch121：候选2014小剧场八场之一（05-22／23／24／25／29／30／31／06-01，西江大学Mary Hall）；1theK官方小剧场Live剪辑存在但未标录制场次，场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2171,7 +2171,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp",
-    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）；batch118：单一强候选2015-06-06《Producer》第8集Cindy翻唱Younha Waiting（Koreaboo报道），更早电台版未排除、音频身份未听辨，不写死；合成版不套用",
+    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）；batch118：单一强候选2015-06-06《Producer》第8集Cindy翻唱Younha Waiting（Koreaboo报道），更早电台版未排除、音频身份未听辨，不写死；合成版不套用；batch121：合成版不套用2015-06-06强候选，合成公开日不可考；IU部分若为剧中版则同album-067，身份未听辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2184,7 +2184,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp",
-    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）；batch116：单一强候选2015-06-06（《프로듀사》第8集播出日，剧中演唱尹河《기다리다》），音频身份未听辨、未排除更早电台版，不写死",
+    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）；batch116：单一强候选2015-06-06（《프로듀사》第8集播出日，剧中演唱尹河《기다리다》），音频身份未听辨、未排除更早电台版，不写死；batch121：2015-06-06列强候选（播出日，KBS《프로듀사》第8集Cindy翻唱尹河《기다리다》，Koreaboo次日报导、第8集播出日多源一致）；未排除更早电台版、音频身份未听辨不写死",
     "datePrecision": "candidate-range"
   },
   {
@@ -2197,7 +2197,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-069-443277087.webp",
-    "dateNote": "日期未考；batch114：2013-01-20确为崔白虎演唱会《다시 길 위에서》嘉宾，曲目未证，维持弱候选不写死",
+    "dateNote": "日期未考；batch114：2013-01-20确为崔白虎演唱会《다시 길 위에서》嘉宾，曲目未证，维持弱候选不写死；batch121：2013-01-20维持弱候选（演出日，崔白虎演唱会嘉宾日可证，所唱曲目无来源写明）；嘉宾日不等于曲目实锤",
     "datePrecision": "unknown"
   },
   {
@@ -2288,7 +2288,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp",
-    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）；batch114：2008-10-17김범수演唱会嘉宾日可证，曲目与DIVA Concert名号未证，维持存疑",
+    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）；batch114：2008-10-17김범수演唱会嘉宾日可证，曲目与DIVA Concert名号未证，维持存疑；batch121：2008-10-17维持弱候选（演出日，金범수演唱会嘉宾、韩文演唱会列表明记，该系列2008-10-17至10-25忠武艺术厅、KBS World记档期）；嘉宾曲目与DIVA Concert名号对应均未证",
     "datePrecision": "candidate-range"
   },
   {
@@ -2301,7 +2301,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-078对应未分辨，另一条或为早期电台版",
     "datePrecision": "candidate-range"
   },
   {
@@ -2314,7 +2314,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-078-399341446.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-077对应未分辨，另一条或为早期电台版",
     "datePrecision": "candidate-range"
   },
   {
@@ -2327,7 +2327,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨；batch114：2010-01-09音乐中心第195会有直接名单记载作首选，2009-12-11保留次选，12-12剔除；音频场次未分辨不写死",
+    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨；batch114：2010-01-09音乐中心第195会有直接名单记载作首选，2009-12-11保留次选，12-12剔除；音频场次未分辨不写死；batch121：候选2009-12-11／2010-01-09（01-09首选，播出日；MBC《쇼! 음악중심》195期名单明记H-유진《사랑경보》feat. 아이유，allkpop记2009-12-18前数周已在Music Bank合唱过）；多场打歌舞台，本地3:09属哪场未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2340,7 +2340,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首；batch121：候选2012-09-22／2012-09-23（演出日，同安可场歌单第16首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对",
     "datePrecision": "candidate-range"
   },
   {
@@ -2379,7 +2379,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨；batch121：候选2014小剧场八场之一（05-22至06-01）；小剧场歌单含此曲、粉丝歌单统计记为该轮独有曲目之一，录制场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2444,7 +2444,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次；batch115：候选多场：2018-10-20认识的哥哥150期/2013-11-11 Picnic Live EP.23/2013 Modern Times巡演，版本未分辨",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次；batch115：候选多场：2018-10-20认识的哥哥150期/2013-11-11 Picnic Live EP.23/2013 Modern Times巡演，版本未分辨；batch121：候选2013-07前后剧中／2013-11-11 Picnic Live播出（MBC Music《피크닉 라이브 소풍》EP.23，Nate TV剪辑标题明记此曲）／2013 Modern Times巡演／2018-10-20认识的哥哥播出；版本多，站内音频属哪版未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2509,7 +2509,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派；batch121：候选含2013-11-11 Picnic Live播出（EP.23同期唱金光振《편지》）／Modern Times巡演／2015 CHAT-SHIRE等；与album-094两条无法分别指派",
     "datePrecision": "candidate-range"
   },
   {
@@ -2522,7 +2522,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派；batch121：候选含2013-11-11 Picnic Live播出（EP.23同期唱金光振《편지》）／Modern Times巡演／2015 CHAT-SHIRE等；与album-093两条无法分别指派",
     "datePrecision": "candidate-range"
   },
   {
@@ -2729,7 +2729,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选；batch115：收窄两候选2017-06-10首尔/2017-10-07台北（GD巡演嘉宾合唱），若源自首尔场DVD则2017-06-10，场次未分辨",
+    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选；batch115：收窄两候选2017-06-10首尔/2017-10-07台北（GD巡演嘉宾合唱），若源自首尔场DVD则2017-06-10，场次未分辨；batch121：候选2017-06-10首尔／2017-10-07台北（演出日，GD巡演两场IU嘉宾合唱Palette＋Missing You，Soompi两场事后报道＋YG Life实锤；10-08仅事前预告、无事后确认IU登台，已剔除）；本地3:28属哪场未分辨，若源自首尔场DVD则06-10",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-110-missing-you-g-dragon-iu-live.webp"
   },
