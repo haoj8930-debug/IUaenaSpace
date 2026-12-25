@@ -418,9 +418,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-237-被遗忘的季节-tv版-kg-96653150.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1540080000000,
+    "dateNote": "2018-10-21 播出日；JTBC《아는 형님》秋季歌环节演唱잊혀진 계절",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-237-被遗忘的季节-tv版-kg-96653150.webp"
   },
   {
@@ -458,8 +458,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；同album-044：两条两场对应未分辨",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
   {
@@ -470,9 +470,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-235-样-young-live-kg-98cd9c11.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1446940800000,
+    "dateNote": "2015-11-08 现场演唱日；I&U上海站《样(Young)》，与album-052疑同一录音重复收录",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-235-样-young-live-kg-98cd9c11.webp"
   },
   {
@@ -509,9 +509,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-212-congratulations-live-2626139206.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1725840000000,
+    "dateNote": "2024-09-09 上线日；IU's Palette DAY6期翻唱Congratulations（Namu旁证）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-212-congratulations-live-2626139206.webp"
   },
   {
@@ -598,9 +598,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-219-hurt-live-kg-9411eada.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1690156800000,
+    "dateNote": "2023-07-24 上线日；IU's Palette NewJeans期翻唱Hurt（NME报道+分集表）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-219-hurt-live-kg-9411eada.webp"
   },
   {
@@ -651,8 +651,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2014-03-23）；2014-03-23香港Showcase自弹自唱Like A Star有文汇报报道",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
   {
@@ -663,9 +663,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-224-love-me-again-iu-cover-live.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1694476800000,
+    "dateNote": "2023-09-12 上线日；IU's Palette Ep.24（V期）翻唱Love Me Again",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-224-love-me-again-iu-cover-live.webp"
   },
   {
@@ -741,9 +741,9 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-230-sherlock-iu-ver-kg-67d58efe.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1614384000000,
+    "dateNote": "2021-02-27 上线日；IU's Palette SHINee期翻唱Sherlock（分集表）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-230-sherlock-iu-ver-kg-67d58efe.webp"
   },
   {
@@ -870,8 +870,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；I+UN1VER5E两天歌单均含지구가 태양을 네 번，场次未分辨",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-247-live-kg-e060e0ab.webp"
   },
   {
@@ -962,7 +962,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 7,
     "fileCount": 21,
     "publishTime": 1445529600000,
-    "coverPreview": "assets/previews/local-albums/album-255-04-chat-shire.webp"
+    "coverPreview": "assets/previews/local-albums/album-255-04-chat-shire.webp",
+    "description": "数字版7轨；CD版另含两首CD-only bonus track：마음（CD only；数字单曲2015-05-18另行发行，站内有独立单曲条目）、twenty three（CD only，from《프로듀사》Cindy曲，未找到官方流媒体；与主打스물셋 (Twenty-Three) 区分）。"
   },
   {
     "id": "album-256-05-love-poem-83487317",
@@ -1312,8 +1313,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-07、2016-08）；Kakao游戏《놀러와 마이홈 for Kakao》主题曲MV于游戏2016-08-04预开服前数日公开（2016年7月已以IU为宣传模特）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-001-60-121017摩登演唱会-410518136",
@@ -1351,8 +1352,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-01-10、2018-12-24）；2016-01-10台湾粉丝见面会首唱闽南语版《爱情》",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-054-爱-35848274",
@@ -1362,10 +1363,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-054-爱-35848274.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1353024000000,
     "coverPreview": "assets/previews/local-albums/album-054-爱-35848274.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2012-11-16 发行日；日本数字单曲（录制于2012-09-17东京国际论坛）",
+    "datePrecision": "day"
   },
   {
     "id": "album-050-斑马-斑马-39443443",
@@ -1375,10 +1376,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-050-斑马-斑马-39443443.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1450569600000,
     "coverPreview": "assets/previews/local-albums/album-050-斑马-斑马-39443443.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2015-12-20 现场演唱日；I&U北京站中文翻唱（QQ音乐简介+演唱会列表）",
+    "datePrecision": "day"
   },
   {
     "id": "album-047-宝贝-cover-1335456764",
@@ -1390,8 +1391,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；2018 dlwlrma台北两场均唱《宝贝》，本地音频属哪场未考（与batch100候选条目album-233同一问题）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-058-车站-1336866105",
@@ -1416,8 +1417,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；2019 Love, Poem台北两场中文翻唱吴汶芳《孤独的总和》，场次未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-049-挥着翅膀的女孩-422094011",
@@ -1427,10 +1428,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-049-挥着翅膀的女孩-422094011.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1395532800000,
     "coverPreview": "assets/previews/local-albums/album-049-挥着翅膀的女孩-422094011.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-03-23 现场演唱日；香港Modern Times Showcase翻唱（文汇报2014-03-25报道）",
+    "datePrecision": "day"
   },
   {
     "id": "album-053-济州岛的蓝夜-1336864150",
@@ -1492,10 +1493,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-043-喜欢你-447279395.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1481846400000,
     "coverPreview": "assets/previews/local-albums/album-043-喜欢你-447279395.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2016-12-16 现场演唱日；香港24 STEPS演唱会唱《喜欢你》（QQ音乐艺人简介+演唱会列表）",
+    "datePrecision": "day"
   },
   {
     "id": "album-044-囍帖街-live-35847131",
@@ -1507,8 +1508,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；已知两场：2015-10-21香港粉丝见面会（Star Hall）与2016-12-16香港24 STEPS演唱会均唱《喜帖街》",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-056-相爱的话不行吗-401250083",
@@ -1531,10 +1532,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-048-小幸运-live-451981202.jpg",
     "audioCount": 1,
     "fileCount": 4,
-    "publishTime": 0,
+    "publishTime": 1483747200000,
     "coverPreview": "assets/previews/local-albums/album-048-小幸运-live-451981202.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2017-01-07 现场演唱日；新北演唱会翻唱《小幸运》（简介+演唱会列表旁证）",
+    "datePrecision": "day"
   },
   {
     "id": "album-045-孝利-知恩song-1336866163",
@@ -1557,10 +1558,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-052-样-young-live-36492786.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1446940800000,
     "coverPreview": "assets/previews/local-albums/album-052-样-young-live-36492786.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2015-11-08 现场演唱日；I&U上海站翻唱《样(Young)》（实际举行日，饭拍旁证）",
+    "datePrecision": "day"
   },
   {
     "id": "album-060-长夜-夜信粤语版-1321385626",
@@ -1806,8 +1807,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010）；Ten Ten Club电台翻唱太阳I Need A Girl的女生版I Need A Boy",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-019-if-you-live-35847234",
@@ -1910,8 +1911,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-026-marry-you-live-402073830.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-02-03）；已知场次：2016-02-03湖南卫视小年夜春晚唱《好日子》与Marry You",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-027-marry-you-36841447",
@@ -1923,8 +1924,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-027-marry-you-36841447.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-02-03）；同album-026，两条对应未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-028-officially-missing-you-live-38679486",
@@ -2014,8 +2015,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；Real Fantasy安可场（2012-09-22/23首尔）歌单含Tears",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-035-the-moon-song-live-400161172",
@@ -2157,8 +2158,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》（西江大学Mary Hall）共8场，录制场次未考",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-068-合成版-36102204",
@@ -2207,10 +2208,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-070-orchestra-ver-415793150.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1417564800000,
     "coverPreview": "assets/previews/local-albums/album-070-orchestra-ver-415793150.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-12-03 播出日；2014 MAMA演唱날아라 병아리追悼申海哲（国民日报报道）",
+    "datePrecision": "day"
   },
   {
     "id": "album-071-live-401250086",
@@ -2274,8 +2275,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；무릎吉他版公开日冲突：Namu记2014-12-03 YouTube全曲，Korea JoongAng Daily 2014-12-05报道称周四上午上传（即12-04）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-076-diva-concert-409060889",
@@ -2365,8 +2366,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-082-live-480768591-愛情不太順.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2017-11-03、2017-11-11、2017-11-25、2017-12-03、2017-12-09、2017-12-10）；2017 Palette巡演歌单含사랑이 잘，釜山场2017-11-03为DEAN嘉宾合唱版",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-083-小剧场版-418603259",
@@ -2378,8 +2379,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同小剧场8场，录制场次未考",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-084-491943448",
@@ -2508,8 +2509,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；Modern Times演唱会歌单含편지",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-094-415792030",
@@ -2521,8 +2522,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同album-093",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-095-401386434",
@@ -2545,10 +2546,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-096-live-399354811.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1695513600000,
     "coverPreview": "assets/previews/local-albums/album-096-live-399354811.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2023-09-24 现场演唱日；I+UN1VER5E第二天歌单含후라이의 꿈（Namu/维基旁证）",
+    "datePrecision": "day"
   },
   {
     "id": "album-097-blueming-2029145169",
@@ -3671,15 +3672,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "被遗忘的季节 (TV版) - IU",
     "originalTitle": "被遗忘的季节 (TV版) - IU",
     "zh": "",
-    "year": "",
+    "year": 2018,
     "type": "翻唱",
     "language": "资料待补",
     "length": "1:39",
     "cover": "assets/local-albums/album-237-被遗忘的季节-tv版-kg-96653150.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1540080000000,
+    "dateNote": "2018-10-21 播出日；JTBC《아는 형님》秋季歌环节演唱잊혀진 계절",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-237-被遗忘的季节-tv版-kg-96653150.webp"
   },
   {
@@ -3738,8 +3739,8 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-232-喜帖街-live-kg-c9f9805c.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；同album-044：两条两场对应未分辨",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
   {
@@ -3751,15 +3752,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "样 (YOUNG Live) - IU",
     "originalTitle": "样 (YOUNG Live) - IU",
     "zh": "",
-    "year": "",
+    "year": 2015,
     "type": "翻唱",
     "language": "资料待补",
     "length": "3:44",
     "cover": "assets/local-albums/album-235-样-young-live-kg-98cd9c11.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1446940800000,
+    "dateNote": "2015-11-08 现场演唱日；I&U上海站《样(Young)》，与album-052疑同一录音重复收录",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-235-样-young-live-kg-98cd9c11.webp"
   },
   {
@@ -3811,15 +3812,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "Congratulations (Live) - IU, DAY6",
     "originalTitle": "Congratulations (Live) - IU, DAY6",
     "zh": "",
-    "year": "",
+    "year": 2024,
     "type": "翻唱",
     "language": "资料待补",
     "length": "3:42",
     "cover": "assets/local-albums/album-212-congratulations-live-2626139206.jpg",
     "neteaseId": "2626139206",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1725840000000,
+    "dateNote": "2024-09-09 上线日；IU's Palette DAY6期翻唱Congratulations（Namu旁证）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-212-congratulations-live-2626139206.webp"
   },
   {
@@ -3949,15 +3950,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "Hurt (Live) - IU",
     "originalTitle": "Hurt (Live) - IU",
     "zh": "",
-    "year": "",
+    "year": 2023,
     "type": "翻唱",
     "language": "资料待补",
     "length": "2:34",
     "cover": "assets/local-albums/album-219-hurt-live-kg-9411eada.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1690156800000,
+    "dateNote": "2023-07-24 上线日；IU's Palette NewJeans期翻唱Hurt（NME报道+分集表）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-219-hurt-live-kg-9411eada.webp"
   },
   {
@@ -4036,8 +4037,8 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-223-like-a-star-iu-cover.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2014-03-23）；2014-03-23香港Showcase自弹自唱Like A Star有文汇报报道",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
   {
@@ -4049,15 +4050,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "Love Me Again (IU Cover Live) - IU",
     "originalTitle": "Love Me Again (IU Cover Live) - IU",
     "zh": "",
-    "year": "",
+    "year": 2023,
     "type": "翻唱",
     "language": "资料待补",
     "length": "2:48",
     "cover": "assets/local-albums/album-224-love-me-again-iu-cover-live.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1694476800000,
+    "dateNote": "2023-09-12 上线日；IU's Palette Ep.24（V期）翻唱Love Me Again",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-224-love-me-again-iu-cover-live.webp"
   },
   {
@@ -4169,15 +4170,15 @@ window.IU_LOCAL_TRACKS = [
     "title": "Sherlock (IU Ver.) - IU",
     "originalTitle": "Sherlock (IU Ver.) - IU",
     "zh": "",
-    "year": "",
+    "year": 2021,
     "type": "翻唱",
     "language": "资料待补",
     "length": "1:34",
     "cover": "assets/local-albums/album-230-sherlock-iu-ver-kg-67d58efe.jpg",
     "neteaseId": "",
-    "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "publishTime": 1614384000000,
+    "dateNote": "2021-02-27 上线日；IU's Palette SHINee期翻唱Sherlock（分集表）",
+    "datePrecision": "day",
     "coverPreview": "assets/previews/local-albums/album-230-sherlock-iu-ver-kg-67d58efe.webp"
   },
   {
@@ -4374,8 +4375,8 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-247-live-kg-e060e0ab.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；I+UN1VER5E两天歌单均含지구가 태양을 네 번，场次未分辨",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-247-live-kg-e060e0ab.webp"
   },
   {
@@ -8203,8 +8204,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "423407723",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-040-来玩吧my-home-cf主题曲-423407723.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-07、2016-08）；Kakao游戏《놀러와 마이홈 for Kakao》主题曲MV于游戏2016-08-04预开服前数日公开（2016年7月已以IU为宣传模特）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-001-60-121017摩登演唱会-410518136-60-121017摩登演唱会-iu-410518136-m",
@@ -8263,8 +8264,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399552413",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-01-10、2018-12-24）；2016-01-10台湾粉丝见面会首唱闽南语版《爱情》",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-054-爱-35848274-爱-iu-35848274-flac",
@@ -8275,16 +8276,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "爱してる - IU",
     "originalTitle": "爱してる - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2012,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "2:10",
     "cover": "assets/local-albums/album-054-爱-35848274.jpg",
     "neteaseId": "35848274",
-    "publishTime": 0,
+    "publishTime": 1353024000000,
     "coverPreview": "assets/previews/local-albums/album-054-爱-35848274.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2012-11-16 发行日；日本数字单曲（录制于2012-09-17东京国际论坛）",
+    "datePrecision": "day"
   },
   {
     "id": "track-050-斑马-斑马-39443443-斑马-斑马-iu-39443443-mp3",
@@ -8295,16 +8296,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "斑马, 斑马 - IU",
     "originalTitle": "斑马, 斑马 - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2015,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "4:10",
     "cover": "assets/local-albums/album-050-斑马-斑马-39443443.jpg",
     "neteaseId": "39443443",
-    "publishTime": 0,
+    "publishTime": 1450569600000,
     "coverPreview": "assets/previews/local-albums/album-050-斑马-斑马-39443443.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2015-12-20 现场演唱日；I&U北京站中文翻唱（QQ音乐简介+演唱会列表）",
+    "datePrecision": "day"
   },
   {
     "id": "track-047-宝贝-cover-1335456764-宝贝-cover-iu-1335456764-mp3",
@@ -8323,8 +8324,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1335456764",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；2018 dlwlrma台北两场均唱《宝贝》，本地音频属哪场未考（与batch100候选条目album-233同一问题）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-058-车站-1336866105-车站-iu-1336866105-mp3",
@@ -8363,8 +8364,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1407773557",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；2019 Love, Poem台北两场中文翻唱吴汶芳《孤独的总和》，场次未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-049-挥着翅膀的女孩-422094011-挥着翅膀的女孩-iu-422094011-mp3",
@@ -8375,16 +8376,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "挥着翅膀的女孩 - IU",
     "originalTitle": "挥着翅膀的女孩 - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2014,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "1:16",
     "cover": "assets/local-albums/album-049-挥着翅膀的女孩-422094011.jpg",
     "neteaseId": "422094011",
-    "publishTime": 0,
+    "publishTime": 1395532800000,
     "coverPreview": "assets/previews/local-albums/album-049-挥着翅膀的女孩-422094011.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-03-23 现场演唱日；香港Modern Times Showcase翻唱（文汇报2014-03-25报道）",
+    "datePrecision": "day"
   },
   {
     "id": "track-053-济州岛的蓝夜-1336864150-济州岛的蓝夜-iu-1336864150-mp3",
@@ -8475,16 +8476,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "喜欢你 - IU",
     "originalTitle": "喜欢你 - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2016,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "4:36",
     "cover": "assets/local-albums/album-043-喜欢你-447279395.jpg",
     "neteaseId": "447279395",
-    "publishTime": 0,
+    "publishTime": 1481846400000,
     "coverPreview": "assets/previews/local-albums/album-043-喜欢你-447279395.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2016-12-16 现场演唱日；香港24 STEPS演唱会唱《喜欢你》（QQ音乐艺人简介+演唱会列表）",
+    "datePrecision": "day"
   },
   {
     "id": "track-044-囍帖街-live-35847131-囍帖街-live-iu-35847131-mp3",
@@ -8503,8 +8504,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847131",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015-10-21、2016-12-16）；已知两场：2015-10-21香港粉丝见面会（Star Hall）与2016-12-16香港24 STEPS演唱会均唱《喜帖街》",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-056-相爱的话不行吗-401250083-相爱的话不行吗-iu-金秀贤-401250083-mp3",
@@ -8535,16 +8536,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "小幸运 Live - IU",
     "originalTitle": "小幸运 Live - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2017,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "4:09",
     "cover": "assets/local-albums/album-048-小幸运-live-451981202.jpg",
     "neteaseId": "451981202",
-    "publishTime": 0,
+    "publishTime": 1483747200000,
     "coverPreview": "assets/previews/local-albums/album-048-小幸运-live-451981202.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2017-01-07 现场演唱日；新北演唱会翻唱《小幸运》（简介+演唱会列表旁证）",
+    "datePrecision": "day"
   },
   {
     "id": "track-045-孝利-知恩song-1336866163-孝利-知恩song-iu-李孝利-1336866163-flac",
@@ -8575,16 +8576,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "样(YOUNG) (Live) - IU",
     "originalTitle": "样(YOUNG) (Live) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2015,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "4:00",
     "cover": "assets/local-albums/album-052-样-young-live-36492786.jpg",
     "neteaseId": "36492786",
-    "publishTime": 0,
+    "publishTime": 1446940800000,
     "coverPreview": "assets/previews/local-albums/album-052-样-young-live-36492786.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2015-11-08 现场演唱日；I&U上海站翻唱《样(Young)》（实际举行日，饭拍旁证）",
+    "datePrecision": "day"
   },
   {
     "id": "track-060-长夜-夜信粤语版-1321385626-长夜-夜信粤语版-iu-1321385626-mp3",
@@ -8963,8 +8964,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847269",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010）；Ten Ten Club电台翻唱太阳I Need A Girl的女生版I Need A Boy",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-019-if-you-live-35847234-if-you-live-iu-35847234-mp3",
@@ -9123,8 +9124,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "402073830",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-026-marry-you-live-402073830.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-02-03）；已知场次：2016-02-03湖南卫视小年夜春晚唱《好日子》与Marry You",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-027-marry-you-36841447-marry-you-iu-36841447-mp3",
@@ -9143,8 +9144,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36841447",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-027-marry-you-36841447.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2016-02-03）；同album-026，两条对应未分辨",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-028-officially-missing-you-live-38679486-officially-missin",
@@ -9283,8 +9284,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847619",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；Real Fantasy安可场（2012-09-22/23首尔）歌单含Tears",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-035-the-moon-song-live-400161172-the-moon-song-live-iu-400",
@@ -9503,8 +9504,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399368004",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》（西江大学Mary Hall）共8场，录制场次未考",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-068-合成版-36102204-合成版-iu-太妍-36102204-mp3",
@@ -9575,16 +9576,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "날아라 병아리 (Orchestra ver.) - IU",
     "originalTitle": "날아라 병아리 (Orchestra ver.) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2014,
     "type": "Covers & Unreleased Songs",
     "language": "韩语",
     "length": "3:10",
     "cover": "assets/local-albums/album-070-orchestra-ver-415793150.jpg",
     "neteaseId": "415793150",
-    "publishTime": 0,
+    "publishTime": 1417564800000,
     "coverPreview": "assets/previews/local-albums/album-070-orchestra-ver-415793150.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-12-03 播出日；2014 MAMA演唱날아라 병아리追悼申海哲（国民日报报道）",
+    "datePrecision": "day"
   },
   {
     "id": "track-071-live-401250086-live-iu-key-401250086-mp3",
@@ -9683,8 +9684,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "419115171",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-075-guitar-ver-419115171-膝蓋.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-12-03、2014-12-04）；무릎吉他版公开日冲突：Namu记2014-12-03 YouTube全曲，Korea JoongAng Daily 2014-12-05报道称周四上午上传（即12-04）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-076-diva-concert-409060889-diva-concert-iu-409060889-mp3",
@@ -9823,8 +9824,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "480768591",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-082-live-480768591-愛情不太順.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2017-11-03、2017-11-11、2017-11-25、2017-12-03、2017-12-09、2017-12-10）；2017 Palette巡演歌单含사랑이 잘，釜山场2017-11-03为DEAN嘉宾合唱版",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-083-小剧场版-418603259-小剧场版-iu-418603259-mp3",
@@ -9843,8 +9844,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "418603259",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同小剧场8场，录制场次未考",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-084-491943448-iu-491943448-mp3",
@@ -10043,8 +10044,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341437",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；Modern Times演唱会歌单含편지",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-094-415792030-iu-415792030-mp3",
@@ -10063,8 +10064,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341437",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同album-093",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-095-401386434-iu-401386434-flac",
@@ -10095,16 +10096,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "후라이의 꿈(Live) - IU, AKMU",
     "originalTitle": "후라이의 꿈(Live) - IU, AKMU",
     "zh": "",
-    "year": 2010,
+    "year": 2023,
     "type": "Covers & Unreleased Songs",
     "language": "韩语",
     "length": "3:27",
     "cover": "assets/local-albums/album-096-live-399354811.jpg",
     "neteaseId": "399354811",
-    "publishTime": 0,
+    "publishTime": 1695513600000,
     "coverPreview": "assets/previews/local-albums/album-096-live-399354811.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2023-09-24 现场演唱日；I+UN1VER5E第二天歌单含후라이의 꿈（Namu/维基旁证）",
+    "datePrecision": "day"
   },
   {
     "id": "track-097-blueming-2029145169-blueming-iu-2029145169-mp3",

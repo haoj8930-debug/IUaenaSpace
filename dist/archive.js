@@ -170,7 +170,7 @@
   }
   async function loadPhotoCatalog() {
     try {
-      const response = await fetch('./data/photocards.json?v=20261218-batch36-merge');
+      const response = await fetch('./data/photocards.json?v=20261225-batch101');
       if (!response.ok) throw new Error(String(response.status));
       const data = await response.json();
       if (Array.isArray(data.catalog) && Array.isArray(data.scans)) photoCatalog = data;

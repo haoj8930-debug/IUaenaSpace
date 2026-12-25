@@ -1346,15 +1346,15 @@
   {
     "id": "campaign-20",
     "name": "Banolim Pizza",
-    "year": "2021–2022",
+    "year": "2021–2023",
     "kind": "品牌合作",
-    "description": "专属模特。2021 年 2 月，Banolim Pizza（반올림피자샵）宣布 IU 为 2021 年新专属模特，为可自由拼选四种口味与饼底的新菜单「내맘대로픽（随心拼）」拍摄 CF 与画报；印有 IU 广告照的披萨盒亦成话题，品牌以「I♥U」标识配合宣传。站内时期记 2021–2022。IU 于 2021 年 2 月 1 日获选；印有 IU 广告照的披萨盒甚至出现「没有披萨、只有 IU 广告照」的转售话题，品牌当时在全国有 260 余家门店。",
+    "description": "专属模特。2021 年 2 月，Banolim Pizza（반올림피자샵）宣布 IU 为 2021 年新专属模特，为可自由拼选四种口味与饼底的新菜单「내맘대로픽（随心拼）」拍摄 CF 与画报；印有 IU 广告照的披萨盒亦成话题，品牌以「I♥U」标识配合宣传。站内时期记 2021–2023，2023 年 7 月由 Zico 接任品牌模特。IU 于 2021 年 2 月 1 日获选；印有 IU 广告照的披萨盒甚至出现「没有披萨、只有 IU 广告照」的转售话题，品牌当时在全国有 260 余家门店。",
     "source": "https://inews24.com/view/1339669",
     "sourceLabel": "品牌供图报道",
     "imageSource": "https://inews24.com/view/1339669",
     "image": "assets/endorsements/official/banolim-official.jpg",
     "status": "ended",
-    "endedAt": "2022 年",
+    "endedAt": "2023 年（7 月 Zico 接任）",
     "statusSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
     "photos": [
       {
@@ -1406,7 +1406,8 @@
     ],
     "filterYears": [
       2021,
-      2022
+      2022,
+      2023
     ],
     "cardImage": "assets/endorsements/official/banolim-official.jpg"
   },
@@ -2592,8 +2593,8 @@
     "year": "2019–2020",
     "kind": "品牌合作",
     "description": "服务合作模特。2019–2020 年参与三星 Galaxy「Celeb Alarm（셀럽 알람）」明星语音闹钟服务，以 IU 的声音录制闹钟与日常通知语音供 Galaxy 用户在 Galaxy Store 下载使用；该服务 2019 年 3 月推出，后扩大至 Galaxy S9/Note 等多款机型，语音包为 90 天订阅制。IU 首版语音于 2019 年 12 月 5 日上线，首句为「저랑 친구하실래요?（要和我做朋友吗？）」，售价 2500 韩元/90 天，在 11 个国家提供服务；后续共推出 4 版（含감성알람、응원、일상코치）。",
-    "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
-    "sourceLabel": "资料出处",
+    "source": "https://news.samsung.com/global/galaxys-celebrity-alarm-lets-you-personalize-notification-alerts-with-celebrity-voices",
+    "sourceLabel": "品牌官方",
     "imageSource": "https://www.ajunews.com/view/20191205102255517",
     "image": "assets/endorsements/official/samsung-alarm-official.jpg",
     "status": "ended",
@@ -3803,7 +3804,7 @@
     "name": "CJ Hello Vision – Hello TV VOD",
     "year": "2015–2016",
     "kind": "品牌合作",
-    "description": "广告模特。2015–2016年为 CJ Hello Vision（CJ헬로비전）Hello TV VOD 广告模特；除韩国有线电视广播协会 Cable TV 统一宣传（其形象见于全国有线电视运营商宣传资料与自有频道）外，CJ Hello Vision 另行单独选其为自家广告模特，主推 Hello TV VOD 点播服务。",
+    "description": "广告模特。2015–2016年 CJ Hello Vision（CJ헬로비전）Hello TV 另有以 IU 为主角的广告（站内照片为 Hello TV 官方广告频道存档帧，画面带 hello 标识与加入咨询电话），区别于韩国有线电视广播协会 Cable TV 统一宣传；CJ Hello 是否单独签约选模未见品牌/新闻公告，单独选模为推测表述，时期存疑。",
     "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
     "sourceLabel": "资料出处",
     "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
@@ -5064,7 +5065,7 @@
     "name": "S-OIL",
     "year": "2011–2012",
     "kind": "品牌合作",
-    "description": "广告模特。2011 年 5 月出演 S-OIL 线上宣传广告，以「소림탁구（少林乒乓）」的夸张表演成为话题。片中 IU 扮乒乓选手迎战 5 名男选手，用尤克里里当球拍、空中翻腾扣杀；她与 S-OIL 签约后自上半年起担任 6 个月专属模特，并演唱 CM 曲「좋은 기름이니까（因为是好油）」。",
+    "description": "广告模特。2011 年 5 月出演 S-OIL 线上宣传广告，以「소림탁구（少林乒乓）」的夸张表演成为话题。片中 IU 扮乒乓选手迎战 5 名男选手，用尤克里里当球拍、空中翻腾扣杀；她与 S-OIL 签约担任专属模特（合约时长未见新闻/品牌源，原「6个月」表述无源已删），并演唱 CM 曲「좋은 기름이니까（因为是好油）」。站内时期记 2011–2012，2012 年活动未见可靠源，时期存疑。",
     "source": "https://iutsc.com/uaena-faq/iu-endorsements/",
     "sourceLabel": "资料出处",
     "imageSource": "https://iutsc.com/uaena-faq/iu-endorsements/",
