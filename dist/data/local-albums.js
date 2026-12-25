@@ -1299,7 +1299,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）；batch113：误标待听辨，只加注记不改名、不删",
+    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）；batch113：误标待听辨，只加注记不改名、不删；batch118：疑误标——AION 4.0 OST同名专辑2012-12-20表演者NCSOUND无IU参与证据，待核音频，不删不写IU日期",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-128-卡特拉姆之歌-kg-2d205569.webp"
   },
@@ -1805,10 +1805,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-018-i-need-a-boy-35847269.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1278460800000,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "日期未考（候选：2010-07-01/2010-07-07）；电台翻唱太阳I Need A Girl女生版；Ten Ten Club固定出演2010-04-07至07-07，Soompi 2010-07-07报道称近日在Ten Ten Club演唱",
-    "datePrecision": "candidate-range"
+    "dateNote": "batch118定版：2010-07-07 Ten Ten Club电台翻唱太阳I Need A Girl女生版（Soompi 2010-07-07报道，固定出演期2010-04-07至07-07内原曲7-01发行后只剩此期）",
+    "datePrecision": "day"
   },
   {
     "id": "album-019-if-you-live-35847234",
@@ -2119,7 +2119,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）",
+    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）；batch118：双候选维持，2009-07-03 Sketchbook首演侧证据强化，2012-09-17东京串烧节选未排除，须听辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2171,7 +2171,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp",
-    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）",
+    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）；batch118：单一强候选2015-06-06《Producer》第8集Cindy翻唱Younha Waiting（Koreaboo报道），更早电台版未排除、音频身份未听辨，不写死；合成版不套用",
     "datePrecision": "candidate-range"
   },
   {

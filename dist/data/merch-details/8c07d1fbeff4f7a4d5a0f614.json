@@ -12,10 +12,11 @@
    "preview": "assets/previews/merch-archive/edam-1000001876-main.webp"
   },
   {
-   "image": "assets/merch-archive/edam-1000001876-cf2317339.webp",
-   "caption": "官方配置与规格图",
+   "image": "assets/merch-archive/batch118/edam-1000001876-editor.jpg",
+   "caption": "官方配置与规格图（made EDAM官方原图900x6410，batch118补高清）",
    "type": "官方概念与详情",
-   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001876"
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001876",
+   "preview": "assets/previews/merch-archive/batch118-edam-1000001876-editor.webp"
   },
   {
    "image": "assets/merch-archive/edam-1000001876-21d3d0f56.webp",
