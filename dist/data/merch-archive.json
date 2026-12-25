@@ -1545,7 +1545,7 @@
           "权益": "Berriz数字粉丝卡、Kit购买权、活动优先、国内演唱会/见面会预售、Berriz专属内容、官方商店等级/优惠券",
           "随机特典": "亲笔签名拍立得9名、欢迎留言卡9名随机装入Kit",
           "来源": "lagomgogogo.tistory.com/3602粉丝博客转述官方公告；Berriz官方商店图",
-          "配置清单": "OUT BOX、PHOTO BOOK、MEMBERSHIP CARD、CARD HOLDER、MINI POSTER SET（4EA）、PHOTO CARD SET（8EA）、VOICE DEVICE MOOD LAMP、FABRIC POSTER、ACRYLIC KEYRING",
+          "配置清单": "OUT BOX、PHOTO BOOK、MEMBERSHIP CARD、CARD HOLDER、MINI POSTER SET（4EA）、PHOTO CARD SET（8EA）、VOICE DEVICE MOOD LAMP、FABRIC POSTER、ACRYLIC KEYRING；盒侧构成11件：语音设备小夜灯、亚克力钥匙扣、布海报、会员卡、卡套、写真集、迷你海报套装、照片卡套装、玩偶钥匙扣、镜子挂绳钥匙扣、外盒（2026-12-11开箱实拍核，官方配置全图公开渠道未见）",
           "规格": "OUT BOX 200×270×110mm；PHOTO BOOK 177×230mm；MEMBERSHIP CARD 86×54mm；CARD HOLDER 100×80mm；MINI POSTER SET 250×176mm；PHOTO CARD SET 55×85mm；VOICE DEVICE MOOD LAMP 94×86×82mm；FABRIC POSTER 420×600mm；ACRYLIC KEYRING 80×55mm",
           "发售日期": "가입/招募 2026-09-01 12:00~2026-09-14 23:59 KST, 活动期 2026-09-15~2027-09-14",
           "资料来源": "第17批：现站merch.json招募/活动期字段；made EDAM公告 https://www.madeedam.com/us/board/view.php?bdId=usnotice&sno=142；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；价格：现站价格/销售渠道字段标准化（Berriz粉丝俱乐部商品销售页口径）；官方商品名来源 https://bbs.ruliweb.com/etcs/board/700101/read/33444",
@@ -1945,8 +1945,8 @@
           }
         ],
         "details": {
-          "配置清单": "包装盒、会员卡、写真集 PHOTO BOOK、다육이 加湿器 HUMIDIFIER（含装饰贴纸，实物可见）、亚克力钥匙扣 ACRYLIC KEY RING、迷你海报套装 MINI POSTER SET（张数未核实不写）、照片卡套装 PHOTO CARD SET（张数未核实不写）、挂绳与卡套 LANYARD & CARD HOLDER",
-          "资料来源": "官方配置图文字；https://infocus.tistory.com/36；第17批：现站merch.json备注：Melon Ticket官方招募页会费35,000韩元；现站merch.json招募时间/活动期字段；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断",
+          "配置清单": "包装盒、会员卡、写真集 PHOTO BOOK、다육이 加湿器 HUMIDIFIER（含装饰贴纸，实物可见）、亚克力钥匙扣 ACRYLIC KEY RING、迷你海报套装 MINI POSTER SET 4张、照片卡套装 PHOTO CARD SET 6张、挂绳与卡套 LANYARD & CARD HOLDER",
+          "资料来源": "官方配置图文字；https://infocus.tistory.com/36；第17批：现站merch.json备注：Melon Ticket官方招募页会费35,000韩元；现站merch.json招募时间/活动期字段；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；batch108核：官方配置图只列品名，张数据实物多源一致（照片卡6张、迷你海报4张），非官方文字",
           "招募时间": "2023-02-13 12:00至02-26 23:59 KST",
           "活动期": "2023-03-01 至 2024-02-29",
           "备注": "配置 2023-05-25 公开，6 月发货；吉祥物 다육이 由投票选出；会费35,000韩元（Melon Ticket官方招募页，运费/海外汇款手续费另计，含Membership Kit 1次）",
@@ -2839,7 +2839,8 @@
           "官方价格": "25,000韩元（约 ¥125，按2026-12-20汇率；会费，含会员礼）",
           "官方商品名": "〈유애나〉 3기 Membership Kit（官方招募公告转载）"
         },
-        "cardImage": "assets/merch-archive/batch5/uaena-3-recruit-poster.jpg"
+        "cardImage": "assets/merch-archive/batch5/uaena-3-recruit-poster.jpg",
+        "cardPreview": "assets/previews/merch-archive/batch5/uaena-3-recruit-poster.webp"
       },
       {
         "id": "uaena-2",
@@ -2952,7 +2953,8 @@
           "官方价格": "22,000韩元（约 ¥110，按2026-12-20汇率；会费，含会员礼）",
           "官方商品名": "아이유 공식 팬클럽 〈유애나〉 2기 모집"
         },
-        "cardImage": "assets/merch-archive/batch5/uaena-2-recruit-poster.jpg"
+        "cardImage": "assets/merch-archive/batch5/uaena-2-recruit-poster.jpg",
+        "cardPreview": "assets/previews/merch-archive/batch5/uaena-2-recruit-poster.webp"
       },
       {
         "id": "uaena-1",
@@ -3095,7 +3097,7 @@
           }
         ],
         "details": {
-          "配置清单": "包装盒、会员卡、挂绳卡包、半透明照片卡 2 张、徽章 2 个、收纳包、明信片 10 张、木相框/照片挂绳套装（来源说法不一，待核实）、Plus 限定：银色 I-KE（1 期专用色）（构成据粉丝整理表交叉，粉丝表另记照片10张+相框；木相框/照片挂绳说法不一致勿写死）",
+          "配置清单": "包装盒、会员卡、挂绳卡包、半透明照片卡 2 张、徽章 2 个、收纳包、明信片 10 张、木相框、Plus 限定：银色 I-KE（1 期专用色）（batch108定版：普通版为木相框、无照片挂绳；挂绳为Plus版应援棒挂绳，勿串记）",
           "资料来源": "https://live.ruliweb.com/700101?id=23337；https://namu.wiki/w/%EC%9C%A0%EC%95%A0%EB%82%98；https://lagomgogogo.tistory.com/220；https://m.cafe.daum.net/IU/NDuY/296（Daum官方粉丝咖啡公告）；第17批：现站merch.json备注：官方公告会费；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站merch.json招募时间字段；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://ticket.melon.com/performance/index.htm?prodId=200802",
           "招募时间": "2017-07-17至08-06（海外07-25起；活动期2017.08–2018.08）",
           "备注": "会费一般20,000韩元、Plus 50,000韩元（官方公告，运费/海外汇款手续费另计）；应援棒Silver为UAENA Plus 1期专属赠送色、White为后售款，规格RGBW 4W/220×67mm/AAA 3节（不含）；官方会员礼配置长图未找到，以卖家平铺实拍补",
@@ -11432,7 +11434,7 @@
       },
       {
         "id": "bv1pt411b7me",
-        "title": "IU主演的韩剧-我的大叔OST黑胶开箱+试听 《大人》 《Dear Moon》 《有彩虹》",
+        "title": "《我的大叔》OST 2LP限定版黑胶",
         "year": "2023",
         "summary": "韩剧《我的大叔》OST 2LP 限定版黑胶，收录 31 首声乐曲与配乐，附歌词册、海报与明信片套装。",
         "photos": [
@@ -11500,13 +11502,14 @@
           "资料来源": "第17批：现站merch.json配置清单（YesAsia构成、Discogs品番/条码）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs https://www.discogs.com/release/22750271-Various-My-Mister-Original-Soundtrack （Format: Vinyl, LP）/YesAsia构成；整夜2026-12-18核查：https://www.aladin.co.kr/shop/wproduct.aspx?itemid=365961335&start=clickmp&srsltid=afmboopdv3j8yzfjpsocaut7jmz8gkfyoxlwwq96v9qgfyh7dfsjfixc；整夜2026-12-18核查：https://en.musicndrama.com/vinyl_ost/?idx=4774",
           "材质": "黑胶2LP、纸品（4P歌词册、海报、明信片套装）",
           "官方价格": "Aladin定价88,900韩元、折扣价74,100韩元；KREAM发售价记91,400韩元，两源不一致并列（韩国零售存档，非官方定价确认）（Aladin定价约 ¥445，按2026-12-20汇率）",
-          "商品名口径": "2LP限定黑胶为零售商品，未找到Stone Music/CJ ENM官方原文，零售标题不作官方商品名（batch106复查）"
+          "商品名口径": "2LP限定黑胶为零售商品，未找到Stone Music/CJ ENM官方原文，零售标题不作官方商品名（batch106复查）",
+          "原视频标题": "IU主演的韩剧-我的大叔OST黑胶开箱+试听 《大人》 《Dear Moon》 《有彩虹》"
         },
         "cardPreview": "assets/previews/merch-archive/batch5/bv1pt411b7me-cover-apple.webp"
       },
       {
         "id": "bv1rk4y1l7tl",
-        "title": "韩剧《制作人》OST黑胶开箱与试听",
+        "title": "韩剧《制作人》OST（黑胶发行未证实，疑为CD Special Edition）",
         "year": "2023",
         "summary": "韩剧《制作人》OST 黑胶版，180g 彩胶 1LP，常规 OST 10 曲，不含 IU《마음》（该曲为 Special Edition CD Bonus）。",
         "photos": [
@@ -11546,7 +11549,8 @@
           "官方价格": "定价57,900韩元，Aladin折扣价46,000韩元（韩国零售存档，非官方定价确认）（定价约 ¥290，按2026-12-20汇率）",
           "规格": "180g彩胶1LP、Poly Paper内套；条码8809868449066、产品编号D13396C；常规OST 10曲（A/B各5），不含IU《마음》（该曲为Special Edition CD Bonus）",
           "发行说明": "未找到黑胶发行记录，现存为CD版（普通版与Special Edition），勿以CD图冒充黑胶（batch105核查）",
-          "商品名口径": "黑胶发行未证实（多角度检索无唱片公司公告/零售目录/Discogs记录），疑误标，待决定改标CD版或下架核查；勿以CD图冒充黑胶（batch106复查）"
+          "商品名口径": "黑胶发行未证实（多角度检索无唱片公司公告/零售目录/Discogs记录），疑误标，待决定改标CD版或下架核查；勿以CD图冒充黑胶（batch106复查）",
+          "原视频标题": "韩剧《制作人》OST黑胶开箱与试听"
         }
       },
       {
@@ -11635,7 +11639,8 @@
           "not_found": "数字专辑，无独立实体构成图；实体CD仅随纪录片《Pieces: 29th Winter》DVD/Blu-ray盒装附带（batch106复查）",
           "规格": "Package W220×H260×T60mm；DVD 1DISC、Blu-ray 1DISC；Pieces CD信封W180×H250mm、歌词册W148×H210mm/12p；Photo Book W180×H250mm/160p；Mini Book W150×H150mm/20p；Album Cover Photo Card Set卡套W180×H250mm、小卡W55×H85mm；Secret Letter W180×H250mm/1EA；Accordion Poster W690×H250mm/1EA；Photo Card W55×H85mm/3EA",
           "材质": "DVD、Blu-ray、CD光盘、纸品（160P写真集、迷你书、歌词册、专辑封面小卡套装、秘密信、手风琴海报、小卡）",
-          "实体说明": "数字专辑，无独立实体构成图；实体CD仅随2022纪录片盒装附带（batch105核查）"
+          "实体说明": "数字专辑，无独立实体构成图；实体CD仅随2022纪录片盒装附带（batch105核查）",
+          "备注": "；batch108标注：数字EP《조각집》2021-12-29发行，本条目商品为2022-03-23纪录片盒装，年份栏按EP年2021排序"
         },
         "cardImage": "assets/local-albums/album-259-特别ep-pieces.jpg",
         "cardPreview": "assets/previews/local-albums/album-259-特别ep-pieces.webp"
@@ -12101,7 +12106,8 @@
           "材质": "CD光盘（包装内含物未核实，不另写纸品）",
           "官方价格": "定价16,000韩元，Aladin折扣价13,400韩元；KPOPTOGETHER消费者价格记16,500韩元（韩国零售存档，非官方定价确认）（约 ¥80，按2026-12-20汇率）",
           "曲目": "数字版7首；CD版9首（另含CD限定Bonus曲《마음》《Twenty three》）",
-          "官方商品名": "CHAT-SHIRE"
+          "官方商品名": "CHAT-SHIRE",
+          "备注": "；batch108标注：音乐栏目专辑为数字版7首，CD版另含Bonus《마음》《Twenty three》共9首"
         },
         "cardPreview": "assets/previews/local-albums/album-255-04-chat-shire.webp"
       },
@@ -12161,7 +12167,8 @@
           "资料来源": "第17批：现站merch.json配置清单（Discogs）；http://www.allkpop.com/article/2014/06/iu-to-release-a-limited-edition-lp-of-flower-bookmark （180g、德国SST切割、12张LP尺寸未公开照片）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；Discogs LP版 https://www.discogs.com/es/release/6008401-%EC%95%84%EC%9D%B4%EC%9C%A0-%EA%BD%83%EA%B0%88%ED%94%BC；整夜2026-12-18核查：https://www.aladin.co.kr/shop/common/wseriesitem.aspx?srid=1260264&srsltid=afmboopxkg_-bs_mrj4njtzttawwcdsj_rsb0pegr0uhpitjotaolhmg；官方商品名来源 https://ko.wikipedia.org/wiki/아이유의_음반_목록",
           "材质": "CD版：CD光盘；限量LP版：180g黑胶、纸品（对开封套、双面照片内页×6、印刷内套×2）",
           "官方价格": "CD版定价12,500韩元，Aladin折扣价10,400韩元（thebdm消费者价格记13,000韩元）；限量LP版定价40,900韩元，Aladin折扣价34,300韩元（韩国零售存档，非官方定价确认）（CD版定价约 ¥63、限量LP版定价约 ¥205，按2026-12-20汇率）",
-          "官方商品名": "꽃갈피"
+          "官方商品名": "꽃갈피",
+          "备注": "；batch108标注：音乐栏目8首含LP限定曲《어허야 둥기둥기》，CD版7首；2023复刻LP见edam-1000001955条目"
         },
         "cardPreview": "assets/previews/local-albums/album-249-01-花书签.webp"
       },
@@ -12650,7 +12657,8 @@
           "规格": "DVD+周边礼盒：现场DVD 27分钟/5曲、2013年版日历、Photo Book 100页、迷你笔记本24页、贺卡随机1枚（共5种）；品番TOBF-5759",
           "资料来源": "现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（据卖家实拍）；发售日generasia IU页记2012-12-26 https://www.generasia.com/wiki/IU （单一来源、官方未核实，集成时标注）；整夜2026-12-18核查：https://prtimes.jp/main/html/rd/p/000000761.000000664.html",
           "官方价格": "4,980日元（含税，EMI Music Japan官方PR）；后续日本零售存档记5,217日元含税",
-          "官方商品名": "IU LOVE ONE ～New Year’s Gift from IU～"
+          "官方商品名": "IU LOVE ONE ～New Year’s Gift from IU～",
+          "备注": "；batch108标注：DVD+周边礼盒，非纯专辑"
         },
         "cardPreview": "assets/previews/merch-archive/overnight-2026-12-18/jp-one-emi-pr-main.webp"
       },
@@ -12709,7 +12717,7 @@
           "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10514/cid/444 （条码8804775038723与现站一致）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea pid/10514；官方商品名来源 https://namu.wiki/w/Real%2B",
           "材质": "CD光盘（包装内含物未核实，不另写纸品）",
           "规格": "构成：CD 3曲；品番L100004235、条码8804775038723；包装尺寸/内含物未核实",
-          "曲目": "共3首：나만 몰랐던 이야기、잔소리（With 2AM瑟雍）、Rain Drop",
+          "曲目": "共3首：나만 몰랐던 이야기 (With Pianist 김광민)、잔혹동화、나만 몰랐던 이야기（batch108按音乐栏目核对更正，原잔소리/Rain Drop为同期单曲非本专辑曲目）",
           "官方商品名": "REAL+"
         },
         "cardPreview": "assets/previews/local-albums/album-258-real.webp"

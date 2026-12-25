@@ -1566,7 +1566,7 @@ function renderSectionTabs() {
 }
 
 const viewData = {
-  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch107'],
+  screen: ['./data/screen-archive.js?v=20261219-batch56', './data/live-videos.js?v=20261005-live', './data/screen-covers.js?v=20261225-batch108'],
   merch: ['./data/merch.js?v=20260928-4'],
 };
 const viewDownloads = new Map();
@@ -1682,7 +1682,7 @@ async function loadPhotocardsForSearch() {
   if (photocardSearchStatus !== "idle") return;
   photocardSearchStatus = "loading";
   try {
-    const response = await fetch("./data/photocards.json?v=20261225-batch107");
+    const response = await fetch("./data/photocards.json?v=20261225-batch108");
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     photocardSearchRows = ["catalog", "scans"].flatMap((collection) =>

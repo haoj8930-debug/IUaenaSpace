@@ -1961,7 +1961,7 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-030-say-you-love-me-399341436.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1576166400000,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
     "dateNote": "日期未考（候选：2019-12-13）；live翻唱MYMP版；Love, Poem马尼拉站2019-12-13 Araneta Coliseum为马尼拉专备演唱（Inquirer/BusinessMirror/GMA均记12-13）",
     "datePrecision": "candidate-range"
@@ -8963,7 +8963,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847269",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-018-i-need-a-boy-35847269.webp",
-    "dateNote": "SBS《스윗소로우의 텐텐클럽》电台翻唱，候选2010-07-07（固定出演末次，原曲07-01发行后唯一一期），无节目单直证，未定版",
+    "dateNote": "SBS《스윗소로우의 텐텐클럽》电台翻唱，高概率2010-07-07（固定出演末次，原曲07-01发行后唯一一期，Soompi同期报道，缺SBS节目单直证）",
     "datePrecision": "candidate-range"
   },
   {
@@ -9203,7 +9203,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341436",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-030-say-you-love-me-399341436.webp",
-    "dateNote": "候选2019-12-13 Love, Poem马尼拉站现场（IU自述只为该场准备）；片段仅1:44，未听辨确认前不写精确",
+    "dateNote": "2019-12-13 Love, Poem马尼拉站现场（Inquirer/GMA/BusinessMirror三源互证只为该场准备，batch108定版）",
     "datePrecision": "candidate-range"
   },
   {
@@ -9603,7 +9603,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250086",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "候选2010-01-08 KBS《Music Bank》与Key合唱舞台（当日阵容含IU、SHINee），缺官方节目单，未定版；与2009年末录音室版区分",
+    "dateNote": "候选2010-01-08 KBS《Music Bank》与Key合唱舞台（当日阵容含IU、SHINee），同期帖+Music Bank第541期互证，缺KBS官方存档；与2009年末录音室版区分",
     "datePrecision": "candidate-range"
   },
   {
@@ -9883,7 +9883,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847284",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "《꽃갈피》限量LP收录曲（LP only）。LP发行日未定版：2014-06公告预定07-29，实际为2014年8月（候选08-15/08-21，倾向08-21）",
+    "dateNote": "《꽃갈피》限量LP收录曲（LP only）。LP发行于2014年8月（15日/21日两说冲突无一手源裁决，不写死）",
     "datePrecision": "candidate-range"
   },
   {
