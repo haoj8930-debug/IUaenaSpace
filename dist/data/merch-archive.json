@@ -118,7 +118,8 @@
      "主题": "우리가 지켜야 할 우리의 자산（无形遗产传统工艺）",
      "获取方式": "非卖品赠品：우리WON뱅킹 2026-12-01~12-27 응모抽5,000名每人2部，另有营业点发放",
      "公开日期": "2026-11-03",
-     "资料来源": "https://view.asiae.co.kr/en/article/2026120708105023896（아시아경제 2026-12-07 报道，图注为友利金融集团供图）"
+     "资料来源": "https://view.asiae.co.kr/en/article/2026120708105023896（아시아경제 2026-12-07 报道，图注为友利金融集团供图）",
+     "补充核实": "2026-12-25复核：友利银行另备含IU形象的独立桌面日历，우리WON뱅킹至12-27抽5,000名、每人2部（韩媒多家一致）；IU在友利金融集团官方YouTube介绍无形遗产日历制作趣旨。官方图目前仅封面1张（友利供图），内页图未公开，不凑图。"
     }
    },
    {
@@ -1428,7 +1429,8 @@
      "销售渠道": "Showcase会场限定周边（与Josette联名包、缶バッジ同场发售）",
      "备注": "身份已确认、非重复条目：日媒2012-01-23报道会场售「今年のIUオリジナル・カレンダー」；《IU♥ONE》内含的是2013年版台历（2012-12-26发售），韩版sg-2012为韩国台历套装，三者不同。B站开箱合集亦将「IU2012台历」「IU 2012日版台历」「IU2013台历」分列。官方商品图未找到，保留开箱封面，不凑图。",
      "资料来源": "https://navicon.jp/news/13640/ ；http://www.zaikei.co.jp/article/20120123/93135.html ；https://prtimes.jp/main/html/rd/p/000000761.000000664.html ；https://www.bilibili.com/video/BV1eXhGzWE9d；现站官方商品名IUオリジナル・カレンダー转述；日媒会场发售报道见该条目资料来源，构成未核实不推断",
-     "材质": "印刷品（日本原创台历本体；构成/尺寸未核实）"
+     "材质": "印刷品（日本原创台历本体；构成/尺寸未核实）",
+     "补充核实": "2026-12-25复核：日文检索未找到官方商品图或价格，维持开箱封面1图、官方标价未公布。"
     }
    }
   ]
@@ -3926,7 +3928,8 @@
      "备注": "高度疑似与bye-summer-gift重复：现站B站视频2025-09-23发布、标题含“见面会入场礼”，紧接Bye, Summer（2025-09-13/14）与快闪；条目保留不删，待目视比对封面（若为坐垫/风扇/键帽等再合并）",
      "资料来源": "https://www.bilibili.com/video/BV1fynAzrEnE",
      "官方价格": "非售卖（疑似入场礼，构成未核实）",
-     "销售渠道": "非售卖（待核实）；与bye-summer-gift高度疑似重复，保留不删、待目视比对封面后由集成方决定合并"
+     "销售渠道": "非售卖（待核实）；与bye-summer-gift高度疑似重复，保留不删、待目视比对封面后由集成方决定合并",
+     "补充证据": "2026-12-25补：EDAM供图报道记Bye, Summer入场礼构成6类（清凉坐垫、迷你风扇、旋转亚克力立牌、键帽钥匙扣、小卡、纹身贴纸）https://kpopjuice.com/en/article/3e81838358fc3377b54ed4ddfc5742ce/ ；本条身份仍待封面目视比对，结论不变、暂不合并。"
     }
    }
   ]
@@ -10835,6 +10838,67 @@
   "title": "专辑",
   "items": [
    {
+    "id": "album-unknown-person",
+    "title": "《Unknown Person》正规六辑",
+    "year": "2027",
+    "summary": "IU 正规六辑《Unknown Person》，2027-01-04 18:00 韩国时间数字发行、01-05 实体发行。预售已于 2026-12-21 12:00 韩国时间开启，Main / 白色 / 黑色三版。单主打 Good girl recipe，12 首全词 IU，三版 CD 另含 CD ONLY 隐藏曲 13. stranger (Demo 版)。",
+    "photos": [
+     {
+      "image": "assets/merch-archive/unknown-person-main-config.jpg",
+      "caption": "Main 版 官方配置图",
+      "type": "官方概念与详情",
+      "source": "https://www.ktown4u.com/iteminfo?goods_no=173754"
+     },
+     {
+      "image": "assets/merch-archive/unknown-person-white-config.jpg",
+      "caption": "白色 版 官方配置图",
+      "type": "官方概念与详情",
+      "source": "https://www.ktown4u.com/iteminfo?goods_no=173756"
+     },
+     {
+      "image": "assets/merch-archive/unknown-person-black-config.jpg",
+      "caption": "黑色 版 官方配置图",
+      "type": "官方概念与详情",
+      "source": "https://www.ktown4u.com/iteminfo?goods_no=173757"
+     }
+    ],
+    "links": [
+     {
+      "title": "Berriz 官方预售公告",
+      "url": "https://berriz.in/ko/iu/notice/3024/"
+     },
+     {
+      "title": "Ktown4u Main 版",
+      "url": "https://www.ktown4u.com/iteminfo?goods_no=173754"
+     },
+     {
+      "title": "Ktown4u 白色 版",
+      "url": "https://www.ktown4u.com/iteminfo?goods_no=173756"
+     },
+     {
+      "title": "Ktown4u 黑色 版",
+      "url": "https://www.ktown4u.com/iteminfo?goods_no=173757"
+     },
+     {
+      "title": "站子团购一览（onIyU 微博，链接在评论区）",
+      "url": "https://weibo.com/1682075684/RwXYH4lwW"
+     }
+    ],
+    "cardImage": "assets/merch-archive/unknown-person-main-config.jpg",
+    "details": {
+     "发售日期": "数字 2027-01-04 18:00 韩国时间 / 实体 2027-01-05",
+     "预售": "2026-12-21 12:00 韩国时间 起（Berriz 公告 3024）",
+     "发行厂牌": "EDAM 公司",
+     "版本": "Main 版 / 白色 版 / 黑色 版 三版",
+     "Main 版配置": "Slide 外盒、感温变色写真书 96p、CD Sleeve+CD-R、信封、Fitting 贴纸、Film Mount 卡 2 种、Lenticular 磁铁、Film 书签、海报、普通小卡 5 种整套、预售小卡 4 种随机 2 种",
+     "White 版配置": "塑料外盒+活页夹、照片 51P+Diary 87P、PVC 内页、CD-R、人像明信片 2 种整套、透明书签 3 种、Logo 贴纸 12 种、纸胶带、普通小卡 3 种整套、预售小卡 3 种随机 1 种",
+     "Black 版配置": "塑料外盒+活页夹、照片 51P+Diary 87P、PVC 内页、CD-R、人像明信片 2 种整套、Title 贴纸 12 种、纸胶带、普通小卡 3 种整套、预售小卡 3 种随机 1 种（无透明书签与 Logo 贴纸）",
+     "曲目": "01 White Blackberry / 02 Good girl recipe (TITLE) / 03 B-movie / 04 문제아에게 / 05 Dear my crazy soulmate / 06 스테레오 클럽 / 07 릴스 테니스 / 08 이 별로부터 / 09 stranger / 10 페르세우스 / 11 문간에 선 슬픔 / 12 모노레일 / 13 stranger (Demo 版)（CD ONLY）",
+     "官方价格": "Main 版 ₩23,800（约 ¥119）；白色 / 黑色 版 ₩25,200（约 ¥126）",
+     "中国站子团购": "2026-12-21 onIyU 与恩骑两站联合团购（价格为原文数字、未标币种）：星河 Main 82、Black/White 88，邮费25+5，一键毕业258，截止2027-01-03 22:00；艾肯音乐 83/89/89，邮费26+6，一键毕业259，截止12-30 08:00；Yetimall 84/89/89，邮费原文26+6（评论区有人说实际38起、站子未更正，下单以链接实际邮费为准），一键毕业260；Pink 84/89/89，邮费26+6，一键毕业260，截止2027-01-02 19:00；熊宝 84/90/90，邮费25+3，一键毕业264。五家预售礼相同：Main 自拍小卡4中2随机内置，Black/White 3中1随机内置。Berriz 满赠各平台还在联系，有消息再通知。购买链接见站子帖评论区。"
+    }
+   },
+   {
     "id": "album-251",
     "title": "花书签 3",
     "year": "2025",
@@ -12825,7 +12889,8 @@
      "配置清单": "身份核实：未发现独立日本《IU》专辑，高度疑似与album-178《I□U》重复（2011-12-14 EMI Music Japan，CD+DVD，TOCT-22322，JAN 4988006229129，CD 6首+DVD，初回封入2012-01-24 IU JAPAN PREMIUM SPECIAL LIVE应募券）；现站B站标题“IU 第一张日专《IU》”及合集位置与I□U吻合。条目保留，待确认后合并",
      "not_found": "独立于I□U的日本《IU》商品未找到（查EMI Japan、Oricon、CDJapan、BARKS、PR TIMES、HMV、纪伊国屋）",
      "备注": "价格两源：含税2,500日元（PR TIMES/BARKS发售报道）与2,619日元（Oricon/HMV页面），引用须分来源",
-     "官方价格": "含税2,500日元（《I□U》当时发售报道价；Oricon/HMV页面记2,619日元；疑似与已有《I□U》条目重复，待合并）"
+     "官方价格": "含税2,500日元（《I□U》当时发售报道价；Oricon/HMV页面记2,619日元；疑似与已有《I□U》条目重复，待合并）",
+     "补充证据": "2026-12-25补：Oricon记预出道专辑《I□U》2011-12-14发售、2012-01-24 Orchard Hall showcase为其购入者活动 https://www.oricon.co.jp/news/2009363/full/ ；独立日本《IU》专辑仍未发现，疑似重复结论不变、待确认合并。"
     },
     "cardPreview": "assets/previews/local-albums/album-178-i-u-日本出道前精选迷你专辑.webp"
    }
