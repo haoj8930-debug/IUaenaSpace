@@ -690,7 +690,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）",
+    "dateNote": "日期未考（候选：2011-05-14）；live翻唱Jason Mraz《Lucky》；setlist.fm记IU的Lucky仅1次：2011-05-14 Tokyo Densetsu 2011（埼玉超级竞技场，日刊体育当日报道、Oricon亦记5月14日開催，英文维基May 15应为误）；batch115：候选2011-05-14否定：该场合唱对象为2AM且郑容和未出演；郑容和为2014小剧场末场2014-06-01嘉宾，疑该场合唱Lucky，未证不定版",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-227-lucky-iu-郑容和-live.webp"
   },
@@ -2015,7 +2015,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch115：收窄候选2012-09-22/09-23 Real Fantasy Encore首尔两场，场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2158,7 +2158,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2379,7 +2379,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2444,7 +2444,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次；batch115：候选多场：2018-10-20认识的哥哥150期/2013-11-11 Picnic Live EP.23/2013 Modern Times巡演，版本未分辨",
     "datePrecision": "candidate-range"
   },
   {
@@ -2509,7 +2509,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派",
     "datePrecision": "candidate-range"
   },
   {
@@ -2522,7 +2522,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）",
+    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派",
     "datePrecision": "candidate-range"
   },
   {
@@ -2729,7 +2729,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选",
+    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选；batch115：收窄两候选2017-06-10首尔/2017-10-07台北（GD巡演嘉宾合唱），若源自首尔场DVD则2017-06-10，场次未分辨",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-110-missing-you-g-dragon-iu-live.webp"
   },

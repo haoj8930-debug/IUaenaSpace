@@ -12494,9 +12494,9 @@ window.UAENA_CONCERT_SETLISTS = [
     "subtitle": "Bangkok · Thunder Dome",
     "date": "2019-12-24",
     "cover": "assets/screen-landscape/concert-cover-love-poem-bangkok-2019-12-24.jpg",
-    "source": "http://minimore.com/permalink/ch-61226",
+    "source": "https://minimore.com/permalink/ch-61226",
     "sources": [
-      "http://minimore.com/permalink/ch-61226",
+      "https://minimore.com/permalink/ch-61226",
       "https://namu.wiki/w/Love%2C%20Poem"
     ],
     "notes": "泰文当场后记（引IUteamstarcandy歌单信息）完整27首：无Red Queen/Bad Day/Knees，OST串烧为Lean on My Shoulder+Can You See My Heart两首+Happy Ending，Part4以Merry Christmas in Advance替代The Red Shoes（后记明言曼谷限定圣诞舞台），安安可Someday/Every End of the Day/Heart。namu合并表含Knees且串烧三首，与当场后记冲突，采用当场后记并在此标注。封面Kakao M官方巡演海报共用。",
