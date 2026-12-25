@@ -1,1 +1,115 @@
-{"id": "sg-2022", "title": "2022 IU 台历", "year": "2022", "summary": "2022 年官方 年历套装 台历套装，附宝丽来小卡。", "photos": [{"image": "assets/merch-archive/edam-1000001822-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822", "preview": "assets/previews/merch-archive/edam-1000001822-main.webp"}, {"image": "assets/merch-archive/edam-1000001822-8173d23e1.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822"}, {"image": "assets/merch-archive/edam-1000001822-62c7605bb.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822"}, {"image": "assets/merch-archive/9ea031c986ef7d.webp", "caption": "包装与内容物", "type": "实物图", "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"}, {"image": "assets/merch-archive/9908a8ee25fa51.webp", "caption": "内页与附件实物", "type": "实物图", "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"}, {"image": "assets/merch-archive/3bd3a5e0c399ac.webp", "caption": "内页与附件实物", "type": "实物图", "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"}, {"image": "assets/merch-archive/b8d091f47bfc7a.webp", "caption": "内页与附件实物", "type": "实物图", "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"}, {"image": "assets/merch-archive/18050a5954106f.webp", "caption": "内页与附件实物", "type": "实物图", "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"}, {"image": "./assets/merch/BV14SSkBXEsC.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV14SSkBXEsC?spm_id_from=333.1387.collection.video_card.click"}, {"image": "assets/merch-archive/cardscans/3a2a69b8b20b23c06b6b1fb0.webp", "caption": "年历套装 2022 宝丽来", "type": "同款附卡扫描", "source": "https://dlfmadltkd.tistory.com/207"}, {"image": "assets/merch-archive/cardscans/654cbdb4f1105bc9ed3a01fe.webp", "caption": "年历套装 2022 宝丽来", "type": "同款附卡扫描", "source": "https://dlfmadltkd.tistory.com/207"}, {"image": "assets/merch-archive/cardscans/9e2ec12477ea8bbe2d6e4466.webp", "caption": "年历套装 2022 宝丽来", "type": "同款附卡扫描", "source": "https://dlfmadltkd.tistory.com/207"}, {"image": "assets/merch-archive/cardscans/a26ce446af0be59161f5f5d7.webp", "caption": "年历套装 2022 宝丽来", "type": "同款附卡扫描", "source": "https://dlfmadltkd.tistory.com/207"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV14SSkBXEsC?spm_id_from=333.1387.collection.video_card.click"}, {"title": "查看完整实物档案", "url": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"}, {"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822"}], "officialGoodsNo": "1000001822", "details": {"官方价格": "37,000韩元", "发售日期": "2021-12-21", "制造商": "EDAM 公司", "产地": "韩国", "重量": "1,500g", "销售渠道": "made EDAM 官方商店", "配置清单": "PACKAGE 盒子、台历、日记本、迷你 台历（含木质 支架）、POST 卡 套装、贴纸套装、拍立得 套装、WELCOME 卡", "规格": "PACKAGE 盒子 274×245mm；台历 255×205mm；日记本 148×210mm/186p；迷你 台历 148×100mm/12个；POST 卡 套装 148×100mm/12个；贴纸套装 148×210mm/2个；拍立得 套装 55×85mm/5个；WELCOME 卡 148×100mm", "材质": "印刷品（台历/日记/迷你台历/明信片/贴纸/拍立得卡/欢迎卡）、木质（迷你 台历含木质 支架）", "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断"}, "cardImage": "assets/merch-archive/edam-1000001822-cover.webp"}
+{
+ "id": "sg-2022",
+ "title": "2022 IU 台历",
+ "year": "2022",
+ "summary": "2022 年官方 年历套装 台历套装，附宝丽来小卡。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001822-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822",
+   "preview": "assets/previews/merch-archive/edam-1000001822-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001822-8173d23e1.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001822-62c7605bb.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822"
+  },
+  {
+   "image": "assets/merch-archive/9ea031c986ef7d.webp",
+   "caption": "包装与内容物",
+   "type": "实物图",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"
+  },
+  {
+   "image": "assets/merch-archive/9908a8ee25fa51.webp",
+   "caption": "内页与附件实物",
+   "type": "实物图",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"
+  },
+  {
+   "image": "assets/merch-archive/3bd3a5e0c399ac.webp",
+   "caption": "内页与附件实物",
+   "type": "实物图",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"
+  },
+  {
+   "image": "assets/merch-archive/b8d091f47bfc7a.webp",
+   "caption": "内页与附件实物",
+   "type": "实物图",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"
+  },
+  {
+   "image": "assets/merch-archive/18050a5954106f.webp",
+   "caption": "内页与附件实物",
+   "type": "实物图",
+   "source": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"
+  },
+  {
+   "image": "./assets/merch/BV14SSkBXEsC.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV14SSkBXEsC?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/3a2a69b8b20b23c06b6b1fb0.webp",
+   "caption": "年历套装 2022 宝丽来",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/207"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/654cbdb4f1105bc9ed3a01fe.webp",
+   "caption": "年历套装 2022 宝丽来",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/207"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/9e2ec12477ea8bbe2d6e4466.webp",
+   "caption": "年历套装 2022 宝丽来",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/207"
+  },
+  {
+   "image": "assets/merch-archive/cardscans/a26ce446af0be59161f5f5d7.webp",
+   "caption": "年历套装 2022 宝丽来",
+   "type": "同款附卡扫描",
+   "source": "https://dlfmadltkd.tistory.com/207"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV14SSkBXEsC?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "title": "查看完整实物档案",
+   "url": "https://iutsc.com/iu-official-merchandise/iu-seasons-greetings/2022-iu-seasons-greetings/"
+  },
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001822"
+  }
+ ],
+ "officialGoodsNo": "1000001822",
+ "details": {
+  "官方价格": "37,000韩元（约 ¥185，按2026-12-20汇率）",
+  "发售日期": "2021-12-21",
+  "制造商": "EDAM 公司",
+  "产地": "韩国",
+  "重量": "1,500g",
+  "销售渠道": "made EDAM 官方商店",
+  "配置清单": "PACKAGE 盒子、台历、日记本、迷你 台历（含木质 支架）、POST 卡 套装、贴纸套装、拍立得 套装、WELCOME 卡",
+  "规格": "PACKAGE 盒子 274×245mm；台历 255×205mm；日记本 148×210mm/186p；迷你 台历 148×100mm/12个；POST 卡 套装 148×100mm/12个；贴纸套装 148×210mm/2个；拍立得 套装 55×85mm/5个；WELCOME 卡 148×100mm",
+  "材质": "印刷品（台历/日记/迷你台历/明信片/贴纸/拍立得卡/欢迎卡）、木质（迷你 台历含木质 支架）",
+  "资料来源": "现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001822-cover.webp"
+}

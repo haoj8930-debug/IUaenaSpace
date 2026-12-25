@@ -1,1 +1,112 @@
-{"id": "edam-1000001879", "title": "[五声（UAENA 5期）] 渔夫帽", "year": "2023", "summary": "2023 年 五声（UAENA 5期）（UAENA 5期）系列 官方周边·渔夫帽，EDAM 官方商店发售。", "photos": [{"image": "assets/merch-archive/edam-1000001879-main.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/edam-1000001879-main.webp"}, {"image": "assets/merch-archive/edam-1000001879-00131cbef.webp", "caption": "官方配置与规格图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879"}, {"image": "assets/merch-archive/edam-1000001879-f5a171c6c.webp", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-02.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-03.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-04.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-04.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-05.jpg", "caption": "官方商品图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-05.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-02.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-02.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-03.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-03.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-04.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-04.webp"}, {"image": "assets/merch-archive/batch7/edam-1000001879-product-05.jpg", "caption": "官方商品大图", "type": "官方概念与详情", "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879", "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-05.webp"}, {"image": "assets/merch-archive/batch12/edam-1000001879-physical-01.webp", "caption": "[五声（UAENA 5期）] 渔夫帽 黑色渔夫帽实拍（獾刺绣标，图中左侧）（卖家实拍）", "type": "实物图", "source": "https://i.ebayimg.com/images/g/XN8AAOSwYyRjzEVF/s-l1600.jpg"}], "links": [{"title": "made EDAM 官方详情", "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879"}], "series": "五声（UAENA 5期）", "officialGoodsNo": "1000001879", "details": {"官方商品名": "[五声（UAENA 5期）] 渔夫帽", "官方价格": "30,000韩元", "发售日期": "2023-01-11", "制造商": "EDAM 公司", "产地": "中国", "重量": "100g", "销售渠道": "EDAM官方商店 made EDAM", "配置清单": "单件", "规格": "宽280mm、高210mm", "材质": "棉 (PE 盒)", "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879"}, "cardImage": "assets/merch-archive/edam-1000001879-cover.webp"}
+{
+ "id": "edam-1000001879",
+ "title": "[五声（UAENA 5期）] 渔夫帽",
+ "year": "2023",
+ "summary": "2023年5소리（UAENA 5期）系列官方周边·渔夫帽，EDAM官方商店发售，5期认证会员每ID限购5件。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/edam-1000001879-main.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/edam-1000001879-main.webp"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001879-00131cbef.webp",
+   "caption": "官方配置与规格图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879"
+  },
+  {
+   "image": "assets/merch-archive/edam-1000001879-f5a171c6c.webp",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-02.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-03.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-04.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-05.jpg",
+   "caption": "官方商品图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-05.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-02.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-02.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-03.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-03.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-04.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-04.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch7/edam-1000001879-product-05.jpg",
+   "caption": "官方商品大图",
+   "type": "官方概念与详情",
+   "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+   "preview": "assets/previews/merch-archive/batch7/edam-1000001879-product-05.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch12/edam-1000001879-physical-01.webp",
+   "caption": "[五声（UAENA 5期）] 渔夫帽 黑色渔夫帽实拍（獾刺绣标，图中左侧）（卖家实拍）",
+   "type": "实物图",
+   "source": "https://i.ebayimg.com/images/g/XN8AAOSwYyRjzEVF/s-l1600.jpg"
+  }
+ ],
+ "links": [
+  {
+   "title": "made EDAM 官方详情",
+   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001879"
+  }
+ ],
+ "series": "五声（UAENA 5期）",
+ "officialGoodsNo": "1000001879",
+ "details": {
+  "官方商品名": "[五声（UAENA 5期）] 渔夫帽",
+  "官方价格": "30,000韩元（约 ¥150，按2026-12-20汇率）",
+  "发售日期": "2023-01-11",
+  "制造商": "EDAM 公司",
+  "产地": "中国",
+  "重量": "100g",
+  "销售渠道": "EDAM官方商店 made EDAM",
+  "配置清单": "渔夫帽单件（5소리 UAENA 5期系列）",
+  "规格": "宽280mm、高210mm",
+  "材质": "棉 (PE 盒)",
+  "资料来源": "made EDAM官方商品页材质栏（2026-12-18核对）：https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001879",
+  "购买方式": "UAENA 5期认证会员限购：每ID最多5件（made EDAM官方页标注）"
+ },
+ "cardImage": "assets/merch-archive/edam-1000001879-cover.webp"
+}

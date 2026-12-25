@@ -1,1 +1,65 @@
-{"id": "album-177", "title": "《Monday Afternoon》", "year": "2013", "summary": "2013 年日本单曲《《Monday Afternoon》》，分 款 A、款 B 与通常盘，限定盘附 DVD。", "photos": [{"image": "assets/merch-archive/batch6/album-177-physical-contents.webp", "caption": "初回限定盘内容实拍", "type": "实物图", "source": "https://static.mercdn.net/item/detail/orig/photos/m24020428832_2.jpg", "preview": "assets/previews/merch-archive/batch6/album-177-physical-contents.webp"}, {"image": "assets/merch-archive/batch6/album-177-physical-typeA-sealed.webp", "caption": "款 A未拆实拍", "type": "实物图", "source": "https://media.bunjang.co.kr/product/260024701_1_1713000168_w1200.jpg?crop=0"}, {"image": "assets/merch-archive/batch6/album-177-product-regular-TOCT-40432.jpg", "caption": "通常盘封面 TOCT-40432", "type": "官方概念与详情", "source": "https://st.cdjapan.co.jp/pictures/l/16/32/TOCT-40432.jpg?v=1"}, {"image": "assets/merch-archive/batch6/album-177-product-typeA-TOCT-40430.jpg", "caption": "初回限定盘款 A封面 TOCT-40430", "type": "官方概念与详情", "source": "https://st.cdjapan.co.jp/pictures/l/16/30/TOCT-40430.jpg?v=1"}, {"image": "assets/merch-archive/batch6/album-177-product-typeB-TOCT-40431.jpg", "caption": "初回限定盘款 B封面 TOCT-40431", "type": "官方概念与详情", "source": "https://st.cdjapan.co.jp/pictures/l/16/31/TOCT-40431.jpg?v=1"}, {"image": "assets/local-albums/album-177-03-monday-afternoon-日本单曲.jpg", "caption": "发行封面", "type": "专辑封面", "source": ""}], "links": [], "cardImage": "assets/local-albums/album-177-03-monday-afternoon-日本单曲.jpg", "details": {"发售日期": "2013-09-11", "发行厂牌": "EMI Records 日本", "配置清单": "款 A：CD+DVD（现场/纪录片影像）+17P全彩内页册；款 B：CD+DVD（MV+幕后）+12P全彩内页册；通常盘：CD（含2首伴奏），首批附贴纸与应募卡。二手信息称款 A另有团扇（うちわ）附赠，未经官方确认", "官方价格": "款 A 2,409日元；款 B 1,885日元；通常盘1,153日元（均含税）", "销售渠道": "日本各大唱片零售", "版本": "款 A TOCT-40430 / 款 B TOCT-40431 / 通常盘 TOCT-40432", "未找到的资料": "EMI 日本官方站未检索到商品页；封面为CD日本所载厂牌供图", "规格": "款 A TOCT-40430：CD+DVD（现场/纪录片影像）+17P全彩内页册；款 B TOCT-40431：CD+DVD（MV+幕后）+12P全彩内页册；通常盘TOCT-40432：CD（含2首伴奏），首批附贴纸与应募卡", "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；Type A团扇附赠为二手信息、未经官方确认，未写入；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）", "材质": "CD光盘（款 A/B另含DVD光盘）、纸品（17P/12P全彩内页册、通常盘首批贴纸与应募卡）"}}
+{
+ "id": "album-177",
+ "title": "《Monday Afternoon》",
+ "year": "2013",
+ "summary": "2013 年日本单曲《《Monday Afternoon》》，分 款 A、款 B 与通常盘，限定盘附 DVD。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-177-physical-contents.webp",
+   "caption": "初回限定盘内容实拍",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m24020428832_2.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-177-physical-contents.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-177-physical-typeA-sealed.webp",
+   "caption": "款 A未拆实拍",
+   "type": "实物图",
+   "source": "https://media.bunjang.co.kr/product/260024701_1_1713000168_w1200.jpg?crop=0"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-177-product-regular-TOCT-40432.jpg",
+   "caption": "通常盘封面 TOCT-40432",
+   "type": "官方概念与详情",
+   "source": "https://st.cdjapan.co.jp/pictures/l/16/32/TOCT-40432.jpg?v=1"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-177-product-typeA-TOCT-40430.jpg",
+   "caption": "初回限定盘款 A封面 TOCT-40430",
+   "type": "官方概念与详情",
+   "source": "https://st.cdjapan.co.jp/pictures/l/16/30/TOCT-40430.jpg?v=1"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-177-product-typeB-TOCT-40431.jpg",
+   "caption": "初回限定盘款 B封面 TOCT-40431",
+   "type": "官方概念与详情",
+   "source": "https://st.cdjapan.co.jp/pictures/l/16/31/TOCT-40431.jpg?v=1"
+  },
+  {
+   "image": "assets/local-albums/album-177-03-monday-afternoon-日本单曲.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": ""
+  }
+ ],
+ "links": [
+  {
+   "title": "Oricon商品页（Type A）",
+   "url": "https://www.oricon.co.jp/prof/532521/products/1035856/1/"
+  }
+ ],
+ "cardImage": "assets/local-albums/album-177-03-monday-afternoon-日本单曲.jpg",
+ "details": {
+  "发售日期": "2013-09-11",
+  "发行厂牌": "EMI Records 日本",
+  "配置清单": "款 A：CD+DVD（现场/纪录片影像）+17P全彩内页册；款 B：CD+DVD（MV+幕后）+12P全彩内页册；通常盘：CD（含2首伴奏），首批附贴纸与应募卡。二手信息称款 A另有团扇（うちわ）附赠，未经官方确认",
+  "官方价格": "款 A 2,409日元；款 B 1,885日元；通常盘1,153日元（均含税）",
+  "销售渠道": "日本各大唱片零售",
+  "版本": "款 A TOCT-40430 / 款 B TOCT-40431 / 通常盘 TOCT-40432",
+  "未找到的资料": "EMI 日本官方站未检索到商品页；封面为CD日本所载厂牌供图",
+  "规格": "款 A TOCT-40430：CD+DVD（现场/纪录片影像）+17P全彩内页册；款 B TOCT-40431：CD+DVD（MV+幕后）+12P全彩内页册；通常盘TOCT-40432：CD（含2首伴奏），首批附贴纸与应募卡",
+  "资料来源": "第17批：现站merch.json配置清单/versions（CDJapan既有核对）；Type A团扇附赠为二手信息、未经官方确认，未写入；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质（CDJapan）；batch103复核Oricon：Type A品番TOCT-40430、2013-09-11、EMI Records Japan、含税2,409日元，与站内一致",
+  "材质": "CD光盘（款 A/B另含DVD光盘）、纸品（17P/12P全彩内页册、通常盘首批贴纸与应募卡）",
+  "曲目": "Monday Afternoon、Follow The Moon（通常盘另含两首伴奏版）"
+ }
+}

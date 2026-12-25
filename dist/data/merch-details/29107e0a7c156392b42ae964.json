@@ -1,1 +1,53 @@
-{"id": "album-258", "title": "REAL+", "year": "2011", "summary": "2011 年迷你专辑《REAL+》，收录 3 首曲。", "photos": [{"image": "assets/merch-archive/batch6/album-258-physical-open.webp", "caption": "打开包装实拍", "type": "实物图", "source": "https://static.mercdn.net/item/detail/orig/photos/m29356890447_3.jpg", "preview": "assets/previews/merch-archive/batch6/album-258-physical-open.webp"}, {"image": "assets/merch-archive/batch6/album-258-product-musickorea-1.jpg", "caption": "商品图1", "type": "官方概念与详情", "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.2629.175083054560864.jpg"}, {"image": "assets/merch-archive/batch6/album-258-product-musickorea-2.jpg", "caption": "商品图2", "type": "官方概念与详情", "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.2628.175083051883708.jpg"}, {"image": "assets/local-albums/album-258-real.jpg", "caption": "发行封面", "type": "专辑封面", "source": "", "preview": "assets/previews/local-albums/album-258-real.webp"}], "links": [], "cardImage": "assets/local-albums/album-258-real.jpg", "details": {"发售日期": "2011-02-17（MusicKorea 唱片店标02-18）", "发行厂牌": "LOEN 公司", "配置清单": "CD 3曲（나만 몰랐던 故事等）；品番L100004235、条码8804775038723；包装内含物未核实", "版本": "单一版本", "未找到的资料": "官方配置图未找到", "官方价格": "零售价5.47美元（MusicKorea 唱片店，原价6.86美元，非官方定价确认）", "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10514/cid/444 （条码8804775038723与现站一致）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea pid/10514", "材质": "CD光盘（包装内含物未核实，不另写纸品）", "规格": "构成：CD 3曲；品番L100004235、条码8804775038723；包装尺寸/内含物未核实"}}
+{
+ "id": "album-258",
+ "title": "REAL+",
+ "year": "2011",
+ "summary": "2011 年迷你专辑《REAL+》，收录 3 首曲。",
+ "photos": [
+  {
+   "image": "assets/merch-archive/batch6/album-258-physical-open.webp",
+   "caption": "打开包装实拍",
+   "type": "实物图",
+   "source": "https://static.mercdn.net/item/detail/orig/photos/m29356890447_3.jpg",
+   "preview": "assets/previews/merch-archive/batch6/album-258-physical-open.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-258-product-musickorea-1.jpg",
+   "caption": "商品图1",
+   "type": "官方概念与详情",
+   "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.2629.175083054560864.jpg"
+  },
+  {
+   "image": "assets/merch-archive/batch6/album-258-product-musickorea-2.jpg",
+   "caption": "商品图2",
+   "type": "官方概念与详情",
+   "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.2628.175083051883708.jpg"
+  },
+  {
+   "image": "assets/local-albums/album-258-real.jpg",
+   "caption": "发行封面",
+   "type": "专辑封面",
+   "source": "",
+   "preview": "assets/previews/local-albums/album-258-real.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "MusicKorea商品页",
+   "url": "https://www.musickorea.com/Mobile/Product/Detail/view/pid/10514/cid/444"
+  }
+ ],
+ "cardImage": "assets/local-albums/album-258-real.jpg",
+ "details": {
+  "发售日期": "2011-02-17（MusicKorea 唱片店标02-18）",
+  "发行厂牌": "LOEN 公司",
+  "配置清单": "CD 3曲（나만 몰랐던 故事等）；品番L100004235、条码8804775038723；包装内含物未核实",
+  "版本": "单一版本",
+  "未找到的资料": "官方配置图未找到",
+  "官方价格": "官方标价₩9,000（约 ¥45）；MusicKorea零售价5.47美元（原价6.86美元，非官方价）",
+  "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/10514/cid/444 （条码8804775038723与现站一致）；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea pid/10514",
+  "材质": "CD光盘（包装内含物未核实，不另写纸品）",
+  "规格": "构成：CD 3曲；品番L100004235、条码8804775038723；包装尺寸/内含物未核实",
+  "曲目": "共3首：나만 몰랐던 이야기、잔소리（With 2AM瑟雍）、Rain Drop"
+ }
+}

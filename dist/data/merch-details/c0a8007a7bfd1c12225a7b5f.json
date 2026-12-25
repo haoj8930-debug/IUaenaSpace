@@ -1,1 +1,52 @@
-{"id": "bv19x4y1m7qm", "title": "【绝版】IU2013演唱会pb！超级超级超级难收！", "year": "2013", "summary": "2013 年 《Modern Times》 巡演官方写真集，首尔与釜山场现场售卖，附外盒与购物袋。", "photos": [{"image": "./assets/merch/BV19x4y1m7qM.jpg", "caption": "实物开箱封面", "type": "实物开箱", "source": "https://www.bilibili.com/video/BV19x4y1m7qM?spm_id_from=333.1387.collection.video_card.click"}, {"image": "assets/merch-archive/batch8/modern-times-2013-pb-cover.webp", "caption": "2013 《Modern Times》 写真集封面实拍（卖家实拍）", "type": "实物图", "source": "https://web.joongna.com/product/208966345", "preview": "assets/previews/merch-archive/batch8/modern-times-2013-pb-cover.webp"}, {"image": "assets/merch-archive/batch8/modern-times-2013-pb-inner.webp", "caption": "2013 《Modern Times》 写真集内页实拍（卖家实拍）", "type": "实物图", "source": "https://web.joongna.com/product/208966345", "preview": "assets/previews/merch-archive/batch8/modern-times-2013-pb-inner.webp"}, {"image": "assets/merch-archive/batch8/modern-times-2013-pb-bag.webp", "caption": "2013 《Modern Times》 写真集外盒与购物袋实拍（卖家实拍）", "type": "实物图", "source": "https://web.joongna.com/product/208966345", "preview": "assets/previews/merch-archive/batch8/modern-times-2013-pb-bag.webp"}], "links": [{"title": "观看开箱", "url": "https://www.bilibili.com/video/BV19x4y1m7qM?spm_id_from=333.1387.collection.video_card.click"}], "cardImage": "assets/merch/BV19x4y1m7qM.jpg", "details": {"官方商品名": "【绝版】IU2013演唱会pb！超级超级超级难收！", "备注": "勿与专辑《《Modern Times》》特别版/Epilogue再版混淆", "发售日期": "2013-11-23~2013-12-01首尔/釜山巡演现场售卖", "资料来源": "第17批：现站merch.json官方商品名/summary已记2013 Modern Times巡演写真集现场售卖期；现站summary（附外盒与购物袋）；本批韩文MD检索未找到页数/尺寸/价格，NamuWiki演唱会页MD图无文字构成", "材质": "纸品（写真集）、外盒与购物袋（材质未明示）", "规格": "构成：巡演写真集、外盒、购物袋；页数/尺寸未核实", "配置清单": "2013 《Modern Times》巡演写真集+外盒+购物袋（首尔/釜山现场售卖；页数及是否含其他附品未核实）"}}
+{
+ "id": "bv19x4y1m7qm",
+ "title": "【绝版】IU2013演唱会pb！超级超级超级难收！",
+ "year": "2013",
+ "summary": "2013 年 《Modern Times》 巡演官方写真集，首尔与釜山场现场售卖，附外盒与购物袋。",
+ "photos": [
+  {
+   "image": "./assets/merch/BV19x4y1m7qM.jpg",
+   "caption": "实物开箱封面",
+   "type": "实物开箱",
+   "source": "https://www.bilibili.com/video/BV19x4y1m7qM?spm_id_from=333.1387.collection.video_card.click"
+  },
+  {
+   "image": "assets/merch-archive/batch8/modern-times-2013-pb-cover.webp",
+   "caption": "2013 《Modern Times》 写真集封面实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://web.joongna.com/product/208966345",
+   "preview": "assets/previews/merch-archive/batch8/modern-times-2013-pb-cover.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch8/modern-times-2013-pb-inner.webp",
+   "caption": "2013 《Modern Times》 写真集内页实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://web.joongna.com/product/208966345",
+   "preview": "assets/previews/merch-archive/batch8/modern-times-2013-pb-inner.webp"
+  },
+  {
+   "image": "assets/merch-archive/batch8/modern-times-2013-pb-bag.webp",
+   "caption": "2013 《Modern Times》 写真集外盒与购物袋实拍（卖家实拍）",
+   "type": "实物图",
+   "source": "https://web.joongna.com/product/208966345",
+   "preview": "assets/previews/merch-archive/batch8/modern-times-2013-pb-bag.webp"
+  }
+ ],
+ "links": [
+  {
+   "title": "观看开箱",
+   "url": "https://www.bilibili.com/video/BV19x4y1m7qM?spm_id_from=333.1387.collection.video_card.click"
+  }
+ ],
+ "cardImage": "assets/merch/BV19x4y1m7qM.jpg",
+ "details": {
+  "官方商品名": "【绝版】IU2013演唱会pb！超级超级超级难收！",
+  "备注": "勿与专辑《《Modern Times》》特别版/Epilogue再版混淆",
+  "发售日期": "2013-11-23~2013-12-01首尔/釜山巡演现场售卖",
+  "资料来源": "第17批：现站merch.json官方商品名/summary已记2013 Modern Times巡演写真集现场售卖期；现站summary（附外盒与购物袋）；本批韩文MD检索未找到页数/尺寸/价格，NamuWiki演唱会页MD图无文字构成",
+  "材质": "纸品（写真集）、外盒与购物袋（材质未明示）",
+  "规格": "构成：巡演写真集、外盒、购物袋；页数/尺寸未核实",
+  "配置清单": "2013 《Modern Times》巡演写真集+外盒+购物袋（首尔/釜山现场售卖；页数及是否含其他附品未核实）",
+  "官方价格": "官方标价未公布（未找到官方清单价格，不用二手价）"
+ }
+}

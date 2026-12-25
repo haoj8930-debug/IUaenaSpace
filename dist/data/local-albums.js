@@ -586,8 +586,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选宽范围：2016-11《Moana》原曲发行之后、2021-02 之前；2021-02 博客确认 IU 已翻唱，具体出处未定位）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-218-how-far-ill-go-iu-cover-片段.webp"
   },
   {
@@ -651,7 +651,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21）；翻唱Corinne Bailey Rae《Like a Star》；setlist.fm共3次：2012-04-21 Tokyo Kokusai Forum、2014-03-23香港Showcase、2024-06-21 OVO Arena Wembley伦敦",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -729,8 +729,8 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选宽范围：2014-11 原曲发行之后、2021-02 之前；2021-02 博客确认 IU 已翻唱 Ariana Grande《Santa Tell Me》，具体出处未定位）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-229-santa-tell-me-kg-627a37ef.webp"
   },
   {
@@ -1299,7 +1299,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-128-卡特拉姆之歌-kg-2d205569.webp"
   },
@@ -1352,7 +1352,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考（候选：2016-01-10、2018-12-24、2018-12-25）；live翻唱莫文蔚《爱情》；setlist.fm记Love共4次：首场2016-01-10台北，2018年3次含dlwlrma台北2018-12-24/25（第三场日期未查明），末场2018-12-25",
+    "dateNote": "日期未考（候选：2016-01-10 台北、2018-12-15 新加坡、2018-12-24 台北、2018-12-25 台北；live 翻唱莫文蔚《爱情》，setlist.fm 共 4 次，场次未分辨）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1482,7 +1482,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp",
-    "dateNote": "日期未考（候选：2016-07-16/2017-01-07）；live翻唱严艺丹《三寸天堂》；setlist.fm记Three Inches of Heaven共6次（2016年5次、2017年1次），首场2016-07-16长沙，末场2017-01-07 Xinzhuang Gymnasium台北",
+    "dateNote": "日期未考（候选：2016-07-16 长沙、07-23 南京、07-30 重庆、07-31 武汉、08-20 成都、08-27 深圳六选五 + 2017-01-07 台北；setlist.fm 共 6 次，2016 缺哪一场未明）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1521,8 +1521,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2011-02-14 / 2011-02-15《드림하이》第13集播出剧中合唱版，IU 与金秀贤；OST 正式版为 2AM 李昶旻、郑珍云 2011-02-07 发行，与本版不同；第13集播出日各维基冲突）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-048-小幸运-live-451981202",
@@ -1586,8 +1586,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-059-重逢-live-401249074",
@@ -1625,8 +1625,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-005-almost-lover-live-413812723",
@@ -1638,8 +1638,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-006-bad-girl-live-401250087",
@@ -1649,10 +1649,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-006-bad-girl-live-401250087.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1258988400000,
     "coverPreview": "assets/previews/local-albums/album-006-bad-girl-live-401250087.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "못된여자 II，2009-11-24 SBS《최화정의 파워타임》可视电台与 One Two 合唱（播出/表演日；粉丝博客与 thewiki 放送活动页互证，非官方源）",
+    "datePrecision": "day"
   },
   {
     "id": "album-007-beautiful-song-401250068",
@@ -1779,10 +1779,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1410447600000,
     "coverPreview": "assets/previews/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-09-12 KBS《유희열의 스케치북》济州原声特辑播出，翻唱 A Great Big World",
+    "datePrecision": "day"
   },
   {
     "id": "album-017-i-feel-you-36871379",
@@ -1885,8 +1885,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-024-like-you-live-401382445.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：录音室版 2012-01-09 官方单曲《Like You (Feat. 아이유)》发行，或 2012-04-01 Wanted 演唱会嘉宾现场版；站内标 Live，身份待听辨，未分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-025-loving-you-live-35847245",
@@ -1898,7 +1898,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考（候选：2012-01-24、2016-07-30）；live翻唱Minnie Riperton《Lovin' You》；setlist.fm共3次：首场2012-01-24 Orchard Hall东京，2012年共2次（中间场日期未查明），末场2016-07-30重庆人民大礼堂",
+    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1935,10 +1935,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-028-officially-missing-you-live-38679486.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1224774000000,
     "coverPreview": "assets/previews/local-albums/album-028-officially-missing-you-live-38679486.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2008-10-24 KBS《윤도현의 러브레터》播出，自弹吉他翻唱 Tamia",
+    "datePrecision": "day"
   },
   {
     "id": "album-029-palette-acoustic-ver-feat-uaena-1329734352",
@@ -2067,8 +2067,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-038-video-killed-the-radio-star-live-401249073.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2011-03-23 / 03-30 / 04-06 MBC《라디오 스타》出演 3 周之一，倾向首期 03-23 未确证；翻唱 The Buggles）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-039-ruk-1361744843",
@@ -2104,10 +2104,10 @@ window.IU_LOCAL_ALBUMS = [
     "cover": "assets/local-albums/album-062-live-401250069.jpg",
     "audioCount": 1,
     "fileCount": 3,
-    "publishTime": 0,
+    "publishTime": 1376578800000,
     "coverPreview": "assets/previews/local-albums/album-062-live-401250069.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2013-08-16 KBS《유희열의 스케치북》“덕분입니다”特辑特别舞台播出，翻唱언니네 이발관",
+    "datePrecision": "day"
   },
   {
     "id": "album-063-live-35847232",
@@ -2119,7 +2119,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考（候选：2012-09-17）；live翻唱BIGBANG《거짓말》，1:18疑为2012-09-17东京Gee+거짓말+Sorry Sorry舞蹈串烧的节选（见Gee串烧条）；无独立源证实本地音频即该节选，暂单候选不exact",
+    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2171,8 +2171,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-067-live-36308724",
@@ -2184,8 +2184,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-069-443277087",
@@ -2223,7 +2223,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "日期未考（候选：2009-12）；合作翻唱MC Mong《너에게 쓰는 편지》，KEY说唱，2009年末录制；未找到正式发行日记录，收窄至2009年末录制",
+    "dateNote": "日期未考（候选：2010-01-08 KBS《뮤직뱅크》第541期表演，翻唱 MC Mong《너에게 쓰는 편지》，KEY 说唱；多个简介源称 2009 年末录制，韩文节目单/KBS 官方视频未找到互证）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2288,8 +2288,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-077-live-399342405",
@@ -2301,8 +2301,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-078-399341446",
@@ -2314,8 +2314,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-078-399341446.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-079-401250085",
@@ -2405,8 +2405,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-07-29 / 2014-08-15 / 2014-08-21《꽃갈피》限量 LP 发行，LP only bonus track；LP 发行日三说冲突，待官方公告定版）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-086-415793628",
@@ -2457,8 +2457,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-089-live-409031083.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-01-01 KBS《유희열의 스케치북》新年特辑串烧片段，或 2011-06-04《불후의 명곡》1 次竞演完整版，翻唱토이；待听时长/串烧衔接分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-090-399340427",
@@ -2470,8 +2470,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-090-399340427.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-11-06、11-13、11-20、11-27、12-04 五期之一，KBS《유희열의 스케치북》“루시드폴의 사연을 만지다”固定环节，翻唱성시경；具体期数未明）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-091-431096228",
@@ -2535,8 +2535,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-095-401386434.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014 小剧场《딱 한발짝...그 만큼만 더》8 场之一：2014-05-22、23、24、25、29、30、31、06-01；翻唱尹尚，具体场次未分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-096-live-399354811",
@@ -2858,8 +2858,8 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2020-06-26 EDAM YouTube “mishmash”第二期公开，翻唱적재《Letter》；身份存疑：站内标注含郑宰沅本人，与该视频伴奏不完全吻合，待核对人声/伴奏）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "album-121-live-1487502478",
@@ -3937,8 +3937,8 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-218-how-far-ill-go-iu-cover-片段.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选宽范围：2016-11《Moana》原曲发行之后、2021-02 之前；2021-02 博客确认 IU 已翻唱，具体出处未定位）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-218-how-far-ill-go-iu-cover-片段.webp"
   },
   {
@@ -4037,7 +4037,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-223-like-a-star-iu-cover.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21）；翻唱Corinne Bailey Rae《Like a Star》；setlist.fm共3次：2012-04-21 Tokyo Kokusai Forum、2014-03-23香港Showcase、2024-06-21 OVO Arena Wembley伦敦",
+    "dateNote": "日期未考（候选：2012-04-21、2014-03-23、2024-06-21，另新增备选 2008-10-24 KBS《윤도현의 러브레터》短唱版，与 Officially missing you 同场；翻唱 Corinne Bailey Rae《Like a Star》，本地时长可分辨短唱与否）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-223-like-a-star-iu-cover.webp"
   },
@@ -4157,8 +4157,8 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-229-santa-tell-me-kg-627a37ef.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
-    "datePrecision": "unknown",
+    "dateNote": "日期未考（候选宽范围：2014-11 原曲发行之后、2021-02 之前；2021-02 博客确认 IU 已翻唱 Ariana Grande《Santa Tell Me》，具体出处未定位）",
+    "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-229-santa-tell-me-kg-627a37ef.webp"
   },
   {
@@ -8183,7 +8183,7 @@ window.IU_LOCAL_TRACKS = [
     "cover": "assets/local-albums/album-128-卡特拉姆之歌-kg-2d205569.jpg",
     "neteaseId": "",
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-128-卡特拉姆之歌-kg-2d205569.webp"
   },
@@ -8264,7 +8264,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399552413",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考（候选：2016-01-10、2018-12-24、2018-12-25）；live翻唱莫文蔚《爱情》；setlist.fm记Love共4次：首场2016-01-10台北，2018年3次含dlwlrma台北2018-12-24/25（第三场日期未查明），末场2018-12-25",
+    "dateNote": "日期未考（候选：2016-01-10 台北、2018-12-15 新加坡、2018-12-24 台北、2018-12-25 台北；live 翻唱莫文蔚《爱情》，setlist.fm 共 4 次，场次未分辨）",
     "datePrecision": "candidate-range"
   },
   {
@@ -8464,7 +8464,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "421423061",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp",
-    "dateNote": "日期未考（候选：2016-07-16/2017-01-07）；live翻唱严艺丹《三寸天堂》；setlist.fm记Three Inches of Heaven共6次（2016年5次、2017年1次），首场2016-07-16长沙，末场2017-01-07 Xinzhuang Gymnasium台北",
+    "dateNote": "日期未考（候选：2016-07-16 长沙、07-23 南京、07-30 重庆、07-31 武汉、08-20 成都、08-27 深圳六选五 + 2017-01-07 台北；setlist.fm 共 6 次，2016 缺哪一场未明）",
     "datePrecision": "candidate-range"
   },
   {
@@ -8524,8 +8524,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250083",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-056-相爱的话不行吗-401250083.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2011-02-14 / 2011-02-15《드림하이》第13集播出剧中合唱版，IU 与金秀贤；OST 正式版为 2AM 李昶旻、郑珍云 2011-02-07 发行，与本版不同；第13集播出日各维基冲突）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-048-小幸运-live-451981202-小幸运-live-iu-451981202-mp3",
@@ -8624,8 +8624,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "420500387",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-059-重逢-live-401249074-重逢-live-iu-尹尚-401249074-mp3",
@@ -8684,8 +8684,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847235",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-005-almost-lover-live-413812723-almost-lover-live-iu-41381",
@@ -8704,8 +8704,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847235",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-006-bad-girl-live-401250087-bad-girl-live-iu-one-two-40125",
@@ -8716,16 +8716,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "Bad Girl (Live) - IU, One Two",
     "originalTitle": "Bad Girl (Live) - IU, One Two",
     "zh": "",
-    "year": 2010,
+    "year": 2009,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "6:28",
     "cover": "assets/local-albums/album-006-bad-girl-live-401250087.jpg",
     "neteaseId": "401250087",
-    "publishTime": 0,
+    "publishTime": 1258988400000,
     "coverPreview": "assets/previews/local-albums/album-006-bad-girl-live-401250087.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "못된여자 II，2009-11-24 SBS《최화정의 파워타임》可视电台与 One Two 合唱（播出/表演日；粉丝博客与 thewiki 放送活动页互证，非官方源）",
+    "datePrecision": "day"
   },
   {
     "id": "track-007-beautiful-song-401250068-beautiful-song-iu-曹政奭-4012500",
@@ -8916,16 +8916,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "I Don't Wanna Love Somebody Else (Live) - IU",
     "originalTitle": "I Don't Wanna Love Somebody Else (Live) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2014,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "3:02",
     "cover": "assets/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.jpg",
     "neteaseId": "405599610",
-    "publishTime": 0,
+    "publishTime": 1410447600000,
     "coverPreview": "assets/previews/local-albums/album-016-i-don-t-wanna-love-somebody-else-live-405599610.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2014-09-12 KBS《유희열의 스케치북》济州原声特辑播出，翻唱 A Great Big World",
+    "datePrecision": "day"
   },
   {
     "id": "track-017-i-feel-you-36871379-i-feel-you-iu-36871379-mp3",
@@ -9084,8 +9084,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401382445",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-024-like-you-live-401382445.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：录音室版 2012-01-09 官方单曲《Like You (Feat. 아이유)》发行，或 2012-04-01 Wanted 演唱会嘉宾现场版；站内标 Live，身份待听辨，未分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-025-loving-you-live-35847245-loving-you-live-iu-35847245-f",
@@ -9104,7 +9104,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847245",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考（候选：2012-01-24、2016-07-30）；live翻唱Minnie Riperton《Lovin' You》；setlist.fm共3次：首场2012-01-24 Orchard Hall东京，2012年共2次（中间场日期未查明），末场2016-07-30重庆人民大礼堂",
+    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）",
     "datePrecision": "candidate-range"
   },
   {
@@ -9156,16 +9156,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "Officially missing you (Live) - IU",
     "originalTitle": "Officially missing you (Live) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2008,
     "type": "Covers & Unreleased Songs",
     "language": "资料待补",
     "length": "3:57",
     "cover": "assets/local-albums/album-028-officially-missing-you-live-38679486.jpg",
     "neteaseId": "38679486",
-    "publishTime": 0,
+    "publishTime": 1224774000000,
     "coverPreview": "assets/previews/local-albums/album-028-officially-missing-you-live-38679486.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2008-10-24 KBS《윤도현의 러브레터》播出，自弹吉他翻唱 Tamia",
+    "datePrecision": "day"
   },
   {
     "id": "track-029-palette-acoustic-ver-feat-uaena-1329734352-palette-aco",
@@ -9364,8 +9364,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401249073",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-038-video-killed-the-radio-star-live-401249073.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2011-03-23 / 03-30 / 04-06 MBC《라디오 스타》出演 3 周之一，倾向首期 03-23 未确证；翻唱 The Buggles）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-039-ruk-1361744843-ruk-iu-1361744843-flac",
@@ -9416,16 +9416,16 @@ window.IU_LOCAL_TRACKS = [
     "title": "가장 보통의 존재 (Live) - IU",
     "originalTitle": "가장 보통의 존재 (Live) - IU",
     "zh": "",
-    "year": 2010,
+    "year": 2013,
     "type": "Covers & Unreleased Songs",
     "language": "韩语",
     "length": "4:27",
     "cover": "assets/local-albums/album-062-live-401250069.jpg",
     "neteaseId": "401250069",
-    "publishTime": 0,
+    "publishTime": 1376578800000,
     "coverPreview": "assets/previews/local-albums/album-062-live-401250069.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "2013-08-16 KBS《유희열의 스케치북》“덕분입니다”特辑特别舞台播出，翻唱언니네 이발관",
+    "datePrecision": "day"
   },
   {
     "id": "track-063-live-35847232-live-iu-35847232-mp3",
@@ -9444,7 +9444,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847232",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-063-live-35847232.webp",
-    "dateNote": "日期未考（候选：2012-09-17）；live翻唱BIGBANG《거짓말》，1:18疑为2012-09-17东京Gee+거짓말+Sorry Sorry舞蹈串烧的节选（见Gee串烧条）；无独立源证实本地音频即该节选，暂单候选不exact",
+    "dateNote": "日期未考（候选：2012-09-17 疑东京舞蹈串烧节选，另新增备选 2009-07-03 KBS《유희열의 스케치북》首次出演原声版；live 翻唱 BIGBANG《거짓말》，未分辨）",
     "datePrecision": "candidate-range"
   },
   {
@@ -9524,8 +9524,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36102204",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-067-live-36308724-live-iu-36308724-mp3",
@@ -9544,8 +9544,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "36308724",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-067-live-36308724.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2015 年 KBS《프로듀사》播出期 2015-05-15 至 06-20 剧中演唱，翻唱尹河《기다리다》；具体集数未查到，未排除更早电台版，音频身份未完全证实）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-069-443277087-iu-崔白虎-443277087-flac",
@@ -9604,7 +9604,7 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401250086",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-071-live-401250086.webp",
-    "dateNote": "日期未考（候选：2009-12）；合作翻唱MC Mong《너에게 쓰는 편지》，KEY说唱，2009年末录制；未找到正式发行日记录，收窄至2009年末录制",
+    "dateNote": "日期未考（候选：2010-01-08 KBS《뮤직뱅크》第541期表演，翻唱 MC Mong《너에게 쓰는 편지》，KEY 说唱；多个简介源称 2009 年末录制，韩文节目单/KBS 官方视频未找到互证）",
     "datePrecision": "candidate-range"
   },
   {
@@ -9704,8 +9704,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "409060889",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-077-live-399342405-live-iu-399342405-mp3",
@@ -9724,8 +9724,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399342405",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-078-399341446-iu-399341446-mp3",
@@ -9744,8 +9744,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399341446",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-078-399341446.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-079-401250085-iu-河佑镇-401250085-mp3",
@@ -9884,8 +9884,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "35847284",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014-07-29 / 2014-08-15 / 2014-08-21《꽃갈피》限量 LP 发行，LP only bonus track；LP 发行日三说冲突，待官方公告定版）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-086-415793628-iu-415793628-mp3",
@@ -9964,8 +9964,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "409031083",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-089-live-409031083.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-01-01 KBS《유희열의 스케치북》新年特辑串烧片段，或 2011-06-04《불후의 명곡》1 次竞演完整版，翻唱토이；待听时长/串烧衔接分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-090-399340427-iu-399340427-mp3",
@@ -9984,8 +9984,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "399340427",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-090-399340427.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2010-11-06、11-13、11-20、11-27、12-04 五期之一，KBS《유희열의 스케치북》“루시드폴의 사연을 만지다”固定环节，翻唱성시경；具体期数未明）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-091-431096228-iu-431096228-flac",
@@ -10084,8 +10084,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "401386434",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-095-401386434.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2014 小剧场《딱 한발짝...그 만큼만 더》8 场之一：2014-05-22、23、24、25、29、30、31、06-01；翻唱尹尚，具体场次未分辨）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-096-live-399354811-live-iu-akmu-399354811-mp3",
@@ -10582,8 +10582,8 @@ window.IU_LOCAL_TRACKS = [
     "neteaseId": "1475664830",
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-120-live-1475664830.webp",
-    "dateNote": "日期未考",
-    "datePrecision": "unknown"
+    "dateNote": "日期未考（候选：2020-06-26 EDAM YouTube “mishmash”第二期公开，翻唱적재《Letter》；身份存疑：站内标注含郑宰沅本人，与该视频伴奏不完全吻合，待核对人声/伴奏）",
+    "datePrecision": "candidate-range"
   },
   {
     "id": "track-121-live-1487502478-live-loco-iu-1487502478-mp3",

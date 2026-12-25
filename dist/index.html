@@ -2,7 +2,7 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>UAENA小窝</title>
     <meta name="description" content="一个为 IU 歌曲、创作节点和听歌心情整理的私人歌词记录本。">
     <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
@@ -53,7 +53,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 .hotWords{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 30px}.hotWords button{border:1px solid rgba(127,127,127,.45);background:transparent;color:inherit;border-radius:999px;padding:8px 18px;font-size:15px;cursor:pointer}
 #homeSearchResults{display:none;margin:0 0 28px;border:1px solid rgba(127,127,127,.3);border-radius:18px;padding:10px 18px}
 #homeSearchResults a{display:flex;justify-content:space-between;gap:16px;padding:11px 4px;color:inherit;text-decoration:none;border-bottom:1px solid rgba(127,127,127,.18)}
-#homeSearchResults a:last-child{border-bottom:0}#homeSearchResults small{opacity:.65;white-space:nowrap}
+#homeSearchResults a:last-child{border-bottom:0}#homeSearchResults small{opacity:.65;white-space:nowrap;flex:none}#homeSearchResults a>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .collectionsGrid{display:grid!important;grid-template-columns:repeat(3,1fr);gap:18px}
 .collectionTile{display:flex!important;flex-direction:column;align-items:flex-start!important;justify-content:center;gap:8px;min-height:118px;padding:24px!important;border-radius:18px!important;background:rgba(127,127,127,.10)!important;border:1px solid rgba(127,127,127,.28)!important;color:inherit!important;text-decoration:none;font-size:17px!important;box-sizing:border-box}
 .collectionTile b{font-family:Georgia,"Songti SC",serif;font-size:30px}.collectionTile span{opacity:.68}
@@ -187,7 +187,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 <script>
 (()=>{const form=document.getElementById('homeSearchForm'),input=document.getElementById('homeSearchInput'),box=document.getElementById('homeSearchResults');if(!form)return;
 let index=null,shown=3,current=[];
-/* search index 20261225-batch102 */
+/* search index 20261225-batch103 */
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const norm=s=>String(s||'').toLowerCase().replace(/[\s\-_·・.,，。:：;；/\\()（）[\]{}'"’‘“”<>《》#]+/g,'');
 const FAN=['shopper','holssi','i stan u','lilac','blueming','bbibbi','palette','dlwlrma','twenty-three','the red shoes','every end of the day','you&i','good day','marshmallow','love attack','boo','you know'];
@@ -219,18 +219,18 @@ function alias(c,t){
 function push(t,c,href,extra=''){index.push({t,c,href,h:norm(t+' '+extra+' '+c+alias(c,t+' '+extra))})}
 async function load(){if(index)return index;index=[];
  const jobs=[
-  fetch('./data/photocards.json?v=20261225-batch102').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
-  fetch('./data/merch-archive.json?v=20261225-batch97').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
-  fetch('./data/endorsements.json?v=20261225-batch102').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
-  fetch('./data/wardrobe-photos.json?v=20261225-batch102').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
-  fetch('./data/local-albums.js?v=20261225-batch102').then(r=>r.text()).then(s=>{
+  fetch('./data/photocards.json?v=20261225-batch103').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
+  fetch('./data/merch-archive.json?v=20261225-batch103').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
+  fetch('./data/endorsements.json?v=20261225-batch103').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
+  fetch('./data/wardrobe-photos.json?v=20261225-batch103').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
+  fetch('./data/local-albums.js?v=20261225-batch103').then(r=>r.text()).then(s=>{
     const a=s.indexOf('IU_LOCAL_ALBUMS');const albums=JSON.parse(s.slice(s.indexOf('[',a),s.indexOf('];',a)+1));
     albums.forEach(x=>push(x.title+' '+(x.category||''),'专辑','./?view=music&album='+encodeURIComponent(x.id)));
     const b=s.indexOf('IU_LOCAL_TRACKS');const tracks=JSON.parse(s.slice(s.indexOf('[',b),s.lastIndexOf(']')+1));
     tracks.forEach(x=>push(x.title||'','歌曲','./?view=music&track='+encodeURIComponent(x.id),(x.originalTitle||'')+' '+(x.zh||'')+' '+(x.release||'')+' '+(x.year||'')+' '+(x.category||'')));
   }),
-  fetch('./data/screen-archive.js?v=20261225-batch99').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
-  fetch('./data/concert-setlists.js?v=20261225-batch99').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
+  fetch('./data/screen-archive.js?v=20261225-batch103').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
+  fetch('./data/concert-setlists.js?v=20261225-batch103').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
   fetch('./data/live-videos.js').then(r=>r.text()).then(s=>{try{const d=JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));d.forEach(x=>push((x.title||'')+' '+(x.year||''),'影视','./?view=screen'))}catch(e){}})
  ];await Promise.allSettled(jobs);return index}
 function parts(q){
@@ -453,5 +453,5 @@ try{
 if(btn)btn.addEventListener('click',async()=>{if(!sb){btn.textContent='加载中…';return;}
  if(user){if(confirm('退出登录？本机记录保留。')){await push();await sb.auth.signOut();user=null;displayName='';profileFor='';mySeq=0;paint();}}
  else{btn.textContent='跳转中…';const{error}=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname,queryParams:{prompt:'select_account'}}});if(error){btn.textContent='登录';alert('登录失败：'+error.message);}}});
-</script><style id="mobileHeaderFix">@media(max-width:740px){.homeMusicHeader{gap:7px!important;flex-wrap:nowrap!important}#uaenaAvatarWrap{width:40px!important;height:40px!important}#uaenaBrandLogo{width:40px!important;height:40px!important}.homeMusicBrand{flex:0 1 auto!important;min-width:0!important;gap:1px!important}.homeMusicBrand strong{font-size:19px!important;line-height:1.15!important;white-space:nowrap!important}.homeMusicBrand>span{font-size:13px!important;white-space:nowrap!important;margin-left:0!important}.homeMusicActions{gap:0!important;flex:none!important}.homeMusicActions button{width:37px!important;height:37px!important}.homeMusicActions svg{width:22px!important;height:22px!important}#uaenaLoginBtn{width:auto!important;font-size:15px!important;padding:0 4px!important}#uaenaAdminBtn{width:auto!important;font-size:15px!important;padding:0 4px!important}.homePlanetLink{flex:0 0 37px!important;width:37px!important;height:37px!important}.homePlanetLink::before{width:27px!important;height:27px!important}}</style></body>
+</script><style id="mobileHeaderFix">@media(max-width:740px){.homeMusicHeader{gap:7px!important;flex-wrap:nowrap!important}#uaenaAvatarWrap{width:40px!important;height:40px!important}#uaenaBrandLogo{width:40px!important;height:40px!important}.homeMusicBrand{flex:0 1 auto!important;min-width:0!important;gap:1px!important}.homeMusicBrand strong{font-size:19px!important;line-height:1.15!important;white-space:nowrap!important}.homeMusicBrand>span{font-size:13px!important;white-space:nowrap!important;margin-left:0!important}.homeMusicActions{gap:0!important;flex:none!important}.homeMusicActions button{width:37px!important;height:37px!important}.homeMusicActions svg{width:22px!important;height:22px!important}#uaenaLoginBtn{width:auto!important;font-size:15px!important;padding:0 4px!important}#uaenaAdminBtn{width:auto!important;font-size:15px!important;padding:0 4px!important}.homePlanetLink{flex:0 0 37px!important;width:37px!important;height:37px!important}.homePlanetLink::before{width:27px!important;height:27px!important}}@media(min-width:390px) and (max-width:740px){.homeMusicActions button{width:44px!important;height:44px!important}.homePlanetLink{flex:0 0 44px!important;width:44px!important;height:44px!important}}</style></body>
 </html>
