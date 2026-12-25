@@ -2485,10 +2485,9 @@
       },
       {
         "date": "2020",
-        "image": "assets/endorsements/campaign-26-anipang4-khgames-open-600x450.jpg",
-        "caption": "《애니팡4》上线宣传图（比心手势，图内「내 일상의 하트 애니팡4 OPEN!」，品牌供图经新闻转载）",
-        "source": "https://www.khgames.co.kr/news/articleView.html?idxno=123631",
-        "preview": "assets/previews/endorsements/campaign-26-anipang4-khgames-open-600x450.webp"
+        "image": "assets/endorsements/official/batch128-campaign-26-anipang4-smilegate-800x600.jpg",
+        "caption": "WeMade Play – Anipang 4 官方宣传图（比心手势「애니팡4 OPEN!」，Smilegate官方新闻室供图800宽）",
+        "source": "https://newsroom.smilegate.com/"
       },
       {
         "date": "2020",
@@ -2543,9 +2542,9 @@
       },
       {
         "date": "2020",
-        "image": "assets/endorsements/batch8/campaign-27-1.jpg",
-        "caption": "Binggrae 宾格瑞 · 香蕉牛奶 宣传图",
-        "source": "https://www.ebn.co.kr/news/articleView.html?idxno=1436609"
+        "image": "assets/endorsements/official/batch128-campaign-27-binggrae-twimg-1080x1350.jpg",
+        "caption": "宾格瑞香蕉牛奶官方海报（黄底黄裙持瓶，1080宽）",
+        "source": "https://pbs.twimg.com/media/Ebq0cFXUEAUFGw4?format=jpg&name=orig"
       },
       {
         "date": "2020",
@@ -2695,6 +2694,18 @@
         "caption": "Galaxy Celeb Alarm宣传图（眼镜造型，图内Galaxy Store文案，转载）",
         "source": "https://pbs.twimg.com/media/ERlrnEHUcAEdgf5?format=jpg&name=orig",
         "preview": "assets/previews/endorsements/campaign-29-celebalarm-twimg-970x2048.webp"
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/official/batch128-campaign-29-celebalarm-sportschosun-1200x1775.jpg",
+        "caption": "Samsung Celebrity Alarm 宣传图（灰卫衣侧耳倾听，스포츠조선供图1200宽）",
+        "source": "https://www.sportschosun.com/article/html/2020/01/30/2020013101001985500128381_w.jpg"
+      },
+      {
+        "date": "2020",
+        "image": "assets/endorsements/official/batch128-campaign-29-celebalarm-calendar202001-1920x1080.jpg",
+        "caption": "Samsung Celebrity Alarm 2020年1月官方月历壁纸（沙发边灰卫衣，图内CELEB ALARM标识，1920宽）",
+        "source": "https://static.asiachan.com/full/00/42/229600.jpg"
       }
     ],
     "filterYears": [
@@ -3295,6 +3306,24 @@
         "image": "assets/endorsements/ghana-ghana-asiatime-600x337.jpg",
         "caption": "Ghana Mild Chocolate 广告图，IU 托腮持巧克力盒，图内「내 마음에 부드러운 한 조각 Ghana」文案（品牌供图经媒体转载）",
         "source": "AsiaTime 转载乐天 Ghana 供图"
+      },
+      {
+        "date": "2019",
+        "image": "assets/endorsements/official/batch128-ghana-spring2019-kpopping-1748x1240.webp",
+        "caption": "Ghana Spring 2019画报（粉底闭眼托腮，图内「Ghana × IU」，1748宽）",
+        "source": "https://legacy.kpopping.com/f6/5/IU-for-Ghana-Spring-2019-documents-3.webp"
+      },
+      {
+        "date": "2019",
+        "image": "assets/endorsements/official/batch128-ghana-spring2019-bouquet-1240x1748.jpg",
+        "caption": "Ghana Spring 2019画报（粉裙抱花束，图内「Ghana × IU」，1240宽）",
+        "source": "https://img.bingfong.com/bingfeng/forum/202005/28/155319arairfai536mfm6a.jpeg"
+      },
+      {
+        "date": "2019",
+        "image": "assets/endorsements/official/batch128-ghana-spring2019-twimg-1200x851.jpg",
+        "caption": "Ghana Spring 2019画报（粉底双手托腮，图内「Ghana × IU」，1200宽）",
+        "source": "https://pbs.twimg.com/media/D1mkOVIVAAArMqr.jpg"
       }
     ],
     "filterYears": [
@@ -3361,6 +3390,12 @@
         "image": "assets/endorsements/campaign-36-maxim-thesmartlocal-1024x857.jpg",
         "caption": "Maxim 宣传图（白桌持黄杯、盒装 맥심 入镜，媒体转载）",
         "source": "https://thesmartlocal.kr/korean-instant-coffee/?ref=syn_article_candy"
+      },
+      {
+        "date": "2019",
+        "image": "assets/endorsements/official/batch128-campaign-36-maxim-ddanzi-1280x1600.jpeg",
+        "caption": "Maxim Mocha Gold 官方广告静帧（蓝毛衣咖啡馆、产品盒入镜，1280宽）",
+        "source": "https://www.ddanzi.com/files/attach/images/4258226/059/738/822/b3eacc4cfa460c9d95ef9c979c86a74c.jpeg"
       }
     ],
     "filterYears": [
@@ -4071,9 +4106,9 @@
       },
       {
         "date": "2014",
-        "image": "assets/endorsements/campaign-49-dnf-gamechosun-580x304.jpg",
-        "caption": "地下城与勇士宣传图（不死鸟 Unique 与偶像 Maker，游戏媒体转载）",
-        "source": "https://www.gamechosun.co.kr/webzine/article/view.php?no=109686"
+        "image": "assets/endorsements/official/batch128-campaign-49-dnf-ipnn-1000x525.jpg",
+        "caption": "地下城与勇士宣传图（不死鸟Unique+偶像Maker双联，ipnn供图1000宽）",
+        "source": "https://cdn.ipnn.co.kr/news/photo/old/files/attach/images/122/546/058/c43a2c61b4c36ed5bed79ac7d055b680.jpg"
       },
       {
         "date": "2014",
