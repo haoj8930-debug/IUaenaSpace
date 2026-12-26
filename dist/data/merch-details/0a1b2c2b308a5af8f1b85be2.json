@@ -1,154 +1,148 @@
 {
- "id": "uaena-1",
- "title": "UAENA 第 1 期会员礼",
- "year": "2017",
- "summary": "配置包括包装盒、会员卡、挂绳卡包、半透明照片卡、徽章、收纳包、明信片、木相框/照片挂绳套装等。",
- "photos": [
-  {
-   "image": "assets/merch-archive/batch6/uaena-1-physical-01-contents.webp",
-   "caption": "第1期会员礼全套内容物展示图（签名卡/徽章/卡包等）",
-   "type": "实物图",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m74732933694_1.jpg"
+  "id": "uaena-1",
+  "title": "UAENA 第 1 期会员礼",
+  "year": "2017",
+  "summary": "配置包括包装盒、会员卡、挂绳卡包、半透明照片卡、徽章、收纳包、明信片、木相框/照片挂绳套装等。",
+  "photos": [
+    {
+      "image": "assets/merch-archive/batch6/uaena-1-physical-01-contents.webp",
+      "caption": "第1期会员礼全套内容物展示图（签名卡/徽章/卡包等）",
+      "type": "实物图",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m74732933694_1.jpg"
+    },
+    {
+      "image": "assets/merch-archive/batch131/uaena-1-box-ebay-1600.jpg",
+      "caption": "1期会员礼外盒实拍（1156宽）",
+      "type": "官方概念与详情",
+      "source": "https://i.ebayimg.com/images/g/HysAAOSwPhdgZcwk/s-l1600.jpg"
+    },
+    {
+      "image": "assets/merch-archive/batch5/uaena-1-plus-ike.jpg",
+      "caption": "第 1 期 Plus 限定银色 I-KE 应援棒配件 说明图",
+      "type": "招募与配置资料",
+      "source": "https://live.ruliweb.com/700101?id=23337"
+    },
+    {
+      "image": "assets/merch-archive/batch5/uaena-1-real-ike-silver.webp",
+      "caption": "Plus 银色 I-KE 应援棒配件 实物（粉丝实拍）",
+      "type": "实物图",
+      "source": "https://lagomgogogo.tistory.com/220"
+    },
+    {
+      "image": "assets/merch-archive/batch5/uaena-1-real-badge-wallet.webp",
+      "caption": "徽章、半透明小卡与卡包实物（粉丝实拍）",
+      "type": "实物图",
+      "source": "https://lagomgogogo.tistory.com/220"
+    },
+    {
+      "image": "assets/merch-archive/batch5/uaena-1-real-pouch.webp",
+      "caption": "收纳包实物（粉丝实拍）",
+      "type": "实物图",
+      "source": "https://lagomgogogo.tistory.com/220"
+    },
+    {
+      "image": "assets/merch-archive/batch5/uaena-1-real-card-wallet.webp",
+      "caption": "挂绳卡包实物（粉丝实拍）",
+      "type": "实物图",
+      "source": "https://lagomgogogo.tistory.com/220"
+    },
+    {
+      "image": "assets/merch-archive/batch5/uaena-1-real-postcards.webp",
+      "caption": "明信片实物（粉丝实拍）",
+      "type": "实物图",
+      "source": "https://lagomgogogo.tistory.com/220"
+    },
+    {
+      "image": "./assets/merch/BV1Uz4y1J7dr.jpg",
+      "caption": "实物开箱封面",
+      "type": "实物开箱",
+      "source": "https://www.bilibili.com/video/BV1Uz4y1J7dr?spm_id_from=333.1387.collection.video_card.click"
+    },
+    {
+      "image": "assets/merch-archive/archive-e77d29fc30a39bf.webp",
+      "caption": "套装与附件档案图",
+      "type": "实物档案",
+      "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
+    },
+    {
+      "image": "assets/merch-archive/archive-83b72033dfabcb5.webp",
+      "caption": "套装与附件档案图",
+      "type": "实物档案",
+      "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
+    },
+    {
+      "image": "assets/merch-archive/archive-f63615374e59aa6.webp",
+      "caption": "套装与附件档案图",
+      "type": "实物档案",
+      "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
+    },
+    {
+      "image": "assets/merch-archive/archive-e76fb4e385c8529.webp",
+      "caption": "套装与附件档案图",
+      "type": "实物档案",
+      "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
+    },
+    {
+      "image": "assets/merch-archive/archive-5ebb51748f2baf8.webp",
+      "caption": "套装与附件档案图",
+      "type": "实物档案",
+      "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
+    },
+    {
+      "image": "assets/photocards/previews/cmtt72du900b8gm0aa81zqi7i-front.webp",
+      "caption": "1st UAENA 会员套装",
+      "type": "同款附卡预览",
+      "source": "https://biasroom.com/photocards/cmtt72du900b8gm0aa81zqi7i"
+    },
+    {
+      "image": "assets/photocards/previews/cmtt70h8a013zgm0aqgsdmalq-front.webp",
+      "caption": "1st UAENA 会员套装",
+      "type": "同款附卡预览",
+      "source": "https://biasroom.com/photocards/cmtt70h8a013zgm0aqgsdmalq"
+    },
+    {
+      "image": "assets/merch-archive/batch6/uaena1-recruit-official.jpg",
+      "caption": "UAENA 1期招募官方图 IU 官方 FANCLUB（Daum官方粉丝咖啡公告图）",
+      "type": "招募与配置资料",
+      "source": "https://m.cafe.daum.net/IU/NDuY/296?listURI=/IU/NDuY",
+      "preview": "assets/previews/merch-archive/batch6/uaena1-recruit-official.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch6/uaena1-lightstick-official.jpg",
+      "caption": "官方应援棒图：白色（后售）/Silver（UAENA Plus 1期专属赠送），含规格RGBW 4W、220x67mm、AAA 3节（Daum官方公告图）",
+      "type": "招募与配置资料",
+      "source": "https://m.cafe.daum.net/IU/NDuY/296?listURI=/IU/NDuY",
+      "preview": "assets/previews/merch-archive/batch6/uaena1-lightstick-official.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch6/uaena1-kit-flatlay.webp",
+      "caption": "UAENA 1期会员礼平铺：会员卡/卡包/徽章/透明小卡/照片相框等（卖家实拍）",
+      "type": "实物图",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m68959687183_1.jpg",
+      "preview": "assets/previews/merch-archive/batch6/uaena1-kit-flatlay.webp"
+    }
+  ],
+  "links": [
+    {
+      "title": "观看开箱",
+      "url": "https://www.bilibili.com/video/BV1Uz4y1J7dr?spm_id_from=333.1387.collection.video_card.click"
+    },
+    {
+      "title": "实物档案或公告",
+      "url": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
+    }
+  ],
+  "details": {
+    "配置清单": "包装盒、会员卡、挂绳卡包、半透明照片卡 2 张、徽章 2 个、收纳包、明信片 10 张、木相框/照片挂绳套装（来源说法不一，待核实）、Plus 限定：银色 I-KE 应援棒配件（1 期专用色）（构成据粉丝整理表交叉，粉丝表另记照片10张+相框；木相框/照片挂绳说法不一致勿写死）",
+    "资料来源": "https://live.ruliweb.com/700101?id=23337；https://namu.wiki/w/%EC%9C%A0%EC%95%A0%EB%82%98；https://lagomgogogo.tistory.com/220；https://m.cafe.daum.net/IU/NDuY/296（Daum官方粉丝咖啡公告）；第17批：现站merch.json备注：官方公告会费；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站merch.json招募时间字段；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://ticket.melon.com/performance/index.htm?prodId=200802",
+    "招募时间": "2017-07-17至08-06（海外07-25起；活动期2017.08–2018.08）",
+    "备注": "会费一般20,000韩元、Plus 50,000韩元（官方公告，运费/海外汇款手续费另计）；应援棒Silver为UAENA Plus 1期专属赠送色、白色为后售款，规格RGBW 4W/220×67mm/AAA 3节（不含）；官方会员礼配置长图未找到，以卖家平铺实拍补",
+    "所属时期": "FAVE / LOEN 时期",
+    "规格": "Plus限定银色I-KE 应援棒配件：220×67mm、RGBW 4W、Keep/Slow/Quick/Flash/Dimming、2.4GHz无线控制、AAA干电池3节（不含）",
+    "官方价格": "一般20,000韩元 / Plus 50,000韩元（运费/海外汇款手续费另计）（一般约 ¥100 / Plus约 ¥250，按2026-12-20汇率）",
+    "发售日期": "加入/招募 2017-07-17~2017-08-06（海外07-25起）, 活动期 2017.08~2018.08",
+    "材质": "印刷品（半透明照片卡/明信片）、徽章；挂绳卡包/收纳包/木相框或照片挂绳（说法不一）材质未核实，Plus限定银色I-KE 应援棒配件为电子应援棒（规格见现站）",
+    "官方商品名": "아이유 공식 팬클럽 〈유애나〉 1기 모집"
   },
-  {
-   "image": "assets/merch-archive/batch6/uaena-1-product-01-box.webp",
-   "caption": "第1期会员礼外盒商品图",
-   "type": "官方概念与详情",
-   "source": "https://i.ebayimg.com/images/g/HysAAOSwPhdgZcwk/s-l500.jpg"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-recruit-poster.jpg",
-   "caption": "第 1 期招募海报",
-   "type": "招募与配置资料",
-   "source": "https://live.ruliweb.com/700101?id=23337"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-plus-ike.jpg",
-   "caption": "第 1 期 Plus 限定银色 I-KE 应援棒配件 说明图",
-   "type": "招募与配置资料",
-   "source": "https://live.ruliweb.com/700101?id=23337"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-real-ike-silver.webp",
-   "caption": "Plus 银色 I-KE 应援棒配件 实物（粉丝实拍）",
-   "type": "实物图",
-   "source": "https://lagomgogogo.tistory.com/220"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-real-badge-wallet.webp",
-   "caption": "徽章、半透明小卡与卡包实物（粉丝实拍）",
-   "type": "实物图",
-   "source": "https://lagomgogogo.tistory.com/220"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-real-pouch.webp",
-   "caption": "收纳包实物（粉丝实拍）",
-   "type": "实物图",
-   "source": "https://lagomgogogo.tistory.com/220"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-real-card-wallet.webp",
-   "caption": "挂绳卡包实物（粉丝实拍）",
-   "type": "实物图",
-   "source": "https://lagomgogogo.tistory.com/220"
-  },
-  {
-   "image": "assets/merch-archive/batch5/uaena-1-real-postcards.webp",
-   "caption": "明信片实物（粉丝实拍）",
-   "type": "实物图",
-   "source": "https://lagomgogogo.tistory.com/220"
-  },
-  {
-   "image": "./assets/merch/BV1Uz4y1J7dr.jpg",
-   "caption": "实物开箱封面",
-   "type": "实物开箱",
-   "source": "https://www.bilibili.com/video/BV1Uz4y1J7dr?spm_id_from=333.1387.collection.video_card.click"
-  },
-  {
-   "image": "assets/merch-archive/archive-e77d29fc30a39bf.webp",
-   "caption": "套装与附件档案图",
-   "type": "实物档案",
-   "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
-  },
-  {
-   "image": "assets/merch-archive/archive-83b72033dfabcb5.webp",
-   "caption": "套装与附件档案图",
-   "type": "实物档案",
-   "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
-  },
-  {
-   "image": "assets/merch-archive/archive-f63615374e59aa6.webp",
-   "caption": "套装与附件档案图",
-   "type": "实物档案",
-   "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
-  },
-  {
-   "image": "assets/merch-archive/archive-e76fb4e385c8529.webp",
-   "caption": "套装与附件档案图",
-   "type": "实物档案",
-   "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
-  },
-  {
-   "image": "assets/merch-archive/archive-5ebb51748f2baf8.webp",
-   "caption": "套装与附件档案图",
-   "type": "实物档案",
-   "source": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
-  },
-  {
-   "image": "assets/photocards/previews/cmtt72du900b8gm0aa81zqi7i-front.webp",
-   "caption": "1st UAENA 会员套装",
-   "type": "同款附卡预览",
-   "source": "https://biasroom.com/photocards/cmtt72du900b8gm0aa81zqi7i"
-  },
-  {
-   "image": "assets/photocards/previews/cmtt70h8a013zgm0aqgsdmalq-front.webp",
-   "caption": "1st UAENA 会员套装",
-   "type": "同款附卡预览",
-   "source": "https://biasroom.com/photocards/cmtt70h8a013zgm0aqgsdmalq"
-  },
-  {
-   "image": "assets/merch-archive/batch6/uaena1-recruit-official.jpg",
-   "caption": "UAENA 1期招募官方图 IU 官方 FANCLUB（Daum官方粉丝咖啡公告图）",
-   "type": "招募与配置资料",
-   "source": "https://m.cafe.daum.net/IU/NDuY/296?listURI=/IU/NDuY",
-   "preview": "assets/previews/merch-archive/batch6/uaena1-recruit-official.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch6/uaena1-lightstick-official.jpg",
-   "caption": "官方应援棒图：白色（后售）/Silver（UAENA Plus 1期专属赠送），含规格RGBW 4W、220x67mm、AAA 3节（Daum官方公告图）",
-   "type": "招募与配置资料",
-   "source": "https://m.cafe.daum.net/IU/NDuY/296?listURI=/IU/NDuY",
-   "preview": "assets/previews/merch-archive/batch6/uaena1-lightstick-official.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch6/uaena1-kit-flatlay.webp",
-   "caption": "UAENA 1期会员礼平铺：会员卡/卡包/徽章/透明小卡/照片相框等（卖家实拍）",
-   "type": "实物图",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m68959687183_1.jpg",
-   "preview": "assets/previews/merch-archive/batch6/uaena1-kit-flatlay.webp"
-  }
- ],
- "links": [
-  {
-   "title": "观看开箱",
-   "url": "https://www.bilibili.com/video/BV1Uz4y1J7dr?spm_id_from=333.1387.collection.video_card.click"
-  },
-  {
-   "title": "实物档案或公告",
-   "url": "https://iutsc.com/iu-official-merchandise/iu-official-uaena-fanclub-kits/2017-iu-official-uaena-1st-gen-fanclub-kit/"
-  }
- ],
- "details": {
-  "配置清单": "包装盒、会员卡、挂绳卡包、半透明照片卡 2 张、徽章 2 个、收纳包、明信片 10 张、木相框/照片挂绳套装（来源说法不一，待核实）、Plus 限定：银色 I-KE 应援棒配件（1 期专用色）（构成据粉丝整理表交叉，粉丝表另记照片10张+相框；木相框/照片挂绳说法不一致勿写死）",
-  "资料来源": "https://live.ruliweb.com/700101?id=23337；https://namu.wiki/w/%EC%9C%A0%EC%95%A0%EB%82%98；https://lagomgogogo.tistory.com/220；https://m.cafe.daum.net/IU/NDuY/296（Daum官方粉丝咖啡公告）；第17批：现站merch.json备注：官方公告会费；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站merch.json招募时间字段；Daum官方粉丝咖啡公告 https://m.cafe.daum.net/IU/NDuY/296；现站live.json配置清单转述（官方配置图/构成文字，见该条目资料来源）；材质仅按构成中明示品类归类，未标注材质的单品不推断；官方商品名来源 https://ticket.melon.com/performance/index.htm?prodId=200802",
-  "招募时间": "2017-07-17至08-06（海外07-25起；活动期2017.08–2018.08）",
-  "备注": "会费一般20,000韩元、Plus 50,000韩元（官方公告，运费/海外汇款手续费另计）；应援棒Silver为UAENA Plus 1期专属赠送色、白色为后售款，规格RGBW 4W/220×67mm/AAA 3节（不含）；官方会员礼配置长图未找到，以卖家平铺实拍补",
-  "所属时期": "FAVE / LOEN 时期",
-  "规格": "Plus限定银色I-KE 应援棒配件：220×67mm、RGBW 4W、Keep/Slow/Quick/Flash/Dimming、2.4GHz无线控制、AAA干电池3节（不含）",
-  "官方价格": "一般20,000韩元 / Plus 50,000韩元（运费/海外汇款手续费另计）（一般约 ¥100 / Plus约 ¥250，按2026-12-20汇率）",
-  "发售日期": "加入/招募 2017-07-17~2017-08-06（海外07-25起）, 活动期 2017.08~2018.08",
-  "材质": "印刷品（半透明照片卡/明信片）、徽章；挂绳卡包/收纳包/木相框或照片挂绳（说法不一）材质未核实，Plus限定银色I-KE 应援棒配件为电子应援棒（规格见现站）",
-  "官方商品名": "아이유 공식 팬클럽 〈유애나〉 1기 모집"
- },
- "cardImage": "assets/merch-archive/batch6/uaena1-recruit-official.jpg"
+  "cardImage": "assets/merch-archive/batch6/uaena1-recruit-official.jpg"
 }

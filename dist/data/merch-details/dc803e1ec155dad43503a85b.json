@@ -1,18 +1,17 @@
 {
- "summary": "2025 年 9 月 13 日首日入场礼实物开箱。",
- "photos": [
-  {
-   "image": "assets/merch-archive/archive-9b3fc8c65b602c9.webp",
-   "caption": "Bye, Summer 首日观众礼开箱封面",
-   "type": "实物开箱",
-   "source": "https://www.youtube.com/watch?v=qzdDU_T2hqc",
-   "preview": "assets/merch-archive/archive-9b3fc8c65b602c9.webp"
-  }
- ],
- "links": [
-  {
-   "title": "看首日入场礼开箱",
-   "url": "https://www.youtube.com/watch?v=qzdDU_T2hqc"
-  }
- ]
+  "summary": "2025 年 9 月 13 日首日入场礼实物开箱。",
+  "photos": [
+    {
+      "image": "assets/merch-archive/batch131/bye-summer-gift-yt-maxres.jpg",
+      "caption": "官方视频封面（YouTube maxres 1280宽）",
+      "type": "实物开箱",
+      "source": "https://img.youtube.com/vi/qzdDU_T2hqc/maxresdefault.jpg"
+    }
+  ],
+  "links": [
+    {
+      "title": "看首日入场礼开箱",
+      "url": "https://www.youtube.com/watch?v=qzdDU_T2hqc"
+    }
+  ]
 }

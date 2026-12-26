@@ -1,63 +1,63 @@
 {
- "id": "edam-1000002007",
- "title": "[2024 IU 《H.E.R.》] 翻领卫衣",
- "year": "2024",
- "summary": "2024 年 《HEREH》 世巡系列 官方周边·领口卫衣，EDAM 官方商店发售。",
- "photos": [
-  {
-   "image": "assets/merch-archive/edam-1000002007-main.jpg",
-   "caption": "官方商品图",
-   "type": "官方概念与详情",
-   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
+  "id": "edam-1000002007",
+  "title": "[2024 IU 《H.E.R.》] 翻领卫衣",
+  "year": "2024",
+  "summary": "2024 年 《HEREH》 世巡系列 官方周边·领口卫衣，EDAM 官方商店发售。",
+  "photos": [
+    {
+      "image": "assets/merch-archive/edam-1000002007-main.jpg",
+      "caption": "官方商品图",
+      "type": "官方概念与详情",
+      "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
+    },
+    {
+      "image": "assets/merch-archive/batch117/edam-1000002007-editor.jpg",
+      "caption": "官方配置与规格图（made EDAM官方原图900x7406，batch117补高清）",
+      "type": "官方概念与详情",
+      "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007",
+      "preview": "assets/previews/merch-archive/batch117-edam-1000002007-editor.webp"
+    },
+    {
+      "image": "assets/merch-archive/edam-1000002007-4577308ce.webp",
+      "caption": "官方商品大图",
+      "type": "官方概念与详情",
+      "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
+    },
+    {
+      "image": "assets/merch-archive/batch9/hereh-md-list-4.webp",
+      "caption": "EDAM官方公告：2024 IU 《H.E.R.》首尔官方 MD事前预约销售（2024-02-15至02-27）周边 清单图",
+      "type": "购买方式图",
+      "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=99",
+      "preview": "assets/previews/merch-archive/batch9/hereh-md-list-4.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch131/edam-1000002007-physical-ebay-1600.jpg",
+      "caption": "实物实拍（1080宽）",
+      "type": "实物图",
+      "source": "https://i.ebayimg.com/images/g/F2AAAOSwNIZm-2nF/s-l1600.jpg"
+    }
+  ],
+  "links": [
+    {
+      "title": "made EDAM 官方详情",
+      "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
+    }
+  ],
+  "series": "《HEREH》 世界巡演",
+  "officialGoodsNo": "1000002007",
+  "details": {
+    "官方商品名": "[2024 IU 《H.E.R.》] 翻领卫衣",
+    "官方价格": "65,000韩元（约 ¥325，按2026-12-20汇率）",
+    "发售日期": "2024-03-12",
+    "制造商": "EDAM 公司",
+    "产地": "中国",
+    "重量": "480g",
+    "销售渠道": "EDAM官方商店 made EDAM",
+    "购买方式": "2024-02-15 14:00至02-27 23:59 韩国时间 made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
+    "配置清单": "M/L两码单件",
+    "材质": "棉（棉）",
+    "规格": "M：总长67、肩宽56、袖长66、下摆64.5cm；L：70/57/70/65.5cm",
+    "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
   },
-  {
-   "image": "assets/merch-archive/batch117/edam-1000002007-editor.jpg",
-   "caption": "官方配置与规格图（made EDAM官方原图900x7406，batch117补高清）",
-   "type": "官方概念与详情",
-   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007",
-   "preview": "assets/previews/merch-archive/batch117-edam-1000002007-editor.webp"
-  },
-  {
-   "image": "assets/merch-archive/edam-1000002007-4577308ce.webp",
-   "caption": "官方商品大图",
-   "type": "官方概念与详情",
-   "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
-  },
-  {
-   "image": "assets/merch-archive/batch9/hereh-md-list-4.webp",
-   "caption": "EDAM官方公告：2024 IU 《H.E.R.》首尔官方 MD事前预约销售（2024-02-15至02-27）周边 清单图",
-   "type": "购买方式图",
-   "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=99",
-   "preview": "assets/previews/merch-archive/batch9/hereh-md-list-4.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch10/edam-1000002007-physical-01.webp",
-   "caption": "[2024 IU 《H.E.R.》] 翻领卫衣实拍（卖家实拍）",
-   "type": "实物图",
-   "source": "https://i.ebayimg.com/images/g/F2AAAOSwNIZm-2nF/s-l400.jpg"
-  }
- ],
- "links": [
-  {
-   "title": "made EDAM 官方详情",
-   "url": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
-  }
- ],
- "series": "《HEREH》 世界巡演",
- "officialGoodsNo": "1000002007",
- "details": {
-  "官方商品名": "[2024 IU 《H.E.R.》] 翻领卫衣",
-  "官方价格": "65,000韩元（约 ¥325，按2026-12-20汇率）",
-  "发售日期": "2024-03-12",
-  "制造商": "EDAM 公司",
-  "产地": "中国",
-  "重量": "480g",
-  "销售渠道": "EDAM官方商店 made EDAM",
-  "购买方式": "2024-02-15 14:00至02-27 23:59 韩国时间 made EDAM事前预约销售，2024-03-12起顺序配送（EDAM官方公告sno=99）",
-  "配置清单": "M/L两码单件",
-  "材质": "棉（棉）",
-  "规格": "M：总长67、肩宽56、袖长66、下摆64.5cm；L：70/57/70/65.5cm",
-  "资料来源": "made EDAM 官方详情 https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000002007"
- },
- "cardImage": "assets/merch-archive/edam-1000002007-cover.webp"
+  "cardImage": "assets/merch-archive/edam-1000002007-cover.webp"
 }

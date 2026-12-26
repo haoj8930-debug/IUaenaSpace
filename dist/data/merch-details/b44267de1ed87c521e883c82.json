@@ -1,77 +1,71 @@
 {
- "id": "album-250",
- "title": "花书签 2",
- "year": "2017",
- "summary": "2017 年翻唱专辑《花书签 2》，CD 版附海报。",
- "photos": [
-  {
-   "image": "assets/merch-archive/batch6/album-250-physical-back.webp",
-   "caption": "背面实拍",
-   "type": "实物图",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m29957654545_2.jpg",
-   "preview": "assets/previews/merch-archive/batch6/album-250-physical-back.webp"
-  },
-  {
-   "image": "assets/merch-archive/batch6/album-250-physical-contents.webp",
-   "caption": "实物内容展开",
-   "type": "官方概念与详情",
-   "source": "https://media.bunjang.co.kr/product/343429061_1_1751795917_w1200.jpg"
-  },
-  {
-   "image": "assets/merch-archive/batch6/album-250-physical-contents2.webp",
-   "caption": "实物内容展开2",
-   "type": "官方概念与详情",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m15601655067_1.jpg"
-  },
-  {
-   "image": "assets/merch-archive/batch6/album-250-product-musickorea.jpg",
-   "caption": "商品图",
-   "type": "官方概念与详情",
-   "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2021/04/O/product.14653.161165016134146.jpg"
-  },
-  {
-   "image": "assets/merch-archive/batch5/album-250-cover-apple.jpg",
-   "caption": "专辑封面（唱片公司供图）",
-   "type": "专辑封面",
-   "source": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b7/12/bc/b712bc53-60c9-9f1b-0c2d-48bb294e0cbf/cover-.jpg/3000x3000bb.jpg",
-   "preview": "assets/previews/merch-archive/batch5/album-250-cover-apple.webp"
-  },
-  {
-   "image": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
-   "caption": "发行封面",
-   "type": "专辑封面",
-   "source": "",
-   "preview": "assets/previews/local-albums/album-250-02-花书签2-花書籤2.webp"
-  },
-  {
-   "image": "./assets/merch/BV1wqJbzJEB8.jpg",
-   "caption": "实物开箱封面",
-   "type": "实物开箱",
-   "source": "https://www.bilibili.com/video/BV1wqJbzJEB8?spm_id_from=333.1387.collection.video_card.click"
-  },
-  {
-   "image": "assets/merch-archive/batch105-album-250.jpg",
-   "caption": "花书签2 专辑构成实拍",
-   "type": "实拍",
-   "source": "https://globalbunjang.com/product/378228033"
+  "id": "album-250",
+  "title": "花书签 2",
+  "year": "2017",
+  "summary": "2017 年翻唱专辑《花书签 2》，CD 版附海报。",
+  "photos": [
+    {
+      "image": "assets/merch-archive/batch6/album-250-physical-back.webp",
+      "caption": "背面实拍",
+      "type": "实物图",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m29957654545_2.jpg",
+      "preview": "assets/previews/merch-archive/batch6/album-250-physical-back.webp"
+    },
+    {
+      "image": "assets/merch-archive/batch6/album-250-physical-contents.webp",
+      "caption": "实物内容展开",
+      "type": "官方概念与详情",
+      "source": "https://media.bunjang.co.kr/product/343429061_1_1751795917_w1200.jpg"
+    },
+    {
+      "image": "assets/merch-archive/batch6/album-250-physical-contents2.webp",
+      "caption": "实物内容展开2",
+      "type": "官方概念与详情",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m15601655067_1.jpg"
+    },
+    {
+      "image": "assets/merch-archive/batch5/album-250-cover-apple.jpg",
+      "caption": "专辑封面（唱片公司供图）",
+      "type": "专辑封面",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b7/12/bc/b712bc53-60c9-9f1b-0c2d-48bb294e0cbf/cover-.jpg/3000x3000bb.jpg",
+      "preview": "assets/previews/merch-archive/batch5/album-250-cover-apple.webp"
+    },
+    {
+      "image": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
+      "caption": "发行封面",
+      "type": "专辑封面",
+      "source": "",
+      "preview": "assets/previews/local-albums/album-250-02-花书签2-花書籤2.webp"
+    },
+    {
+      "image": "./assets/merch/BV1wqJbzJEB8.jpg",
+      "caption": "实物开箱封面",
+      "type": "实物开箱",
+      "source": "https://www.bilibili.com/video/BV1wqJbzJEB8?spm_id_from=333.1387.collection.video_card.click"
+    },
+    {
+      "image": "assets/merch-archive/batch105-album-250.jpg",
+      "caption": "花书签2 专辑构成实拍",
+      "type": "实拍",
+      "source": "https://globalbunjang.com/product/378228033"
+    }
+  ],
+  "links": [
+    {
+      "title": "观看开箱",
+      "url": "https://www.bilibili.com/video/BV1wqJbzJEB8?spm_id_from=333.1387.collection.video_card.click"
+    }
+  ],
+  "cardImage": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
+  "details": {
+    "发售日期": "2017-09-22（MusicKorea标2017-10-16，疑为再上架日）",
+    "发行厂牌": "Fave Entertainment",
+    "配置清单": "CD+海报1种（MusicKorea）；条码8804775084348",
+    "versions": "单一版本",
+    "官方价格": "零售价8.69美元（约 ¥58；MusicKorea存档价，原价10.88美元约 ¥73，现页面8.62/10.79美元；韩元定价未核实，按2026-12-20汇率）",
+    "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/58808/cid/444；第17批：现站merch.json配置清单（MusicKorea pid/58808）；本批检索未找到可信尺寸/页数，Ubuy页80页说法与其11曲错误信息并存，不采用；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea；官方商品名来源 https://ko.wikipedia.org/wiki/꽃갈피_둘",
+    "规格": "构成：CD+海报1种；条码8804775084348；尺寸/内页册页数未核实（勿用花书签3的129×129mm/80P规格）",
+    "材质": "CD光盘、纸品（海报）",
+    "官方商品名": "꽃갈피 둘"
   }
- ],
- "links": [
-  {
-   "title": "观看开箱",
-   "url": "https://www.bilibili.com/video/BV1wqJbzJEB8?spm_id_from=333.1387.collection.video_card.click"
-  }
- ],
- "cardImage": "assets/local-albums/album-250-02-花书签2-花書籤2.jpg",
- "details": {
-  "发售日期": "2017-09-22（MusicKorea标2017-10-16，疑为再上架日）",
-  "发行厂牌": "Fave Entertainment",
-  "配置清单": "CD+海报1种（MusicKorea）；条码8804775084348",
-  "versions": "单一版本",
-  "官方价格": "零售价8.69美元（约 ¥58；MusicKorea存档价，原价10.88美元约 ¥73，现页面8.62/10.79美元；韩元定价未核实，按2026-12-20汇率）",
-  "资料来源": "第17批：MusicKorea https://www.musickorea.com/Mobile/Product/Detail/view/pid/58808/cid/444；第17批：现站merch.json配置清单（MusicKorea pid/58808）；本批检索未找到可信尺寸/页数，Ubuy页80页说法与其11曲错误信息并存，不采用；现站live.json配置清单/规格（官方或零售构成既有核对）；材质仅按构成明示载体归类（光盘/黑胶/纸品/亚克力），未明示的盒体/钥匙扣/购物袋等不编具体材质；MusicKorea；官方商品名来源 https://ko.wikipedia.org/wiki/꽃갈피_둘",
-  "规格": "构成：CD+海报1种；条码8804775084348；尺寸/内页册页数未核实（勿用花书签3的129×129mm/80P规格）",
-  "材质": "CD光盘、纸品（海报）",
-  "官方商品名": "꽃갈피 둘"
- }
 }

@@ -2875,10 +2875,10 @@
             "preview": "assets/previews/merch-archive/batch5/uaena-2-official-kit.webp"
           },
           {
-            "image": "assets/merch-archive/batch5/uaena-2-recruit-poster.jpg",
-            "caption": "第 2 期招募海报",
+            "image": "assets/merch-archive/batch131/uaena-2-recruit-long-melon-202049.jpg",
+            "caption": "2期招募官方详情长图（Melon Ticket官方700宽，含招募/权益/配置）",
             "type": "招募与配置资料",
-            "source": "https://live.ruliweb.com/700101?id=23337"
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202049"
           },
           {
             "image": "assets/merch-archive/batch5/uaena-2-recruit-info.jpg",
@@ -2975,16 +2975,10 @@
             "source": "https://static.mercdn.net/item/detail/orig/photos/m74732933694_1.jpg"
           },
           {
-            "image": "assets/merch-archive/batch6/uaena-1-product-01-box.webp",
-            "caption": "第1期会员礼外盒商品图",
+            "image": "assets/merch-archive/batch131/uaena-1-box-ebay-1600.jpg",
+            "caption": "1期会员礼外盒实拍（1156宽）",
             "type": "官方概念与详情",
-            "source": "https://i.ebayimg.com/images/g/HysAAOSwPhdgZcwk/s-l500.jpg"
-          },
-          {
-            "image": "assets/merch-archive/batch5/uaena-1-recruit-poster.jpg",
-            "caption": "第 1 期招募海报",
-            "type": "招募与配置资料",
-            "source": "https://live.ruliweb.com/700101?id=23337"
+            "source": "https://i.ebayimg.com/images/g/HysAAOSwPhdgZcwk/s-l1600.jpg"
           },
           {
             "image": "assets/merch-archive/batch5/uaena-1-plus-ike.jpg",
@@ -3130,10 +3124,10 @@
         "summary": "2025 年 9 月 13 日首日入场礼实物开箱。",
         "photos": [
           {
-            "image": "assets/merch-archive/archive-9b3fc8c65b602c9.webp",
-            "caption": "Bye, Summer 首日观众礼开箱封面",
+            "image": "assets/merch-archive/batch131/bye-summer-gift-yt-maxres.jpg",
+            "caption": "官方视频封面（YouTube maxres 1280宽）",
             "type": "实物开箱",
-            "source": "https://www.youtube.com/watch?v=qzdDU_T2hqc"
+            "source": "https://img.youtube.com/vi/qzdDU_T2hqc/maxresdefault.jpg"
           },
           {
             "image": "assets/merch-archive/batch8/bye-summer-gift-set.webp",
@@ -6472,10 +6466,10 @@
             "preview": "assets/previews/merch-archive/batch9/hereh-md-list-4.webp"
           },
           {
-            "image": "assets/merch-archive/batch10/edam-1000002007-physical-01.webp",
-            "caption": "[2024 IU H.E.R.] COLLAR SWEAT SHIRT实拍（卖家实拍）",
+            "image": "assets/merch-archive/batch131/edam-1000002007-physical-ebay-1600.jpg",
+            "caption": "实物实拍（1080宽）",
             "type": "实物图",
-            "source": "https://i.ebayimg.com/images/g/F2AAAOSwNIZm-2nF/s-l400.jpg"
+            "source": "https://i.ebayimg.com/images/g/F2AAAOSwNIZm-2nF/s-l1600.jpg"
           }
         ],
         "links": [
@@ -7323,12 +7317,6 @@
             "caption": "[2024 IU H.E.R.] PHOTOCARD BINDER INDEX SET实拍（卖家实拍）",
             "type": "实物图",
             "source": "https://globalbunjang.com/product/298483928"
-          },
-          {
-            "image": "assets/merch-archive/batch10/edam-1000002017-physical-02.webp",
-            "caption": "[2024 IU H.E.R.] PHOTOCARD BINDER INDEX SET实拍（卖家实拍）",
-            "type": "实物图",
-            "source": "https://globalbunjang.com/product/405615445"
           }
         ],
         "links": [
@@ -7594,10 +7582,10 @@
             "source": "https://pulpspaces.com/pages/official-merch"
           },
           {
-            "image": "assets/merch-archive/df81521b5633e4.webp",
-            "caption": "该场周边开箱封面",
+            "image": "assets/merch-archive/batch131/hereh-manila-yt-maxres.jpg",
+            "caption": "官方视频封面（YouTube maxres 1280宽）",
             "type": "实物开箱",
-            "source": "https://www.youtube.com/watch?v=nVtlQAcwL-c&t=248s"
+            "source": "https://img.youtube.com/vi/nVtlQAcwL-c/maxresdefault.jpg"
           },
           {
             "image": "assets/merch-archive/batch12/hereh-manila-physical-01.webp",
@@ -7795,12 +7783,6 @@
             "type": "官方概念与详情",
             "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001840",
             "preview": "assets/previews/merch-archive/batch116-edam-1000001840-editor.webp"
-          },
-          {
-            "image": "assets/merch-archive/edam-1000001840-2066c92df.webp",
-            "caption": "官方商品大图",
-            "type": "官方概念与详情",
-            "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001840"
           },
           {
             "image": "assets/merch-archive/batch9/edam-1000001840-physical-01.webp",
@@ -9009,12 +8991,6 @@
             "type": "实物图",
             "source": "https://globalbunjang.com/product/430116719",
             "preview": "assets/previews/merch-archive/batch10/edam-1000001858-physical-01.webp"
-          },
-          {
-            "image": "assets/merch-archive/batch10/edam-1000001858-physical-02.webp",
-            "caption": "[2022 The Golden Hour] METAL MAGNET ver. 1实拍（卖家实拍）",
-            "type": "实物图",
-            "source": "https://globalbunjang.com/shop/79953054"
           }
         ],
         "links": [
@@ -10207,12 +10183,6 @@
             "type": "官方概念与详情",
             "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000003",
             "preview": "assets/previews/merch-archive/batch5/edam-1000000003-large-02.webp"
-          },
-          {
-            "image": "assets/merch-archive/batch14/edam-1000000003-real1.webp",
-            "caption": "卖家实拍：Love,poem ZIP-UP HOODY Gray（非官方图）",
-            "type": "实物图",
-            "source": "https://www.ruten.com.tw/search/%E5%91%A8%E9%82%8A/?cateid=00040016"
           }
         ],
         "links": [
@@ -11276,12 +11246,6 @@
             "source": "https://www.bilibili.com/video/BV1YZT8z6EF3?spm_id_from=333.1387.collection.video_card.click"
           },
           {
-            "image": "assets/merch-archive/archive-115ec1dbe70d4aa.webp",
-            "caption": "花书签 3 实体版包装与内容物",
-            "type": "专辑版本与配置",
-            "source": "https://www.musickorea.asia/Product/Detail/view/pid/205271/cid/700"
-          },
-          {
             "image": "assets/merch-archive/archive-68747e41ba1d708.webp",
             "caption": "花书签 3 实体版包装与内容物",
             "type": "专辑版本与配置",
@@ -11556,10 +11520,10 @@
             "preview": "assets/previews/merch-archive/batch6/bv1ct41147oc-detail-madeedam.webp"
           },
           {
-            "image": "assets/merch-archive/batch6/bv1ct41147oc-physical-cover-disc.webp",
-            "caption": "封套与黑胶碟面实拍",
+            "image": "assets/merch-archive/batch131/edam-1000001955-physical-cover-disc-ebay.jpg",
+            "caption": "封面与碟面实拍（604宽）",
             "type": "实物图",
-            "source": "https://i.ebayimg.com/images/g/zHAAAOSwM8VnRtxM/s-l400.jpg"
+            "source": "https://i.ebayimg.com/images/g/zHAAAOSwM8VnRtxM/s-l1600.jpg"
           },
           {
             "image": "assets/merch-archive/batch5/bv1ct41147oc-edam-1000001955-1.jpg",
@@ -12118,12 +12082,6 @@
             "source": "https://static.mercdn.net/item/detail/orig/photos/m15601655067_1.jpg"
           },
           {
-            "image": "assets/merch-archive/batch6/album-250-product-musickorea.jpg",
-            "caption": "商品图",
-            "type": "官方概念与详情",
-            "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2021/04/O/product.14653.161165016134146.jpg"
-          },
-          {
             "image": "assets/merch-archive/batch5/album-250-cover-apple.jpg",
             "caption": "专辑封面（唱片公司供图）",
             "type": "专辑封面",
@@ -12473,12 +12431,6 @@
             "caption": "通常盘封面（Apple Music唱片公司供图1701宽）",
             "type": "官方概念与详情",
             "source": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b8/58/1c/b8581c0f-848c-8f23-aae3-76c62432d14c/05099940949659.jpg/3000x3000bb.jpg"
-          },
-          {
-            "image": "assets/merch-archive/batch6/album-177-product-typeA-TOCT-40430.jpg",
-            "caption": "初回限定盘Type A封面 TOCT-40430",
-            "type": "官方概念与详情",
-            "source": "https://st.cdjapan.co.jp/pictures/l/16/30/TOCT-40430.jpg?v=1"
           },
           {
             "image": "assets/merch-archive/batch6/album-177-product-typeB-TOCT-40431.jpg",
@@ -12893,18 +12845,6 @@
             "preview": "assets/previews/merch-archive/batch6/album-258-physical-open.webp"
           },
           {
-            "image": "assets/merch-archive/batch6/album-258-product-musickorea-1.jpg",
-            "caption": "商品图1",
-            "type": "官方概念与详情",
-            "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.2629.175083054560864.jpg"
-          },
-          {
-            "image": "assets/merch-archive/batch6/album-258-product-musickorea-2.jpg",
-            "caption": "商品图2",
-            "type": "官方概念与详情",
-            "source": "https://www.musickorea.com/storage/woo680821U0/www//product/2025/26/O/product.2628.175083051883708.jpg"
-          },
-          {
             "image": "assets/local-albums/album-258-real.jpg",
             "caption": "发行封面",
             "type": "专辑封面",
@@ -13007,12 +12947,6 @@
             "type": "官方概念与详情",
             "source": "https://img.kr.gcp-karroter.net/origin/article/202606/f19ec620d58b2f6c53f11327121a72675aa20da28ffa2ef0c841d6a369c98ec4_0.webp?f=webp&q=95&s=1440x1440&service=webapp&t=inside",
             "preview": "assets/previews/merch-archive/batch6/album-180-physical-special-contents.webp"
-          },
-          {
-            "image": "assets/merch-archive/batch6/album-180-product-musickorea-1.jpg",
-            "caption": "Last Fantasy 2封面商品图（MusicKorea）",
-            "type": "官方概念与详情",
-            "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2015/35/O/product.2630.144048861250422.jpeg"
           },
           {
             "image": "assets/merch-archive/batch6/album-180-product-musickorea-2.jpg",
@@ -14177,12 +14111,6 @@
         "year": "2018",
         "summary": "2018 年 10 周年巡演「dlwlrma.」写真集套装，含 160 页写真集、Blu-ray 与 DVD 双碟及自拍小卡。",
         "photos": [
-          {
-            "image": "assets/merch-archive/batch6/bv1kr421h7wf-product-01.jpg",
-            "caption": "dlwlrma写真集（Blu-ray & DVD）官方商品图",
-            "type": "官方概念与详情",
-            "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2019/11/O/product.18251.155262708693246.jpg"
-          },
           {
             "image": "assets/merch-archive/batch6/bv1kr421h7wf-detail-01.jpg",
             "caption": "dlwlrma写真集官方配置详情图",
@@ -15766,12 +15694,6 @@
             "caption": "EDAM官方公告：2025 IU POP-UP STORE [Found at Eight] MD线上一般销售（2025-10-01 17:00 KST起）MD LIST图",
             "type": "购买方式图",
             "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=128"
-          },
-          {
-            "image": "assets/merch-archive/batch14/edam-1000002139-real1.webp",
-            "caption": "卖家拼图（含IU舞台穿着白T） · 来源淘宝卖家图",
-            "type": "实物图",
-            "source": "https://findqc.com/detail/TB/539104957599"
           }
         ],
         "links": [
@@ -15852,12 +15774,6 @@
             "caption": "EDAM官方公告：2025 IU POP-UP STORE [Found at Eight] MD线上一般销售（2025-10-01 17:00 KST起）MD LIST图",
             "type": "购买方式图",
             "source": "https://www.madeedam.com/board/view.php?bdId=notice&sno=128"
-          },
-          {
-            "image": "assets/merch-archive/batch14/edam-1000002140-real1.webp",
-            "caption": "卖家拼图（含IU舞台穿着黑T） · 来源淘宝卖家图",
-            "type": "实物图",
-            "source": "https://findqc.com/detail/TB/539104957599"
           }
         ],
         "links": [
@@ -19187,12 +19103,6 @@
             "caption": "官方商品大图",
             "type": "官方概念与详情",
             "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001968"
-          },
-          {
-            "image": "assets/merch-archive/batch12/edam-1000001968-physical-01.webp",
-            "caption": "PHOTO FILM KEYRING 胶卷钥匙扣实拍（拉出胶片）（卖家实拍）",
-            "type": "实物图",
-            "source": "http://www.kstargate.com/shopdetail/000000059499/"
           }
         ],
         "links": [
@@ -20566,12 +20476,6 @@
             "type": "官方概念与详情",
             "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001889",
             "preview": "assets/previews/merch-archive/batch7/edam-1000001889-product-06.webp"
-          },
-          {
-            "image": "assets/merch-archive/batch12/edam-1000001889-physical-01.webp",
-            "caption": "[5소리] PHOTO STAND SET 白色照片立牌一对实拍（塑封）（卖家实拍）",
-            "type": "实物图",
-            "source": "https://globalbunjang.com/product/316019637"
           }
         ],
         "links": [
@@ -21031,12 +20935,6 @@
             "caption": "I-KE官方应援棒Ver.3官方商品大图",
             "type": "官方概念与详情",
             "source": "https://godomall-storage.cdn-nhncommerce.com/d144ec13a3eac80beb4fbaaf96a72018/goods/1000001840/image/magnify/1000001840_magnify_091.jpg"
-          },
-          {
-            "image": "assets/merch-archive/batch5/i-ke-edam-1000001840-1.jpg",
-            "caption": "官方商品图",
-            "type": "官方概念与详情",
-            "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000001840"
           },
           {
             "image": "./assets/merch/BV19BAzecEu7.jpg",
@@ -24992,12 +24890,6 @@
             "caption": "官方商品大图",
             "type": "官方概念与详情",
             "source": "https://www.madeedam.com/goods/goods_view.php?goodsNo=1000000019"
-          },
-          {
-            "image": "assets/merch-archive/batch12/edam-1000000019-physical-01.webp",
-            "caption": "[April, 2020] METAL BADGE METAL BADGE B实拍（粉色包装，IU字与应援棒吊坠）（卖家实拍）",
-            "type": "实物图",
-            "source": "https://globalbunjang.com/product/384857496"
           }
         ],
         "links": [
@@ -25623,10 +25515,10 @@
             "source": "https://globalbunjang.com/product/399833868"
           },
           {
-            "image": "assets/merch-archive/batch12/edam-1000000011-physical-02.webp",
-            "caption": "[April, 2020] PHOTO BINDER ALBUM 银色U字活页册实拍（卖家实拍）",
+            "image": "assets/merch-archive/batch131/edam-1000000011-physical-silver-ebay-1600.jpg",
+            "caption": "银色U字活页册实拍（1200宽）",
             "type": "实物图",
-            "source": "https://i.ebayimg.com/images/g/94cAAOSwrrBl9Dq-/s-l600.webp"
+            "source": "https://i.ebayimg.com/images/g/94cAAOSwrrBl9Dq-/s-l1600.jpg"
           }
         ],
         "links": [
