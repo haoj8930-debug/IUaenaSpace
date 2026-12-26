@@ -12,10 +12,10 @@
       "preview": "assets/previews/merch-archive/batch6/palette-2017-detail-201050.webp"
     },
     {
-      "image": "assets/merch-archive/palette-2017-1.webp",
-      "caption": "官方MD全图（OFFICIAL GOODS INFORMATION，Namuwiki转载官方公告图）",
+      "image": "assets/merch-archive/batch136/palette-2017-cafe320-banner.jpg",
+      "caption": "官方MD全图（LOEN官方粉丝咖啡公告原图）",
       "type": "官方MD公告",
-      "source": "https://namu.wiki/w/%ED%8C%94%EB%A0%88%ED%8A%B8(%EC%BD%98%EC%84%9C%ED%8A%B8)?uuid=cbbe87b4-8c25-4688-8a1b-f5c9ea868ceb"
+      "source": "https://m.cafe.daum.net/IU/NDuY/320"
     },
     {
       "image": "assets/merch-archive/palette-2017-2.jpg",
@@ -55,18 +55,6 @@
       "source": "https://namu.wiki/w/%ED%8C%94%EB%A0%88%ED%8A%B8(%EC%BD%98%EC%84%9C%ED%8A%B8)"
     },
     {
-      "image": "assets/merch-archive/batch8/palette-hoody.webp",
-      "caption": "官方MD单品图07：连帽衫50,000韩元（LOEN/FAVE官方全图裁切）",
-      "type": "官方MD公告",
-      "source": "https://namu.wiki/w/%ED%8C%94%EB%A0%88%ED%8A%B8(%EC%BD%98%EC%84%9C%ED%8A%B8)"
-    },
-    {
-      "image": "assets/merch-archive/batch8/palette-ballcap.webp",
-      "caption": "官方MD单品图08：棒球帽30,000韩元（LOEN/FAVE官方全图裁切）",
-      "type": "官方MD公告",
-      "source": "https://namu.wiki/w/%ED%8C%94%EB%A0%88%ED%8A%B8(%EC%BD%98%EC%84%9C%ED%8A%B8)"
-    },
-    {
       "image": "assets/merch-archive/batch14/palette-2017-real1.webp",
       "caption": "二手实拍：2017 Palette时期官方应援棒及包装（非官方图）",
       "type": "实物图",
@@ -79,7 +67,7 @@
       "url": "https://ticket.melon.com/performance/index.htm?prodId=201050"
     }
   ],
-  "cardImage": "assets/merch-archive/palette-2017-1.webp",
+  "cardImage": "assets/merch-archive/batch136/palette-2017-cafe320-banner.jpg",
   "details": {
     "配置清单": "01官方应援棒30,000韩元；02挂绳钥匙扣4种各10,000韩元；03手工花书签12,000韩元；04半透明相框2种各15,000韩元；05方块便利贴2种各10,000韩元；06移动电源30,000韩元；07连帽衫50,000韩元；08棒球帽30,000韩元（LOEN/FAVE官方全图转录）",
     "发售日期": "2017-11-03至12-10巡演；应援棒延长预购2017-11-13 17:00至11-15 23:59",

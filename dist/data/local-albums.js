@@ -406,7 +406,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；setlist.fm记Baby共2次，首场2018-12-24、末场2018-12-25，均TWTC Nangang Exhibition Hall台北，候选确认无误，本地2:00属哪场未分辨；batch121：候选2018-12-24／2018-12-25（演出日，台北南港展览馆两场安可均唱张悬《宝贝》、逐场歌单可证）；与album-047两条对应两场未分辨，勿同指派",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；台北南港展览馆两场安可均唱、逐场歌单可证；站内2:00与album-047另一条分别属哪一晚待听辨，勿同指派（batch136复核）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-233-宝贝-2018年这一刻亚洲巡演台湾站-kg-8d7c8787.webp"
   },
@@ -445,7 +445,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）；live翻唱告五人《唯一》；setlist.fm记The One and Only共2次，2024-04-06/07 Taipei Arena，候选确认无误，场次未分辨；batch121：候选2024-04-06／2024-04-07（演出日，台北小巨蛋两场均翻唱告五人《唯一》，翻唱曲目表与台媒报道可证）；场次未分辨",
+    "dateNote": "日期未考（候选：2024-04-06、2024-04-07）；live翻唱告五人《唯一》；台北小巨蛋两场均唱，台媒第二场报道记唱后谈话“感觉比昨天更认真努力了”；站内4:33属哪一晚待听辨（batch136复核）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-231-唯一-2024-台北-live.webp"
   },
@@ -458,7 +458,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；live翻唱谢安琪《喜帖街》；setlist.fm记Lee Tung Street共4次：首场2015-10-21 Star Hall香港，2016年2次（含2016-12-16香港24 STEPS，另一场日期未查明），末场2017-11-25 AsiaWorld-Expo香港（Palette香港站）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱谢安琪《囍帖街》、港媒次日报导实锤，后两场为既有setlist候选，另2016年一场日期未查明）；与album-044对应哪场未分辨；batch127再查：2015-10-21香港I&U、2016-12-16香港24 STEPS均有中文来源实锤，2017-11-25 Palette香港站仅setlist.fm一源、现场报道记嘉宾方大同与粤语版《长夜》未提《喜帖街》，该候选存疑不排除",
+    "dateNote": "日期未考（强候选：2015-10-21、2016-12-16；弱候选：2017-11-25存疑）；live翻唱谢安琪《喜帖街／囍帖街》；2015香港首唱与2016香港24 STEPS再唱均有港媒／中文来源，2017仅setlist.fm一源、现场报道未提此曲；站内4:02与album-044（3:31）对应哪场待听辨（batch136复核）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-232-喜帖街-live-kg-c9f9805c.webp"
   },
@@ -484,7 +484,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选范围：2017原曲发行之后、2019-08-25之前；2019-08-25韩文博客已称IU唱过，早于2020 mishmash；具体出处未定位）",
+    "dateNote": "日期未考（范围：2017原曲发行之后、2019-08-25之前；2019-08-25韩文博客已称IU唱过，未给出处；具体场合未定位，待听辨）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-210-best-part-iu-cover-59秒片段.webp"
   },
@@ -586,7 +586,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选宽范围：2016-11《Moana》原曲发行之后、2021-02 之前；2021-02 博客确认 IU 已翻唱，具体出处未定位）",
+    "dateNote": "日期未考（宽范围：2016-11《Moana》原曲之后、2021-02之前；2021-02博客仅称IU已翻唱，未给出处；具体场合未定位，待听辨）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-218-how-far-ill-go-iu-cover-片段.webp"
   },
@@ -625,7 +625,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；疑为Narsha／Ra.D《I'm In Love》翻唱（Narsha版2010-07-02发行、时长4:01，站内3:44）；IU演唱出处未查到，身份待听辨",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-221-im-in-love-iu-cover.webp"
   },
@@ -729,7 +729,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选宽范围：2014-11 原曲发行之后、2021-02 之前；2021-02 博客确认 IU 已翻唱 Ariana Grande《Santa Tell Me》，具体出处未定位）",
+    "dateNote": "日期未考（宽范围：2014-11-24原曲发行之后、2021-02之前；2021-02博客仅称IU已翻唱，未给出处；具体场合未定位，待听辨）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-229-santa-tell-me-kg-627a37ef.webp"
   },
@@ -766,7 +766,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考（不早于2020-11-06 Jannabi原曲发行；Palette嘉宾无Jannabi，疑直播/短唱片段）；batch125：新增误标疑点——韩文精确检索无IU翻唱记录，Jannabi本人Killing Voice中此曲段落约1:31与站内1:21量级接近，须听辨是否误标原唱片段，只注记不删",
+    "dateNote": "日期未考（不早于2020-11-06 Jannabi原曲发行）；无IU翻唱记录；Jannabi Killing Voice中此曲段落约1:31、站内1:21恰短10秒（与주저하는 연인들을 위해片段成对），误标原唱片段疑点加强，待听辨，只注记不删（batch136）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-239-live-short-ver-kg-f322a90e.webp"
   },
@@ -845,7 +845,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-245-live-1474673660.webp",
-    "dateNote": "日期未考（不早于2018年Sondia原曲OST；已排除Love, Poem安可与Palette正式互唱）；batch125：收窄为两版二选一——本人SNS自弹吉他翻唱或演唱会观众直拍，原曲2018-03-29发行；站内4:16完整长版，听辨吉他独奏（SNS）vs现场乐队/观众声可分，不写死",
+    "dateNote": "日期未考（候选：2018-05 IU本人SNS自弹吉他版，月份级单源、确切日未查得；另一版为演唱会观众直拍、日期未知）；原曲2018-03-29发行；站内4:16与维基记IU版4:43差27秒、与Sondia原版约4:19接近，身份待听辨，不写死（batch136）",
     "datePrecision": "candidate-range"
   },
   {
@@ -857,7 +857,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（不早于2019-03-13 Jannabi二辑发行；已排除Love, Poem巡演安可与Palette正式互唱）；batch125：新增误标疑点——无IU翻唱记录，Jannabi Killing Voice开场段约1:35与站内1:25量级接近，疑误标原唱片段待听辨，只注记不删",
+    "dateNote": "日期未考（不早于2019-03-13 Jannabi二辑发行）；无IU翻唱记录；Jannabi Killing Voice开场段约1:35、站内1:25恰短10秒（与가을밤에 든 생각片段成对），误标原唱片段疑点加强，待听辨，只注记不删（batch136）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-246-iu-cover-85秒片段.webp"
   },

@@ -1,87 +1,81 @@
 {
- "id": "24steps-2016",
- "title": "2016 24 STEPS 스물네 걸음 · 现场官方周边",
- "year": "2016",
- "summary": "官方 MD 现场售卖，品类以官方 MD 全图为准。",
- "photos": [
-  {
-   "image": "assets/merch-archive/24steps-2016-1.webp",
-   "caption": "官方MD全图（OFFICIAL MD INFORMATION，Namuwiki转载官方公告图）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-2016-photobook-config.webp",
-   "caption": "2016 IU CONCERT 写真集配置图（零售供图，LOEN）",
-   "type": "官方配置图",
-   "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31412"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-2016-photobook-box.webp",
-   "caption": "2016 IU CONCERT 写真集外盒商品图（零售供图）",
-   "type": "官方商品图",
-   "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31412"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-candle.webp",
-   "caption": "官方MD单品图：金属蜡烛CANDLE 38,000韩元，随机小卡1张（2种）、每日限200个（Namuwiki转载官方公告图裁切）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-handwarmer.webp",
-   "caption": "官方MD单品图：暖手宝HANDWARMER 33,000韩元，随机小卡1张（2种）、每日限200个（Namuwiki转载官方公告图裁切）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-calendar.webp",
-   "caption": "官方MD单品图：2017 IU台历CALENDAR 22,000韩元，现场限定版（Namuwiki转载官方公告图裁切）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-lightstick.webp",
-   "caption": "官方MD单品图：荧光棒LIGHT STICK 16,000韩元（Namuwiki转载官方公告图裁切）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-note.webp",
-   "caption": "官方MD单品图：笔记本4种NOTE Set 12,000韩元（Namuwiki转载官方公告图裁切）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch8/24steps-armband.webp",
-   "caption": "官方MD单品图：应援臂章ARM BAND 10,000韩元（Namuwiki转载官方公告图裁切）",
-   "type": "官方MD公告",
-   "source": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7"
-  },
-  {
-   "image": "assets/merch-archive/batch12/24steps-2016-physical-01.webp",
-   "caption": "2016应援臂章ARM BAND实拍：荧光黄绿IU翅膀标、WITH 유애나字样，与官方MD图一致（卖家实拍）",
-   "type": "实物图",
-   "source": "https://static.mercdn.net/item/detail/orig/photos/m24499745548_1.jpg",
-   "preview": "assets/previews/merch-archive/batch12/24steps-2016-physical-01.webp"
+  "id": "24steps-2016",
+  "title": "2016 24 STEPS 스물네 걸음 · 现场官方周边",
+  "year": "2016",
+  "summary": "官方 MD 现场售卖，品类以官方 MD 全图为准。",
+  "photos": [
+    {
+      "image": "assets/merch-archive/batch8/24steps-2016-photobook-config.webp",
+      "caption": "2016 IU CONCERT 写真集配置图（零售供图，LOEN）",
+      "type": "官方配置图",
+      "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31412"
+    },
+    {
+      "image": "assets/merch-archive/batch8/24steps-2016-photobook-box.webp",
+      "caption": "2016 IU CONCERT 写真集外盒商品图（零售供图）",
+      "type": "官方商品图",
+      "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31412"
+    },
+    {
+      "image": "assets/merch-archive/batch136/24steps-2016-cafe270-candle.jpg",
+      "caption": "官方单品图：金属蜡烛（官方粉丝咖啡公告原图）",
+      "type": "官方MD公告",
+      "source": "https://m.cafe.daum.net/IU/NDuY/270"
+    },
+    {
+      "image": "assets/merch-archive/batch136/24steps-2016-cafe270-handwarmer.jpg",
+      "caption": "官方单品图：暖手宝（官方粉丝咖啡公告原图）",
+      "type": "官方MD公告",
+      "source": "https://m.cafe.daum.net/IU/NDuY/270"
+    },
+    {
+      "image": "assets/merch-archive/batch136/24steps-2016-cafe270-calendar.jpg",
+      "caption": "官方单品图：2017台历（官方粉丝咖啡公告原图）",
+      "type": "官方MD公告",
+      "source": "https://m.cafe.daum.net/IU/NDuY/270"
+    },
+    {
+      "image": "assets/merch-archive/batch136/24steps-2016-cafe270-lightstick.jpg",
+      "caption": "官方单品图：荧光棒（官方粉丝咖啡公告原图）",
+      "type": "官方MD公告",
+      "source": "https://m.cafe.daum.net/IU/NDuY/270"
+    },
+    {
+      "image": "assets/merch-archive/batch136/24steps-2016-cafe270-note.jpg",
+      "caption": "官方单品图：笔记本（官方粉丝咖啡公告原图）",
+      "type": "官方MD公告",
+      "source": "https://m.cafe.daum.net/IU/NDuY/270"
+    },
+    {
+      "image": "assets/merch-archive/batch136/24steps-2016-cafe270-armband.jpg",
+      "caption": "官方单品图：应援臂章（官方粉丝咖啡公告原图）",
+      "type": "官方MD公告",
+      "source": "https://m.cafe.daum.net/IU/NDuY/270"
+    },
+    {
+      "image": "assets/merch-archive/batch12/24steps-2016-physical-01.webp",
+      "caption": "2016应援臂章ARM BAND实拍：荧光黄绿IU翅膀标、WITH 유애나字样，与官方MD图一致（卖家实拍）",
+      "type": "实物图",
+      "source": "https://static.mercdn.net/item/detail/orig/photos/m24499745548_1.jpg",
+      "preview": "assets/previews/merch-archive/batch12/24steps-2016-physical-01.webp"
+    }
+  ],
+  "links": [
+    {
+      "title": "官方 周边 INFORMATION",
+      "url": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%88%20%EC%85%8B%20%EB%84%B7"
+    }
+  ],
+  "cardImage": "assets/merch-archive/batch8/24steps-2016-photobook-config.webp",
+  "details": {
+    "发售日期": "首尔2016-12-03至04奥林匹克公园SK手球竞技场；香港12-16；台湾2017-01-07",
+    "销售渠道": "现场官方MD摊位（现站官方MD全图）",
+    "配置清单": "金属蜡烛CANDLE 38,000韩元（随机小卡1/2种、每日限200个、每人限2个）；暖手宝HANDWARMER 33,000韩元（同限量条件）；2017台历CALENDAR 22,000韩元（现场限定版，零售版照片/包装不同）；荧光棒LIGHT STICK 16,000韩元；笔记本4种NOTE Set 12,000韩元；应援臂章ARM BAND 10,000韩元（官方MD全图转录）",
+    "官方价格": "6种合计131,000韩元（约 ¥656，按2026-12-20汇率）",
+    "购买方式": "现场官方MD摊位购买；蜡烛/暖手宝限量",
+    "资料来源": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7；现站配置清单（官方 MD 全图转录，NamuWiki https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%95%20%EC%85%8B%20%EB%84%B7 ）；材质未找到官方标注，留空；现站 photos 官方 MD 全图 24steps-2016-1.webp 本地看图转录（금속 캔들 CANDLE 38,000韩元、손난로 HANDWARMER 33,000韩元、CALENDAR 22,000韩元、야광봉 LIGHT STICK 16,000韩元、NOTE Set 12,000韩元、ARM BAND 10,000韩元），全图无其他材质/尺寸文字",
+    "规格": "6种：金属蜡烛（随机小卡1/2种、每日限200个、每人限2个）、暖手宝（同限量）、2017台历（现场限定版）、荧光棒、笔记本4种套装、应援臂章（各件尺寸未在官方 MD 全图转录中找到）",
+    "材质": "金属（蜡烛，官方品名 금속 캔들 明示）、印刷品（2017 台历、笔记本 4 种套装、蜡烛/暖手宝随机小卡）；暖手宝、荧光棒（야광봉）、应援臂章材质未标注，不推断",
+    "商品名口径": "总览条目，无单一官方商品名"
   }
- ],
- "links": [
-  {
-   "title": "官方 周边 INFORMATION",
-   "url": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%88%20%EC%85%8B%20%EB%84%B7"
-  }
- ],
- "cardImage": "assets/merch-archive/24steps-2016-1.webp",
- "details": {
-  "发售日期": "首尔2016-12-03至04奥林匹克公园SK手球竞技场；香港12-16；台湾2017-01-07",
-  "销售渠道": "现场官方MD摊位（现站官方MD全图）",
-  "配置清单": "金属蜡烛CANDLE 38,000韩元（随机小卡1/2种、每日限200个、每人限2个）；暖手宝HANDWARMER 33,000韩元（同限量条件）；2017台历CALENDAR 22,000韩元（现场限定版，零售版照片/包装不同）；荧光棒LIGHT STICK 16,000韩元；笔记本4种NOTE Set 12,000韩元；应援臂章ARM BAND 10,000韩元（官方MD全图转录）",
-  "官方价格": "6种合计131,000韩元（约 ¥656，按2026-12-20汇率）",
-  "购买方式": "现场官方MD摊位购买；蜡烛/暖手宝限量",
-  "资料来源": "https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%98%20%EC%85%8B%20%EB%84%B7；现站配置清单（官方 MD 全图转录，NamuWiki https://namu.wiki/w/%EC%8A%A4%EB%AC%BC%EB%84%A4%20%EA%B1%B8%EC%9D%8C%20:%20%ED%95%98%EB%82%98%20%EB%91%95%20%EC%85%8B%20%EB%84%B7 ）；材质未找到官方标注，留空；现站 photos 官方 MD 全图 24steps-2016-1.webp 本地看图转录（금속 캔들 CANDLE 38,000韩元、손난로 HANDWARMER 33,000韩元、CALENDAR 22,000韩元、야광봉 LIGHT STICK 16,000韩元、NOTE Set 12,000韩元、ARM BAND 10,000韩元），全图无其他材质/尺寸文字",
-  "规格": "6种：金属蜡烛（随机小卡1/2种、每日限200个、每人限2个）、暖手宝（同限量）、2017台历（现场限定版）、荧光棒、笔记本4种套装、应援臂章（各件尺寸未在官方 MD 全图转录中找到）",
-  "材质": "金属（蜡烛，官方品名 금속 캔들 明示）、印刷品（2017 台历、笔记本 4 种套装、蜡烛/暖手宝随机小卡）；暖手宝、荧光棒（야광봉）、应援臂章材质未标注，不推断",
-  "商品名口径": "总览条目，无单一官方商品名"
- }
 }
