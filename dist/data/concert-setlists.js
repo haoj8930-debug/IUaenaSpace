@@ -1,4 +1,90 @@
 window.UAENA_CONCERT_SETLISTS = [
+{
+  "id": "cantabile-2025-08-01",
+  "title": "KBS 더 시즌즈 – 박보검의 칸타빌레 末回",
+  "subtitle": "KBS2 · 播出日",
+  "date": "2025-08-01",
+  "source": "https://namu.wiki/w/%EB%B0%95%EB%B3%B4%EA%B2%80%EC%9D%98%20%EC%B9%B8%ED%83%80%EB%B9%8C%EB%A0%88",
+  "notes": "IU惊喜嘉宾；曲目顺序据namu逐回曲目表，빨간 운동화未标合唱、其余三首With.박보검；日期为播出日",
+  "songs": [
+    [
+      "Red Sneakers",
+      [
+        "빨간 운동화"
+      ]
+    ],
+    [
+      "Square's Dream",
+      [
+        "네모의 꿈"
+      ]
+    ],
+    [
+      "Heart",
+      [
+        "마음"
+      ]
+    ],
+    [
+      "Friday",
+      [
+        "금요일에 만나요"
+      ]
+    ]
+  ]
+},
+{
+  "id": "isul-live-2024-09-07",
+  "title": "2024 이슬라이브 페스티벌",
+  "subtitle": "Gapyeong · Jarasum",
+  "date": "2024-09-07",
+  "source": "https://www.setlist.fm/setlists/iu-23d56c2f.html",
+  "notes": "IU特别嘉宾；曲目顺序据setlist.fm",
+  "songs": [
+    [
+      "Dreams in Summer Night",
+      [
+        "여름밤의 꿈"
+      ]
+    ],
+    [
+      "The Shower",
+      [
+        "소나기"
+      ]
+    ],
+    [
+      "Taking a Train",
+      [
+        "기차를 타고"
+      ]
+    ],
+    [
+      "Only I Didn't Know",
+      [
+        "나만 몰랐던 이야기"
+      ]
+    ],
+    [
+      "Autumn Morning",
+      [
+        "가을 아침"
+      ]
+    ],
+    [
+      "strawberry moon",
+      [
+        "strawberry moon"
+      ]
+    ],
+    [
+      "Friday",
+      [
+        "금요일에 만나요"
+      ]
+    ]
+  ]
+},
   {
     "id": "bye-summer-seoul-2025-09-14",
     "title": "2025 IU FAN MEET-UP [Bye, Summer]",
