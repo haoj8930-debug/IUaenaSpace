@@ -932,10 +932,10 @@
             "preview": "assets/previews/merch-archive/batch6/sg-2019-physical-01-contents.webp"
           },
           {
-            "image": "assets/merch-archive/batch6/sg-2019-part-01-desk-calendar.webp",
-            "caption": "2019桌历单品展示图",
-            "type": "官方概念与详情",
-            "source": "https://static.mercdn.net/item/detail/orig/photos/m34933858479_4.jpg"
+            "image": "assets/merch-archive/batch138/sg-2019-cafe378-season-greetings.jpg",
+            "caption": "2019 Season's Greetings官方公告长图（官方粉丝咖啡）",
+            "type": "官方公告",
+            "source": "https://m.cafe.daum.net/IU/NDuY/378"
           },
           {
             "image": "assets/merch-archive/batch5/sg-2019-cover-kpopalbums.jpg",
@@ -2738,10 +2738,10 @@
             "source": "https://live.ruliweb.com/700101?id=23337"
           },
           {
-            "image": "assets/merch-archive/batch5/uaena-3-recruit-long.jpg",
-            "caption": "第 3 期招募说明长图（Kakao M）",
-            "type": "招募与配置资料",
-            "source": "https://lo1nam.tistory.com/20"
+            "image": "assets/merch-archive/batch138/uaena-3-melon203869-recruit-long.png",
+            "caption": "UAENA 3期招募官方长图（Melon Ticket官方页）",
+            "type": "官方招募",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=203869"
           },
           {
             "image": "assets/merch-archive/batch5/uaena-3-real-outbox.webp",
@@ -3065,11 +3065,10 @@
             "source": "https://biasroom.com/photocards/cmtt70h8a013zgm0aqgsdmalq"
           },
           {
-            "image": "assets/merch-archive/batch6/uaena1-recruit-official.jpg",
-            "caption": "UAENA 1期招募官方图 IU OFFICIAL FANCLUB（Daum官方粉丝咖啡公告图）",
-            "type": "招募与配置资料",
-            "source": "https://m.cafe.daum.net/IU/NDuY/296?listURI=/IU/NDuY",
-            "preview": "assets/previews/merch-archive/batch6/uaena1-recruit-official.webp"
+            "image": "assets/merch-archive/batch138/uaena-1-melon200802-recruit-poster.jpg",
+            "caption": "UAENA 1期招募海报（Melon Ticket官方页）",
+            "type": "官方招募",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=200802"
           },
           {
             "image": "assets/merch-archive/batch6/uaena1-lightstick-official.jpg",
@@ -3108,7 +3107,7 @@
           "材质": "印刷品（半透明照片卡/明信片）、徽章；挂绳卡包/收纳包/木相框或照片挂绳（说法不一）材质未核实，Plus限定银色I-KE为电子应援棒（规格见现站）",
           "官方商品名": "아이유 공식 팬클럽 〈유애나〉 1기 모집"
         },
-        "cardImage": "assets/merch-archive/batch6/uaena1-recruit-official.jpg",
+        "cardImage": "assets/merch-archive/batch138/uaena-1-melon200802-recruit-poster.jpg",
         "cardPreview": "assets/previews/merch-archive/batch6/uaena1-recruit-official.webp"
       }
     ]
@@ -7772,12 +7771,6 @@
         "summary": "2022 年 I-KE 应援棒 官方周边·官方应援棒，EDAM 官方商店发售。 疑似同商品待合并确认（I-KE两条：edam-1000001840/i-ke，batch113只互注不合并）",
         "photos": [
           {
-            "image": "assets/merch-archive/edam-1000001840-main.jpg",
-            "caption": "官方商品图",
-            "type": "官方概念与详情",
-            "source": "https://www.madeedam.com/us/goods/goods_view.php?goodsNo=1000001840"
-          },
-          {
             "image": "assets/merch-archive/batch116/edam-1000001840-editor.jpg",
             "caption": "官方配置与规格图（made EDAM官方原图950x11654，batch116补高清）",
             "type": "官方概念与详情",
@@ -10767,12 +10760,6 @@
             "image": "assets/merch-archive/batch8/24steps-2016-photobook-config.webp",
             "caption": "2016 IU CONCERT 写真集配置图（零售供图，LOEN）",
             "type": "官方配置图",
-            "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31412"
-          },
-          {
-            "image": "assets/merch-archive/batch8/24steps-2016-photobook-box.webp",
-            "caption": "2016 IU CONCERT 写真集外盒商品图（零售供图）",
-            "type": "官方商品图",
             "source": "https://www.applemusic.co.kr/shop/shopdetail.html?branduid=31412"
           },
           {
@@ -20863,12 +20850,6 @@
             "type": "官方概念与详情",
             "source": "https://madeedtr4721.cdn-nhncommerce.com/data/editor/goods/220429/IKE_final_0427_133922.jpg",
             "preview": "assets/previews/merch-archive/batch6/i-ke-detail-01.webp"
-          },
-          {
-            "image": "assets/merch-archive/batch6/i-ke-large-01.jpg",
-            "caption": "I-KE官方应援棒Ver.3官方商品大图",
-            "type": "官方概念与详情",
-            "source": "https://godomall-storage.cdn-nhncommerce.com/d144ec13a3eac80beb4fbaaf96a72018/goods/1000001840/image/magnify/1000001840_magnify_091.jpg"
           },
           {
             "image": "./assets/merch/BV19BAzecEu7.jpg",

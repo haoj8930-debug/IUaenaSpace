@@ -101,11 +101,10 @@
       "source": "https://biasroom.com/photocards/cmtt70h8a013zgm0aqgsdmalq"
     },
     {
-      "image": "assets/merch-archive/batch6/uaena1-recruit-official.jpg",
-      "caption": "UAENA 1期招募官方图 IU 官方 FANCLUB（Daum官方粉丝咖啡公告图）",
-      "type": "招募与配置资料",
-      "source": "https://m.cafe.daum.net/IU/NDuY/296?listURI=/IU/NDuY",
-      "preview": "assets/previews/merch-archive/batch6/uaena1-recruit-official.webp"
+      "image": "assets/merch-archive/batch138/uaena-1-melon200802-recruit-poster.jpg",
+      "caption": "UAENA 1期招募海报（Melon Ticket官方页）",
+      "type": "官方招募",
+      "source": "https://ticket.melon.com/performance/index.htm?prodId=200802"
     },
     {
       "image": "assets/merch-archive/batch6/uaena1-lightstick-official.jpg",
@@ -144,5 +143,5 @@
     "材质": "印刷品（半透明照片卡/明信片）、徽章；挂绳卡包/收纳包/木相框或照片挂绳（说法不一）材质未核实，Plus限定银色I-KE 应援棒配件为电子应援棒（规格见现站）",
     "官方商品名": "아이유 공식 팬클럽 〈유애나〉 1기 모집"
   },
-  "cardImage": "assets/merch-archive/batch6/uaena1-recruit-official.jpg"
+  "cardImage": "assets/merch-archive/batch138/uaena-1-melon200802-recruit-poster.jpg"
 }

@@ -1,5 +1,379 @@
 window.UAENA_CONCERT_SETLISTS = [
 {
+  "id": "play-pause-and-u-2019-09-21-1900",
+  "title": "▶ ll & U (PLAY, PAUSE AND U) 19:00",
+  "subtitle": "Seoul · Kyunghee University Grand Peace Palace",
+  "date": "2019-09-21",
+  "source": "https://www.setlist.fm/setlist/iu/2019/kyunghee-university-grand-peace-palace-seoul-south-korea-39d6d47.html",
+  "notes": "十一周年见面会19:00场；曲目据setlist.fm单源，未证为全场完整曲目（残缺标注）；另有1首未发行曲曲名未核；해피엔딩顺序与粉丝博客说法冲突",
+  "songs": [
+    [
+      "Lean on Me",
+      [
+        "나의 어깨에 기대어요"
+      ]
+    ],
+    [
+      "Happy Ending",
+      [
+        "해피엔딩"
+      ]
+    ],
+    [
+      "Heart",
+      [
+        "마음"
+      ]
+    ],
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ]
+  ]
+},
+{
+  "id": "play-pause-and-u-2019-09-21-1500",
+  "title": "▶ ll & U (PLAY, PAUSE AND U) 15:00",
+  "subtitle": "Seoul · Kyunghee University Grand Peace Palace",
+  "date": "2019-09-21",
+  "source": "https://www.setlist.fm/setlist/iu/2019/kyunghee-university-grand-peace-palace-seoul-south-korea-639d5647.html",
+  "notes": "十一周年见面会15:00场；曲目据setlist.fm单源，未证为全场完整曲目（残缺标注）；해피엔딩顺序与粉丝博客说法冲突",
+  "songs": [
+    [
+      "Lean on Me",
+      [
+        "나의 어깨에 기대어요"
+      ]
+    ],
+    [
+      "Happy Ending",
+      [
+        "해피엔딩"
+      ]
+    ],
+    [
+      "Heart",
+      [
+        "마음"
+      ]
+    ],
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ]
+  ]
+},
+{
+  "id": "akaraka-2019-05-17",
+  "title": "연세대학교 아카라카 2019",
+  "subtitle": "Seoul · Yonsei University Outdoor Theatre",
+  "date": "2019-05-17",
+  "source": "https://www.setlist.fm/setlist/iu/2019/yonsei-university-outdoor-theatre-seoul-south-korea-4b448386.html",
+  "notes": "曲目顺序据setlist.fm；中文维基延高战表漏Friday且顺序不同",
+  "songs": [
+    [
+      "Friday",
+      [
+        "금요일에 만나요"
+      ]
+    ],
+    [
+      "BBIBBI",
+      [
+        "삐삐"
+      ]
+    ],
+    [
+      "Not Spring, Love, or Cherry Blossoms",
+      [
+        "봄 사랑 벚꽃 말고"
+      ]
+    ],
+    [
+      "Meaning of You",
+      [
+        "너의 의미"
+      ]
+    ],
+    [
+      "Good Day",
+      [
+        "좋은 날"
+      ]
+    ],
+    [
+      "Leon",
+      [
+        "Leon"
+      ]
+    ],
+    [
+      "Palette",
+      [
+        "팔레트"
+      ]
+    ],
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ]
+  ]
+},
+{
+  "id": "ahopgalpi-2017-09-24-1900",
+  "title": "아홉갈피 (9th Anniversary Fan Meeting) 19:00",
+  "subtitle": "Seoul · Ewha Women's University Samsung Hall",
+  "date": "2017-09-24",
+  "source": "https://www.setlist.fm/setlist/iu/2017/ewha-womens-university-samsung-hall-seoul-south-korea-53e257f9.html",
+  "notes": "九周年见面会19:00场；曲目单源setlist.fm，安可分段未核实",
+  "songs": [
+    [
+      "Autumn Morning",
+      [
+        "가을 아침"
+      ]
+    ],
+    [
+      "The Secret Garden",
+      [
+        "비밀의 화원"
+      ]
+    ],
+    [
+      "With You Every Day",
+      [
+        "매일 그대와"
+      ]
+    ],
+    [
+      "A Stream",
+      [
+        "개여울"
+      ]
+    ],
+    [
+      "With the Mind to Forget",
+      [
+        "잊어야 한다는 마음으로"
+      ]
+    ],
+    [
+      "Last Night Story",
+      [
+        "어젯밤 이야기"
+      ]
+    ],
+    [
+      "Sleepless Rainy Night",
+      [
+        "잠 못 드는 밤 비는 내리고"
+      ]
+    ],
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ],
+    [
+      "Palette",
+      [
+        "팔레트"
+      ]
+    ],
+    [
+      "Heart",
+      [
+        "마음"
+      ]
+    ],
+    [
+      "Meaning of You",
+      [
+        "너의 의미"
+      ]
+    ]
+  ]
+},
+{
+  "id": "ahopgalpi-2017-09-24-1500",
+  "title": "아홉갈피 (9th Anniversary Fan Meeting) 15:00",
+  "subtitle": "Seoul · Ewha Women's University Samsung Hall",
+  "date": "2017-09-24",
+  "source": "https://www.setlist.fm/setlist/iu/2017/ewha-womens-university-samsung-hall-seoul-south-korea-4be25702.html",
+  "notes": "九周年见面会15:00场；曲目单源setlist.fm，后段为安可（含잠 못 드는 밤 비는 내리고重唱）",
+  "songs": [
+    [
+      "Autumn Morning",
+      [
+        "가을 아침"
+      ]
+    ],
+    [
+      "The Secret Garden",
+      [
+        "비밀의 화원"
+      ]
+    ],
+    [
+      "With You Every Day",
+      [
+        "매일 그대와"
+      ]
+    ],
+    [
+      "A Stream",
+      [
+        "개여울"
+      ]
+    ],
+    [
+      "With the Mind to Forget",
+      [
+        "잊어야 한다는 마음으로"
+      ]
+    ],
+    [
+      "Last Night Story",
+      [
+        "어젯밤 이야기"
+      ]
+    ],
+    [
+      "Sleepless Rainy Night",
+      [
+        "잠 못 드는 밤 비는 내리고"
+      ]
+    ],
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ],
+    [
+      "Sleepless Rainy Night",
+      [
+        "잠 못 드는 밤 비는 내리고"
+      ]
+    ],
+    [
+      "Heart",
+      [
+        "마음"
+      ]
+    ]
+  ]
+},
+{
+  "id": "akaraka-2017-05-20",
+  "title": "연세대학교 아카라카 2017",
+  "subtitle": "Seoul · Yonsei University Outdoor Theatre",
+  "date": "2017-05-20",
+  "source": "https://www.setlist.fm/setlist/iu/2017/yonsei-university-outdoor-theatre-seoul-south-korea-6b448272.html",
+  "notes": "曲目据setlist.fm，中文维基延高战表曲目集合一致",
+  "songs": [
+    [
+      "Palette",
+      [
+        "팔레트"
+      ]
+    ],
+    [
+      "Twenty-three",
+      [
+        "스물셋"
+      ]
+    ],
+    [
+      "Friday",
+      [
+        "금요일에 만나요"
+      ]
+    ],
+    [
+      "Good Day",
+      [
+        "좋은 날"
+      ]
+    ],
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ]
+  ]
+},
+{
+  "id": "sketchbook-2017-04-29",
+  "title": "유희열의 스케치북 2017",
+  "subtitle": "Seoul · KBS",
+  "date": "2017-04-29",
+  "source": "https://www.setlist.fm/setlist/iu/2017/you-hee-yeols-sketchbook-seoul-south-korea-3b712410.html",
+  "notes": "播出日setlist.fm作4月29日、Soompi作4月30日（深夜跨夜），录制4月25日；前两首顺序两源不一致；사랑이 잘与오혁合唱",
+  "songs": [
+    [
+      "Through the Night",
+      [
+        "밤편지"
+      ]
+    ],
+    [
+      "Palette",
+      [
+        "팔레트"
+      ]
+    ],
+    [
+      "Not Spring, Love, or Cherry Blossoms",
+      [
+        "봄 사랑 벚꽃 말고"
+      ]
+    ],
+    [
+      "Friday",
+      [
+        "금요일에 만나요"
+      ]
+    ],
+    [
+      "Can't Love You Anymore",
+      [
+        "사랑이 잘"
+      ]
+    ]
+  ]
+},
+{
+  "id": "hunan-gala-2016-02-02",
+  "title": "湖南卫视小年夜春晚 2016",
+  "subtitle": "湖南卫视 · 播出日",
+  "date": "2016-02-02",
+  "source": "https://rki.kbs.co.kr/service/contents_view.htm?lang=g&menu_cate=enternews&id=&board_seq=188489",
+  "notes": "日期两说：2月2日播出（KBS/中文维基），QQ音乐作2月3日；Marry You与张杰合唱；曲目顺序据转载节目单",
+  "songs": [
+    [
+      "Good Day",
+      [
+        "좋은 날"
+      ]
+    ],
+    [
+      "Marry You",
+      [
+        "Marry You"
+      ]
+    ]
+  ]
+},
+{
   "id": "cantabile-2025-08-01",
   "title": "KBS 더 시즌즈 – 박보검의 칸타빌레 末回",
   "subtitle": "KBS2 · 播出日",
