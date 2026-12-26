@@ -10603,10 +10603,58 @@
             "preview": "assets/previews/merch-archive/batch6/dlwlrma-2018-product-202493.webp"
           },
           {
-            "image": "assets/merch-archive/dlwlrma-2018-1.webp",
-            "caption": "官方MD全图（OFFICIAL GOODS INFORMATION，Namuwiki转载官方公告图）",
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-lightstick-melon-202485.jpg",
+            "caption": "官方MD单品详情长图：应援棒ver.2（Melon Ticket官方700宽，Kakao M）",
             "type": "官方MD公告",
-            "source": "https://namu.wiki/w/%EC%9D%B4%20%EC%A7%80%EA%B8%88%20dlwlrma"
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202485"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-hoodzip-melon-202486.jpg",
+            "caption": "官方MD单品详情长图：连帽拉链（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202486"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-frame-melon-202487.jpg",
+            "caption": "官方MD单品详情长图：透明相框套装（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202487"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-photoset-melon-202488.jpg",
+            "caption": "官方MD单品详情长图：印画照片套装（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202488"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-poster-melon-202489.jpg",
+            "caption": "官方MD单品详情长图：海报套装（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202489"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-keyring-melon-202490.jpg",
+            "caption": "官方MD单品详情长图：10周年钥匙扣（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202490"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-badge-melon-202491.jpg",
+            "caption": "官方MD单品详情长图：10周年徽章套装（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202491"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-ecobag-melon-202492.jpg",
+            "caption": "官方MD单品详情长图：环保袋（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202492"
+          },
+          {
+            "image": "assets/merch-archive/batch130/dlwlrma-2018-bracelet-melon-202493.jpg",
+            "caption": "官方MD单品详情长图：刻字手链（Melon Ticket官方700宽，Kakao M）",
+            "type": "官方MD公告",
+            "source": "https://ticket.melon.com/performance/index.htm?prodId=202493"
           },
           {
             "image": "assets/merch-archive/dlwlrma-2018-2.webp",
@@ -10641,7 +10689,7 @@
             "url": "https://ticket.melon.com/performance/index.htm?prodId=202493"
           }
         ],
-        "cardImage": "assets/merch-archive/dlwlrma-2018-1.webp",
+        "cardImage": "assets/merch-archive/batch130/dlwlrma-2018-lightstick-melon-202485.jpg",
         "details": {
           "配置清单": "官方应援棒 ver.2（33,000韩元）；连帽拉链卫衣（55,000韩元）；透明相框套装（33,000韩元）；冲印照片套装（6,000韩元）；海报套装（10,000韩元）；10周年钥匙扣（18,000韩元）；10周年徽章套装（58,000韩元）；dlwlrma环保袋（15,000韩元）；dlwlrma刻字手链（18,000韩元）",
           "发售日期": "2018-10-19 17:00 Melon Ticket开售（釜山10-24截止、光州11-02截止）",
@@ -10680,12 +10728,6 @@
             "type": "官方MD公告",
             "source": "https://ticket.melon.com/performance/index.htm?prodId=201050",
             "preview": "assets/previews/merch-archive/palette-2017-2.webp"
-          },
-          {
-            "image": "assets/merch-archive/batch8/palette-lightstick.webp",
-            "caption": "官方MD单品图01：IU官方应援棒30,000韩元（LOEN/FAVE官方全图裁切）",
-            "type": "官方MD公告",
-            "source": "https://namu.wiki/w/%ED%8C%94%EB%A0%88%ED%8A%B8(%EC%BD%98%EC%84%9C%ED%8A%B8)"
           },
           {
             "image": "assets/merch-archive/batch128/palette-2017-strap-melon-201055.jpg",
@@ -11353,10 +11395,10 @@
             "source": "https://m.media-amazon.com/images/I/61S1T8D6V7L._SL1500_.jpg"
           },
           {
-            "image": "assets/merch-archive/batch6/album-257-product-special.jpg",
-            "caption": "Special版商品图",
+            "image": "assets/merch-archive/batch130/album-257-the-winning-special-edam.jpg",
+            "caption": "Special版EDAM官方配置长图（2380宽，含Tweety jewel case全配置）",
             "type": "官方概念与详情",
-            "source": "https://musicplant.net/storage/musicplantU0/www//product/2024/06/O/product.3504.170735536676920.jpeg"
+            "source": "http://edam-ent.com/_dev/data/smartEditor/d5aylhd7jxukuf.jpg"
           },
           {
             "image": "assets/merch-archive/batch5/album-257-cover-apple.jpg",
@@ -12505,10 +12547,10 @@
             "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2015/35/O/product.2633.144048863721437.jpeg"
           },
           {
-            "image": "assets/merch-archive/batch6/album-181-product-musickorea-3.jpg",
-            "caption": "普通版商品图（MusicKorea）",
+            "image": "assets/merch-archive/batch130/album-181-modern-times-apple.jpg",
+            "caption": "普通版封面（Apple Music唱片公司供图1400宽）",
             "type": "官方概念与详情",
-            "source": "https://www.musickorea.com/storage/woo680821EN/www/prefix/product/2015/35/O/product.2632.144048862843842.jpeg"
+            "source": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b6/84/fd/b684fdae-92d3-782b-fa89-eb3b9986c2a5/KM0002335-_3_-1008.jpg/3000x3000bb.jpg"
           },
           {
             "image": "assets/merch-archive/batch5/album-181-cover-apple.jpg",
