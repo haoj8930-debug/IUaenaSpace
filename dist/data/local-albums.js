@@ -870,7 +870,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；live翻唱NELL；setlist.fm记Four Times Around the Sun共2次，2023-09-23/24 KSPO DOME首尔，候选确认无误，场次未分辨；batch121：候选2023-09-23／2023-09-24（演出日，Fan Concert《I+UN1VER5E》KSPO DOME两场歌单第6首均为此曲、逐场歌单可证）；场次未分辨，只能靠听辨",
+    "dateNote": "日期未考（候选：2023-09-23、2023-09-24）；live翻唱NELL《지구가 태양을 네 번》；I+UN1VER5E首尔KSPO DOME两晚歌单第6首均为此曲、双源可证；站内3:29属哪一晚待听辨（batch139复核）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-247-live-kg-e060e0ab.webp"
   },
@@ -883,7 +883,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 3,
     "publishTime": 0,
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；未找到IU演唱成始璄《희재》的公开记录（batch109、batch139两轮检索均无）；原曲OST版4:41，站内2:02为短版，身份待听辨（误标原唱片段未排除），只注记不删",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-248-live-short-ver-kg-ebd8c0b7.webp"
   },
@@ -1299,7 +1299,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（身份存疑：疑为 NCSoft 游戏《AION》4.0 OST《카탈람의 노래》，未见 IU 参与证据，站内可能误标；只标注不删、不写日期，待核对音频）；batch113：误标待听辨，只加注记不改名、不删；batch118：疑误标——AION 4.0 OST同名专辑2012-12-20表演者NCSOUND无IU参与证据，待核音频，不删不写IU日期",
+    "dateNote": "日期未考（身份存疑：疑为NCSoft《AION》4.0 OST《카탈람의 노래》，该OST为NCSOUND作品、2012-12-20发行（NC官方说明单源），credits无IU；站内3:53待听辨核对，只标注不删、不写IU日期，batch139复核）",
     "datePrecision": "unknown",
     "coverPreview": "assets/previews/local-albums/album-128-卡特拉姆之歌-kg-2d205569.webp"
   },
@@ -1339,7 +1339,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-002-7-live-38673497.webp",
-    "dateNote": "日期未考；batch114再查仍无IU演唱记录维持未考",
+    "dateNote": "日期未考；未找到IU演唱《7년간의 사랑》的可核记录（batch109/114/139三轮检索均无）；圭贤版2009年发行、Live版5:31，与站内1:42不合，身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -1352,7 +1352,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-055-爱情-399552413.webp",
-    "dateNote": "日期未考（候选：2016-01-10 台北、2018-12-15 新加坡、2018-12-24 台北、2018-12-25 台北；live 翻唱莫文蔚《爱情》，setlist.fm 共 4 次，场次未分辨）；batch127补强：2018-12-15新加坡站翻唱莫文蔚《爱情》有Bandwagon+HelloKpop双源现场报道，2016-01-10台北首唱闽南语版，场次仍未分辨",
+    "dateNote": "日期未考（候选：2016-01-10台北粉丝见面会、2018-12-15新加坡、2018-12-24台北、2018-12-25台北）；live翻唱莫文蔚《爱情》；新加坡与台北平安夜场有现场报道，2016场为QQ简介一源、12-25未逐晚坐实；站内4:11属哪一场待听辨（batch139复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1391,7 +1391,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-047-宝贝-cover-1335456764.webp",
-    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；同上，两条宝贝（2:36/2:00）对应两场未分辨，勿同assign；batch121：候选2018-12-24／2018-12-25（演出日，台北南港展览馆两场安可均唱张悬《宝贝》、逐场歌单可证）；与album-233两条对应两场未分辨，勿同指派",
+    "dateNote": "日期未考（候选：2018-12-24、2018-12-25）；live翻唱张悬《宝贝》；台北南港展览馆两场安可均唱、逐场歌单可证；站内2:36与album-233（2:00）分别属哪一晚待听辨，勿同指派（batch139复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1417,7 +1417,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-046-孤独的总和-live-1407773557.webp",
-    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；live翻唱吴汶芳《孤独的总和》；setlist.fm记Sum of Loneliness共2次，2019-11-30/12-01 NTSU Arena桃园，候选确认无误，场次未分辨；batch121：候选2019-11-30／2019-12-01（演出日，Love, Poem台北NTSU Arena两场cover舞台均唱吴汶芳《孤独的总和》、逐场歌单可证）；场次未分辨",
+    "dateNote": "日期未考（候选：2019-11-30、2019-12-01）；live翻唱吴汶芳《孤独的总和》；Love, Poem台北站（林口体育馆）两晚翻唱舞台均为此曲；站内4:11属哪一晚待听辨（batch139复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1469,7 +1469,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-042-你-view-submsg3-4-408532272.webp",
-    "dateNote": "日期未考；batch125：站内3:27与《Pieces》录音室版《너》同长（2021-12-29发行，站内album-259已有同曲同长定版条目），疑同录音重复录入，只注记不删；听辨有无现场声可判（或2016-09-18粉丝见面会现场版时长巧合）",
+    "dateNote": "日期未考（候选二选一：2016-09-18八周年粉丝见面会现场版，或2021-12-29《Pieces》录音室版《너》）；站内3:27与录音室版同长、疑与album-259同录音重复录入，待听辨有无现场声，只注记不删（batch139复核）",
     "datePrecision": "unknown"
   },
   {
@@ -1482,7 +1482,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-041-三寸天堂-live-421423061.webp",
-    "dateNote": "日期未考（候选：2016-07-16 长沙、07-23 南京、07-30 重庆、07-31 武汉、08-20 成都、08-27 深圳六选五 + 2017-01-07 台北；setlist.fm 共 6 次，2016 缺哪一场未明）；batch121：候选2016-07-16长沙／07-23南京／07-30重庆／07-31武汉／08-20成都／08-27深圳六选五＋2017-01-07台北（演出日，2016中国巡演七站日期可证、setlist共6次缺哪场未明）；场次未分辨",
+    "dateNote": "日期未考（候选：2016-07-16长沙、07-23南京、07-30重庆、07-31武汉、08-20成都、08-27深圳六选五，及2017-01-07台北；setlist.fm共6次，2016缺哪一场未明）；live翻唱《三寸天堂》；站内4:48属哪一场待听辨（batch139复核，未得逐场新源）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1508,7 +1508,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-044-囍帖街-live-35847131.webp",
-    "dateNote": "日期未考（候选：2015-10-21、2016-12-16、2017-11-25）；同上（囍帖街3:31条）；batch121：候选2015-10-21／2016-12-16／2017-11-25（演出日，2015-10-21香港Star Hall首唱、港媒次日报导实锤，后两场为既有setlist候选）；与album-232对应哪场未分辨；batch127再查：2017-11-25候选仅setlist.fm一源、现场报道未提《喜帖街》，存疑不排除",
+    "dateNote": "日期未考（强候选：2015-10-21、2016-12-16；弱候选：2017-11-25存疑）；live翻唱谢安琪《囍帖街／喜帖街》；2015香港首唱与2016香港24 STEPS再唱均有港媒／中文来源，2017仅setlist.fm一源；站内3:31与album-232（4:02）对应哪场待听辨（batch139复核）",
     "datePrecision": "candidate-range"
   },
   {
