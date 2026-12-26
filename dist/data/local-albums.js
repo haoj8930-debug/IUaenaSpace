@@ -2405,7 +2405,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-085-35847284.webp",
-    "dateNote": "日期未考（候选：2014-08-15、2014-08-21）；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日；batch113补强：2014-08-15/2014-08-21两候选并存，LP实际发行日未定版",
+    "dateNote": "日期未考（候选：2014-08-21（倾向，batch132：中文维基明写8月21日LP正式发行，Discogs/博客佐证8月下旬；2014-08-15无支持降弱候选））；《꽃갈피》限量LP独占加收曲，LP实际发行日两说未定版，2014-07-29为预告所载日期不作实际发行日；batch113补强：2014-08-15/2014-08-21两候选并存，LP实际发行日未定版",
     "datePrecision": "candidate-range"
   },
   {

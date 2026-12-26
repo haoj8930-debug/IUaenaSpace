@@ -126,7 +126,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 <a class="collectionTile" href="https://www.iu101.org/" target="_blank" rel="noopener noreferrer"><img src="./assets/home-previews/iu101.webp" alt="入门教程" loading="lazy"><span class="tileShade"></span><b>入门教程</b><span class="tileCount">iu101.org</span></a>
 </div>
 <div class="homeTwoCol"><section class="homeSoon"><small>即将</small><h2>《Unknown Person》2027-01-04</h2><p>预售已开启 · Main / White / Black 三版<br>单主打 Good girl recipe · 数字专辑 1.04 18:00 KST<br>《拜托了冰箱》1.03/1.10 播出 · 《A Known Person》曼谷 1.16–17 首场</p></section>
-<section class="homeRecent"><h2>最近更新</h2><ul><li>代言78条全部抽查完毕，共 655 图（le coq sportif原图2500宽）</li><li>周边低清清理：换官方高清7张、删重复低清图，低清86→约59张</li><li>影视黑图清零：HEREH演唱会黑底封面换官方海报，Real/BBIBBI/Red Shoes封面修复</li><li>代言高清 5 张：Elite校服原图3186宽、SBENU/G by GUESS画报，共 655 图（抽查 70/78）</li><li>周边详情图换官方高清：dlwlrma 2018九单品Melon官方长图、Modern Times/The Winning封面</li><li>代言高清 9 张：Ghana Spring 2019 画报 3 张、Celeb Alarm 月历壁纸 1920 等，共 655 图（抽查 50/78）</li><li>周边详情图换官方高清 15 张：Palette 2017 五单品 Melon 官方长图、Pieces 配置长图、日版单曲封面 1701 宽</li><li>全站计数：小卡 973 张背面 672、衣橱 141 场 336 图、歌单 122 场、周边 289 条</li></ul></section></div></section>
+<section class="homeRecent"><h2>最近更新</h2><ul><li>小卡背面补4张（Elite tin case组同背证实套用），背面 676/973</li><li>代言78条全部抽查完毕，共 655 图（le coq sportif原图2500宽）</li><li>周边低清清理：换官方高清7张、删重复低清图，低清86→约59张</li><li>影视黑图清零：HEREH演唱会黑底封面换官方海报，Real/BBIBBI/Red Shoes封面修复</li><li>代言高清 5 张：Elite校服原图3186宽、SBENU/G by GUESS画报，共 655 图（抽查 70/78）</li><li>周边详情图换官方高清：dlwlrma 2018九单品Melon官方长图、Modern Times/The Winning封面</li><li>代言高清 9 张：Ghana Spring 2019 画报 3 张、Celeb Alarm 月历壁纸 1920 等，共 655 图（抽查 50/78）</li><li>周边详情图换官方高清 15 张：Palette 2017 五单品 Melon 官方长图、Pieces 配置长图、日版单曲封面 1701 宽</li></ul></section></div></section>
         </div>
       </section>
 
@@ -187,7 +187,7 @@ body:not(.theme-light) .homeSearch button{background:#f2f2f2;color:#111}
 <script>
 (()=>{const form=document.getElementById('homeSearchForm'),input=document.getElementById('homeSearchInput'),box=document.getElementById('homeSearchResults');if(!form)return;
 let index=null,shown=3,current=[];
-/* search index 20261226-batch131 */
+/* search index 20261226-batch132 */
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const norm=s=>String(s||'').toLowerCase().replace(/[\s\-_·・.,，。:：;；/\\()（）[\]{}'"’‘“”<>《》#]+/g,'');
 const FAN=['shopper','holssi','i stan u','lilac','blueming','bbibbi','palette','dlwlrma','twenty-three','the red shoes','every end of the day','you&i','good day','marshmallow','love attack','boo','you know'];
@@ -219,18 +219,18 @@ function alias(c,t){
 function push(t,c,href,extra=''){index.push({t,c,href,h:norm(t+' '+extra+' '+c+alias(c,t+' '+extra))})}
 async function load(){if(index)return index;index=[];
  const jobs=[
-  fetch('./data/photocards.json?v=20261226-batch131').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
-  fetch('./data/merch-archive.json?v=20261226-batch131').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
-  fetch('./data/endorsements.json?v=20261226-batch131').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
-  fetch('./data/wardrobe-photos.json?v=20261226-batch131').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
-  fetch('./data/local-albums.js?v=20261226-batch131').then(r=>r.text()).then(s=>{
+  fetch('./data/photocards.json?v=20261226-batch132').then(r=>r.json()).then(d=>(d.catalog||[]).forEach(x=>push(x.title+' · '+x.series,'小卡','./?view=photocards&collection=catalog&card='+encodeURIComponent(x.id),(x.year||'')+' '+(x.category||'')+' '+(x.kind||'')+' '+(x.searchText||'')+' '+((x.aliases||[]).join(' '))))),
+  fetch('./data/merch-archive.json?v=20261226-batch132').then(r=>r.json()).then(d=>d.forEach(g=>{push(g.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id));g.items.forEach(x=>{push(x.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),g.title+' '+(x.year||'')+' '+(x.summary||'')+' '+(x.series||''));(x.subItems||[]).forEach(sub=>push(sub.title,'周边','./merch-archive.html#'+encodeURIComponent(g.id)+'/'+encodeURIComponent(x.id),x.title+' '+(sub.year||'')))})})),
+  fetch('./data/endorsements.json?v=20261226-batch132').then(r=>r.json()).then(d=>d.forEach(x=>push(x.name,'代言','./endorsements.html#'+encodeURIComponent(x.id),(x.year||'')+' '+(x.kind||'')+' '+(x.description||'')))),
+  fetch('./data/wardrobe-photos.json?v=20261226-batch132').then(r=>r.json()).then(d=>d.forEach(x=>push((x.label||'')+' '+(x.date||''),'衣橱','./wardrobe.html?id='+encodeURIComponent(x.image),(x.event||'')+' '+(x.note||'')))),
+  fetch('./data/local-albums.js?v=20261226-batch132').then(r=>r.text()).then(s=>{
     const a=s.indexOf('IU_LOCAL_ALBUMS');const albums=JSON.parse(s.slice(s.indexOf('[',a),s.indexOf('];',a)+1));
     albums.forEach(x=>push(x.title+' '+(x.category||''),'专辑','./?view=music&album='+encodeURIComponent(x.id)));
     const b=s.indexOf('IU_LOCAL_TRACKS');const tracks=JSON.parse(s.slice(s.indexOf('[',b),s.lastIndexOf(']')+1));
     tracks.forEach(x=>push(x.title||'','歌曲','./?view=music&track='+encodeURIComponent(x.id),(x.originalTitle||'')+' '+(x.zh||'')+' '+(x.release||'')+' '+(x.year||'')+' '+(x.category||'')));
   }),
-  fetch('./data/screen-archive.js?v=20261226-batch131').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
-  fetch('./data/concert-setlists.js?v=20261226-batch131').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
+  fetch('./data/screen-archive.js?v=20261226-batch132').then(r=>r.text()).then(s=>{const d=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));Object.values(d).flat().forEach(x=>push(x.title,'影视','./?view=screen&screen='+encodeURIComponent(x.title),(x.year||'')+' '+(x.type||'')+' '+(x.role||'')+' '+(x.notes||'')))}),
+  fetch('./data/concert-setlists.js?v=20261226-batch132').then(r=>r.text()).then(s=>{const d=new Function('window',s+';return window.UAENA_CONCERT_SETLISTS||[]')({});d.forEach(x=>push(x.title+' '+(x.date||''),'演唱会','./archive.html?concert='+encodeURIComponent(x.id),(x.subtitle||'')+' '+(x.songs||[]).map(y=>y[0]+' '+((y[1]||[]).join(' '))).join(' ')))}),
   fetch('./data/live-videos.js').then(r=>r.text()).then(s=>{try{const d=JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));d.forEach(x=>push((x.title||'')+' '+(x.year||''),'影视','./?view=screen'))}catch(e){}})
  ];await Promise.allSettled(jobs);return index}
 function parts(q){
