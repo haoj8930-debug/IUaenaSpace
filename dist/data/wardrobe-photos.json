@@ -50,6 +50,28 @@
     "note": "confidence=confirmed-album"
   },
   {
+    "date": "2025-07-18",
+    "label": "红毯装：米白一字肩花卉刺绣礼服（无表演）",
+    "image": "2025-07-18-blue-dragon-series-awards-red-carpet.jpg",
+    "sourcePath": "batch140/2025-07-18-blue-dragon-series-awards-red-carpet.jpg",
+    "source": "https://img.hankyung.com/photo/202507/03.41159349.1.jpg",
+    "sourceType": "韩媒红毯图（한경닷컴水印）",
+    "event": "第4届青龙系列大赏",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2025-05-05",
+    "label": "红毯装：白色透视长袖蕾丝长裙（无表演）",
+    "image": "2025-05-05-baeksang-red-carpet.jpg",
+    "sourcePath": "batch140/2025-05-05-baeksang-red-carpet.jpg",
+    "source": "https://wimg.mk.co.kr/news/cms/202505/07/news-p.v1.20250506.ae42530593594e75aac51ccfc6c3aa01_P1.jpg",
+    "sourceType": "韩媒红毯图（MK스포츠水印）",
+    "event": "第61届百想艺术大赏",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2024-09-22",
     "label": "浅粉白色长裙",
     "image": "2024-09-22_pan-240922-211904693140689_hd.jpg",
@@ -1403,6 +1425,39 @@
     "note": "安可同服装;1333x2000,EXIF无"
   },
   {
+    "date": "2023-09-17",
+    "label": "舞台装：浅蓝格纹粗花呢短外套+短裙套装",
+    "image": "2023-09-17-woori-momocon-stage-boxcam.jpg",
+    "sourcePath": "batch137/2023-09-17-woori-momocon-stage-boxcam.jpg",
+    "source": "https://legacy.kpopping.com/61/4/230917-IU-Woori-Momo-Concert-documents-2.jpeg",
+    "sourceType": "饭拍图（BOX CAM水印）",
+    "event": "2023 우리 모모콘",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2023-04-28",
+    "label": "红毯装：白色单肩长裙+珍珠项链（无表演）",
+    "image": "2023-04-28-baeksang-red-carpet.jpg",
+    "sourcePath": "batch140/2023-04-28-baeksang-red-carpet.jpg",
+    "source": "https://www.daebaking.co/wp-content/uploads/2023/04/45aad25d-beb3-440a-8e23-441581918969.jpeg",
+    "sourceType": "红毯图（无水印）",
+    "event": "第59届百想艺术大赏",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2022-11-25",
+    "label": "红毯装：白色无袖刺绣薄纱长裙（无表演）",
+    "image": "2022-11-25-blue-dragon-film-awards-red-carpet.jpg",
+    "sourcePath": "batch140/2022-11-25-blue-dragon-film-awards-red-carpet.jpg",
+    "source": "https://akcdn.detik.net.id/community/media/visual/2023/01/04/iufoto-instagramcomkoreadispatch.jpeg?w=620&q=90",
+    "sourceType": "韩媒红毯图（Dispatch水印）",
+    "event": "第43届青龙电影奖",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2022-09-18",
     "label": "花卉刺绣礼裙",
     "image": "2022-09-18_pan-220918-621468684842400_hd.jpg",
@@ -1493,6 +1548,50 @@
     "note": "白色纱裙同服装,图集标220917"
   },
   {
+    "date": "2022-05-26",
+    "label": "红毯装：灰绿色一字肩薄纱长裙半身（无表演）",
+    "image": "2022-05-26-cannes-broker-red-carpet-1.webp",
+    "sourcePath": "batch140/2022-05-26-cannes-broker-red-carpet-1.webp",
+    "source": "https://image.voh.com.vn/voh/Image/2022/05/27/iu-tai-lhp-cannesFTu-8syVIAErpWS-025.jpg",
+    "sourceType": "韩媒红毯图（Newsen水印）",
+    "event": "戛纳《掮客》首映",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2022-05-26",
+    "label": "红毯装：灰绿色一字肩薄纱长裙全身（无表演）",
+    "image": "2022-05-26-cannes-broker-red-carpet-2.jpg",
+    "sourcePath": "batch140/2022-05-26-cannes-broker-red-carpet-2.jpg",
+    "source": "https://akcdn.detik.net.id/community/media/visual/2022/05/27/1399442641-1.jpeg?w=3144",
+    "sourceType": "红毯图（Getty Images/Joe Maher署名）",
+    "event": "戛纳《掮客》首映",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2022-01-08",
+    "label": "红毯装：黑双排金扣大衣+白高领内搭",
+    "image": "2022-01-08-golden-disc-red-carpet-seoul.jpg",
+    "sourcePath": "batch137/2022-01-08-golden-disc-red-carpet-seoul.jpg",
+    "source": "https://img.seoul.co.kr//img/upload/2022/01/08/SSI_20220108163734.jpg",
+    "sourceType": "韩媒红毯图（서울신문）",
+    "event": "第36届金唱片奖",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2022-01-08",
+    "label": "舞台装：白西装套装+白宽檐帽+珍珠项链（预录表演）",
+    "image": "2022-01-08-golden-disc-stage-white-suit-ilgan.webp",
+    "sourcePath": "batch137/2022-01-08-golden-disc-stage-white-suit-ilgan.webp",
+    "source": "https://image.bastillepost.com/1200x/wp-content/uploads/hongkong/2022/01/20220109_EN_IU_5.jpg.webp",
+    "sourceType": "韩媒舞台图（일간스포츠署名）",
+    "event": "第36届金唱片奖",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2021-12-04",
     "label": "白纱花卉刺绣连衣裙",
     "image": "2021-12-04-mma-white-floral-dress.jpg",
@@ -1512,6 +1611,28 @@
     "sourceType": "조이뉴스24韩媒领奖图",
     "event": "Melon Music Awards 2021",
     "note": "MMA 2021领奖装，与舞台装不同",
+    "confidence": "high"
+  },
+  {
+    "date": "2021-03-28",
+    "label": "舞台装《코인》：黑红提花西装套装+白衬衫+金色领饰",
+    "image": "2021-03-28-inkigayo-coin-stage-sbs.webp",
+    "sourcePath": "batch137/2021-03-28-inkigayo-coin-stage-sbs.webp",
+    "source": "https://legacy.kpopping.com/59/2/210328-IU-Coin-LILAC-at-Inkigayo-documents-12(1).webp",
+    "sourceType": "SBS官方PD Note图（经kpopping取得）",
+    "event": "SBS 人气歌谣",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2021-03-28",
+    "label": "舞台装《라일락》：白亮片露肩纱袖上衣+纱裙",
+    "image": "2021-03-28-inkigayo-lilac-stage-sbs.webp",
+    "sourcePath": "batch137/2021-03-28-inkigayo-lilac-stage-sbs.webp",
+    "source": "https://legacy.kpopping.com/52/2/210328-IU-Coin-LILAC-at-Inkigayo-documents-2.webp",
+    "sourceType": "SBS官方PD Note图（经kpopping取得）",
+    "event": "SBS 人气歌谣",
+    "note": "batch137补场，目视确为该场造型",
     "confidence": "high"
   },
   {
@@ -1545,6 +1666,28 @@
     "sourceType": "마이데일리配图（KBS广播画面帧）",
     "event": "유희열의 스케치북 出道12周年特辑 · KBS",
     "note": "시간의 바깥段，上半身，广播画面帧；另白色荷叶边套与粉色碎花裙无可靠单图/环节不明未上；520×283",
+    "confidence": "high"
+  },
+  {
+    "date": "2020-06-05",
+    "label": "红毯装：银灰色无袖长裙半身（无表演）",
+    "image": "2020-06-05-baeksang-red-carpet-1.webp",
+    "sourcePath": "batch140/2020-06-05-baeksang-red-carpet-1.webp",
+    "source": "https://cdns.klimg.com/kapanlagi.com/g/2020/06/05/r/iu-20200605-001-non_fotografer_kly.jpg",
+    "sourceType": "韩媒红毯图（일간스포츠水印）",
+    "event": "第56届百想艺术大赏",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2020-06-05",
+    "label": "红毯装：银灰色无袖长裙全身（无表演）",
+    "image": "2020-06-05-baeksang-red-carpet-2.webp",
+    "sourcePath": "batch140/2020-06-05-baeksang-red-carpet-2.webp",
+    "source": "https://cdns.klimg.com/kapanlagi.com/g/2020/06/05/r/iu-20200605-006-non_fotografer_kly.jpg",
+    "sourceType": "韩媒红毯图（STARNEWS水印）",
+    "event": "第56届百想艺术大赏",
+    "note": "batch140补场，目视确为该场造型",
     "confidence": "high"
   },
   {
@@ -2108,6 +2251,17 @@
     "note": "酒红宽松上衣+条纹袖同服装,图集标181208"
   },
   {
+    "date": "2018-11-28",
+    "label": "红毯/领奖装：白长裙+蕾丝珠饰透视领口（无表演）",
+    "image": "2018-11-28-aaa-red-carpet-seoul.jpg",
+    "sourcePath": "batch137/2018-11-28-aaa-red-carpet-seoul.jpg",
+    "source": "https://img.seoul.co.kr//img/upload/2018/11/28/SSI_20181128151852.jpg",
+    "sourceType": "韩媒红毯图（서울신문）",
+    "event": "2018 Asia Artist Awards",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2018-11-18",
     "label": "粉色短裙",
     "image": "2018-11-18_pan-181118-562673094133476_hd.jpg",
@@ -2189,6 +2343,28 @@
     "note": "造型吻合,场次未独立证实"
   },
   {
+    "date": "2018-11-02",
+    "label": "粉色New Balance羽绒服+牛仔裤",
+    "image": "2018-11-02-new-balance-fanmeetup-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2018-11-02-new-balance-fanmeetup-1.jpg",
+    "source": "http://archivenew.vop.co.kr/images/2ef9668eecec0682ce7871bf62cd0ea9/2018-11/02084958__HAN9529.jpg",
+    "sourceType": "媒体供图 VOP",
+    "event": "New Balance粉丝见面活动",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2018-11-02",
+    "label": "粉色New Balance羽绒服+牛仔裤",
+    "image": "2018-11-02-new-balance-fanmeetup-2.jpg",
+    "sourcePath": "work/batch142-work/imgs/2018-11-02-new-balance-fanmeetup-2.jpg",
+    "source": "http://archivenew.vop.co.kr/images/2ef9668eecec0682ce7871bf62cd0ea9/2018-11/02085330__HAN9582.jpg",
+    "sourceType": "媒体供图 VOP",
+    "event": "New Balance粉丝见面活动",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
     "date": "2018-10-28",
     "label": "深色系带舞台装",
     "image": "2018-10-28_pan-181028-608289251557872_hd.jpg",
@@ -2208,6 +2384,50 @@
     "sourceType": "饭拍视频封面帧（YouTube Box，BOX水印保留）"
   },
   {
+    "date": "2018-10-13",
+    "label": "红毯装：白色立领镂空鱼尾长裙（无表演）",
+    "image": "2018-10-13-apan-star-awards-red-carpet.jpg",
+    "sourcePath": "batch140/2018-10-13-apan-star-awards-red-carpet.jpg",
+    "source": "https://image.xportsnews.com/contents/images/upload/article/2018/1013/1539430033470450.jpg",
+    "sourceType": "韩媒红毯图（엑스포츠뉴스水印）",
+    "event": "第6届 APAN Star Awards",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2018-09-15",
+    "label": "黄色长连衣裙+白腰带+花环",
+    "image": "2018-09-15-10th-anniversary-yellow-dress.jpg",
+    "sourcePath": "batch133/2018-09-15-10th-anniversary-yellow-dress.jpg",
+    "source": "https://assets.juksy.com/files/articles/83227/5bb4806b6ae6b.jpeg",
+    "sourceType": "台媒二手图（JUKSY）",
+    "event": "10周年粉丝见面会《IU+》",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2018-05-16",
+    "label": "白色蕾丝长袖上衣+浅色长裙",
+    "image": "2018-05-16-birthday-fanmeeting-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2018-05-16-birthday-fanmeeting-1.jpg",
+    "source": "https://pickcon.co.kr//site/data/img_dir/2018/05/17/2018051701459_0.jpg",
+    "sourceType": "媒体供图",
+    "event": "生日迷你粉丝见面会《나의 이지은》",
+    "note": "蛋糕1993.05.16可证",
+    "confidence": "high"
+  },
+  {
+    "date": "2018-05-16",
+    "label": "白色蕾丝长袖上衣+浅色长裙",
+    "image": "2018-05-16-birthday-fanmeeting-2.jpg",
+    "sourcePath": "work/batch142-work/imgs/2018-05-16-birthday-fanmeeting-2.jpg",
+    "source": "https://image.xportsnews.com/contents/images/upload/article/2018/0517/1526532368529016.jpg",
+    "sourceType": "媒体供图 Xportsnews",
+    "event": "生日迷你粉丝见面会《나의 이지은》",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
     "date": "2018-02-14",
     "label": "藏青露肩上衣牛仔铅笔裙（红毯装）",
     "image": "2018-02-14-gaon-redcarpet.jpg",
@@ -2216,6 +2436,17 @@
     "sourceType": "이투데이韩媒图",
     "event": "Gaon Chart Music Awards 2018",
     "note": "Gaon红毯装，非舞台装；舞台팔레트坐唱为黑西装套装",
+    "confidence": "high"
+  },
+  {
+    "date": "2018-01-25",
+    "label": "领奖装：黑丝绒中长裙+黑色披肩式外套（无表演）",
+    "image": "2018-01-25-seoul-music-awards-acceptance.jpg",
+    "sourcePath": "batch140/2018-01-25-seoul-music-awards-acceptance.jpg",
+    "source": "https://file.sportsseoul.com/news/legacy/2018/01/26/news/20180126131935_2018012501001193100084801.jpg",
+    "sourceType": "韩媒领奖图（스포츠서울水印）",
+    "event": "第27届首尔歌谣大赏",
+    "note": "batch140补场，目视确为该场造型",
     "confidence": "high"
   },
   {
@@ -2333,6 +2564,17 @@
     "confidence": "high"
   },
   {
+    "date": "2017-12-01",
+    "label": "红毯/领奖装：裸色长袖垂褶不对称裙（无表演）",
+    "image": "2017-12-01-mama-hongkong-red-carpet-seoul.jpg",
+    "sourcePath": "batch137/2017-12-01-mama-hongkong-red-carpet-seoul.jpg",
+    "source": "https://img.seoul.co.kr/img/upload/2017/12/01/SSI_20171201203450_O2.jpg",
+    "sourceType": "韩媒红毯图（서울신문）",
+    "event": "2017 MAMA",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2017-11-25",
     "label": "绿色长裙(与嘉宾方大同同框)",
     "image": "2017-11-25-palette-hongkong-greendress-1200x628.jpg",
@@ -2391,6 +2633,28 @@
     "sourceType": "민중의소리韩媒图",
     "event": "9周年粉丝见面会 아홉 갈피",
     "note": "9周年粉丝见面会舞台装",
+    "confidence": "high"
+  },
+  {
+    "date": "2017-05-20",
+    "label": "白色一字肩黑边蝴蝶结上衣+白裙",
+    "image": "2017-05-20-yonsei-akaraka-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2017-05-20-yonsei-akaraka-1.jpg",
+    "source": "https://i3.ruliweb.com/img/21/08/11/17b32175f6c5223f5.jpg",
+    "sourceType": "饭拍水印（右下角小水印）",
+    "event": "延世大学Akaraka校庆舞台",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2017-04-23",
+    "label": "薄荷绿一字肩荷叶边上衣",
+    "image": "2017-04-23-inkigayo-palette-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2017-04-23-inkigayo-palette-1.jpg",
+    "source": "https://img.seoul.co.kr//img/upload/2017/04/23/SSI_20170423160508_V.jpg",
+    "sourceType": "媒体转载SBS放送画面拼图",
+    "event": "SBS人气歌谣《팔레트》回归舞台",
+    "note": "目视核实",
     "confidence": "high"
   },
   {
@@ -2520,6 +2784,28 @@
     "note": "同场第三套：与站内绿色条纹裙及本批黑露肩连衣裙均不同；同系列Commons文件3 December 2016，754x1097，逐张视觉核对IU本人清晰短发持粉麦、无同图重复"
   },
   {
+    "date": "2016-09-18",
+    "label": "教师装：黑开衫+白衬衫蝴蝶结+粉灰碎花长裙+眼镜",
+    "image": "2016-09-18-8th-anniversary-teacher-look.jpg",
+    "sourcePath": "batch133/2016-09-18-8th-anniversary-teacher-look.jpg",
+    "source": "https://www.ddanzi.com/files/ddfile/201609-images/129159067.jpg",
+    "sourceType": "现场图（ddanzi）",
+    "event": "8周年《유애나 입학식》",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2016-09-18",
+    "label": "教师装全身",
+    "image": "2016-09-18-8th-anniversary-teacher-look-full.jpg",
+    "sourcePath": "batch133/2016-09-18-8th-anniversary-teacher-look-full.jpg",
+    "source": "https://img-cdn.ddanzi.com/ddfile/201609-images/129158979.jpg",
+    "sourceType": "现场图（ddanzi）",
+    "event": "8周年《유애나 입학식》",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2016-08-27",
     "label": "白无袖连衣裙",
     "image": "2016-08-27-shenzhen-white-dress-fan-1600x1068.jpg",
@@ -2627,6 +2913,39 @@
     "source": "https://www.hk01.com/即時娛樂/32062/iu長沙演唱-步步驚心-片尾曲-再飛上海探劉憲華",
     "sourceType": "媒体报道图(HK01，网图)",
     "note": "单套补第二套：与站内黄蕾丝裙不同；HK01 2016-07-17报道明确昨晚长沙场，配图拼图左格黄蕾丝裙即站内已有造型互证同场，原拼图1920x1079右上格派生裁切950x530，逐张视觉核对IU本人清晰、无同图重复"
+  },
+  {
+    "date": "2016-07-09",
+    "label": "白色露肩荷叶边上衣+白裙",
+    "image": "2016-07-09-goodday-guangzhou-white-lace-dress.jpg",
+    "sourcePath": "batch133/2016-07-09-goodday-guangzhou-white-lace-dress.jpg",
+    "source": "http://www.sinaimg.cn/dy/slidenews/4_img/2016_27/704_1963565_388577.jpg",
+    "sourceType": "饭拍图（onlyIUcn水印）",
+    "event": "IU Good Day in China 2016 广州站",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2016-01-23",
+    "label": "黑色无袖连衣裙白领（坐谈近景）",
+    "image": "2016-01-23-a-happy-iu-year-tokyo-whoop.jpg",
+    "sourcePath": "batch133/2016-01-23-a-happy-iu-year-tokyo-whoop.jpg",
+    "source": "https://whoop-japan.com/wp-content/uploads/2022/09/A-HAPPY-IU-YEAR-2016_1-1024x680.jpg",
+    "sourceType": "主办方Whoop Japan官方图",
+    "event": "日本粉丝见面会《A Happy IU Year 2016》",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2016-01-23",
+    "label": "黑色无袖连衣裙白领（舞台全身）",
+    "image": "2016-01-23-a-happy-iu-year-tokyo-whoop2.jpg",
+    "sourcePath": "batch133/2016-01-23-a-happy-iu-year-tokyo-whoop2.jpg",
+    "source": "https://whoop-japan.com/wp-content/uploads/2022/09/A-HAPPY-IU-YEAR-2016_2-1024x684.jpg",
+    "sourceType": "主办方Whoop Japan官方图",
+    "event": "日本粉丝见面会《A Happy IU Year 2016》",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
   },
   {
     "date": "2016-01-10",
@@ -2804,6 +3123,17 @@
     "confidence": "high"
   },
   {
+    "date": "2015-10-23",
+    "label": "白色衬衫+深色裤",
+    "image": "2015-10-23-chat-show-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2015-10-23-chat-show-1.jpg",
+    "source": "https://image.xportsnews.com/contents/images/upload/article/2015/1023/1445595925414.jpg",
+    "sourceType": "媒体供图 Xportsnews",
+    "event": "CHAT-SHOW《한 떨기 스물셋》",
+    "note": "背景CHAT-SHIRE",
+    "confidence": "high"
+  },
+  {
     "date": "2015-10-21",
     "label": "白衬衫红裙黄袜",
     "image": "2015-10-21-iu-hongkong-whiteblouse-redskirt-kpopn-453x680.jpg",
@@ -2821,6 +3151,39 @@
     "note": "单套补第二套（拼图派生裁切）：与站内白衬衫红裙黄袜不同；Kpopn 2015-10-23 报道正文明示 21 日晚香港九展 Star Hall《2015 I&U in Hong Kong》、后段「換上黑色蕾絲上衣、桃紅短裙」唱 Modern Times/Peach/Bad Day，配图 151021-IU-HK-CONCERT-01 四格拼图右下格裁切 342x230 偏低清（集成时留意），发稿日 10-23≠演出日 10-21，逐张视觉核对 IU 本人清晰持麦、无同图重复；同拼图其余格为同套不同角度/同造型未重复收",
     "source": "https://www.kpopn.com/2015/10/23/iu%e7%94%9c%e7%be%8e%e6%9c%83%e9%a6%99%e6%b8%af%e7%b2%89%e7%b5%b2%ef%bc%8c%e6%bc%94%e5%87%ba%e5%9c%93%e6%bb%bf%e7%b5%90%e6%9d%9f",
     "sourceType": "媒体报道图（Kpopn，来源 Secret Garden Entertainment）拼图派生裁切"
+  },
+  {
+    "date": "2015-09-20",
+    "label": "碎花连衣裙+花环",
+    "image": "2015-09-20-7th-anniversary-floral-dress-wreath.webp",
+    "sourcePath": "batch133/2015-09-20-7th-anniversary-floral-dress-wreath.webp",
+    "source": "https://storage2.ygosu.com/?code=S66d969dd1bb305.69814024",
+    "sourceType": "饭拍图（Box水印）",
+    "event": "7周年《2015 IU Award》",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2015-08-13",
+    "label": "舞台装《레옹》：短发假发+军绿飞行员夹克+黑短裤+渔网袜",
+    "image": "2015-08-13-infinity-challenge-leon-stage-xports.jpg",
+    "sourcePath": "batch137/2015-08-13-infinity-challenge-leon-stage-xports.jpg",
+    "source": "https://image.xportsnews.com/contents/images/upload/article/2015/0813/1439466208960.jpg",
+    "sourceType": "韩媒舞台图（엑스포츠뉴스水印）",
+    "event": "无限挑战岭东高速公路歌谣祭",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2014-12-17",
+    "label": "深色连衣裙+白色大翻领+红色发箍",
+    "image": "2014-12-17-blue-dragon-film-awards-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2014-12-17-blue-dragon-film-awards-1.jpg",
+    "source": "https://img.wowtv.co.kr/wowtv_news/20141217/2014121721175984_1_rstarker.jpg",
+    "sourceType": "媒体转载SBS直播画面拼图",
+    "event": "第35届青龙电影奖祝贺舞台",
+    "note": "目视核实",
+    "confidence": "high"
   },
   {
     "date": "2014-12-03",
@@ -2853,6 +3216,17 @@
     "sourceType": "OSEN红毯图（角标水印）",
     "event": "Melon Music Awards 2014 · 奥林匹克体操竞技场",
     "note": "红毯装，手持红玫瑰，非舞台装；530×725",
+    "confidence": "high"
+  },
+  {
+    "date": "2014-09-18",
+    "label": "黑色短裙+黄色发带",
+    "image": "2014-09-18-6th-anniversary-black-dress-yellow-headband.jpg",
+    "sourcePath": "batch133/2014-09-18-6th-anniversary-black-dress-yellow-headband.jpg",
+    "source": "https://t1.daumcdn.net/cfile/tistory/216CBE4A5644C1A404",
+    "sourceType": "饭拍图（eSpoin水印）",
+    "event": "出道6周年粉丝见面会",
+    "note": "batch133补场，目视确为该场造型",
     "confidence": "high"
   },
   {
@@ -3005,6 +3379,17 @@
     "confidence": "high"
   },
   {
+    "date": "2013-12-29",
+    "label": "舞台装：奶油色长袖连衣裙",
+    "image": "2013-12-29-sbs-gayo-sbs.jpg",
+    "sourcePath": "batch133/2013-12-29-sbs-gayo-sbs.jpg",
+    "source": "https://img.sbs.co.kr/newsnet/etv/upload/2013/12/29/30000344644_1280.jpg",
+    "sourceType": "SBS放送画面（角标）",
+    "event": "SBS 歌谣大战 2013",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2013-12-01",
     "label": "红玫瑰印花T恤短裤兔耳发箍",
     "image": "2013-12-01-moderntimes-busan-redfloral-2000x3000.jpg",
@@ -3079,6 +3464,50 @@
     "sourceType": "粉丝图/媒体转载(soycayetano.pe;官方供图未找到同服装高清,不冒充官方)",
     "event": "2013 IU Concert Modern Times",
     "note": "深色上衣+棒球帽,首尔场同服装",
+    "confidence": "high"
+  },
+  {
+    "date": "2013-11-14",
+    "label": "舞台装：红色蕾丝长袖连衣裙+红鞋",
+    "image": "2013-11-14-mma-red-lace-dress-seoul.jpg",
+    "sourcePath": "batch133/2013-11-14-mma-red-lace-dress-seoul.jpg",
+    "source": "https://img.seoul.co.kr/img/upload/2013/11/14/SSI_20131114212829.jpg",
+    "sourceType": "韩媒舞台图（서울신문）",
+    "event": "Melon Music Awards 2013",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2013-11-14",
+    "label": "红毯装：黑色长袖连衣裙+choker、手持红玫瑰",
+    "image": "2013-11-14-mma-sbs.jpg",
+    "sourcePath": "batch133/2013-11-14-mma-sbs.jpg",
+    "source": "https://img.sbs.co.kr/newsnet/etv/upload/2013/11/14/30000333313_1280.jpg",
+    "sourceType": "韩媒红毯图（SBS角标）",
+    "event": "Melon Music Awards 2013",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2013-10-27",
+    "label": "黑色长袖针织连衣裙",
+    "image": "2013-10-27-cheongwadae-arirang-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2013-10-27-cheongwadae-arirang-1.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/KOCIS_Korea_President_Park_Arirang_Concert_27_%2810552605905%29.jpg",
+    "sourceType": "官方 KOCIS/Korea.net（图角水印）",
+    "event": "青瓦台阿里郎演出",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2013-10-27",
+    "label": "黑色长袖针织连衣裙",
+    "image": "2013-10-27-cheongwadae-arirang-2.jpg",
+    "sourcePath": "work/batch142-work/imgs/2013-10-27-cheongwadae-arirang-2.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/KOCIS_Korea_President_Park_Arirang_Concert_29_%2810552606605%29.jpg",
+    "sourceType": "官方 KOCIS/Korea.net（图角水印）",
+    "event": "青瓦台阿里郎演出",
+    "note": "目视核实",
     "confidence": "high"
   },
   {
@@ -3159,6 +3588,17 @@
     "confidence": "high"
   },
   {
+    "date": "2012-09-17",
+    "label": "第一部舞台装：白色无袖蕾丝上身+蓬纱长裙",
+    "image": "2012-09-17-tokyo-friendship-autumn-pia.jpg",
+    "sourcePath": "batch133/2012-09-17-tokyo-friendship-autumn-pia.jpg",
+    "source": "https://urepia.ismcdn.jp/mwimgs/b/3/-/img_b35c80e1629125f7446a4d691adea25076341.jpg",
+    "sourceType": "日媒现场报道图（ウレぴあ）",
+    "event": "IU Friendship Special Concert ～Autumn 2012～",
+    "note": "batch133补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2012-07-15",
     "label": "浅色连衣裙月亮布景抱吉他",
     "image": "2012-07-15_pan-120715-633368302001094_hd.jpg",
@@ -3218,6 +3658,17 @@
     "note": "单套补第二套：与站内白层叠裙不同；来源页标题120707 IU @ Real Fantasy in Busan，正文明示7/7釜山Day1 Photo Time，本图为该页Image 4，700x1092，逐张视觉核对IU本人清晰、无同图重复",
     "source": "https://ameblo.jp/iuremi/entry-11297284146.html",
     "sourceType": "饭拍（ameblo IUフォトブログ转载，Fanphotos by Moonlight，MOON LIGHT水印保留）"
+  },
+  {
+    "date": "2012-07-03",
+    "label": "舞台装：红色无袖印花连衣裙",
+    "image": "2012-07-03-expo-pop-festival-yeosu-stage.jpg",
+    "sourcePath": "batch140/2012-07-03-expo-pop-festival-yeosu-stage.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/IU_at_the_Expo_2012_Yeosu2.jpg/250px-IU_at_the_Expo_2012_Yeosu2.jpg",
+    "sourceType": "Wikimedia Commons图（500px版，CC署名待核）",
+    "event": "Expo Pop Festival",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
   },
   {
     "date": "2012-07-01",
@@ -3326,6 +3777,39 @@
     "confidence": "medium"
   },
   {
+    "date": "2012-04-29",
+    "label": "蓝色佩斯利花纹拉链夹克",
+    "image": "2012-04-29-g-by-guess-fansigning-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2012-04-29-g-by-guess-fansigning-1.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/IU_Korean_Singer_at_G_By_Guess_Fansigning_2012-04-29_001.jpg",
+    "sourceType": "饭拍（Wikimedia Commons）",
+    "event": "G by GUESS粉丝签名会",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2012-03-03",
+    "label": "舞台装：黑上衣+白底波点蓬裙（日语版《Good Day》）",
+    "image": "2012-03-03-tokyo-girls-collection-stage-modelpress.jpg",
+    "sourcePath": "batch137/2012-03-03-tokyo-girls-collection-stage-modelpress.jpg",
+    "source": "https://img-mdpr.freetls.fastly.net/article/5PaS/nm/5PaS4H6cwGrEh_ZCqQYdVixw0qFMGdMSVl-iSMBYroo.jpg?width=1520&format=auto&quality=80",
+    "sourceType": "日媒现场图（modelpress水印）",
+    "event": "Tokyo Girls Collection 2012",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2012-02-22",
+    "label": "红毯装：彩色亮片无袖上衣+粉色层叠蓬裙+丸子头",
+    "image": "2012-02-22-gaon-chart-awards-red-carpet-osen.jpg",
+    "sourcePath": "batch137/2012-02-22-gaon-chart-awards-red-carpet-osen.jpg",
+    "source": "https://file.osen.co.kr/article/2012/02/22/201202221916778183_1.jpg",
+    "sourceType": "韩媒红毯图（OSEN角标）",
+    "event": "第1届 Gaon Chart K-POP Awards",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
     "date": "2012-01-24",
     "label": "黑色长袖蕾丝连衣裙（舞台装）",
     "image": "2012-01-24-japan-premium-black-lace-dress-loen.jpg",
@@ -3334,6 +3818,17 @@
     "sourceType": "LOEN Entertainment供图（뉴스투데이报道，图注사진=로엔엔터테인먼트）",
     "event": "IU JAPAN PREMIUM SPECIAL LIVE · Bunkamura Orchard Hall",
     "note": "日本出道showcase同日两场舞台装，透视蕾丝袖蓬裙摆，长直发；570×855",
+    "confidence": "high"
+  },
+  {
+    "date": "2012-01-19",
+    "label": "舞台装：米白蕾丝连衣裙+粉色高跟鞋",
+    "image": "2012-01-19-seoul-music-awards-seoul.jpg",
+    "sourcePath": "batch133/2012-01-19-seoul-music-awards-seoul.jpg",
+    "source": "https://img.seoul.co.kr/img/upload/2012/01/19/SSI_20120119112716.jpg",
+    "sourceType": "韩媒舞台图（스포츠서울角标）",
+    "event": "第21届 High1 首尔歌谣大赏",
+    "note": "batch133补场，目视确为该场造型",
     "confidence": "high"
   },
   {
@@ -3370,6 +3865,17 @@
     "confidence": "high"
   },
   {
+    "date": "2011-11-03",
+    "label": "黑色透视长袖连衣裙",
+    "image": "2011-11-03-style-icon-awards-2011-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2011-11-03-style-icon-awards-2011-1.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/111103-SIA%EC%95%84%EC%9D%B4%EC%9C%A0_b.jpg",
+    "sourceType": "饭拍/粉丝站图 idol-story（Wikimedia Commons）",
+    "event": "第4届Style Icon Awards 2011红毯",
+    "note": "背景SIA标志可辨",
+    "confidence": "high"
+  },
+  {
     "date": "2011-06-18",
     "label": "黑色亮片无袖米色蕾丝前片连衣裙",
     "image": "2011-06-18-fanmeet-1004day.jpg",
@@ -3378,6 +3884,50 @@
     "sourceType": "OSEN韩媒图（水印保留）",
     "event": "出道1004天粉丝见面会 · AX-Korea",
     "note": "出道1004天粉丝见面会",
+    "confidence": "high"
+  },
+  {
+    "date": "2011-05-28",
+    "label": "舞台装：橙红无袖连衣裙",
+    "image": "2011-05-28-dream-concert-orange-dress-osen.jpg",
+    "sourcePath": "batch137/2011-05-28-dream-concert-orange-dress-osen.jpg",
+    "source": "https://file.osen.co.kr/article/2011/05/28/201105281928776252_1.jpg",
+    "sourceType": "韩媒舞台图（OSEN角标）",
+    "event": "Dream Concert 2011",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2011-04-17",
+    "label": "舞台装：浅薄荷绿荷叶边短袖连衣裙+白色细腰带",
+    "image": "2011-04-17-angel-price-music-festival-stage.jpg",
+    "sourcePath": "batch140/2011-04-17-angel-price-music-festival-stage.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/IU_at_Angel_Price_Music_Festival%2C_17_April_2011_02.jpg/250px-IU_at_Angel_Price_Music_Festival%2C_17_April_2011_02.jpg",
+    "sourceType": "Wikimedia Commons图（500px版，CC署名待核）",
+    "event": "Angel Price Music Festival",
+    "note": "batch140补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2011-01-20",
+    "label": "红毯装：米白无袖层叠纱裙+黑腰带+红色波点手包",
+    "image": "2011-01-20-seoul-music-awards-red-carpet-osen.jpg",
+    "sourcePath": "batch137/2011-01-20-seoul-music-awards-red-carpet-osen.jpg",
+    "source": "https://file.osen.co.kr/article/2011/01/20/201101202135773515_1.jpg",
+    "sourceType": "韩媒红毯图（OSEN角标）",
+    "event": "第20届 High1 首尔歌谣大赏",
+    "note": "batch137补场，目视确为该场造型",
+    "confidence": "high"
+  },
+  {
+    "date": "2010-12-29",
+    "label": "白色无袖蓬蓬短裙+浅紫纱裙摆",
+    "image": "2010-12-29-sbs-gayo-daejun-2010-1.jpg",
+    "sourcePath": "work/batch142-work/imgs/2010-12-29-sbs-gayo-daejun-2010-1.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cc/IU_at_SBS_Gayo_Daejun_2010_01.JPG",
+    "sourceType": "饭拍/粉丝站图 idol-story（Wikimedia Commons）",
+    "event": "SBS歌谣大战2010《좋은 날》舞台",
+    "note": "目视核实IU本人该场服装",
     "confidence": "high"
   },
   {
@@ -3433,413 +3983,6 @@
     "sourceType": "OSEN媒体图(右下OSEN水印保留),非官方",
     "event": "Mnet M Countdown debut stage 미아",
     "note": "OSEN图注:08.09.18 M Countdown 미아 데뷔 무대",
-    "confidence": "high"
-  },
-  {
-    "date": "2012-01-19",
-    "label": "舞台装：米白蕾丝连衣裙+粉色高跟鞋",
-    "image": "2012-01-19-seoul-music-awards-seoul.jpg",
-    "sourcePath": "batch133/2012-01-19-seoul-music-awards-seoul.jpg",
-    "source": "https://img.seoul.co.kr/img/upload/2012/01/19/SSI_20120119112716.jpg",
-    "sourceType": "韩媒舞台图（스포츠서울角标）",
-    "event": "第21届 High1 首尔歌谣大赏",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2012-09-17",
-    "label": "第一部舞台装：白色无袖蕾丝上身+蓬纱长裙",
-    "image": "2012-09-17-tokyo-friendship-autumn-pia.jpg",
-    "sourcePath": "batch133/2012-09-17-tokyo-friendship-autumn-pia.jpg",
-    "source": "https://urepia.ismcdn.jp/mwimgs/b/3/-/img_b35c80e1629125f7446a4d691adea25076341.jpg",
-    "sourceType": "日媒现场报道图（ウレぴあ）",
-    "event": "IU Friendship Special Concert ～Autumn 2012～",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2013-11-14",
-    "label": "舞台装：红色蕾丝长袖连衣裙+红鞋",
-    "image": "2013-11-14-mma-red-lace-dress-seoul.jpg",
-    "sourcePath": "batch133/2013-11-14-mma-red-lace-dress-seoul.jpg",
-    "source": "https://img.seoul.co.kr/img/upload/2013/11/14/SSI_20131114212829.jpg",
-    "sourceType": "韩媒舞台图（서울신문）",
-    "event": "Melon Music Awards 2013",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2013-11-14",
-    "label": "红毯装：黑色长袖连衣裙+choker、手持红玫瑰",
-    "image": "2013-11-14-mma-sbs.jpg",
-    "sourcePath": "batch133/2013-11-14-mma-sbs.jpg",
-    "source": "https://img.sbs.co.kr/newsnet/etv/upload/2013/11/14/30000333313_1280.jpg",
-    "sourceType": "韩媒红毯图（SBS角标）",
-    "event": "Melon Music Awards 2013",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2013-12-29",
-    "label": "舞台装：奶油色长袖连衣裙",
-    "image": "2013-12-29-sbs-gayo-sbs.jpg",
-    "sourcePath": "batch133/2013-12-29-sbs-gayo-sbs.jpg",
-    "source": "https://img.sbs.co.kr/newsnet/etv/upload/2013/12/29/30000344644_1280.jpg",
-    "sourceType": "SBS放送画面（角标）",
-    "event": "SBS 歌谣大战 2013",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2014-09-18",
-    "label": "黑色短裙+黄色发带",
-    "image": "2014-09-18-6th-anniversary-black-dress-yellow-headband.jpg",
-    "sourcePath": "batch133/2014-09-18-6th-anniversary-black-dress-yellow-headband.jpg",
-    "source": "https://t1.daumcdn.net/cfile/tistory/216CBE4A5644C1A404",
-    "sourceType": "饭拍图（eSpoin水印）",
-    "event": "出道6周年粉丝见面会",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2015-09-20",
-    "label": "碎花连衣裙+花环",
-    "image": "2015-09-20-7th-anniversary-floral-dress-wreath.webp",
-    "sourcePath": "batch133/2015-09-20-7th-anniversary-floral-dress-wreath.webp",
-    "source": "https://storage2.ygosu.com/?code=S66d969dd1bb305.69814024",
-    "sourceType": "饭拍图（Box水印）",
-    "event": "7周年《2015 IU Award》",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2016-01-23",
-    "label": "黑色无袖连衣裙白领（坐谈近景）",
-    "image": "2016-01-23-a-happy-iu-year-tokyo-whoop.jpg",
-    "sourcePath": "batch133/2016-01-23-a-happy-iu-year-tokyo-whoop.jpg",
-    "source": "https://whoop-japan.com/wp-content/uploads/2022/09/A-HAPPY-IU-YEAR-2016_1-1024x680.jpg",
-    "sourceType": "主办方Whoop Japan官方图",
-    "event": "日本粉丝见面会《A Happy IU Year 2016》",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2016-01-23",
-    "label": "黑色无袖连衣裙白领（舞台全身）",
-    "image": "2016-01-23-a-happy-iu-year-tokyo-whoop2.jpg",
-    "sourcePath": "batch133/2016-01-23-a-happy-iu-year-tokyo-whoop2.jpg",
-    "source": "https://whoop-japan.com/wp-content/uploads/2022/09/A-HAPPY-IU-YEAR-2016_2-1024x684.jpg",
-    "sourceType": "主办方Whoop Japan官方图",
-    "event": "日本粉丝见面会《A Happy IU Year 2016》",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2016-07-09",
-    "label": "白色露肩荷叶边上衣+白裙",
-    "image": "2016-07-09-goodday-guangzhou-white-lace-dress.jpg",
-    "sourcePath": "batch133/2016-07-09-goodday-guangzhou-white-lace-dress.jpg",
-    "source": "http://www.sinaimg.cn/dy/slidenews/4_img/2016_27/704_1963565_388577.jpg",
-    "sourceType": "饭拍图（onlyIUcn水印）",
-    "event": "IU Good Day in China 2016 广州站",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2016-09-18",
-    "label": "教师装：黑开衫+白衬衫蝴蝶结+粉灰碎花长裙+眼镜",
-    "image": "2016-09-18-8th-anniversary-teacher-look.jpg",
-    "sourcePath": "batch133/2016-09-18-8th-anniversary-teacher-look.jpg",
-    "source": "https://www.ddanzi.com/files/ddfile/201609-images/129159067.jpg",
-    "sourceType": "现场图（ddanzi）",
-    "event": "8周年《유애나 입학식》",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2016-09-18",
-    "label": "教师装全身",
-    "image": "2016-09-18-8th-anniversary-teacher-look-full.jpg",
-    "sourcePath": "batch133/2016-09-18-8th-anniversary-teacher-look-full.jpg",
-    "source": "https://img-cdn.ddanzi.com/ddfile/201609-images/129158979.jpg",
-    "sourceType": "现场图（ddanzi）",
-    "event": "8周年《유애나 입학식》",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2018-09-15",
-    "label": "黄色长连衣裙+白腰带+花环",
-    "image": "2018-09-15-10th-anniversary-yellow-dress.jpg",
-    "sourcePath": "batch133/2018-09-15-10th-anniversary-yellow-dress.jpg",
-    "source": "https://assets.juksy.com/files/articles/83227/5bb4806b6ae6b.jpeg",
-    "sourceType": "台媒二手图（JUKSY）",
-    "event": "10周年粉丝见面会《IU+》",
-    "note": "batch133补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2011-01-20",
-    "label": "红毯装：米白无袖层叠纱裙+黑腰带+红色波点手包",
-    "image": "2011-01-20-seoul-music-awards-red-carpet-osen.jpg",
-    "sourcePath": "batch137/2011-01-20-seoul-music-awards-red-carpet-osen.jpg",
-    "source": "https://file.osen.co.kr/article/2011/01/20/201101202135773515_1.jpg",
-    "sourceType": "韩媒红毯图（OSEN角标）",
-    "event": "第20届 High1 首尔歌谣大赏",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2011-05-28",
-    "label": "舞台装：橙红无袖连衣裙",
-    "image": "2011-05-28-dream-concert-orange-dress-osen.jpg",
-    "sourcePath": "batch137/2011-05-28-dream-concert-orange-dress-osen.jpg",
-    "source": "https://file.osen.co.kr/article/2011/05/28/201105281928776252_1.jpg",
-    "sourceType": "韩媒舞台图（OSEN角标）",
-    "event": "Dream Concert 2011",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2012-02-22",
-    "label": "红毯装：彩色亮片无袖上衣+粉色层叠蓬裙+丸子头",
-    "image": "2012-02-22-gaon-chart-awards-red-carpet-osen.jpg",
-    "sourcePath": "batch137/2012-02-22-gaon-chart-awards-red-carpet-osen.jpg",
-    "source": "https://file.osen.co.kr/article/2012/02/22/201202221916778183_1.jpg",
-    "sourceType": "韩媒红毯图（OSEN角标）",
-    "event": "第1届 Gaon Chart K-POP Awards",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2012-03-03",
-    "label": "舞台装：黑上衣+白底波点蓬裙（日语版《Good Day》）",
-    "image": "2012-03-03-tokyo-girls-collection-stage-modelpress.jpg",
-    "sourcePath": "batch137/2012-03-03-tokyo-girls-collection-stage-modelpress.jpg",
-    "source": "https://img-mdpr.freetls.fastly.net/article/5PaS/nm/5PaS4H6cwGrEh_ZCqQYdVixw0qFMGdMSVl-iSMBYroo.jpg?width=1520&format=auto&quality=80",
-    "sourceType": "日媒现场图（modelpress水印）",
-    "event": "Tokyo Girls Collection 2012",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2015-08-13",
-    "label": "舞台装《레옹》：短发假发+军绿飞行员夹克+黑短裤+渔网袜",
-    "image": "2015-08-13-infinity-challenge-leon-stage-xports.jpg",
-    "sourcePath": "batch137/2015-08-13-infinity-challenge-leon-stage-xports.jpg",
-    "source": "https://image.xportsnews.com/contents/images/upload/article/2015/0813/1439466208960.jpg",
-    "sourceType": "韩媒舞台图（엑스포츠뉴스水印）",
-    "event": "无限挑战岭东高速公路歌谣祭",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2017-12-01",
-    "label": "红毯/领奖装：裸色长袖垂褶不对称裙（无表演）",
-    "image": "2017-12-01-mama-hongkong-red-carpet-seoul.jpg",
-    "sourcePath": "batch137/2017-12-01-mama-hongkong-red-carpet-seoul.jpg",
-    "source": "https://img.seoul.co.kr/img/upload/2017/12/01/SSI_20171201203450_O2.jpg",
-    "sourceType": "韩媒红毯图（서울신문）",
-    "event": "2017 MAMA",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2018-11-28",
-    "label": "红毯/领奖装：白长裙+蕾丝珠饰透视领口（无表演）",
-    "image": "2018-11-28-aaa-red-carpet-seoul.jpg",
-    "sourcePath": "batch137/2018-11-28-aaa-red-carpet-seoul.jpg",
-    "source": "https://img.seoul.co.kr//img/upload/2018/11/28/SSI_20181128151852.jpg",
-    "sourceType": "韩媒红毯图（서울신문）",
-    "event": "2018 Asia Artist Awards",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2021-03-28",
-    "label": "舞台装《코인》：黑红提花西装套装+白衬衫+金色领饰",
-    "image": "2021-03-28-inkigayo-coin-stage-sbs.webp",
-    "sourcePath": "batch137/2021-03-28-inkigayo-coin-stage-sbs.webp",
-    "source": "https://legacy.kpopping.com/59/2/210328-IU-Coin-LILAC-at-Inkigayo-documents-12(1).webp",
-    "sourceType": "SBS官方PD Note图（经kpopping取得）",
-    "event": "SBS 人气歌谣",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2021-03-28",
-    "label": "舞台装《라일락》：白亮片露肩纱袖上衣+纱裙",
-    "image": "2021-03-28-inkigayo-lilac-stage-sbs.webp",
-    "sourcePath": "batch137/2021-03-28-inkigayo-lilac-stage-sbs.webp",
-    "source": "https://legacy.kpopping.com/52/2/210328-IU-Coin-LILAC-at-Inkigayo-documents-2.webp",
-    "sourceType": "SBS官方PD Note图（经kpopping取得）",
-    "event": "SBS 人气歌谣",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2022-01-08",
-    "label": "红毯装：黑双排金扣大衣+白高领内搭",
-    "image": "2022-01-08-golden-disc-red-carpet-seoul.jpg",
-    "sourcePath": "batch137/2022-01-08-golden-disc-red-carpet-seoul.jpg",
-    "source": "https://img.seoul.co.kr//img/upload/2022/01/08/SSI_20220108163734.jpg",
-    "sourceType": "韩媒红毯图（서울신문）",
-    "event": "第36届金唱片奖",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2022-01-08",
-    "label": "舞台装：白西装套装+白宽檐帽+珍珠项链（预录表演）",
-    "image": "2022-01-08-golden-disc-stage-white-suit-ilgan.webp",
-    "sourcePath": "batch137/2022-01-08-golden-disc-stage-white-suit-ilgan.webp",
-    "source": "https://image.bastillepost.com/1200x/wp-content/uploads/hongkong/2022/01/20220109_EN_IU_5.jpg.webp",
-    "sourceType": "韩媒舞台图（일간스포츠署名）",
-    "event": "第36届金唱片奖",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2023-09-17",
-    "label": "舞台装：浅蓝格纹粗花呢短外套+短裙套装",
-    "image": "2023-09-17-woori-momocon-stage-boxcam.jpg",
-    "sourcePath": "batch137/2023-09-17-woori-momocon-stage-boxcam.jpg",
-    "source": "https://legacy.kpopping.com/61/4/230917-IU-Woori-Momo-Concert-documents-2.jpeg",
-    "sourceType": "饭拍图（BOX CAM水印）",
-    "event": "2023 우리 모모콘",
-    "note": "batch137补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2011-04-17",
-    "label": "舞台装：浅薄荷绿荷叶边短袖连衣裙+白色细腰带",
-    "image": "2011-04-17-angel-price-music-festival-stage.jpg",
-    "sourcePath": "batch140/2011-04-17-angel-price-music-festival-stage.jpg",
-    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/IU_at_Angel_Price_Music_Festival%2C_17_April_2011_02.jpg/250px-IU_at_Angel_Price_Music_Festival%2C_17_April_2011_02.jpg",
-    "sourceType": "Wikimedia Commons图（500px版，CC署名待核）",
-    "event": "Angel Price Music Festival",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2012-07-03",
-    "label": "舞台装：红色无袖印花连衣裙",
-    "image": "2012-07-03-expo-pop-festival-yeosu-stage.jpg",
-    "sourcePath": "batch140/2012-07-03-expo-pop-festival-yeosu-stage.jpg",
-    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/IU_at_the_Expo_2012_Yeosu2.jpg/250px-IU_at_the_Expo_2012_Yeosu2.jpg",
-    "sourceType": "Wikimedia Commons图（500px版，CC署名待核）",
-    "event": "Expo Pop Festival",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2018-01-25",
-    "label": "领奖装：黑丝绒中长裙+黑色披肩式外套（无表演）",
-    "image": "2018-01-25-seoul-music-awards-acceptance.jpg",
-    "sourcePath": "batch140/2018-01-25-seoul-music-awards-acceptance.jpg",
-    "source": "https://file.sportsseoul.com/news/legacy/2018/01/26/news/20180126131935_2018012501001193100084801.jpg",
-    "sourceType": "韩媒领奖图（스포츠서울水印）",
-    "event": "第27届首尔歌谣大赏",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2018-10-13",
-    "label": "红毯装：白色立领镂空鱼尾长裙（无表演）",
-    "image": "2018-10-13-apan-star-awards-red-carpet.jpg",
-    "sourcePath": "batch140/2018-10-13-apan-star-awards-red-carpet.jpg",
-    "source": "https://image.xportsnews.com/contents/images/upload/article/2018/1013/1539430033470450.jpg",
-    "sourceType": "韩媒红毯图（엑스포츠뉴스水印）",
-    "event": "第6届 APAN Star Awards",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2020-06-05",
-    "label": "红毯装：银灰色无袖长裙半身（无表演）",
-    "image": "2020-06-05-baeksang-red-carpet-1.webp",
-    "sourcePath": "batch140/2020-06-05-baeksang-red-carpet-1.webp",
-    "source": "https://cdns.klimg.com/kapanlagi.com/g/2020/06/05/r/iu-20200605-001-non_fotografer_kly.jpg",
-    "sourceType": "韩媒红毯图（일간스포츠水印）",
-    "event": "第56届百想艺术大赏",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2020-06-05",
-    "label": "红毯装：银灰色无袖长裙全身（无表演）",
-    "image": "2020-06-05-baeksang-red-carpet-2.webp",
-    "sourcePath": "batch140/2020-06-05-baeksang-red-carpet-2.webp",
-    "source": "https://cdns.klimg.com/kapanlagi.com/g/2020/06/05/r/iu-20200605-006-non_fotografer_kly.jpg",
-    "sourceType": "韩媒红毯图（STARNEWS水印）",
-    "event": "第56届百想艺术大赏",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2022-05-26",
-    "label": "红毯装：灰绿色一字肩薄纱长裙半身（无表演）",
-    "image": "2022-05-26-cannes-broker-red-carpet-1.webp",
-    "sourcePath": "batch140/2022-05-26-cannes-broker-red-carpet-1.webp",
-    "source": "https://image.voh.com.vn/voh/Image/2022/05/27/iu-tai-lhp-cannesFTu-8syVIAErpWS-025.jpg",
-    "sourceType": "韩媒红毯图（Newsen水印）",
-    "event": "戛纳《掮客》首映",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2022-05-26",
-    "label": "红毯装：灰绿色一字肩薄纱长裙全身（无表演）",
-    "image": "2022-05-26-cannes-broker-red-carpet-2.jpg",
-    "sourcePath": "batch140/2022-05-26-cannes-broker-red-carpet-2.jpg",
-    "source": "https://akcdn.detik.net.id/community/media/visual/2022/05/27/1399442641-1.jpeg?w=3144",
-    "sourceType": "红毯图（Getty Images/Joe Maher署名）",
-    "event": "戛纳《掮客》首映",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2022-11-25",
-    "label": "红毯装：白色无袖刺绣薄纱长裙（无表演）",
-    "image": "2022-11-25-blue-dragon-film-awards-red-carpet.jpg",
-    "sourcePath": "batch140/2022-11-25-blue-dragon-film-awards-red-carpet.jpg",
-    "source": "https://akcdn.detik.net.id/community/media/visual/2023/01/04/iufoto-instagramcomkoreadispatch.jpeg?w=620&q=90",
-    "sourceType": "韩媒红毯图（Dispatch水印）",
-    "event": "第43届青龙电影奖",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2023-04-28",
-    "label": "红毯装：白色单肩长裙+珍珠项链（无表演）",
-    "image": "2023-04-28-baeksang-red-carpet.jpg",
-    "sourcePath": "batch140/2023-04-28-baeksang-red-carpet.jpg",
-    "source": "https://www.daebaking.co/wp-content/uploads/2023/04/45aad25d-beb3-440a-8e23-441581918969.jpeg",
-    "sourceType": "红毯图（无水印）",
-    "event": "第59届百想艺术大赏",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2025-05-05",
-    "label": "红毯装：白色透视长袖蕾丝长裙（无表演）",
-    "image": "2025-05-05-baeksang-red-carpet.jpg",
-    "sourcePath": "batch140/2025-05-05-baeksang-red-carpet.jpg",
-    "source": "https://wimg.mk.co.kr/news/cms/202505/07/news-p.v1.20250506.ae42530593594e75aac51ccfc6c3aa01_P1.jpg",
-    "sourceType": "韩媒红毯图（MK스포츠水印）",
-    "event": "第61届百想艺术大赏",
-    "note": "batch140补场，目视确为该场造型",
-    "confidence": "high"
-  },
-  {
-    "date": "2025-07-18",
-    "label": "红毯装：米白一字肩花卉刺绣礼服（无表演）",
-    "image": "2025-07-18-blue-dragon-series-awards-red-carpet.jpg",
-    "sourcePath": "batch140/2025-07-18-blue-dragon-series-awards-red-carpet.jpg",
-    "source": "https://img.hankyung.com/photo/202507/03.41159349.1.jpg",
-    "sourceType": "韩媒红毯图（한경닷컴水印）",
-    "event": "第4届青龙系列大赏",
-    "note": "batch140补场，目视确为该场造型",
     "confidence": "high"
   }
 ]

@@ -2327,7 +2327,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-079-401250085.webp",
-    "dateNote": "日期未考（候选：2009-12-11、2009-12-12、2010-01-09）；合作打歌舞台，H-유진《사랑경보》feat. IU（原专辑2009-11-19发行版feat.为8eight주희）；已知IU feat.舞台：2009-12-11 Music Bank、2009-12-12 Music Core、2010-01-09 Music Core，不排除其他场次，本地3:09属哪场未分辨；batch114：2010-01-09音乐中心第195会有直接名单记载作首选，2009-12-11保留次选，12-12剔除；音频场次未分辨不写死；batch121：候选2009-12-11／2010-01-09（01-09首选，播出日；MBC《쇼! 음악중심》195期名单明记H-유진《사랑경보》feat. 아이유，allkpop记2009-12-18前数周已在Music Bank合唱过）；多场打歌舞台，本地3:09属哪场未分辨",
+    "dateNote": "日期未考（候选：2009-12-11、2010-01-09，01-09首选）；H-유진《사랑경보》feat. IU 打歌舞台，2010-01-09音乐中心第195期名单明记、2009年12月Music Bank亦有IU合唱（allkpop 12-18报道）；站内3:09属哪场待听辨（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2340,7 +2340,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-080-live-38679485.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱；setlist.fm共2次，Real Fantasy安可场2012-09-22/23，Namu安可歌单第16首；batch121：候选2012-09-22／2012-09-23（演出日，同安可场歌单第16首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对；batch125：负排除——Real Fantasy安可DVD曲目表不含此曲，原「若源自DVD则09-22」推断作废；候选仍2012-09-22/23两场未分辨",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱，Real Fantasy安可场两晚歌单第16首、双源可证；安可DVD不含此曲，站内4:11属哪一晚待听辨（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2353,7 +2353,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-081-400161862.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；未找到IU演唱《사랑은 창 밖에 빗물 같아요》的公开记录（batch142检索）；原曲为梁秀景1989年曲，站内3:59身份待听辨（误标未排除），只注记不删（batch142复核）",
     "datePrecision": "unknown"
   },
   {
@@ -2379,7 +2379,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-083-小剧场版-418603259.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；同上小剧场8场，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨；batch121：候选2014小剧场八场之一（05-22至06-01）；小剧场歌单含此曲、粉丝歌单统计记为该轮独有曲目之一，录制场次未分辨",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场之一，首场报道明记唱此曲、setlist统计共8次；站内3:56录制场次待听辨（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2392,7 +2392,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-084-491943448.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；标题《신곡》为泛称，公开检索未定位对应曲目/场合（batch142检索）；站内1:31身份待听辨识别实际曲目，只注记不删（batch142复核）",
     "datePrecision": "unknown"
   },
   {
@@ -2418,7 +2418,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-086-415793628.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；未找到IU演唱尹河《오늘 헤어졌어요》的公开记录（batch142检索）；原曲2009-12-11发行不借用，站内4:06身份待听辨（误标原唱未排除），只注记不删（batch142复核）",
     "datePrecision": "unknown"
   },
   {
@@ -2444,7 +2444,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-088-live-35847243.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；live翻唱；Modern Times演唱会4场（首场首尔庆熙大学、末场釜山KBS Hall），setlist共4次；batch115：候选多场：2018-10-20认识的哥哥150期/2013-11-11 Picnic Live EP.23/2013 Modern Times巡演，版本未分辨；batch121：候选2013-07前后剧中／2013-11-11 Picnic Live播出（MBC Music《피크닉 라이브 소풍》EP.23，Nate TV剪辑标题明记此曲）／2013 Modern Times巡演／2018-10-20认识的哥哥播出；版本多，站内音频属哪版未分辨",
+    "dateNote": "日期未考（候选：2013-11-11 MBC《피크닉 라이브 소풍》EP.23播出、2013-11-23/24/30/12-01 Modern Times巡演、2018-10-21 JTBC《아는 형님》播出）；live翻唱李镛《잊혀진 계절》，多版本并存，站内3:07属哪版待听辨（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2509,7 +2509,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-093-399341437.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派；batch121：候选含2013-11-11 Picnic Live播出（EP.23同期唱金光振《편지》）／Modern Times巡演／2015 CHAT-SHIRE等；与album-094两条无法分别指派；batch125：本条站内4:47与MBC Music《피크닉 라이브 소풍》EP.23官方剪辑《편지》4:50仅差3秒，该期播出日2013-11-11，为两条편지中更像Picnic版的一条，强候选待听辨锁定，不写死",
+    "dateNote": "日期未考（强候选：2013-11-11 MBC《피크닉 라이브 소풍》EP.23播出，官方剪辑4:50与站内4:47仅差3秒；另候选2013-11-23/24/30/12-01 Modern Times巡演、2015 CHAT-SHIRE巡演）；live翻唱金光振《편지》，与album-094（5:05）不可同指派，待听辨锁定（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2522,7 +2522,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-094-415792030.webp",
-    "dateNote": "日期未考（候选：2013-11-23、2013-11-24、2013-11-30、2013-12-01）；同上（5:05条）；batch115：候选多场（2013-11-11 Picnic Live、Modern Times巡演、2015 CHAT-SHIRE等），两条편지无法分别指派；batch121：候选含2013-11-11 Picnic Live播出（EP.23同期唱金光振《편지》）／Modern Times巡演／2015 CHAT-SHIRE等；与album-093两条无法分别指派",
+    "dateNote": "日期未考（候选：2013-11-23/24/30/12-01 Modern Times巡演、2015-11-21至12-31 CHAT-SHIRE巡演各场）；live翻唱金光振《편지》，站内5:05长于Picnic EP.23剪辑4:50、倾向巡演版，与album-093（4:47）不可同指派，待听辨（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2535,7 +2535,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-095-401386434.webp",
-    "dateNote": "日期未考（候选：2014 小剧场《딱 한발짝...그 만큼만 더》8 场之一：2014-05-22、23、24、25、29、30、31、06-01；翻唱尹尚，具体场次未分辨）",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场之一，翻唱尹尚《한 걸음 더》，setlist统计共8次；站内2:42录制场次待听辨（batch142复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2729,7 +2729,7 @@ window.IU_LOCAL_ALBUMS = [
     "audioCount": 1,
     "fileCount": 4,
     "publishTime": 0,
-    "dateNote": "日期未考（候选：2017-06-10、2017-10-07、2017-10-08）；live合作，G-Dragon演唱会嘉宾合唱Missing You；已确认2017-06-10首尔场IU唱了Missing You（Soompi），但本地3:28属哪场未分辨，保持原三候选；batch115：收窄两候选2017-06-10首尔/2017-10-07台北（GD巡演嘉宾合唱），若源自首尔场DVD则2017-06-10，场次未分辨；batch121：候选2017-06-10首尔／2017-10-07台北（演出日，GD巡演两场IU嘉宾合唱Palette＋Missing You，Soompi两场事后报道＋YG Life实锤；10-08仅事前预告、无事后确认IU登台，已剔除）；本地3:28属哪场未分辨，若源自首尔场DVD则06-10",
+    "dateNote": "日期未考（候选：2017-06-10首尔、2017-10-07台北）；G-Dragon巡演嘉宾合唱《Missing You》，两场均有Soompi＋YG Life事后报道，10-08无逐日确认已剔除；站内3:28属哪场待听辨（batch142复核）",
     "datePrecision": "candidate-range",
     "coverPreview": "assets/previews/local-albums/album-110-missing-you-g-dragon-iu-live.webp"
   },
@@ -2871,7 +2871,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-121-live-1487502478.webp",
-    "dateNote": "日期未考；batch114：原曲Loco feat.헤이즈（2020-10-14），查无IU合唱现场，疑误标维持未考",
+    "dateNote": "日期未考；原曲为Loco《잠이 들어야》(Feat. 헤이즈)，2020-10-14发行、credits无IU，查无IU合唱现场（batch142检索）；站内4:00疑误标、身份待听辨，只注记不删（batch142复核）",
     "datePrecision": "unknown"
   },
   {
