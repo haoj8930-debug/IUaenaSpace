@@ -1586,7 +1586,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-057-至少有那天-你的意义-中文版-420500387.webp",
-    "dateNote": "日期未考（候选：2015-11-08 上海或 2016 中国巡演各场 2016-07-09 至 08-27，不晚于 2016-11-10；《你的意义》中文版，具体场次未证实）；batch121：候选2015-11-08上海（上海大舞台可证）／2016中国巡演各场（07-09至08-27），不晚于2016-11-10（中文版歌词页更新日）；无逐场歌单证该曲唱于哪场；batch127再查：2015上海场中文歌为《样》非此曲，上海2015-11-08候选弱化，倾向2016中国巡演期间，未证不定版",
+    "dateNote": "日期未考（候选：2016中国巡演各场2016-07-09至08-27之一，倾向此期间；2015-11-08上海弱候选、该场中文歌为《样》非此曲）；《你的意义》中文版，不晚于2016-11-10（中文版歌词页更新日）；无逐场歌单证唱于哪场，站内3:14待听辨（batch140复核，未得逐场新源）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1599,7 +1599,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 4,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-059-重逢-live-401249074.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；未找到IU与尹尚合唱《重逢》的公开记录（batch140检索）；两人可查关联为尹尚作曲《나만 몰랐던 이야기》与写生簿伴奏，均未记此曲；站内3:42身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -1625,7 +1625,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-004-almost-lover-live-35847235.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-005 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-005对应未分辨、另一条出处未明，两条不可同写；batch122：第二来源多轮检索未得，维持Namu单源强候选2011-07-22（钢琴+吉他+贝斯三重奏版）；batch123：站内时长4:28（267.8秒）；写生簿第106期嘉宾表无IU/尹尚，2011-07-22单源日期存疑加深，维持不写死；batch125：与album-005的neteaseId相同、时长仅差2秒，疑同源音频重复录入，只注记不删，听辨前不可分别指派日期",
+    "dateNote": "日期未考（强候选：2011-07-22 KBS《유희열의 스케치북》，Namu单源明记曲目与伴奏阵容，嘉宾表无IU/尹尚、日期存疑）；与album-005（4:26）neteaseId相同、时长差2秒，疑同源重复录入，待听辨，只注记不删（batch140复核，第二来源仍未得）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1638,7 +1638,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-005-almost-lover-live-413812723.webp",
-    "dateNote": "日期未考（候选：两条 Almost Lover 中一条为 2011-07-22 KBS《유희열의 스케치북》播出；与 album-004 对应未分辨，另一条出处未明）；batch121：两条中一条为2011-07-22列强候选（播出日，KBS《유희열의 스케치북》当日唱Almost Lover，Namu放送活动页明记曲目与伴奏阵容）；与album-004对应未分辨、另一条出处未明，两条不可同写；batch122：第二来源多轮检索未得，维持Namu单源强候选2011-07-22，两条对应未分辨；batch123：站内FLAC时长4:26（266.2秒），与album-004近同长；2011-07-22单源存疑，维持不写死；batch125：与album-004的neteaseId相同、时长仅差2秒，疑同源音频重复录入，只注记不删，听辨前不可分别指派日期",
+    "dateNote": "日期未考（强候选：2011-07-22 KBS《유희열의 스케치북》，Namu单源、日期存疑）；与album-004（4:28）neteaseId相同、时长差2秒，疑同源重复录入，待听辨，只注记不删（batch140复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1677,7 +1677,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-008-beautiful-world-live-401249085.webp",
-    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
+    "dateNote": "日期未考；未找到IU与Homme合作《Beautiful World》的公开记录（batch114、batch140两轮检索均无），疑标注有误；站内3:29身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -1703,7 +1703,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-010-butterfly-live-401250070.webp",
-    "dateNote": "日期未考（候选注记：本条为IU与朴基英/花耀飞合作版，非2025-03-27《IU的Palette》G-Dragon《Butterfly》翻唱——该版站内另有条目album-211已定版2025-03-27；本条早期合作舞台出处未定位，batch113核）；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
+    "dateNote": "日期未考；未找到IU与朴基英/花耀飞合作《Butterfly》的公开记录（batch113/114/140检索均无），疑标注有误；非2025-03-27 Palette版（album-211）；站内3:49身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -1820,7 +1820,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-019-if-you-live-35847234.webp",
-    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向9月19日，未逐曲锁定）；batch114再查：仍无分日timetable，维持倾向2015-09-19未定版；batch127再查：2015-09-20首尔七周年见面会与节庆第二天撞期，倾向9月19日强化，未定版",
+    "dateNote": "日期未考（候选：2015-09-19/20 Melody Forest Camp 2015翻唱BIGBANG《IF YOU》，倾向09-19；09-20首尔七周年见面会撞期）；无分日timetable、未逐曲锁定，站内4:21待听辨（batch140复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -1833,7 +1833,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-020-kissing-you-live-401386381.webp",
-    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
+    "dateNote": "日期未考；未找到IU与Teen Top合唱《Kissing You》的公开记录（batch114、batch140检索均无），疑标注有误；两人2011-03-26曾同场分享演唱会但无曲目证据、不作候选；站内3:14身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -1859,7 +1859,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-022-lemon-tree-422094585.webp",
-    "dateNote": "日期未考；batch114再查仍无公开记录维持未考",
+    "dateNote": "日期未考；未找到IU演唱《Lemon Tree》的公开记录（batch109/114/140三轮检索均无）；站内3:07身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -1898,7 +1898,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-025-loving-you-live-35847245.webp",
-    "dateNote": "日期未考（候选：2012-01-24 东京 Orchard Hall、2012 年另一场未定位、2016-07-30 重庆；live 翻唱 Minnie Riperton，setlist.fm 共 3 次）；batch121：2012-01-24列强候选（演出日，东京Bunkamura Orchard Hall日本Premium Special Live安可吉他弹唱Minnie Riperton《Lovin' You》，Oricon当日报导实锤曲目）；2012年另一场、2016-07-30重庆未排除，站内音频属哪场未分辨；batch122：第二来源Navicon当日报导+DVD曲目表确认2012-01-24东京安可吉他弹唱，官方DVD版时长3:09；站内音频未听辨比对，不写死；batch123：站内FLAC文件头时长2:55（174.6秒），与官方DVD版3:09差14秒（或剪掌声），单凭时长不锁定2012-01-24，不写死；batch125：站内2:55与官方DVD东京安可版3:09差14秒，超出±10秒容差，2012-01-24强候选不升级；可能是裁剪版也可能非东京场，须听辨吉他独奏+假声",
+    "dateNote": "日期未考（强候选：2012-01-24东京Bunkamura Orchard Hall安可吉他弹唱Minnie Riperton《Lovin' You》，当时报道+DVD曲目表可证；2012年另一场、2016-07-30重庆未排除）；站内2:55与官方DVD版3:09差14秒，待听辨，不写死（batch140复核）",
     "datePrecision": "candidate-range"
   },
   {
