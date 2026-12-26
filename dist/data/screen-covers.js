@@ -1,4 +1,7 @@
 window.IU_SCREEN_COVERS = {
+  "굿데이 (Good Day)": "./assets/screen-landscape/program-good-day-2025.jpg",
+  "더 시즌즈 - 박보검의 칸타빌레 (The Seasons - 朴宝剑的Cantabile)": "./assets/screen-landscape/program-the-seasons-cantabile-2025.jpg",
+  "유 퀴즈 온 더 블럭 (You Quiz on the Block)": "./assets/screen-landscape/program-you-quiz-2027-a.jpg",
   "냉장고를 부탁해 since 2014 (拜托了冰箱 since 2014)": "./assets/screen-landscape/program-fridge-since2014.jpg",
   "살롱드립 (Salon Drip)": "./assets/screen-landscape/program-salon-drip-ep135.jpg",
   "Kim Yuna's Kiss & Cry": "./assets/screen-landscape/program-kiss-cry.jpg",
