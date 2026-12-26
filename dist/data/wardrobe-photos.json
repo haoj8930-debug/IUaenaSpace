@@ -1636,6 +1636,28 @@
     "confidence": "high"
   },
   {
+    "date": "2021-03-27",
+    "label": "灰色条纹西装马甲套装",
+    "image": "2021-03-27-musiccore-lilac-1.webp",
+    "sourcePath": "work/batch144-work/2021-03-27-musiccore-lilac-1.webp",
+    "source": "https://legacy.kpopping.com/64/4/210327-IU-Coin-LILAC-at-Music-Core-documents-2.webp",
+    "sourceType": "MBC예능연구소官方舞台图转载",
+    "event": "MBC Show! 音乐中心《Coin》《라일락》",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2021-03-26",
+    "label": "丁香紫短上衣+白色阔腿裤",
+    "image": "2021-03-26-musicbank-lilac-1.jpg",
+    "sourcePath": "work/batch144-work/2021-03-26-musicbank-lilac-1.jpg",
+    "source": "https://koreasowls.fr/wp-content/uploads/2021/04/IU_Music-Bank2.jpg",
+    "sourceType": "转载KBS放送截图",
+    "event": "KBS Music Bank《라일락》初舞台",
+    "note": "车站布景对应回归首舞台",
+    "confidence": "high"
+  },
+  {
     "date": "2021-01-09",
     "label": "白色刺绣亮片长袖礼服裙",
     "image": "2021-01-09-golden-disc-white-gown.jpg",
@@ -2113,6 +2135,50 @@
     "sourceType": "서울경제韩媒图",
     "event": "11周年粉丝见面会 PLAY, PAUSE AND U · 庆熙大学和平殿堂",
     "note": "11周年粉丝见面会另一套",
+    "confidence": "high"
+  },
+  {
+    "date": "2019-07-08",
+    "label": "黑色无袖V领连衣裙",
+    "image": "2019-07-08-hotel-del-luna-press-1.jpg",
+    "sourcePath": "work/batch144-work/2019-07-08-hotel-del-luna-press-1.jpg",
+    "source": "https://image.xportsnews.com/contents/images/upload/article/2019/0708/1562568144666609.jpg",
+    "sourceType": "韩媒现场摄影带水印",
+    "event": "《호텔 델루나》制作发布会",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2019-07-08",
+    "label": "黑色无袖V领连衣裙",
+    "image": "2019-07-08-hotel-del-luna-press-2.jpg",
+    "sourcePath": "work/batch144-work/2019-07-08-hotel-del-luna-press-2.jpg",
+    "source": "https://www.sportschosun.com/article/html/2019/07/08/2019070801000661500044583_w.jpg",
+    "sourceType": "韩媒现场摄影",
+    "event": "《호텔 델루나》制作发布会",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2019-05-18",
+    "label": "白色露肩蕾丝短裙",
+    "image": "2019-05-18-yonsei-akaraka-1.webp",
+    "sourcePath": "work/batch144-work/2019-05-18-yonsei-akaraka-1.webp",
+    "source": "https://cdns.klimg.com/kapanlagi.com/g/2019/05/22/r/iu-20190522-002-non_fotografer_kly.jpg",
+    "sourceType": "媒体转载带eyephoto水印",
+    "event": "延世大学Akaraka校庆舞台",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2019-05-18",
+    "label": "白色露肩蕾丝短裙",
+    "image": "2019-05-18-yonsei-akaraka-2.webp",
+    "sourcePath": "work/batch144-work/2019-05-18-yonsei-akaraka-2.webp",
+    "source": "https://cdns.klimg.com/kapanlagi.com/g/2019/05/22/r/iu-20190522-003-non_fotografer_kly.jpg",
+    "sourceType": "媒体转载带eyephoto水印",
+    "event": "延世大学Akaraka校庆舞台",
+    "note": "目视核实",
     "confidence": "high"
   },
   {
@@ -2647,6 +2713,28 @@
     "confidence": "high"
   },
   {
+    "date": "2017-04-30",
+    "label": "绿色针织上衣+粉色高腰裙",
+    "image": "2017-04-30-inkigayo-palette-1.webp",
+    "sourcePath": "work/batch144-work/2017-04-30-inkigayo-palette-1.webp",
+    "source": "https://legacy.kpopping.com/c7/4/EDGlaQLUcAAWzBn.webp",
+    "sourceType": "kpopping转载舞台摄影",
+    "event": "SBS人气歌谣《팔레트》",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
+    "date": "2017-04-28",
+    "label": "粉棕粗花呢外套+紫色小礼帽",
+    "image": "2017-04-28-musicbank-palette-1.jpg",
+    "sourcePath": "work/batch144-work/2017-04-28-musicbank-palette-1.jpg",
+    "source": "https://img.youtube.com/vi/MYTv4bnBpuo/maxresdefault.jpg",
+    "sourceType": "KBS放送画面缩略图",
+    "event": "KBS Music Bank回归舞台《이 지금》",
+    "note": "此帧为이 지금造型",
+    "confidence": "high"
+  },
+  {
     "date": "2017-04-23",
     "label": "薄荷绿一字肩荷叶边上衣",
     "image": "2017-04-23-inkigayo-palette-1.jpg",
@@ -2815,6 +2903,17 @@
     "event": "Good Day Shenzhen",
     "note": "",
     "confidence": "confirmed"
+  },
+  {
+    "date": "2016-08-24",
+    "label": "黑色花卉印花连衣裙",
+    "image": "2016-08-24-moon-lovers-press-1.jpg",
+    "sourcePath": "work/batch144-work/2016-08-24-moon-lovers-press-1.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/IU_at_%22Moon_Lovers_-_Scarlet_Heart_Ryeo%22_press_conference%2C_24_August_2016_05.jpg",
+    "sourceType": "Wikimedia现场摄影",
+    "event": "《달의 연인 - 보보경심 려》制作发布会",
+    "note": "目视核实",
+    "confidence": "high"
   },
   {
     "date": "2016-08-20",
@@ -3390,6 +3489,17 @@
     "confidence": "high"
   },
   {
+    "date": "2013-12-20",
+    "label": "红色长袖上衣+金色亮片短裙+红鞋",
+    "image": "2013-12-20-musicbank-red-shoes-1.jpg",
+    "sourcePath": "work/batch144-work/2013-12-20-musicbank-red-shoes-1.jpg",
+    "source": "https://image.xportsnews.com/contents/images/upload/article/2013/1220/1387535339798.jpg",
+    "sourceType": "媒体载KBS放送截图拼图带水印",
+    "event": "KBS Music Bank年末圣诞特辑《분홍신》",
+    "note": "目视核实",
+    "confidence": "high"
+  },
+  {
     "date": "2013-12-01",
     "label": "红玫瑰印花T恤短裤兔耳发箍",
     "image": "2013-12-01-moderntimes-busan-redfloral-2000x3000.jpg",
@@ -3961,6 +4071,17 @@
     "sourceType": "Wikimedia红毯图",
     "event": "Melon Music Awards 2010",
     "note": "MMA 2010红毯装，非舞台装",
+    "confidence": "high"
+  },
+  {
+    "date": "2010-12-12",
+    "label": "白色蓬蓬短裙+银色皇冠头饰",
+    "image": "2010-12-12-inkigayo-good-day-1.jpg",
+    "sourcePath": "work/batch144-work/2010-12-12-inkigayo-good-day-1.jpg",
+    "source": "https://www.allkpop.com/upload/2010/12/20101212_inki_1.jpg",
+    "sourceType": "媒体载SBS放送截图拼图",
+    "event": "SBS人气歌谣600期《좋은 날》回归舞台",
+    "note": "EXIF与600期蛋糕可证",
     "confidence": "high"
   },
   {

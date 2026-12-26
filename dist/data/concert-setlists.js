@@ -1,464 +1,4 @@
 window.UAENA_CONCERT_SETLISTS = [
-{
-  "id": "play-pause-and-u-2019-09-21-1900",
-  "title": "▶ ll & U (PLAY, PAUSE AND U) 19:00",
-  "subtitle": "Seoul · Kyunghee University Grand Peace Palace",
-  "date": "2019-09-21",
-  "source": "https://www.setlist.fm/setlist/iu/2019/kyunghee-university-grand-peace-palace-seoul-south-korea-39d6d47.html",
-  "notes": "十一周年见面会19:00场；曲目据setlist.fm单源，未证为全场完整曲目（残缺标注）；另有1首未发行曲曲名未核；해피엔딩顺序与粉丝博客说法冲突",
-  "songs": [
-    [
-      "Lean on Me",
-      [
-        "나의 어깨에 기대어요"
-      ]
-    ],
-    [
-      "Happy Ending",
-      [
-        "해피엔딩"
-      ]
-    ],
-    [
-      "Heart",
-      [
-        "마음"
-      ]
-    ],
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ]
-  ]
-},
-{
-  "id": "play-pause-and-u-2019-09-21-1500",
-  "title": "▶ ll & U (PLAY, PAUSE AND U) 15:00",
-  "subtitle": "Seoul · Kyunghee University Grand Peace Palace",
-  "date": "2019-09-21",
-  "source": "https://www.setlist.fm/setlist/iu/2019/kyunghee-university-grand-peace-palace-seoul-south-korea-639d5647.html",
-  "notes": "十一周年见面会15:00场；曲目据setlist.fm单源，未证为全场完整曲目（残缺标注）；해피엔딩顺序与粉丝博客说法冲突",
-  "songs": [
-    [
-      "Lean on Me",
-      [
-        "나의 어깨에 기대어요"
-      ]
-    ],
-    [
-      "Happy Ending",
-      [
-        "해피엔딩"
-      ]
-    ],
-    [
-      "Heart",
-      [
-        "마음"
-      ]
-    ],
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ]
-  ]
-},
-{
-  "id": "akaraka-2019-05-17",
-  "title": "연세대학교 아카라카 2019",
-  "subtitle": "Seoul · Yonsei University Outdoor Theatre",
-  "date": "2019-05-17",
-  "source": "https://www.setlist.fm/setlist/iu/2019/yonsei-university-outdoor-theatre-seoul-south-korea-4b448386.html",
-  "notes": "曲目顺序据setlist.fm；中文维基延高战表漏Friday且顺序不同",
-  "songs": [
-    [
-      "Friday",
-      [
-        "금요일에 만나요"
-      ]
-    ],
-    [
-      "BBIBBI",
-      [
-        "삐삐"
-      ]
-    ],
-    [
-      "Not Spring, Love, or Cherry Blossoms",
-      [
-        "봄 사랑 벚꽃 말고"
-      ]
-    ],
-    [
-      "Meaning of You",
-      [
-        "너의 의미"
-      ]
-    ],
-    [
-      "Good Day",
-      [
-        "좋은 날"
-      ]
-    ],
-    [
-      "Leon",
-      [
-        "Leon"
-      ]
-    ],
-    [
-      "Palette",
-      [
-        "팔레트"
-      ]
-    ],
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ]
-  ]
-},
-{
-  "id": "ahopgalpi-2017-09-24-1900",
-  "title": "아홉갈피 (9th Anniversary Fan Meeting) 19:00",
-  "subtitle": "Seoul · Ewha Women's University Samsung Hall",
-  "date": "2017-09-24",
-  "source": "https://www.setlist.fm/setlist/iu/2017/ewha-womens-university-samsung-hall-seoul-south-korea-53e257f9.html",
-  "notes": "九周年见面会19:00场；曲目单源setlist.fm，安可分段未核实",
-  "songs": [
-    [
-      "Autumn Morning",
-      [
-        "가을 아침"
-      ]
-    ],
-    [
-      "The Secret Garden",
-      [
-        "비밀의 화원"
-      ]
-    ],
-    [
-      "With You Every Day",
-      [
-        "매일 그대와"
-      ]
-    ],
-    [
-      "A Stream",
-      [
-        "개여울"
-      ]
-    ],
-    [
-      "With the Mind to Forget",
-      [
-        "잊어야 한다는 마음으로"
-      ]
-    ],
-    [
-      "Last Night Story",
-      [
-        "어젯밤 이야기"
-      ]
-    ],
-    [
-      "Sleepless Rainy Night",
-      [
-        "잠 못 드는 밤 비는 내리고"
-      ]
-    ],
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ],
-    [
-      "Palette",
-      [
-        "팔레트"
-      ]
-    ],
-    [
-      "Heart",
-      [
-        "마음"
-      ]
-    ],
-    [
-      "Meaning of You",
-      [
-        "너의 의미"
-      ]
-    ]
-  ]
-},
-{
-  "id": "ahopgalpi-2017-09-24-1500",
-  "title": "아홉갈피 (9th Anniversary Fan Meeting) 15:00",
-  "subtitle": "Seoul · Ewha Women's University Samsung Hall",
-  "date": "2017-09-24",
-  "source": "https://www.setlist.fm/setlist/iu/2017/ewha-womens-university-samsung-hall-seoul-south-korea-4be25702.html",
-  "notes": "九周年见面会15:00场；曲目单源setlist.fm，后段为安可（含잠 못 드는 밤 비는 내리고重唱）",
-  "songs": [
-    [
-      "Autumn Morning",
-      [
-        "가을 아침"
-      ]
-    ],
-    [
-      "The Secret Garden",
-      [
-        "비밀의 화원"
-      ]
-    ],
-    [
-      "With You Every Day",
-      [
-        "매일 그대와"
-      ]
-    ],
-    [
-      "A Stream",
-      [
-        "개여울"
-      ]
-    ],
-    [
-      "With the Mind to Forget",
-      [
-        "잊어야 한다는 마음으로"
-      ]
-    ],
-    [
-      "Last Night Story",
-      [
-        "어젯밤 이야기"
-      ]
-    ],
-    [
-      "Sleepless Rainy Night",
-      [
-        "잠 못 드는 밤 비는 내리고"
-      ]
-    ],
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ],
-    [
-      "Sleepless Rainy Night",
-      [
-        "잠 못 드는 밤 비는 내리고"
-      ]
-    ],
-    [
-      "Heart",
-      [
-        "마음"
-      ]
-    ]
-  ]
-},
-{
-  "id": "akaraka-2017-05-20",
-  "title": "연세대학교 아카라카 2017",
-  "subtitle": "Seoul · Yonsei University Outdoor Theatre",
-  "date": "2017-05-20",
-  "source": "https://www.setlist.fm/setlist/iu/2017/yonsei-university-outdoor-theatre-seoul-south-korea-6b448272.html",
-  "notes": "曲目据setlist.fm，中文维基延高战表曲目集合一致",
-  "songs": [
-    [
-      "Palette",
-      [
-        "팔레트"
-      ]
-    ],
-    [
-      "Twenty-three",
-      [
-        "스물셋"
-      ]
-    ],
-    [
-      "Friday",
-      [
-        "금요일에 만나요"
-      ]
-    ],
-    [
-      "Good Day",
-      [
-        "좋은 날"
-      ]
-    ],
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ]
-  ]
-},
-{
-  "id": "sketchbook-2017-04-29",
-  "title": "유희열의 스케치북 2017",
-  "subtitle": "Seoul · KBS",
-  "date": "2017-04-29",
-  "source": "https://www.setlist.fm/setlist/iu/2017/you-hee-yeols-sketchbook-seoul-south-korea-3b712410.html",
-  "notes": "播出日setlist.fm作4月29日、Soompi作4月30日（深夜跨夜），录制4月25日；前两首顺序两源不一致；사랑이 잘与오혁合唱",
-  "songs": [
-    [
-      "Through the Night",
-      [
-        "밤편지"
-      ]
-    ],
-    [
-      "Palette",
-      [
-        "팔레트"
-      ]
-    ],
-    [
-      "Not Spring, Love, or Cherry Blossoms",
-      [
-        "봄 사랑 벚꽃 말고"
-      ]
-    ],
-    [
-      "Friday",
-      [
-        "금요일에 만나요"
-      ]
-    ],
-    [
-      "Can't Love You Anymore",
-      [
-        "사랑이 잘"
-      ]
-    ]
-  ]
-},
-{
-  "id": "hunan-gala-2016-02-02",
-  "title": "湖南卫视小年夜春晚 2016",
-  "subtitle": "湖南卫视 · 播出日",
-  "date": "2016-02-02",
-  "source": "https://rki.kbs.co.kr/service/contents_view.htm?lang=g&menu_cate=enternews&id=&board_seq=188489",
-  "notes": "日期两说：2月2日播出（KBS/中文维基），QQ音乐作2月3日；Marry You与张杰合唱；曲目顺序据转载节目单",
-  "songs": [
-    [
-      "Good Day",
-      [
-        "좋은 날"
-      ]
-    ],
-    [
-      "Marry You",
-      [
-        "Marry You"
-      ]
-    ]
-  ]
-},
-{
-  "id": "cantabile-2025-08-01",
-  "title": "KBS 더 시즌즈 – 박보검의 칸타빌레 末回",
-  "subtitle": "KBS2 · 播出日",
-  "date": "2025-08-01",
-  "source": "https://namu.wiki/w/%EB%B0%95%EB%B3%B4%EA%B2%80%EC%9D%98%20%EC%B9%B8%ED%83%80%EB%B9%8C%EB%A0%88",
-  "notes": "IU惊喜嘉宾；曲目顺序据namu逐回曲目表，빨간 운동화未标合唱、其余三首With.박보검；日期为播出日",
-  "songs": [
-    [
-      "Red Sneakers",
-      [
-        "빨간 운동화"
-      ]
-    ],
-    [
-      "Square's Dream",
-      [
-        "네모의 꿈"
-      ]
-    ],
-    [
-      "Heart",
-      [
-        "마음"
-      ]
-    ],
-    [
-      "Friday",
-      [
-        "금요일에 만나요"
-      ]
-    ]
-  ]
-},
-{
-  "id": "isul-live-2024-09-07",
-  "title": "2024 이슬라이브 페스티벌",
-  "subtitle": "Gapyeong · Jarasum",
-  "date": "2024-09-07",
-  "source": "https://www.setlist.fm/setlists/iu-23d56c2f.html",
-  "notes": "IU特别嘉宾；曲目顺序据setlist.fm",
-  "songs": [
-    [
-      "Dreams in Summer Night",
-      [
-        "여름밤의 꿈"
-      ]
-    ],
-    [
-      "The Shower",
-      [
-        "소나기"
-      ]
-    ],
-    [
-      "Taking a Train",
-      [
-        "기차를 타고"
-      ]
-    ],
-    [
-      "Only I Didn't Know",
-      [
-        "나만 몰랐던 이야기"
-      ]
-    ],
-    [
-      "Autumn Morning",
-      [
-        "가을 아침"
-      ]
-    ],
-    [
-      "strawberry moon",
-      [
-        "strawberry moon"
-      ]
-    ],
-    [
-      "Friday",
-      [
-        "금요일에 만나요"
-      ]
-    ]
-  ]
-},
   {
     "id": "bye-summer-seoul-2025-09-14",
     "title": "2025 IU FAN MEET-UP [Bye, Summer]",
@@ -670,6 +210,40 @@ window.UAENA_CONCERT_SETLISTS = [
       ]
     ],
     "coverPreview": "assets/previews/screen-landscape/concert-cover-bye-summer-seoul-2025-09-13.webp"
+  },
+  {
+    "id": "cantabile-2025-08-01",
+    "title": "KBS 더 시즌즈 – 박보검의 칸타빌레 末回",
+    "subtitle": "KBS2 · 播出日",
+    "date": "2025-08-01",
+    "source": "https://namu.wiki/w/%EB%B0%95%EB%B3%B4%EA%B2%80%EC%9D%98%20%EC%B9%B8%ED%83%80%EB%B9%8C%EB%A0%88",
+    "notes": "IU惊喜嘉宾；曲目顺序据namu逐回曲目表，빨간 운동화未标合唱、其余三首With.박보검；日期为播出日",
+    "songs": [
+      [
+        "Red Sneakers",
+        [
+          "빨간 운동화"
+        ]
+      ],
+      [
+        "Square's Dream",
+        [
+          "네모의 꿈"
+        ]
+      ],
+      [
+        "Heart",
+        [
+          "마음"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "금요일에 만나요"
+        ]
+      ]
+    ]
   },
   {
     "id": "the-winning-seoul-2024-09-22",
@@ -1022,6 +596,58 @@ window.UAENA_CONCERT_SETLISTS = [
       ]
     ],
     "coverPreview": "assets/previews/screen-landscape/concert-cover-the-winning-seoul-2024-09-21.webp"
+  },
+  {
+    "id": "isul-live-2024-09-07",
+    "title": "2024 이슬라이브 페스티벌",
+    "subtitle": "Gapyeong · Jarasum",
+    "date": "2024-09-07",
+    "source": "https://www.setlist.fm/setlists/iu-23d56c2f.html",
+    "notes": "IU特别嘉宾；曲目顺序据setlist.fm",
+    "songs": [
+      [
+        "Dreams in Summer Night",
+        [
+          "여름밤의 꿈"
+        ]
+      ],
+      [
+        "The Shower",
+        [
+          "소나기"
+        ]
+      ],
+      [
+        "Taking a Train",
+        [
+          "기차를 타고"
+        ]
+      ],
+      [
+        "Only I Didn't Know",
+        [
+          "나만 몰랐던 이야기"
+        ]
+      ],
+      [
+        "Autumn Morning",
+        [
+          "가을 아침"
+        ]
+      ],
+      [
+        "strawberry moon",
+        [
+          "strawberry moon"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "금요일에 만나요"
+        ]
+      ]
+    ]
   },
   {
     "id": "hereh-los-angeles-2024-08-02",
@@ -6842,6 +6468,28 @@ window.UAENA_CONCERT_SETLISTS = [
     "coverPreview": "assets/previews/screen-landscape/concert-cover-golden-hour-seoul-2022-09-17.webp"
   },
   {
+    "id": "gda-2022-01-08",
+    "title": "第36届金唱片",
+    "subtitle": "Seoul · Gocheok Sky Dome",
+    "date": "2022-01-08",
+    "source": "https://en.wikipedia.org/wiki/36th_Golden_Disc_Awards",
+    "notes": "Celebrity获音源大赏（Digital Daesang），另获音源本赏、专辑本赏共3冠；无观众、表演预录；表演顺序据英文维基表演者表",
+    "songs": [
+      [
+        "Celebrity",
+        [
+          "Celebrity"
+        ]
+      ],
+      [
+        "Lilac",
+        [
+          "라일락"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "mma-2021-12-04",
     "title": "Melon Music Awards 2021",
     "subtitle": "Seoul",
@@ -6866,6 +6514,52 @@ window.UAENA_CONCERT_SETLISTS = [
         "라일락",
         [
           "라일락"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "sketchbook-2021-04-02",
+    "title": "유희열의 스케치북 2021",
+    "subtitle": "Seoul · KBS",
+    "date": "2021-04-02",
+    "source": "https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EB%B0%A9%EC%86%A1%20%ED%99%9C%EB%8F%99",
+    "notes": "535회，LILAC回归；라일락어쿠스틱版、봄 안녕 봄与Coin하우스밴드版全曲；아이와 나의 바다与Celebrity只唱1절、내 손을 잡아只唱킬링파트，片段已逐首标注",
+    "songs": [
+      [
+        "Lilac",
+        [
+          "라일락"
+        ]
+      ],
+      [
+        "Hi Spring Bye",
+        [
+          "봄 안녕 봄"
+        ]
+      ],
+      [
+        "Coin",
+        [
+          "Coin"
+        ]
+      ],
+      [
+        "My Sea (1절)",
+        [
+          "아이와 나의 바다"
+        ]
+      ],
+      [
+        "Celebrity (1절)",
+        [
+          "Celebrity"
+        ]
+      ],
+      [
+        "Hold My Hand (킬링파트)",
+        [
+          "내 손을 잡아"
         ]
       ]
     ]
@@ -9926,6 +9620,132 @@ window.UAENA_CONCERT_SETLISTS = [
         "Ending Scene (En-encore)",
         [
           "이런 엔딩"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "play-pause-and-u-2019-09-21-1900",
+    "title": "▶ ll & U (PLAY, PAUSE AND U) 19:00",
+    "subtitle": "Seoul · Kyunghee University Grand Peace Palace",
+    "date": "2019-09-21",
+    "source": "https://www.setlist.fm/setlist/iu/2019/kyunghee-university-grand-peace-palace-seoul-south-korea-39d6d47.html",
+    "notes": "十一周年见面会19:00场；曲目据setlist.fm单源，未证为全场完整曲目（残缺标注）；另有1首未发行曲曲名未核；해피엔딩顺序与粉丝博客说法冲突",
+    "songs": [
+      [
+        "Lean on Me",
+        [
+          "나의 어깨에 기대어요"
+        ]
+      ],
+      [
+        "Happy Ending",
+        [
+          "해피엔딩"
+        ]
+      ],
+      [
+        "Heart",
+        [
+          "마음"
+        ]
+      ],
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "play-pause-and-u-2019-09-21-1500",
+    "title": "▶ ll & U (PLAY, PAUSE AND U) 15:00",
+    "subtitle": "Seoul · Kyunghee University Grand Peace Palace",
+    "date": "2019-09-21",
+    "source": "https://www.setlist.fm/setlist/iu/2019/kyunghee-university-grand-peace-palace-seoul-south-korea-639d5647.html",
+    "notes": "十一周年见面会15:00场；曲目据setlist.fm单源，未证为全场完整曲目（残缺标注）；해피엔딩顺序与粉丝博客说法冲突",
+    "songs": [
+      [
+        "Lean on Me",
+        [
+          "나의 어깨에 기대어요"
+        ]
+      ],
+      [
+        "Happy Ending",
+        [
+          "해피엔딩"
+        ]
+      ],
+      [
+        "Heart",
+        [
+          "마음"
+        ]
+      ],
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "akaraka-2019-05-17",
+    "title": "연세대학교 아카라카 2019",
+    "subtitle": "Seoul · Yonsei University Outdoor Theatre",
+    "date": "2019-05-17",
+    "source": "https://www.setlist.fm/setlist/iu/2019/yonsei-university-outdoor-theatre-seoul-south-korea-4b448386.html",
+    "notes": "曲目顺序据setlist.fm；中文维基延高战表漏Friday且顺序不同",
+    "songs": [
+      [
+        "Friday",
+        [
+          "금요일에 만나요"
+        ]
+      ],
+      [
+        "BBIBBI",
+        [
+          "삐삐"
+        ]
+      ],
+      [
+        "Not Spring, Love, or Cherry Blossoms",
+        [
+          "봄 사랑 벚꽃 말고"
+        ]
+      ],
+      [
+        "Meaning of You",
+        [
+          "너의 의미"
+        ]
+      ],
+      [
+        "Good Day",
+        [
+          "좋은 날"
+        ]
+      ],
+      [
+        "Leon",
+        [
+          "Leon"
+        ]
+      ],
+      [
+        "Palette",
+        [
+          "팔레트"
+        ]
+      ],
+      [
+        "Through the Night",
+        [
+          "밤편지"
         ]
       ]
     ]
@@ -13371,6 +13191,254 @@ window.UAENA_CONCERT_SETLISTS = [
     ]
   },
   {
+    "id": "ahopgalpi-2017-09-24-1900",
+    "title": "아홉갈피 (9th Anniversary Fan Meeting) 19:00",
+    "subtitle": "Seoul · Ewha Women's University Samsung Hall",
+    "date": "2017-09-24",
+    "source": "https://www.setlist.fm/setlist/iu/2017/ewha-womens-university-samsung-hall-seoul-south-korea-53e257f9.html",
+    "notes": "九周年见面会19:00场；曲目单源setlist.fm，安可分段未核实",
+    "songs": [
+      [
+        "Autumn Morning",
+        [
+          "가을 아침"
+        ]
+      ],
+      [
+        "The Secret Garden",
+        [
+          "비밀의 화원"
+        ]
+      ],
+      [
+        "With You Every Day",
+        [
+          "매일 그대와"
+        ]
+      ],
+      [
+        "A Stream",
+        [
+          "개여울"
+        ]
+      ],
+      [
+        "With the Mind to Forget",
+        [
+          "잊어야 한다는 마음으로"
+        ]
+      ],
+      [
+        "Last Night Story",
+        [
+          "어젯밤 이야기"
+        ]
+      ],
+      [
+        "Sleepless Rainy Night",
+        [
+          "잠 못 드는 밤 비는 내리고"
+        ]
+      ],
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ],
+      [
+        "Palette",
+        [
+          "팔레트"
+        ]
+      ],
+      [
+        "Heart",
+        [
+          "마음"
+        ]
+      ],
+      [
+        "Meaning of You",
+        [
+          "너의 의미"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "ahopgalpi-2017-09-24-1500",
+    "title": "아홉갈피 (9th Anniversary Fan Meeting) 15:00",
+    "subtitle": "Seoul · Ewha Women's University Samsung Hall",
+    "date": "2017-09-24",
+    "source": "https://www.setlist.fm/setlist/iu/2017/ewha-womens-university-samsung-hall-seoul-south-korea-4be25702.html",
+    "notes": "九周年见面会15:00场；曲目单源setlist.fm，后段为安可（含잠 못 드는 밤 비는 내리고重唱）",
+    "songs": [
+      [
+        "Autumn Morning",
+        [
+          "가을 아침"
+        ]
+      ],
+      [
+        "The Secret Garden",
+        [
+          "비밀의 화원"
+        ]
+      ],
+      [
+        "With You Every Day",
+        [
+          "매일 그대와"
+        ]
+      ],
+      [
+        "A Stream",
+        [
+          "개여울"
+        ]
+      ],
+      [
+        "With the Mind to Forget",
+        [
+          "잊어야 한다는 마음으로"
+        ]
+      ],
+      [
+        "Last Night Story",
+        [
+          "어젯밤 이야기"
+        ]
+      ],
+      [
+        "Sleepless Rainy Night",
+        [
+          "잠 못 드는 밤 비는 내리고"
+        ]
+      ],
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ],
+      [
+        "Sleepless Rainy Night",
+        [
+          "잠 못 드는 밤 비는 내리고"
+        ]
+      ],
+      [
+        "Heart",
+        [
+          "마음"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "akaraka-2017-05-20",
+    "title": "연세대학교 아카라카 2017",
+    "subtitle": "Seoul · Yonsei University Outdoor Theatre",
+    "date": "2017-05-20",
+    "source": "https://www.setlist.fm/setlist/iu/2017/yonsei-university-outdoor-theatre-seoul-south-korea-6b448272.html",
+    "notes": "曲目据setlist.fm，中文维基延高战表曲目集合一致",
+    "songs": [
+      [
+        "Palette",
+        [
+          "팔레트"
+        ]
+      ],
+      [
+        "Twenty-three",
+        [
+          "스물셋"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "금요일에 만나요"
+        ]
+      ],
+      [
+        "Good Day",
+        [
+          "좋은 날"
+        ]
+      ],
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "sketchbook-2017-04-29",
+    "title": "유희열의 스케치북 2017",
+    "subtitle": "Seoul · KBS",
+    "date": "2017-04-29",
+    "source": "https://www.setlist.fm/setlist/iu/2017/you-hee-yeols-sketchbook-seoul-south-korea-3b712410.html",
+    "notes": "播出日setlist.fm作4月29日、Soompi作4月30日（深夜跨夜），录制4月25日；前两首顺序两源不一致；사랑이 잘与오혁合唱",
+    "songs": [
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ],
+      [
+        "Palette",
+        [
+          "팔레트"
+        ]
+      ],
+      [
+        "Not Spring, Love, or Cherry Blossoms",
+        [
+          "봄 사랑 벚꽃 말고"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "금요일에 만나요"
+        ]
+      ],
+      [
+        "Can't Love You Anymore",
+        [
+          "사랑이 잘"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "palette-showcase-2017-04-21",
+    "title": "Palette 음감회 (Showcase)",
+    "subtitle": "Seoul · 신한카드 판스퀘어 라이브홀",
+    "date": "2017-04-21",
+    "source": "https://brunch.co.kr/@ihearyou/306",
+    "notes": "正规4辑Palette发售日音감회；现场报道称表演밤편지与팔레트两首，其余为全专辑试听+逐曲介绍；两首顺序未证",
+    "songs": [
+      [
+        "Through the Night",
+        [
+          "밤편지"
+        ]
+      ],
+      [
+        "Palette",
+        [
+          "팔레트"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "24-steps-taipei-2017-01-07",
     "title": "2017 IU Concert <24 STEPS: One, Two, Three, Four>",
     "subtitle": "Taipei · Xinzhuang Gymnasium",
@@ -14108,6 +14176,28 @@ window.UAENA_CONCERT_SETLISTS = [
       ]
     ],
     "coverPreview": "assets/previews/screen-landscape/concert-cover-24-steps-seoul-2016-12-03.webp"
+  },
+  {
+    "id": "hunan-gala-2016-02-02",
+    "title": "湖南卫视小年夜春晚 2016",
+    "subtitle": "湖南卫视 · 播出日",
+    "date": "2016-02-02",
+    "source": "https://rki.kbs.co.kr/service/contents_view.htm?lang=g&menu_cate=enternews&id=&board_seq=188489",
+    "notes": "日期两说：2月2日播出（KBS/中文维基），QQ音乐作2月3日；Marry You与张杰合唱；曲目顺序据转载节目单",
+    "songs": [
+      [
+        "Good Day",
+        [
+          "좋은 날"
+        ]
+      ],
+      [
+        "Marry You",
+        [
+          "Marry You"
+        ]
+      ]
+    ]
   },
   {
     "id": "chat-shire-encore-seoul-2015-12-31",
@@ -15385,6 +15475,28 @@ window.UAENA_CONCERT_SETLISTS = [
         "너의 의미",
         [
           "너의 의미"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "sketchbook-jeju-2014-09-12",
+    "title": "유희열의 스케치북 제주 어쿠스틱 페스티벌 특집",
+    "subtitle": "Jeju · KBS",
+    "date": "2014-09-12",
+    "source": "https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EB%B0%A9%EC%86%A1%20%ED%99%9C%EB%8F%99",
+    "notes": "242회济州户外特辑；금요일에 만나요由유희열 featuring；播出日9月12日（韩维作9月13日深夜跨夜）",
+    "songs": [
+      [
+        "I Don't Wanna Love Somebody Else",
+        [
+          "I Don't Wanna Love Somebody Else"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "금요일에 만나요"
         ]
       ]
     ]
@@ -17237,6 +17349,34 @@ window.UAENA_CONCERT_SETLISTS = [
       ]
     ],
     "notes": "namu 基准场（2013-11-23 首尔周六场 25 首）；嘉宾 형돈이와 대준이/최백호。 本场嘉宾 형돈이와 대준이，嘉宾曲 올림픽대로、안 좋을 때 들으면 더 안 좋은 노래；최백호 为首尔场嘉宾、巡演中与 IU 合唱 아이야 나랑 걷자，但其具体出演日期未查到可靠来源独立证实。"
+  },
+  {
+    "id": "sketchbook-2013-10-11",
+    "title": "유희열의 스케치북 2013",
+    "subtitle": "Seoul · KBS",
+    "date": "2013-10-11",
+    "source": "https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EB%B0%A9%EC%86%A1%20%ED%99%9C%EB%8F%99",
+    "notes": "206회，Modern Times回归，분홍신首次舞台；아이야 나랑 걷자与최백호合唱；낭만에 대하여短唱已标注",
+    "songs": [
+      [
+        "The Red Shoes",
+        [
+          "분홍신"
+        ]
+      ],
+      [
+        "Walk With Me, Girl",
+        [
+          "아이야 나랑 걷자"
+        ]
+      ],
+      [
+        "About Romance (짧게)",
+        [
+          "낭만에 대하여"
+        ]
+      ]
+    ]
   },
   {
     "id": "modern-times-showcase-2013-10-07",
@@ -19500,6 +19640,28 @@ window.UAENA_CONCERT_SETLISTS = [
     "notes": "巡演基准歌单（namu 一份 28 首巡演表，非逐场独立记录）；各站嘉宾不同（首尔 이적/이승기、蔚山 지아、全州 투개월、水原 노홍철/케이윌、釜山 윤상/배치기/성시경、大邱 하하/스컬/스윗소로우/노라조），嘉宾舞台未逐场收录；첫 이별 그날 밤 首尔/釜山当场记录有、本表未列，标注待核。 本场嘉宾为리쌍、Ra.D与이적；이적演唱다행이다，并在观众要求下加唱하늘을 달리다，Ra.D演唱I'm in Love并与IU合唱Teacher，리쌍演唱曲目未查到可靠记录；本场演唱了첫 이별 그날 밤，安可为내 손을 잡아、사랑을 믿어요。"
   },
   {
+    "id": "sketchbook-2012-05-25",
+    "title": "유희열의 스케치북 2012",
+    "subtitle": "Seoul · KBS",
+    "date": "2012-05-25",
+    "source": "https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EB%B0%A9%EC%86%A1%20%ED%99%9C%EB%8F%99",
+    "notes": "146회，스무 살의 봄唯一电视活动；另表演Rainism舞蹈非演唱不计入",
+    "songs": [
+      [
+        "Peach",
+        [
+          "복숭아"
+        ]
+      ],
+      [
+        "Good Day",
+        [
+          "좋은 날"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "japan-premium-tokyo-2012-01-24",
     "title": "IU JAPAN PREMIUM \"SPECIAL LIVE\"",
     "subtitle": "Tokyo · Bunkamura Orchard Hall",
@@ -19604,6 +19766,34 @@ window.UAENA_CONCERT_SETLISTS = [
     ]
   },
   {
+    "id": "sketchbook-2011-07-22",
+    "title": "유희열의 스케치북 2011",
+    "subtitle": "Seoul · KBS",
+    "date": "2011-07-22",
+    "source": "https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EB%B0%A9%EC%86%A1%20%ED%99%9C%EB%8F%99",
+    "notes": "김광민钢琴、이병우吉他、윤상贝斯伴奏；第一首韩文原名여름비为回译推定未独立证实，已明示",
+    "songs": [
+      [
+        "Summer Rain",
+        [
+          "여름비"
+        ]
+      ],
+      [
+        "Only I Didn't Know",
+        [
+          "나만 몰랐던 이야기"
+        ]
+      ],
+      [
+        "Almost Lover",
+        [
+          "Almost Lover"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "mma-2010-12-15",
     "title": "Melon Music Awards 2010",
     "subtitle": "Seoul · 庆熙大学和平殿堂",
@@ -19622,6 +19812,34 @@ window.UAENA_CONCERT_SETLISTS = [
         "잔소리",
         [
           "Nagging"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "lalala-2010-01-27",
+    "title": "MBC 음악여행 라라라",
+    "subtitle": "MBC · 播出日",
+    "date": "2010-01-27",
+    "source": "https://en.namu.wiki/w/%EC%95%84%EC%9D%B4%EC%9C%A0/%EB%B0%A9%EC%86%A1%20%ED%99%9C%EB%8F%99",
+    "notes": "56회；슬픈 인연为나미原曲、애인 있어요为이은미原曲翻唱",
+    "songs": [
+      [
+        "Taking a Train",
+        [
+          "기차를 타고"
+        ]
+      ],
+      [
+        "Sad Connection",
+        [
+          "슬픈 인연"
+        ]
+      ],
+      [
+        "I Have a Lover",
+        [
+          "애인 있어요"
         ]
       ]
     ]
