@@ -1398,7 +1398,7 @@
       "category": "专辑",
       "kind": "明信片",
       "front": "./assets/photocards/previews/cmtr1lo2e00ejgm0adsm6l5zb-front.webp",
-      "back": "",
+      "back": "./assets/photocards/previews/cmq4dei9y01qjl004rqmsdbt9-back.webp",
       "frontSize": [
         592,
         950
@@ -43840,7 +43840,7 @@
       "category": "代言",
       "kind": "小卡",
       "front": "./assets/photocards/previews/cmtsi1bg70177gm0bra9c6bun-front.webp",
-      "back": "",
+      "back": "assets/photocards/previews/cmtsi1bg70177gm0bra9c6bun-back.jpg",
       "frontSize": [
         555,
         910

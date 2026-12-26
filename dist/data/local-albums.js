@@ -1989,7 +1989,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-032-slow-motion-live-401382444.webp",
-    "dateNote": "日期未考；batch114三语检索查无此合作舞台记载，疑标注有误，待复核音频本身，维持未考",
+    "dateNote": "日期未考；查无IU与Tom Tom合作《Slow Motion》的公开记录（batch114、batch141两轮检索均无），疑标注有误；站内3:59身份待听辨，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -2015,7 +2015,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-034-tears-35847619.webp",
-    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；setlist.fm共2次，2012-09-22/23 War Memorial of Korea Peace Plaza首尔（Real Fantasy安可场），候选确认无误，场次未分辨；batch115：收窄候选2012-09-22/09-23 Real Fantasy Encore首尔两场，场次未分辨；batch121：候选2012-09-22／2012-09-23（演出日，Real Fantasy安可场首尔战争纪念馆两场歌单第7首）；安可DVD影像取自09-22场，若音频源自DVD则09-22，待比对；batch125：负排除——Real Fantasy安可DVD（2012-09-22场影像）7首曲目表不含Tears，音频非DVD来源，原「若源自DVD则09-22」推断作废；候选仍2012-09-22/23两场未分辨",
+    "dateNote": "日期未考（候选：2012-09-22、2012-09-23）；live翻唱李素罗《Tears》；Real Fantasy安可场首尔战争纪念馆两场歌单第7首、双源可证，安可DVD曲目表不含此曲、音频非DVD来源；站内4:26属哪一晚待听辨（batch141复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2028,7 +2028,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-035-the-moon-song-live-400161172.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；未找到IU演唱《The Moon Song》的公开记录（batch141检索）；同名原曲为Karen O为电影《Her》（2013）所作，站内3:15身份待听辨（原唱误标未排除），只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -2158,7 +2158,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-066-小剧场版-399368004.webp",
-    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》8场（西江大学Mary Hall）均可能，录制场次未分辨；本轮查setlist/Namu未找到逐场录音对应，保持原候选；batch115：收窄2014小剧场8场之一（2014-05-22至06-01西江大学Mary Hall），场次未分辨；batch121：候选2014小剧场八场之一（05-22／23／24／25／29／30／31／06-01，西江大学Mary Hall）；1theK官方小剧场Live剪辑存在但未标录制场次，场次未分辨",
+    "dateNote": "日期未考（候选：2014-05-22、2014-05-23、2014-05-24、2014-05-25、2014-05-29、2014-05-30、2014-05-31、2014-06-01）；小剧场演唱会《딱 한발짝...그 만큼만 더》西江大学Mary Hall 8场之一，日程多源可证；站内3:36录制场次待听辨（batch141复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2171,7 +2171,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-068-合成版-36102204.webp",
-    "dateNote": "日期未考（粉丝合成版，与太妍拼接；IU 部分候选同 album-067：2015 年《프로듀사》播出期剧中演唱；合成公开日不可考）；batch118：单一强候选2015-06-06《Producer》第8集Cindy翻唱Younha Waiting（Koreaboo报道），更早电台版未排除、音频身份未听辨，不写死；合成版不套用；batch121：合成版不套用2015-06-06强候选，合成公开日不可考；IU部分若为剧中版则同album-067，身份未听辨",
+    "dateNote": "日期未考（粉丝合成版，与太妍拼接，合成公开日不可考）；IU部分若为《프로듀사》第8集Cindy翻唱Younha《기다리다》则源自2015-06-06播出集，身份待听辨；合成版不套用该日期（batch141复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2197,7 +2197,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-069-443277087.webp",
-    "dateNote": "日期未考；batch114：2013-01-20确为崔白虎演唱会《다시 길 위에서》嘉宾，曲目未证，维持弱候选不写死；batch121：2013-01-20维持弱候选（演出日，崔白虎演唱会嘉宾日可证，所唱曲目无来源写明）；嘉宾日不等于曲目实锤",
+    "dateNote": "日期未考（弱候选：2013-01-20崔白虎演唱会嘉宾舞台）；嘉宾日可证、所唱曲目无来源写明，两人有据关联为IU弹唱《낭만에 대하여》与合唱《아이야 나랑 걷자》；站内4:05待听辨（batch141复核）",
     "datePrecision": "unknown"
   },
   {
@@ -2236,7 +2236,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-072-411921582.webp",
-    "dateNote": "日期未考；batch114：查无IU与김창완合唱《더, 더, 더》记录（两人有据合作仅《너의 의미》），疑误标待听辨维持未考",
+    "dateNote": "日期未考；查无IU与김창완合唱《더, 더, 더》的公开记录（batch114、batch141两轮检索均无），两人有据合作仅《너의 의미》（2014翻唱专辑）；站内2:23身份待听辨、疑误标，只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -2249,7 +2249,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-073-live-401250645.webp",
-    "dateNote": "日期未考（身份二选一：IU自曲《두근 두근 데이트》2009-04-23所属专辑，或2011-05-18后翻唱Sunny Hill《두근두근》，待听音频分辨）；batch114：原曲써니힐《두근두근》为《최고의 사랑》OST Part3（Jubi独唱），IU唱同剧Part4《내 손을 잡아》，疑同OST混淆，查无IU版记录维持未考",
+    "dateNote": "日期未考（身份二选一：IU自曲《두근두근 데이트》收录《IU...IM》2009-11-12发行、专辑版3:21，或翻唱Sunny Hill《두근두근》2011-05-18《최고의 사랑》OST Part.3；2012-01-29 IU在Sunny Hill舞台唱的是《베짱이 찬가》非此曲、已排除）；站内3:25待听辨分辨（batch141复核，更正原2009-04-23误记）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2262,7 +2262,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-074-399366141.webp",
-    "dateNote": "日期未考",
+    "dateNote": "日期未考；未找到IU演唱太妍《들리나요...》的公开记录（batch141检索）；原曲为《베토벤 바이러스》OST、2008-09-19发行，站内3:55身份待听辨（原唱误标未排除），只注记不删",
     "datePrecision": "unknown"
   },
   {
@@ -2288,7 +2288,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-076-diva-concert-409060889.webp",
-    "dateNote": "日期未考（候选：2008-10-17 金범수演唱会嘉宾舞台，首尔忠武艺术厅；身份存疑：站内标题 DIVA Concert 与该场名称对应关系未证实，待核对音频）；batch114：2008-10-17김범수演唱会嘉宾日可证，曲目与DIVA Concert名号未证，维持存疑；batch121：2008-10-17维持弱候选（演出日，金범수演唱会嘉宾、韩文演唱会列表明记，该系列2008-10-17至10-25忠武艺术厅、KBS World记档期）；嘉宾曲目与DIVA Concert名号对应均未证",
+    "dateNote": "日期未考（弱候选：2008-10-17金범수小剧场演唱会嘉宾舞台，嘉宾日双源可证）；所唱曲目与站内标题DIVA Concert对应关系未证；站内4:19待听辨（batch141复核）",
     "datePrecision": "candidate-range"
   },
   {
@@ -2301,7 +2301,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 5,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-077-live-399342405.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-078 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-078对应未分辨，另一条或为早期电台版；batch125：放送内容页明记2015-07-04 MBC《무한도전》435期IU唱《보라빛 향기》，曲目实锤补强；两条均为短版、对应哪条未分辨，另一条或早期电台版，不写死",
+    "dateNote": "日期未考（候选：与album-078两条中一条为2015-07-04 MBC《무한도전》435期播出舞台、翻唱강수지《보라빛 향기》，batch125记放送内容页明记该期所唱；batch141仅独立核实435期播出日与IU出演、曲目级来源未再命中）；站内1:48与album-078（1:17）对应哪条待听辨，另一条或早期电台版，两条不可同写精确日期",
     "datePrecision": "candidate-range"
   },
   {
@@ -2314,7 +2314,7 @@ window.IU_LOCAL_ALBUMS = [
     "fileCount": 3,
     "publishTime": 0,
     "coverPreview": "assets/previews/local-albums/album-078-399341446.webp",
-    "dateNote": "日期未考（候选：两条보라빛 향기中一条为 2015-07-04 MBC《무한도전》播出蒙面舞台，翻唱姜秀智；与 album-077 对应未分辨，另一条可能为早期电台/现场版，两条不可同写精确日期）；batch121：两条中一条疑2015-07-04（播出日，MBC《무한도전》435期IU为嘉宾），但未能独立核实该期所唱即此曲；与album-077对应未分辨，另一条或为早期电台版；batch125：放送内容页明记2015-07-04 MBC《무한도전》435期IU唱《보라빛 향기》，曲目实锤补强；两条均为短版、对应哪条未分辨，另一条或早期电台版，不写死",
+    "dateNote": "日期未考（候选：与album-077两条中一条为2015-07-04 MBC《무한도전》435期播出舞台、翻唱강수지《보라빛 향기》，batch125记放送内容页明记该期所唱；batch141仅独立核实435期播出日与IU出演、曲目级来源未再命中）；站内1:17与album-077（1:48）对应哪条待听辨，另一条或早期电台版，两条不可同写精确日期",
     "datePrecision": "candidate-range"
   },
   {
