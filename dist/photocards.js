@@ -334,7 +334,7 @@
   async function load() {
     try {
       $('error').hidden = true;
-      const response = await fetch('./data/photocards.json?v=20261226-batch134');
+      const response = await fetch('./data/photocards.json?v=20261226-batch135');
       if (!response.ok) throw Error(response.status);
       data = await response.json();
       if (!Array.isArray(data.catalog) || !Array.isArray(data.scans)) throw Error('invalid catalog');

@@ -21,19 +21,19 @@
      TODO(集成时核对)：merch-archive 页的 JS 文件名、photocards 页的 JS/CSS 文件名
      线上未确认，未写入清单；确认后补进 T2。archive.html 同理只预了 HTML。 */
   const DATA = [
-    './data/photocards.json?v=20261226-batch134',
-    './data/merch-archive.json?v=20261226-batch134',
-    './data/endorsements.json?v=20261226-batch134',
-    './data/wardrobe-photos.json?v=20261226-batch134',
+    './data/photocards.json?v=20261226-batch135',
+    './data/merch-archive.json?v=20261226-batch135',
+    './data/endorsements.json?v=20261226-batch135',
+    './data/wardrobe-photos.json?v=20261226-batch135',
     './data/screen-archive.js?v=20261219-batch56',
     './data/live-videos.js?v=20261005-live',
-    './data/screen-covers.js?v=20261226-batch134',
+    './data/screen-covers.js?v=20261226-batch135',
     './data/merch.js?v=20260928-4',
   ];
   const PAGES = [
-    './merch-archive.html', './merch-archive.css?v=20261226-batch134',
+    './merch-archive.html', './merch-archive.css?v=20261226-batch135',
     './endorsements.html', './endorsements.css?v=20261219-batch56', './endorsements.js?v=20261219-batch56',
-    './wardrobe.html', './wardrobe.css?v=20261226-batch134', './wardrobe.js?v=20261226-batch134',
+    './wardrobe.html', './wardrobe.css?v=20261226-batch135', './wardrobe.js?v=20261226-batch135',
     './photocards.html', './archive.html',
     './index.html', './script.js?v=20261220-batch60', './music-app-bridge.js?v=20261220-batch60',
     './uaena-resume-player.js?v=20261220-batch60',
